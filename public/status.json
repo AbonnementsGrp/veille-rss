@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-11-28T17:35:02.904661+00:00",
+  "generated_at": "2026-11-28T23:42:31.345560+00:00",
   "sites_total": 17,
   "sites_ok": 17,
   "sites_error": 0,
   "sites_warning": 1,
-  "new_items": 13,
-  "merged_items": 537,
+  "new_items": 3,
+  "merged_items": 536,
   "themes": [
     "ANTIGUA",
     "Club RCB",
@@ -167,7 +167,7 @@
       "render": false,
       "status": "ok",
       "method": "flux officiel",
-      "items": 6,
+      "items": 5,
       "feed": "c2l-restauration-collective.xml",
       "source_feed": "https://c2lsolutions.fr/feed/?post_type=post",
       "warnings": []
@@ -195,7 +195,7 @@
       "render": true,
       "status": "ok",
       "method": "plan de site",
-      "items": 59,
+      "items": 58,
       "feed": "anap.xml",
       "source_feed": "",
       "warnings": []
