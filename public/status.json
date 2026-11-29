@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-11-29T07:31:13.623458+00:00",
+  "generated_at": "2026-11-29T17:54:26.837970+00:00",
   "sites_total": 17,
   "sites_ok": 17,
   "sites_error": 0,
   "sites_warning": 1,
-  "new_items": 2,
-  "merged_items": 536,
+  "new_items": 8,
+  "merged_items": 537,
   "themes": [
     "ANTIGUA",
     "Club RCB",
@@ -151,7 +151,7 @@
       "render": false,
       "status": "ok",
       "method": "flux détecté",
-      "items": 32,
+      "items": 33,
       "feed": "pros-petite-enfance.xml",
       "source_feed": "https://www.lesprosdelapetiteenfance.fr/actualites/feed/",
       "warnings": []
@@ -241,7 +241,7 @@
       "feed": "localtis-publics-fragiles.xml",
       "source_feed": "https://www.banquedesterritoires.fr/flux/publics-fragiles/localtis.xml",
       "warnings": [
-        "rien de neuf depuis 968 jours (seuil : 60)"
+        "rien de neuf depuis 969 jours (seuil : 60)"
       ]
     },
     {
