@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-11-29T17:54:26.837970+00:00",
+  "generated_at": "2026-11-30T00:20:26.662911+00:00",
   "sites_total": 17,
   "sites_ok": 17,
   "sites_error": 0,
   "sites_warning": 1,
-  "new_items": 8,
-  "merged_items": 537,
+  "new_items": 2,
+  "merged_items": 536,
   "themes": [
     "ANTIGUA",
     "Club RCB",
@@ -95,7 +95,7 @@
       "render": false,
       "status": "ok",
       "method": "flux officiel",
-      "items": 12,
+      "items": 11,
       "feed": "office-fran-ais-de-la-biodiversit.xml",
       "source_feed": "https://ofb.gouv.fr/rss.xml",
       "warnings": []

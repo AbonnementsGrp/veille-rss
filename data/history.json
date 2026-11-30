@@ -1,4 +1,26 @@
 {
+  "63ce812c88d3e02fd4c778e1fb58ea04cb2fd4f0fcb7fbfcb39bb3300eeb5cc9": {
+    "source": "IGAS",
+    "title": "Mission de contrôle sur une allégation de fraude lors des épreuves nationales ECOS 2026",
+    "link": "https://igas.gouv.fr/mission-de-controle-sur-une-allegation-de-fraude-lors-des-epreuves-nationales-ecos-2026",
+    "description": "Suite à un courrier anonyme faisant état de suspicions de fraude lors des examens cliniques objectifs structurés (ECOS) 2026, Stéphanie RIST, ministre de la Santé, des Familles, de l’Autonomie et des Personnes handicapées, et Philippe BAPTISTE, ministre de l’Enseignement supérieur, de la Recherche et de l’Espace, avaient saisi conjointement l’Inspection générale des affaires sociales (IGAS) et l’Inspection générale de l’éducation, du sport et de la recherche (IGÉSR). Le rapport remis aux ministr",
+    "published": "2026-10-23T15:19:32+00:00",
+    "first_seen": "2026-11-30T00:20:21.009231+00:00",
+    "uid": "63ce812c88d3e02fd4c778e1fb58ea04cb2fd4f0fcb7fbfcb39bb3300eeb5cc9",
+    "description_checked": true
+  },
+  "ad774e00f540c187b421b2ba818a2134d271ecc9ab540261cb31502aff9da6b7": {
+    "source": "ANAP - Actualités",
+    "title": "Appui terrain : Développer l’hospitalisation de jour en SMR",
+    "link": "https://www.anap.fr/s/article/appui-terrain-hospitalisation-jour-smr-reforme",
+    "description": "Obligatoire dans le cadre de la réforme, l’Anap vous accompagne pour développer une offre d’hospitalisation partielle en SMR. L’Anap vous propose un appui terrain pour structurer votre projet, intégrer les normes et obligations légales liées à la réforme.",
+    "published": "2026-11-10T16:16:37+00:00",
+    "first_seen": "2026-11-30T00:20:10.107747+00:00",
+    "uid": "ad774e00f540c187b421b2ba818a2134d271ecc9ab540261cb31502aff9da6b7",
+    "description_checked": true,
+    "title_checked": true,
+    "title_enriched": true
+  },
   "7a26dc23575b61a7d5dd27e183f4ebb2c877cdae43442e2f711078955cc2cbb8": {
     "source": "Les Pros de la Petite Enfance",
     "title": "Microcrèches : le nouveau décret leur accorde un répit de deux ans sous conditions",
@@ -9332,23 +9354,5 @@
     "published": "2026-10-24T08:03:17+00:00",
     "first_seen": "2026-10-24T11:04:21.402005+00:00",
     "uid": "263f77f9ce8027b799bd316ffcb9617b47ac0e0ce4a89cb5fedd5bdd57e7e5b9"
-  },
-  "524b7625fa8d41ead64dfd1068683298c24498cf2ccb8b6f28a3ee9740f55b0b": {
-    "source": "Outre-Mer 360°",
-    "title": "Rhums La Mauny, Trois-Rivières et Duquesne : la SAFER donne un avis favorable au rachat, avec 160 hectares en compensation",
-    "link": "https://outremers360.com/bassin-atlantique-appli/rhums-la-mauny-trois-rivieres-et-duquesne-la-safer-donne-un-avis-favorable-au-rachat-avec-160-hectares-en-compensation",
-    "description": "Le projet de rachat des rhums La Mauny, Trois-Rivières et Duquesne par le groupe Les Bienheureux franchit une nouvelle étape. Jeudi 22 octobre, le comité technique de la SAFER a rendu à l’unanimité un avis favorable à l’opération, en contrepartie notamment de la...",
-    "published": "2026-10-24T07:54:02+00:00",
-    "first_seen": "2026-10-24T11:04:21.402005+00:00",
-    "uid": "524b7625fa8d41ead64dfd1068683298c24498cf2ccb8b6f28a3ee9740f55b0b"
-  },
-  "7836013b5e0d63851c0546b04a7f4a9eb714080717c0c01d55337c18dd2b8709": {
-    "source": "Outre-Mer 360°",
-    "title": "Après l’expertise de l’IRD, la Polynésie réaffirme son opposition à la mine sous-marine",
-    "link": "https://outremers360.com/bassin-pacifique-appli/apres-lexpertise-de-lird-la-polynesie-reaffirme-son-opposition-a-la-mine-sous-marine",
-    "description": "Les résultats de l’expertise scientifique collective de l’IRD sur les grands fonds marins ont été présentés pour la première fois à la présidence de la Polynésie française ce jeudi. Une étude qui conforte Moetai Brotherson et son gouvernement dans son opposition à...",
-    "published": "2026-10-24T07:35:58+00:00",
-    "first_seen": "2026-10-24T11:04:21.402005+00:00",
-    "uid": "7836013b5e0d63851c0546b04a7f4a9eb714080717c0c01d55337c18dd2b8709"
   }
 }
