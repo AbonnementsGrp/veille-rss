@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-11-30T00:20:26.662911+00:00",
+  "generated_at": "2026-11-30T13:45:02.739954+00:00",
   "sites_total": 17,
   "sites_ok": 17,
   "sites_error": 0,
   "sites_warning": 1,
-  "new_items": 2,
-  "merged_items": 536,
+  "new_items": 11,
+  "merged_items": 538,
   "themes": [
     "ANTIGUA",
     "Club RCB",
@@ -223,7 +223,7 @@
       "render": false,
       "status": "ok",
       "method": "flux officiel",
-      "items": 38,
+      "items": 39,
       "feed": "igas.xml",
       "source_feed": "https://igas.gouv.fr/rss.xml",
       "warnings": []
@@ -241,7 +241,7 @@
       "feed": "localtis-publics-fragiles.xml",
       "source_feed": "https://www.banquedesterritoires.fr/flux/publics-fragiles/localtis.xml",
       "warnings": [
-        "rien de neuf depuis 969 jours (seuil : 60)"
+        "rien de neuf depuis 970 jours (seuil : 60)"
       ]
     },
     {
