@@ -1,4 +1,78 @@
 {
+  "694a7809a331fc428af2e12c047c5721648c52768e919e0af494a567f0477e4b": {
+    "source": "ADN Tourisme",
+    "title": "Le 1er office de tourisme à 100% certifier l’accessibilité numérique de son site !",
+    "link": "https://www.adn-tourisme.fr/le-premier-office-de-tourisme-accessibilite-numerique/",
+    "description": "L’Office de Tourisme Pays Basque propose l’un des rares sites d’offices de tourisme en France conformes à 100 % au RGAA depuis 2020.",
+    "published": "2026-10-26T10:38:46+00:00",
+    "first_seen": "2026-12-01T15:41:23.490504+00:00",
+    "uid": "694a7809a331fc428af2e12c047c5721648c52768e919e0af494a567f0477e4b",
+    "description_checked": true
+  },
+  "640b54d6111e53080e735b5898d575dd39d67c8e7c9bc783d38891765dfb172d": {
+    "source": "ADN Tourisme",
+    "title": "Les visages d’ADN Tourisme : Eric Bruxelle",
+    "link": "https://www.adn-tourisme.fr/les-visages-adn-tourisme-eric-bruxelle/",
+    "description": "Nous vous proposons de rencontrer ceux qui font les visages d’ADN Tourisme. Aujourd’hui, rencontre avec Eric Bruxelle, Président d’Isle‑sur‑la‑Sorgue Tourisme.",
+    "published": "2026-09-23T14:00:50+00:00",
+    "first_seen": "2026-12-01T15:41:23.490504+00:00",
+    "uid": "640b54d6111e53080e735b5898d575dd39d67c8e7c9bc783d38891765dfb172d",
+    "description_checked": true
+  },
+  "40872cb1183183ba5e60f9e29fb29e4a33b85ca9a059b77dc64a2981440ba563": {
+    "source": "Enfance & Jeunesse Infos - Veille juridique",
+    "title": "ESSMS expérimentaux : la loi assouplissant leur autorisation est publiée",
+    "link": "https://www.enfancejeunesseinfos.fr/essms-experimentaux-la-loi-assouplissant-leur-autorisation-est-publiee/",
+    "description": "La loi qui assouplit le régime des ESSMS expérimentaux est parue au Journal officiel le 22 octobre. Elle concerne en premier lieu la protection de l’enfance, où se concentre plus de la moitié de ces structures.",
+    "published": "2026-10-23T07:59:00+00:00",
+    "first_seen": "2026-12-01T15:41:08.993959+00:00",
+    "uid": "40872cb1183183ba5e60f9e29fb29e4a33b85ca9a059b77dc64a2981440ba563"
+  },
+  "ffe5c026e4c25912c282289a8b010c1cecfe0fa9c97fd167ca9c8bd056d444a0": {
+    "source": "Observatoire de la culture",
+    "title": "Refonder un projet de scène conventionnée avec les droits culturels",
+    "link": "https://www.observatoire-culture.net/refonder-projet-scene-conventionnee-droits-culturels/",
+    "description": "Thomas Desmaison dirige, depuis 2020, le Théâtre du Cloître à Bellac (87), labellisé « Scène conventionnée d’intérêt national ». Il y mène, avec son équipe, un projet fondé sur les droits culturels afin qu’advienne une « relation de qualité » entre des personnes et des ressources culturelles. Une approche qui n’est pas sans bousculer des modèles de fonctionnement où la diffusion et la figure centrale du programmateur restent prédominantes.",
+    "published": "2026-09-24T08:39:01+00:00",
+    "first_seen": "2026-12-01T15:41:08.307925+00:00",
+    "uid": "ffe5c026e4c25912c282289a8b010c1cecfe0fa9c97fd167ca9c8bd056d444a0"
+  },
+  "6aceb8577f1e750481a59b6e1a1a00dc6736dd204cf88a2f770ccda4f23da5fc": {
+    "source": "ADEME_Société et politiques publiques",
+    "title": "Référentiel par catégorie de produit (RCP) d'un service de diffusion et distribution vidéo",
+    "link": "https://librairie.ademe.fr/economie-circulaire-et-dechets/9723-referentiel-par-categorie-de-produit-rcp-d-un-service-de-diffusion-et-distribution-video.html",
+    "description": "Ce référentiel méthodologique pour l’évaluation environnemental fournit la méthode à respecter pour réaliser l’analyse du cycle de vie d’un service de diffusion vidéo, tel que prévu dans le cadre de l'article 26 de la loi visant à réduire l'empreinte environnementale du numérique (loi REEN)",
+    "published": "2026-10-26T23:00:00+00:00",
+    "first_seen": "2026-12-01T15:41:02.833811+00:00",
+    "uid": "6aceb8577f1e750481a59b6e1a1a00dc6736dd204cf88a2f770ccda4f23da5fc"
+  },
+  "f02443f37172a8ce3481f536eae77ba4cb8042ba1c10f0d9aa24e27bfcd5cf44": {
+    "source": "ADEME_Société et politiques publiques",
+    "title": "Exposition des infrastructures numériques en France aux risques climatiques physiques et solutions d'adaptation",
+    "link": "https://librairie.ademe.fr/economie-circulaire-et-dechets/9719-exposition-des-infrastructures-numeriques-en-france-aux-risques-climatiques-physiques-et-solutions-d-adaptation.html",
+    "description": "Ce rapport repose sur une analyse bibliographique des travaux existants sur les impacts du changement climatique sur les infrastructures et équipements numériques. Cette revue de la littérature a permis de synthétiser les connaissances relatives aux vulnérabilités des infrastructures et équipements numériques, de leurs dépendances avec les autres infrastructures essentielles (énergie, eau, transport etc.), ainsi qu’aux principales solutions d’adaptation identifiées dans la littérature. Ces enseignements ont servi de base à la formulation de deux préconisations de recherche-action présentées dans le rapport.",
+    "published": "2026-10-25T23:00:00+00:00",
+    "first_seen": "2026-12-01T15:41:02.833811+00:00",
+    "uid": "f02443f37172a8ce3481f536eae77ba4cb8042ba1c10f0d9aa24e27bfcd5cf44"
+  },
+  "ab8fc93a3d3315dda79f1a62237262814244976cb732211e9efa14c6177535de": {
+    "source": "ADEME_Energie",
+    "title": "Hôtellerie Corse : Cap sur la Transition Énergétique",
+    "link": "https://librairie.ademe.fr/batiment/9508-hotellerie-corse-cap-sur-la-transition-energetique.html",
+    "description": "Bienvenue sur la mallette ressources de l'ADEME à destination des hôteliers ! Découvrez des recommandations concrètes pour garantir la performance de vos équipements sur le long terme. La mallette ressources de l'ADEME vulgarise les préconisations basées sur l'analyse approfondie de 45 établissements en Corse. Voir : \" Étude des consommations énergétiques des hôtels en Corse\", réalisée en 2025 https://librairie.ademe.fr/energies/9032-etude-des-consommations-energetiques-des-hotels-de-corse.html",
+    "published": "2026-10-25T23:00:00+00:00",
+    "first_seen": "2026-12-01T15:41:02.072463+00:00",
+    "uid": "ab8fc93a3d3315dda79f1a62237262814244976cb732211e9efa14c6177535de"
+  },
+  "c6d07ec5abb7f26c44ca0b617859aae18c2e94aa0f452e7ee778403ab2e11dc2": {
+    "source": "ADEME_Changement climatique",
+    "title": "Référentiel par catégorie de produit (RCP) des produits internet et des objets (IoT)",
+    "link": "https://librairie.ademe.fr/economie-circulaire-et-dechets/9718-referentiel-par-categorie-de-produit-rcp-des-produits-internet-et-des-objets-iot.html",
+    "description": "Ce référentiel méthodologique pour l’évaluation environnemental fournit la méthode à respecter pour réaliser l’analyse du cycle de vie d’un applicatif numérique.",
+    "published": "2026-10-25T23:00:00+00:00",
+    "first_seen": "2026-12-01T15:40:59.692455+00:00",
+    "uid": "c6d07ec5abb7f26c44ca0b617859aae18c2e94aa0f452e7ee778403ab2e11dc2"
+  },
   "fdf1db99bb03cca63e154af0ae896807454bd8f791c50556b0c27d09699e0f9d": {
     "source": "CNSA - Actualités",
     "title": "Jean-Michel Mota rejoint la CNSA en tant que directeur du numérique et des systèmes d’information",
@@ -9265,85 +9339,5 @@
     "published": "2026-10-28T09:20:20+00:00",
     "first_seen": "2026-10-28T12:58:55.171445+00:00",
     "uid": "200f6330a6a9e54b491deff77bd8cdfb2e52927a546572d8204fa9ca64d198e7"
-  },
-  "675bcb032c050b319c4f36e2dccd32bc6b89e78b6cbadbb075ed393d1b607795": {
-    "source": "Outre-Mer 360°",
-    "title": "Guadeloupe : Le comité syndical du SMGEAG adopte les statuts de la nouvelle régie Archipel'EAU",
-    "link": "https://outremers360.com/bassin-atlantique-appli/guadeloupe-le-comite-syndical-du-smgeag-adopte-les-statuts-de-la-nouvelle-regie-archipeleau",
-    "description": "Les élus du SMGEAG ont adopté les statuts de la nouvelle régie unique Archipel’EAU, dotée d'un budget initial de 45 millions d'euros. Cette structure récupère la gestion opérationnelle du réseau et le transfert de plus de 300 agents, tandis que le syndicat conserve les...",
-    "published": "2026-10-28T08:44:17+00:00",
-    "first_seen": "2026-10-28T12:58:55.171445+00:00",
-    "uid": "675bcb032c050b319c4f36e2dccd32bc6b89e78b6cbadbb075ed393d1b607795"
-  },
-  "d37919d2b66f789ea0229ff9a966382054db5fd4770532239a7aca04b6f37150": {
-    "source": "Outre-Mer 360°",
-    "title": "Déplacement de la première présidente de la Cour des comptes, Amélie de Montchalin en Guadeloupe et en Martinique du 2 au 4 novembre",
-    "link": "https://outremers360.com/bassin-atlantique-appli/deplacement-de-la-premiere-presidente-de-la-cour-des-comptes-amelie-de-montchalin-en-guadeloupe-et-en-martinique-du-2-au-4-novembre",
-    "description": "La première présidente de la Cour des comptes, Amélie de Montchalin, se rendra en Guadeloupe et en Martinique du 2 au 4 novembre, a appris Outremers 360, le programme confirmée par la Cour des comptes. Aux côtés de Pierre Grimaud, président de la chambre...",
-    "published": "2026-10-28T08:19:28+00:00",
-    "first_seen": "2026-10-28T12:58:55.171445+00:00",
-    "uid": "d37919d2b66f789ea0229ff9a966382054db5fd4770532239a7aca04b6f37150"
-  },
-  "479c10175c2ecb384be675bd1aabe87f4476e3c8de70080a1576306b84dcfd12": {
-    "source": "Outre-Mer 360°",
-    "title": "Pacifique : L’IRD signe un « accord historique » avec l’Université nationale du Vanuatu",
-    "link": "https://outremers360.com/bassin-pacifique-appli/pacifique-lird-signe-un-accord-historique-avec-luniversite-nationale-du-vanuatu",
-    "description": "Ce rapprochement, officialisé ce mercredi 28 octobre par la signature d’un accord-cadre, doit permettre à la jeune université du Vanuatu, ouverte en 2020, de profiter de l’expérience et des moyens de l’Institut de recherche pour le développement dans la formation...",
-    "published": "2026-10-28T08:12:17+00:00",
-    "first_seen": "2026-10-28T12:58:55.171445+00:00",
-    "uid": "479c10175c2ecb384be675bd1aabe87f4476e3c8de70080a1576306b84dcfd12"
-  },
-  "908c16c5be426d9b20d0ae002a139d2ac41adcf2b25d206afe9d610eb0521b3f": {
-    "source": "ANAP - Actualités",
-    "title": "Webinaire - Les Rendez-Vous de la Transfo",
-    "link": "https://www.anap.fr/s/article/webinaire-rdv-transfo",
-    "description": "Transformer l'offre médico-sociale, ça ne se fait pas seul. L'Anap lance « Les Rendez-Vous de la Transfo », une communauté de pratiques ouverte à tous les ESMS. L'objectif ? Faire vivre les outils de l'Anap, partager ce qui fonctionne sur le terrain et enrichir collectivement les outils.",
-    "published": "2026-11-26T16:24:09+00:00",
-    "first_seen": "2026-10-28T05:45:37.144429+00:00",
-    "uid": "908c16c5be426d9b20d0ae002a139d2ac41adcf2b25d206afe9d610eb0521b3f",
-    "description_checked": true,
-    "title_checked": true,
-    "title_enriched": true
-  },
-  "7d097db507c41192223bc070353d03cc6ca2f5eae783b581d44356236ff3abb1": {
-    "source": "IGAS",
-    "title": "Assurance maladie obligatoire et complémentaires santé : un éclairage chiffré sur les scénarios d'évolution du financement des soins",
-    "link": "https://igas.gouv.fr/assurance-maladie-obligatoire-et-complementaires-sante-un-eclairage-chiffre-sur-les-scenarios-devolution-du-financement-des-soins",
-    "description": "L'IGAS et l'IGF publient une étude de chiffrage destinée à éclairer les débats sur l'avenir de l'articulation entre assurance maladie obligatoire et complémentaires santé.",
-    "published": "2026-09-24T13:04:20+00:00",
-    "first_seen": "2026-10-27T22:17:16.484128+00:00",
-    "uid": "7d097db507c41192223bc070353d03cc6ca2f5eae783b581d44356236ff3abb1",
-    "description_checked": true
-  },
-  "b8d14f5b9bb70e1badc7dabb0bfab92f289329e7118d4bab8a89850498e88cd4": {
-    "source": "ANAP - Actualités",
-    "title": "Webinaire - La Data au Bloc opératoire : des données aux indicateurs de performance",
-    "link": "https://www.anap.fr/s/article/la-data-au-bloc-operatoire-des-donnees-aux-indicateurs-de-performance",
-    "description": "Taux d’occupation, taux de débordement, démarrages tardifs… Vous souhaitez piloter de façon automatisée la performance de votre bloc opératoire ? L’Anap vous invite lors d’un webinaire inédit à découvrir sa nouvelle application « DATA » dédiée au bloc opératoire.",
-    "published": "2026-10-19T14:19:05+00:00",
-    "first_seen": "2026-10-27T22:17:05.409969+00:00",
-    "uid": "b8d14f5b9bb70e1badc7dabb0bfab92f289329e7118d4bab8a89850498e88cd4",
-    "description_checked": true,
-    "title_checked": true,
-    "title_enriched": true
-  },
-  "ff59ea4826d863d83fbc6b836053a5d1edf5c289cbf0a5ac3209c70ac7b8ce94": {
-    "source": "Localtis - Jeunesse, éducation et formation",
-    "title": "Fin de Parcoursup, classes réduites, postes supplémentaires : le gouvernement tente d'apaiser la colère lycéenne",
-    "link": "https://www.banquedesterritoires.fr/fin-de-parcoursup-classes-reduites-postes-supplementaires-le-gouvernement-tente-dapaiser-la-colere",
-    "description": "Après plus d'un mois de blocage lycéen et étudiant, le gouvernement a annoncé un train de mesures qu'il estime en phase avec les revendications. Plusieurs d'entre elles, notamment la fin de Parcoursup et le recrutement d'enseignants, devront faire l'objet d'une adoption au Parlement, et ce dès le vote du projet de loi de finances.",
-    "published": "2026-10-27T11:55:02+00:00",
-    "first_seen": "2026-10-27T22:16:59.787307+00:00",
-    "uid": "ff59ea4826d863d83fbc6b836053a5d1edf5c289cbf0a5ac3209c70ac7b8ce94"
-  },
-  "cd7c2c8ad7ca31b57b209b06f3a07e04700607f660c38872ddeb24b3f2649f18": {
-    "source": "Les Pros de la Petite Enfance",
-    "title": "Une campagne nationale pour valoriser les salariées du particulier employeur",
-    "link": "https://www.lesprosdelapetiteenfance.fr/une-campagne-nationale-pour-valoriser-les-salariees-du-particulier-employeur/",
-    "description": "l'UNSA FESSAF lance une grande campagne destinée à valoriser les salariées du particulier employeur",
-    "published": "2026-10-27T12:49:49+00:00",
-    "first_seen": "2026-10-27T15:22:56.081597+00:00",
-    "uid": "cd7c2c8ad7ca31b57b209b06f3a07e04700607f660c38872ddeb24b3f2649f18",
-    "description_checked": true
   }
 }
