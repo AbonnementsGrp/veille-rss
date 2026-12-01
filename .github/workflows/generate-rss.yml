@@ -32,8 +32,14 @@ jobs:
   generate:
     runs-on: ubuntu-latest
     steps:
+      # Le dernier état de main au moment où le run démarre, et non le commit qui
+      # l'a déclenché : une génération qui a attendu la fin de la précédente
+      # (concurrency) repartirait sinon d'un état déjà dépassé, et son
+      # enregistrement buterait sur les fichiers que l'autre vient d'écrire.
       - name: Récupérer le dépôt
         uses: actions/checkout@v7
+        with:
+          ref: main
 
       - name: Installer Python
         uses: actions/setup-python@v7

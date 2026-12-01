@@ -515,6 +515,16 @@ si une source le demande.
   vérifie en déroulant le job selon les règles de GitHub. Si deploy-pages
   apprend un jour à réessayer seul (correctif proposé en amont, #455), cette
   seconde tentative pourra être retirée.
+- **Chaque génération repart du dernier état de `main`.** Sans `ref`,
+  `actions/checkout` récupère le commit qui a déclenché le run. Une génération
+  qui avait attendu la fin de la précédente (même groupe `concurrency`)
+  repartait donc d'un état déjà dépassé. À l'enregistrement, `git pull --rebase`
+  butait alors sur les fichiers que l'autre venait d'écrire, `status.json` en
+  tête, puisqu'il change à chaque génération. Constaté le 1er décembre 2026 :
+  deux demandes appliquées à une minute d'écart ont relancé deux générations,
+  et le domaine supprimé est resté affiché jusqu'à la suivante. Le checkout de
+  la génération demande donc `ref: main`. `tests/test_workflows.py` rejoue la
+  scène sur un vrai dépôt git, avec le script réel de l'étape d'enregistrement.
 
 ## Sources suivies
 

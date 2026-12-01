@@ -1,8 +1,10 @@
 """Workflows GitHub : étape d'étiquetage des workflows d'issue, exécutée avec un
-faux `gh` ; seconde tentative de publication de generate-rss.yml, simulée."""
+faux `gh` ; seconde tentative de publication de generate-rss.yml, simulée ;
+enregistrement des flux générés, rejoué sur un vrai dépôt git."""
 
 from __future__ import annotations
 
+import json
 import os
 import re
 import shutil
@@ -207,3 +209,103 @@ def test_une_publication_reussie_du_premier_coup_ne_declenche_pas_la_seconde_ten
     assert len(tentatives(executees)) == 1
     assert not [etape for etape in pauses_avant_seconde_tentative() if etape in executees]
     assert issue == "success"
+
+
+# --- Enregistrement des flux générés (generate-rss.yml) ------------------------
+#
+# Les générations passent l'une après l'autre (groupe `concurrency`), mais le
+# commit dont chacune repart dépend du checkout. La scène est rejouée sur un vrai
+# dépôt git, avec le script réel de l'étape d'enregistrement.
+
+
+def etape_d_enregistrement() -> str:
+    """Le script de l'étape qui enregistre les flux générés dans le dépôt."""
+    donnees = yaml.safe_load((WORKFLOWS / "generate-rss.yml").read_text(encoding="utf-8"))
+    for etape in donnees["jobs"]["generate"]["steps"]:
+        if "git push" in etape.get("run", ""):
+            return etape["run"]
+    raise AssertionError("generate-rss.yml : aucune étape d'enregistrement")
+
+
+def depart_du_checkout(declencheur: str, tete_de_main: str) -> str:
+    """Le commit que l'étape actions/checkout de generate-rss.yml met en place :
+    sans `ref`, celui qui a déclenché le run ; avec `ref: main`, la tête de main
+    au moment où l'étape s'exécute (src/input-helper.ts d'actions/checkout)."""
+    donnees = yaml.safe_load((WORKFLOWS / "generate-rss.yml").read_text(encoding="utf-8"))
+    checkout = next(etape for etape in donnees["jobs"]["generate"]["steps"]
+                    if etape.get("uses", "").startswith("actions/checkout@"))
+    ref = (checkout.get("with") or {}).get("ref")
+    if ref is None:
+        return declencheur
+    if ref in ("main", "refs/heads/main"):
+        return tete_de_main
+    raise AssertionError(f"ref hors du périmètre de la simulation : {ref!r}")
+
+
+@pytest.fixture
+def env_git(tmp_path):
+    """Un git isolé de la configuration du poste, avec une identité factice."""
+    vide = tmp_path / "gitconfig-vide"
+    vide.write_text("", encoding="utf-8")
+    identite = {f"GIT_{role}_{champ}": valeur
+                for role in ("AUTHOR", "COMMITTER")
+                for champ, valeur in (("NAME", "Test"), ("EMAIL", "test@example.invalid"))}
+    return {**os.environ, "GIT_CONFIG_GLOBAL": str(vide), "GIT_CONFIG_NOSYSTEM": "1", **identite}
+
+
+def git(depot: Path, env: dict[str, str], *arguments: str) -> str:
+    return subprocess.run(["git", *arguments], cwd=depot, env=env, check=True, timeout=60,
+                          capture_output=True, text=True, encoding="utf-8").stdout.strip()
+
+
+def generer(depot: Path, heure: str, article: str) -> None:
+    """Ce que change toute génération : l'heure, dans status.json et index.html,
+    et un article de plus dans l'historique."""
+    historique = depot / "data" / "history.json"
+    articles = json.loads(historique.read_text(encoding="utf-8")) if historique.exists() else []
+    for chemin, contenu in ((historique, json.dumps(articles + [article], indent=2)),
+                            (depot / "public" / "status.json",
+                             json.dumps({"generated_at": heure}, indent=2)),
+                            (depot / "public" / "index.html", f"<p>Généré le {heure}</p>")):
+        chemin.parent.mkdir(parents=True, exist_ok=True)
+        chemin.write_text(contenu + "\n", encoding="utf-8", newline="\n")
+
+
+def test_une_generation_declenchee_avant_l_enregistrement_de_la_precedente_enregistre_sans_conflit(
+        tmp_path, env_git):
+    """Le 1er décembre 2026, deux demandes appliquées à une minute d'écart ont
+    relancé deux générations. La seconde, repartie du commit qui l'avait
+    déclenchée, a buté en enregistrant sur les fichiers que la première venait
+    d'enregistrer (conflit dans public/status.json) : le domaine supprimé est
+    resté affiché jusqu'à la génération suivante."""
+    amorce = tmp_path / "amorce"
+    amorce.mkdir()
+    git(amorce, env_git, "init", "-q", "-b", "main")
+    generer(amorce, "T0", "base")
+    git(amorce, env_git, "add", "-A")
+    git(amorce, env_git, "commit", "-q", "-m", "Génération initiale")
+    git(tmp_path, env_git, "clone", "-q", "--bare", "amorce", "distant.git")
+    declencheur = git(amorce, env_git, "rev-parse", "HEAD")
+
+    # La génération précédente enregistre la sienne pendant que la suivante attend.
+    git(tmp_path, env_git, "clone", "-q", "distant.git", "precedente")
+    generer(tmp_path / "precedente", "T1", "A")
+    git(tmp_path / "precedente", env_git, "commit", "-q", "-a", "-m", "Génération précédente")
+    git(tmp_path / "precedente", env_git, "push", "-q")
+    tete = git(tmp_path / "precedente", env_git, "rev-parse", "HEAD")
+
+    # La suivante, déclenchée sur l'état initial, démarre enfin.
+    espace = tmp_path / "espace"
+    git(tmp_path, env_git, "clone", "-q", "distant.git", "espace")
+    git(espace, env_git, "reset", "-q", "--hard", depart_du_checkout(declencheur, tete))
+    generer(espace, "T2", "B")
+    (espace / "etape.sh").write_text(etape_d_enregistrement(), encoding="utf-8", newline="\n")
+    resultat = subprocess.run([bash(), "-e", "etape.sh"], cwd=espace, env=env_git, timeout=60,
+                              capture_output=True, text=True, encoding="utf-8")
+
+    assert resultat.returncode == 0, resultat.stdout + resultat.stderr
+    distant = tmp_path / "distant.git"
+    statut = json.loads(git(distant, env_git, "show", "main:public/status.json"))
+    historique = json.loads(git(distant, env_git, "show", "main:data/history.json"))
+    assert statut == {"generated_at": "T2"}
+    assert historique == ["base", "A", "B"]
