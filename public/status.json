@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-01T15:41:25.616106+00:00",
+  "generated_at": "2026-12-01T15:50:55.687432+00:00",
   "sites_total": 17,
   "sites_ok": 17,
   "sites_error": 0,
   "sites_warning": 1,
-  "new_items": 8,
-  "merged_items": 540,
+  "new_items": 2,
+  "merged_items": 538,
   "themes": [
     "ANTIGUA",
     "Club RCB",
@@ -13,6 +13,7 @@
     "Enfance & Éducation",
     "Restauration",
     "Santé, social & séniors",
+    "Test",
     "Tourisme"
   ],
   "sites": [
@@ -137,7 +138,7 @@
       "render": false,
       "status": "ok",
       "method": "flux officiel",
-      "items": 41,
+      "items": 40,
       "feed": "localtis-jeunesse-education-formation.xml",
       "source_feed": "https://www.banquedesterritoires.fr/flux/jeunesse-education-et-formation/localtis.xml",
       "warnings": []
@@ -151,7 +152,7 @@
       "render": false,
       "status": "ok",
       "method": "flux détecté",
-      "items": 32,
+      "items": 31,
       "feed": "pros-petite-enfance.xml",
       "source_feed": "https://www.lesprosdelapetiteenfance.fr/actualites/feed/",
       "warnings": []
