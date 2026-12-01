@@ -33,6 +33,7 @@ body:
         - "Enfance & Éducation"
         - "Restauration"
         - "Santé, social & séniors"
+        - "Test"
         - "Tourisme"
     validations:
       required: true
