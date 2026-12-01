@@ -502,6 +502,19 @@ si une source le demande.
   issues #8 et #14 sont ainsi restées sans étiquette de verdict. Les workflows
   d'issue retirent donc les verdicts périmés, sauf celui qu'ils posent ;
   `tests/test_workflows.py` le vérifie en exécutant leur étape d'étiquetage.
+- **La publication sur GitHub Pages est retentée une fois.** GitHub met parfois
+  plusieurs secondes, jusqu'à près d'une minute, à rendre visible le paquet que
+  le run vient de déposer, et `actions/deploy-pages` ne le cherche qu'une fois
+  (« No artifacts named "github-pages" were found », actions/deploy-pages#458).
+  Plus rarement, GitHub refuse la publication (« Deployment failed, try again
+  later »). Entre le 20 novembre et le 1er décembre 2026, huit runs sur
+  vingt-sept ont échoué ainsi alors que les flux étaient générés et enregistrés,
+  et le site est resté figé jusqu'au run suivant. Désormais, un premier échec
+  ne fait plus échouer le run : il patiente 60 s puis réessaie une fois ; un
+  second échec le fait échouer et le mail part. `tests/test_workflows.py` le
+  vérifie en déroulant le job selon les règles de GitHub. Si deploy-pages
+  apprend un jour à réessayer seul (correctif proposé en amont, #455), cette
+  seconde tentative pourra être retirée.
 
 ## Sources suivies
 

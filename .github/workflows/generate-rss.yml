@@ -91,5 +91,22 @@ jobs:
         with:
           path: public
 
+      # GitHub met parfois plusieurs secondes, jusqu'à près d'une minute, à rendre
+      # visible le paquet qui vient d'être déposé, et deploy-pages ne le cherche
+      # qu'une fois (actions/deploy-pages#458) ; il lui arrive aussi de refuser
+      # la publication (« Deployment failed, try again later »). Un échec de la
+      # première tentative ne fait donc pas échouer le run : on patiente, puis on
+      # réessaie une fois. Si la seconde échoue aussi, le run échoue et GitHub
+      # envoie son mail habituel.
       - name: Publier sur GitHub Pages
+        id: publication
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+
+      - name: Patienter avant une seconde tentative de publication
+        if: steps.publication.outcome == 'failure'
+        run: sleep 60
+
+      - name: Publier sur GitHub Pages (seconde tentative)
+        if: steps.publication.outcome == 'failure'
         uses: actions/deploy-pages@v4
