@@ -33,9 +33,9 @@ jobs:
       (github.event.action != 'labeled' || github.event.label.name == 'nouvelle-source')
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
           cache: pip
@@ -45,7 +45,7 @@ jobs:
       # Une page qui ne livre rien à la session HTTP est rendue en JavaScript
       # par un Chromium sans tête, pour proposer `render: true` le cas échéant.
       - name: Mettre en cache le navigateur sans tête
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: ~/.cache/ms-playwright
           key: playwright-${{ runner.os }}-${{ hashFiles('requirements.txt') }}
@@ -122,11 +122,11 @@ jobs:
       contains(github.event.issue.body, '### Adresse de la page')
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           ref: main
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
           cache: pip
@@ -136,7 +136,7 @@ jobs:
       # L'ajout refait l'enquête : un site en JavaScript a besoin du navigateur
       # ici aussi, sinon il serait refusé alors que l'enquête l'avait accepté.
       - name: Mettre en cache le navigateur sans tête
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: ~/.cache/ms-playwright
           key: playwright-${{ runner.os }}-${{ hashFiles('requirements.txt') }}
