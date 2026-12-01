@@ -8,7 +8,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>fr</language>
-    <lastBuildDate>Thu, 26 Nov 2026 23:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 23:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Acteurs du secteur de l'agroalimentaire : S'adapter pour faire face au changement climatique</title>
+      <link>https://librairie.ademe.fr/changement-climatique/9800-acteurs-du-secteur-de-l-agroalimentaire-s-adapter-pour-faire-face-au-changement-climatique.html</link>
+      <description>Afin d’accompagner les industriels de l’agro-alimentaire à construire leur stratégie d’adaptation au changement climatique, les fédérations ANIA, La Coopération Agricole et Pact’Alim ont développé un guide méthodologique, avec l’accompagnement de l’ADEME et le soutien de la Direction Générale des Entreprises (DGE). Ce guide a également été construit en s’appuyant sur des retours d’expérience d’entreprises du secteur qui permettent d’enrichir les propos avec des retours terrains. Le premier chapitre rappelle les enjeux clés d’adaptation au changement climatique du secteur agro-alimentaire. Le second chapitre présente une méthode en 4 étapes pour déployer une démarche d’adaptation : définir le périmètre technique de sa démarche, identifier les risques climatiques, guider l’élaboration d’une stratégie et d’un plan d’actions, fournir des outils et informations pour évaluer la stratégie dans le temps. Le troisième chapitre présente une matrice synthétique des sensibilités climatiques du secteur. Enfin, le quatrième chapitre réunit des exemples d’actions concrètes d’adaptation.</description>
+      <guid isPermaLink="false">28ea213bd5bd1db925f00cb744169b6fc63b1c9f4ede04c3d6be5376ccda728e</guid>
+      <pubDate>Mon, 30 Nov 2026 23:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Vers un commun numérique de l'adaptation au changement climatique ?</title>
       <link>https://librairie.ademe.fr/changement-climatique/9796-vers-un-commun-numerique-de-l-adaptation-au-changement-climatique-.html</link>
@@ -420,13 +427,6 @@
       <link>https://librairie.ademe.fr/changement-climatique/9383-carte-metiers-des-espaces-verts-missions-et-evolutions-2025-2050.html</link>
       <description>Ce document présente la carte métier prospective dédiée à l'évolution du rôle de jardinier / chargé de travaux espaces verts &amp; naturels entre 2025 et 2050 . Issu de la démarche globale de transformation systémique iTEEnéraire, portée par un consortium incluant l'ADEME, le CNFPT et la Région Centre-Val de Loire, ce projet vise à anticiper les mutations des pratiques professionnelles face aux défis écologiques . Le document cartographie les missions actuelles, les enjeux majeurs et les impacts environnementaux du métier , avant de projeter sa transformation à l'horizon 2050 selon deux trajectoires de l'ADEME : le scénario 2 "Coopérations Territoriales" d'une part, et le scénario 3 "Technologies vertes" d'autre part. Il détaille les compétences clés futures (savoirs, savoir-faire, savoir-être) indispensables pour accompagner cette transition et présente le parcours de formation associé. Ce guide constitue ainsi un outil d'orientation stratégique pour préparer dès aujourd'hui les agents aux pratiques de demain .</description>
       <guid isPermaLink="false">467abef816e66f78910077d58e8f87ae51b00c342d3c03bdbd1aaeb8f8ef2f9f</guid>
-      <pubDate>Mon, 01 Jun 2026 22:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Carte métiers de la commande publique et achat : missions et évolutions (2025-2050)</title>
-      <link>https://librairie.ademe.fr/changement-climatique/9384-carte-metiers-de-la-commande-publique-et-achat-missions-et-evolutions-2025-2050.html</link>
-      <description>Ce document présente la carte métier prospective dédiée à l'évolution du rôle de l'acheteur public / responsable achat entre 2025 et 2050 . Issu de la démarche globale de transformation systémique iTEEnéraire, portée par un consortium incluant l'ADEME, le CNFPT et la Région Centre-Val de Loire, ce projet vise à anticiper les mutations des pratiques professionnelles face aux défis écologiques . Le document cartographie les missions actuelles, les enjeux majeurs et les impacts environnementaux du métier , avant de projeter sa transformation à l'horizon 2050 selon deux trajectoires de l'ADEME : les "Coopérations Territoriales" d'une part, et les "Technologies vertes" d'autre part. Il détaille les compétences clés futures (savoirs, savoir-faire, savoir-être) indispensables pour accompagner cette transition et présente le parcours de formation associé. Ce guide constitue ainsi un outil d'orientation stratégique pour préparer dès aujourd'hui les agents aux pratiques de demain .</description>
-      <guid isPermaLink="false">e515e61fa9af2b3f8a72bdf4728ac81bf62ad32b26b91bfa3177c59d6a95509e</guid>
       <pubDate>Mon, 01 Jun 2026 22:00:00 +0000</pubDate>
     </item>
   </channel>
