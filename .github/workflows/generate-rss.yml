@@ -33,10 +33,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Récupérer le dépôt
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Installer Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
           python-version: "3.12"
           cache: pip
@@ -48,7 +48,7 @@ jobs:
       # navigateur est conservé en cache d'une exécution à l'autre ; seules ses
       # bibliothèques système sont réinstallées à chaque fois.
       - name: Mettre en cache le navigateur sans tête
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: ~/.cache/ms-playwright
           key: playwright-${{ runner.os }}-${{ hashFiles('requirements.txt') }}
@@ -84,10 +84,10 @@ jobs:
           fi
 
       - name: Configurer GitHub Pages
-        uses: actions/configure-pages@v5
+        uses: actions/configure-pages@v6
 
       - name: Préparer le contenu Pages
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v5
         with:
           path: public
 
@@ -101,7 +101,7 @@ jobs:
       - name: Publier sur GitHub Pages
         id: publication
         continue-on-error: true
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
 
       - name: Patienter avant une seconde tentative de publication
         if: steps.publication.outcome == 'failure'
@@ -109,4 +109,4 @@ jobs:
 
       - name: Publier sur GitHub Pages (seconde tentative)
         if: steps.publication.outcome == 'failure'
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
