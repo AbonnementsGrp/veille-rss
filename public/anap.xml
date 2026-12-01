@@ -8,7 +8,21 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>fr</language>
-    <lastBuildDate>Fri, 27 Nov 2026 17:49:05 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 15:54:05 +0000</lastBuildDate>
+    <item>
+      <title>Webinaire – Directives anticipées en psychiatrie : passer de l’intention à l’action</title>
+      <link>https://www.anap.fr/s/article/webinaire-directives-anticipees-psychiatrie</link>
+      <description>Transformez votre pratique ! Découvrez comment déployer concrètement les directives anticipées grâce aux retours d'expérience d'établissements pionniers et aux conseils d'experts du Collectif national DAP.</description>
+      <guid isPermaLink="false">2128c967a625228dbd89934d2ad34e8f51086c7033bd58746b084e145309de3b</guid>
+      <pubDate>Mon, 30 Nov 2026 15:54:05 +0000</pubDate>
+    </item>
+    <item>
+      <title>Journée nationale de la transfo - Handicap : des intentions à l'action !</title>
+      <link>https://www.anap.fr/s/article/journee-nationale-de-la-transformation-du-handicap</link>
+      <description>La Journée nationale de la TRANSFO réunira le 4 février 2027 à Montrouge les acteurs du secteur médico-social pour partager des retours d’expériences concrets, des initiatives inspirantes et des outils opérationnels dédiés à la transformation de l’offre médico-sociale.</description>
+      <guid isPermaLink="false">f67d868b4fbc710f77281ea6aa5cbf7985f60c501851f15e17799281120b77a5</guid>
+      <pubDate>Mon, 30 Nov 2026 15:24:31 +0000</pubDate>
+    </item>
     <item>
       <title>UO Pharma : mieux valoriser l'ensemble des activités pharmaceutiques</title>
       <link>https://www.anap.fr/s/article/pharma-bio-ste-publication-2795</link>
@@ -248,13 +262,6 @@
       <pubDate>Thu, 26 Nov 2026 09:44:39 +0000</pubDate>
     </item>
     <item>
-      <title>Journée nationale de la transfo - Handicap : des intentions à l'action !</title>
-      <link>https://www.anap.fr/s/article/journee-nationale-de-la-transformation-du-handicap</link>
-      <description>La Journée nationale de la TRANSFO réunira le 4 février 2027 à Montrouge les acteurs du secteur médico-social pour partager des retours d’expériences concrets, des initiatives inspirantes et des outils opérationnels dédiés à la transformation de l’offre médico-sociale.</description>
-      <guid isPermaLink="false">f67d868b4fbc710f77281ea6aa5cbf7985f60c501851f15e17799281120b77a5</guid>
-      <pubDate>Thu, 26 Nov 2026 09:36:42 +0000</pubDate>
-    </item>
-    <item>
       <title>Réorienter depuis les urgences : vers la bonne filière de soin</title>
       <link>https://www.anap.fr/s/article/Reorienter-depuis-les-urgences-vers-la-bonne-filiere-de-soin</link>
       <description>La réorientation depuis les urgences consiste à orienter un patient dont l’état ne relève pas de la médecine d’urgence vers le professionnel le plus adapté. Elle permet de préserver la capacité du service d’urgences à prendre en charge les patients dans les situations plus graves et/ou urgentes.</description>
@@ -407,13 +414,6 @@
       <description>Dédiés aux différents volets de la performance, pour accompagner la transformation des établissements sanitaires et médico-sociales.</description>
       <guid isPermaLink="false">c129d54b502624759f21d11ae4c48d87558435420333429747eb3363ac684388</guid>
       <pubDate>Tue, 10 Nov 2026 10:22:05 +0000</pubDate>
-    </item>
-    <item>
-      <title>Webinaire : « Les rendez-vous des HProx »</title>
-      <link>https://www.anap.fr/s/article/webinaire-rendez-vous-hprox-hopital-de-proximite</link>
-      <description>Vous êtes professionnel dans un hôpital de proximité (HProx) ? La Fédération Nationale des Etablissements de Santé de Proximité (FNESP) et l’Anap vous proposent une série de webinaires faite pour vous : échanges avec d’autres professionnels, solutions concrètes, conseils d’experts. Un rendez-vous régulier pour obtenir des outils concrets pour développer votre activité.</description>
-      <guid isPermaLink="false">d6dfcfd055e94005f094fdbc97213b8168bbf497a556f1c839156b44548b7f51</guid>
-      <pubDate>Mon, 09 Nov 2026 11:09:13 +0000</pubDate>
     </item>
   </channel>
 </rss>

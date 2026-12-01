@@ -1,4 +1,97 @@
 {
+  "1f4ca883f8e2b8c8d02bea272c3b0d101f4c5d813e650a02b6e75382faa578ec": {
+    "source": "IGAS",
+    "title": "Santé publique France : une nouvelle étape pour l’Agence nationale de santé publique",
+    "link": "https://igas.gouv.fr/sante-publique-france-une-nouvelle-etape-pour-lagence-nationale-de-sante-publique",
+    "description": "Le Gouvernement engage une évolution de l’organisation de Santé publique France afin de clarifier les responsabilités, de renforcer la préparation aux crises sanitaires et de mieux coordonner les politiques de prévention. Cette transformation s’inscrit dans la démarche « État efficace ».",
+    "published": "2026-11-30T14:44:45+00:00",
+    "first_seen": "2026-12-01T05:49:05.027549+00:00",
+    "uid": "1f4ca883f8e2b8c8d02bea272c3b0d101f4c5d813e650a02b6e75382faa578ec"
+  },
+  "ef083c236b7cd4082b430623f8c3c38d6474d9b7f535e4951689b2da2bbedc57": {
+    "source": "CNSA - Actualités",
+    "title": "Ségur du numérique : 5 ans d’investissement pour accélérer la transformation numérique des ESMS",
+    "link": "https://www.cnsa.fr/actualites/segur-du-numerique-5-ans-dinvestissement-pour-accelerer-la-transformation-numerique-des",
+    "description": "En cinq ans, le Ségur du numérique en santé a permis à 75 % des structures du champ de l’autonomie de bénéficier d’un soutien pour s’équiper d’un dossier usager informatisé (DUI) conforme aux exigences nationales. À l’issue de cette phase d’investissement, le bilan du Ségur numérique vague 1, dont le volet ESMS numérique piloté par la CNSA, témoigne de l’ampleur de ce chantier structurant pour faire évoluer les pratiques, renforcer la coordination des professionnels et mieux accompagner les parcours des personnes.",
+    "published": "2026-11-30T16:44:34+00:00",
+    "first_seen": "2026-12-01T05:49:04.451085+00:00",
+    "uid": "ef083c236b7cd4082b430623f8c3c38d6474d9b7f535e4951689b2da2bbedc57"
+  },
+  "2128c967a625228dbd89934d2ad34e8f51086c7033bd58746b084e145309de3b": {
+    "source": "ANAP - Actualités",
+    "title": "Webinaire – Directives anticipées en psychiatrie : passer de l’intention à l’action",
+    "link": "https://www.anap.fr/s/article/webinaire-directives-anticipees-psychiatrie",
+    "description": "Transformez votre pratique ! Découvrez comment déployer concrètement les directives anticipées grâce aux retours d'expérience d'établissements pionniers et aux conseils d'experts du Collectif national DAP.",
+    "published": "2026-11-30T15:54:05+00:00",
+    "first_seen": "2026-12-01T05:48:56.897011+00:00",
+    "uid": "2128c967a625228dbd89934d2ad34e8f51086c7033bd58746b084e145309de3b",
+    "description_checked": true,
+    "title_checked": true,
+    "title_enriched": true
+  },
+  "4defa29fc31a404462ab349dd8fcc33d8f65a79efe865645665b296509e2cd9a": {
+    "source": "Localtis - Jeunesse, éducation et formation",
+    "title": "Micro-crèches : les dérogations sur la qualification des personnels prolongées et encadrées par décret",
+    "link": "https://www.banquedesterritoires.fr/micro-creches-les-derogations-sur-la-qualification-des-personnels-prolongees-et-encadrees-par",
+    "description": "En mai dernier, le Conseil d'État censurait l'une des dispositions du décret du 1er avril 2025 sur la qualité d'accueil dans les micro-crèches, celle qui prévoyait la suppression au 1er septembre 2026 de la dérogation permettant aux micro-crèches de s'appuyer sur des personnels non-diplômés…",
+    "published": "2026-11-30T12:39:38+00:00",
+    "first_seen": "2026-12-01T05:48:51.105726+00:00",
+    "uid": "4defa29fc31a404462ab349dd8fcc33d8f65a79efe865645665b296509e2cd9a"
+  },
+  "82749ad81d66a5b458a0e67aa193032b2857568e47a5d17ab3a5c1a5570b32f0": {
+    "source": "Office français de la biodiversité",
+    "title": "Sécurité à la chasse en Ariège : des contrôles à venir",
+    "link": "https://ofb.gouv.fr/presse/securite-a-la-chasse-en-ariege-des-controles-a-venir",
+    "description": "Sécurité à la chasse en Ariège : des contrôles à venir Occitanie Thématique Chasse & pêche de loisir Contrôle & règlementation A la une Activé Type de presse Régionales Ressources associées document Communiqué de presse - Sécurité à la chasse en Ariège : des contrôles à venir PDF - 226.65 Ko Type de contenu Communiqué de presse",
+    "published": "2026-11-30T12:22:29+00:00",
+    "first_seen": "2026-12-01T05:48:45.970315+00:00",
+    "uid": "82749ad81d66a5b458a0e67aa193032b2857568e47a5d17ab3a5c1a5570b32f0"
+  },
+  "ae7789095119a6d90950939189d4c4f9a1fca5333eb7f5098cc195230ac0e760": {
+    "source": "Office français de la biodiversité",
+    "title": "Predate-Loup, étudier les stratégies alimentaires de la prédation des loups dans les systèmes agropastoraux montagnards",
+    "link": "https://ofb.gouv.fr/predate-loup-etudier-les-strategies-alimentaires-de-la-predation-des-loups-dans-les-systemes",
+    "description": "Predate-Loup, étudier les stratégies alimentaires de la prédation des loups dans les systèmes agropastoraux montagnards Activé Le projet Predate-Loup vise à étudier les comportements alimentaires des loups et leur utilisation des territoires associés à la recherche de nourriture : \"ce que mangent les loups, où et pourquoi\". Le périmètre porte ainsi également sur l'examen des interactions complexes entre ces prédateurs, leurs proies sauvages et domestiques, et les diverses activités humaines telles que l’élevage, la chasse, la sylviculture et les loisirs. Des premières publications sont disponibles. France hexagonale Predate-Loup, étudier les stratégies alimentaires de la prédation des loups dans les systèmes agropastoraux montagnards Le projet Predate-Loup vise à étudier les comportements alimentaires des loups et leur utilisation des territoires associés à la recherche de Découvrir aussi Caractériser, suivre et évaluer l’état des écosystèmes Suivre les espèces et écosystèmes, tester des modes de gestion : la richesse des réseaux Les espèces Aller plus loin LoupO Coexistence, concilier la présence des ours et loups avec les activités humaines dans les Pyrénées transfrontalières Coopération & partenariats Espèces Le projet européen LoupO Coexistence a l’objectif de favoriser la conservation transfrontalière de la biodiversité pyrénéenne en France, en Espagne et en Andorre. Mise à jour : 17 juin 2026 Europe, Nouvelle-Aquitaine, Occitanie Loup gris Protégée sur le territoire Le Loup gris ( Canis lupus ) effectue un retour naturel en France depuis maintenant plus de 30 ans. Par son régime alimentaire et les paysages anthropisés qu’il fréquente, l’espèce pose de nombreux défis de cohabitation avec les activités humaines et notamment avec l’élevage. Mise à jour : 30 novembre",
+    "published": "2026-11-30T10:17:48+00:00",
+    "first_seen": "2026-12-01T05:48:45.970315+00:00",
+    "uid": "ae7789095119a6d90950939189d4c4f9a1fca5333eb7f5098cc195230ac0e760"
+  },
+  "52df9cff3b5bd0af143e9f96ce1b65f016d639b9d99740daf4642d6b0e71daa4": {
+    "source": "Outre-Mer 360°",
+    "title": "Indemnisation des victimes des essais nucléaires en Polynésie : Les députés Reid Arbelot et Le Gac regrettent le « revirement » du gouvernement et appellent au soutien des députés",
+    "link": "https://outremers360.com/bassin-pacifique-appli/indemnisation-des-victimes-des-essais-nucleaires-en-polynesie-les-deputes-reid-arbelot-et-le-gac-regrettent-le-revirement-du-gouvernement-et-appellent-au-soutien-des-deputes",
+    "description": "Les co-rapporteurs de la proposition de loi visant à améliorer l'indemnisation des victimes des essais nucléaires en Polynésie française, Mereana Reid Arbelot et Didier Le Gac, ont dénoncé le revirement du gouvernement, qui « menace » le texte, et appellent les...",
+    "published": "2026-11-30T19:01:40+00:00",
+    "first_seen": "2026-12-01T05:48:38.917537+00:00",
+    "uid": "52df9cff3b5bd0af143e9f96ce1b65f016d639b9d99740daf4642d6b0e71daa4"
+  },
+  "4f914bbf0bf746d66da771d1779aeea7cfd2051c3df9124a1bc76c68d0c40c54": {
+    "source": "Outre-Mer 360°",
+    "title": "Le Carbet des femmes, un lieu sécurisé et confidentiel pour accueillir les victimes de violences à Saint-Laurent",
+    "link": "https://outremers360.com/bassin-atlantique-appli/le-carbet-des-femmes-un-lieu-securise-et-confidentiel-pour-accueillir-les-victimes-de-violences-a-saint-laurent",
+    "description": "Depuis le 2 novembre, le CHU de Saint-Laurent-du-Maroni dispose d'un lieu dédié aux femmes victimes de violences. Le Carbet des femmes fait partie du dispositif national des Maisons des femmes. Il veut mieux coordonner leur prise en charge dans l'Ouest guyanais.Le Carbet des...",
+    "published": "2026-11-30T16:07:21+00:00",
+    "first_seen": "2026-12-01T05:48:38.917537+00:00",
+    "uid": "4f914bbf0bf746d66da771d1779aeea7cfd2051c3df9124a1bc76c68d0c40c54"
+  },
+  "5dea13f97598d0cc92ecd4bf6f28dc873bb36cfe55b248124243a982aab8de97": {
+    "source": "Outre-Mer 360°",
+    "title": "Guyane: Malgré le retour des averses, l'intérieur reste ravitaillé par les airs",
+    "link": "https://outremers360.com/bassin-atlantique-appli/guyane-malgre-le-retour-des-averses-linterieur-reste-ravitaille-par-les-airs",
+    "description": "Un mois après le déclenchement du plan Orsec sécheresse, l'État et la CTG dressent un premier bilan positif du pont aérien vers l'intérieur. Mais l'accès à l'eau potable reste difficile dans certains villages, et les fleuves ne sont toujours pas navigables malgré le...",
+    "published": "2026-11-30T14:33:11+00:00",
+    "first_seen": "2026-12-01T05:48:38.917537+00:00",
+    "uid": "5dea13f97598d0cc92ecd4bf6f28dc873bb36cfe55b248124243a982aab8de97"
+  },
+  "0aa576e08524f4b851b049aac7307e8a666975ab62f58574460f98788befc4aa": {
+    "source": "Outre-Mer 360°",
+    "title": "XV de France - Fracture du péroné confirmée pour le Réunionnais Louis Bielle-Biarrey, une longue absence à prévoir pour l'ailier des Bleus et de l'UBB",
+    "link": "https://outremers360.com/bassin-indien-appli/xv-de-france-fracture-du-perone-confirmee-pour-le-reunionnais-louis-bielle-biarrey-une-longue-absence-a-prevoir-pour-lailier-des-bleus-et-de-lubb",
+    "description": "L’ailier des Bleus a été sévèrement touché sur un plaquage pivotant de Kurt-Lee Arendse, un geste défensif désormais interdit par World Rugby.Le seul point noir d’une folle journée. Louis Bielle-Biarrey a été obligé de quitter la pelouse de Twickenham sur...",
+    "published": "2026-11-30T13:45:46+00:00",
+    "first_seen": "2026-12-01T05:48:38.917537+00:00",
+    "uid": "0aa576e08524f4b851b049aac7307e8a666975ab62f58574460f98788befc4aa"
+  },
   "f5c15b39ed493316975b05f5fc2ab8d5edbbf8b40cea866a15bc0ed797ae848a": {
     "source": "IGAS",
     "title": "Du lancement du PNRR à son aboutissement : une démarche accompagnée par la MPAI",
@@ -1023,7 +1116,7 @@
     "source": "Office français de la biodiversité",
     "title": "Bilan du suivi hivernal de la population de loups - Hiver 2020/2021",
     "link": "https://ofb.gouv.fr/doc/bilan-du-suivi-hivernal-de-la-population-de-loups-hiver-20202021",
-    "description": "Bilan du suivi hivernal de la population de loups - Hiver 2020/2021 Aller plus loin Réseau Loup-lynx Connaissances, données & diagnostics Contrôle & règlementation Le réseau assure la surveillance de la population de loups et de lynx en France. Il vise à obtenir des informations scientifiques fiables et robustes concernant la répartition et les densités sur le territoire, ainsi que leurs évolutions. Mise à jour : 26 mai 2020 France hexagonale État de conservation du loup en France - Mise à jour 2025 de la viabilité démographique de la population sous régime de tirs dérogatoires Rapport d'étude & expertise Ce rapport d’expertise porte sur la viabilité des populations de Loup gris ( Canis lupus ) en France à l’horizon 2035. Il associe une étude prospective des populations à une analyse des impacts des tirs dérogatoires, afin d'évaluer les probabilités d'évolution des effectifs de loups. Date d'édition : Septembre 2025 France hexagonale Loup gris, une espèce en recolonisation Gouvernance & planification Politiques publiques Le Loup gris, Canis lupus italicus (lignée italo-alpine) effectue un retour naturel en France depuis les années 1990. Ce carnivore est l'un des 3 grands prédateurs terrestres du pays, et il pose de nombreux défis de coexistence avec les activités humaines. Mise à jour : 16 mars 2020 Mise en œuvre des tirs dérogatoires de loup. Éléments de sécurité Guides et protocoles Afin de mieux maîtriser la prédation du loup sur les troupeaux et mettre en place un protocole d'intervention, le plan national d’actions s’appuie sur les dérogations à la protection stricte du loup prévues par les réglementations communautaire et nationale. Ce document traite des règles élémentaires de sécurité à appliquer pour l’usage d’armes à feu dans le cadre des tirs dérogatoires de",
+    "description": "Bilan du suivi hivernal de la population de loups - Hiver 2020/2021 Aller plus loin Réseau Loup-lynx Connaissances, données & diagnostics Contrôle & règlementation Le réseau assure la surveillance de la population de loups et de lynx en France. Il vise à obtenir des informations scientifiques fiables et robustes concernant la répartition et les densités sur le territoire, ainsi que leurs évolutions. Mise à jour : 26 mai 2020 France hexagonale État de conservation du loup en France - Mise à jour 2025 de la viabilité démographique de la population sous régime de tirs dérogatoires Rapport d'étude & expertise Ce rapport d’expertise porte sur la viabilité des populations de Loup gris ( Canis lupus ) en France à l’horizon 2035. Il associe une étude prospective des populations à une analyse des impacts des tirs dérogatoires, afin d'évaluer les probabilités d'évolution des effectifs de loups. Date d'édition : Septembre 2025 France hexagonale Mise en œuvre des tirs dérogatoires de loup. Éléments de sécurité Guides et protocoles Afin de mieux maîtriser la prédation du loup sur les troupeaux et mettre en place un protocole d'intervention, le plan national d’actions s’appuie sur les dérogations à la protection stricte du loup prévues par les réglementations communautaire et nationale. Ce document traite des règles élémentaires de sécurité à appliquer pour l’usage d’armes à feu dans le cadre des tirs dérogatoires de loup. Date d'édition : Décembre 2020 France entière Contenu précédent Contenu suivant Sommaire Une nouvelle saison de suivi s'achève Une saison hivernale particulièrement favorable au suivi du loup gris Le ralentissement de la progression démographique se confirme Un nombre de ZPP à la hausse : la France compte désormais 125 ZPP Plusieurs nouvelles meutes détectées au co",
     "published": "2026-11-26T09:04:25+00:00",
     "first_seen": "2026-11-26T16:56:50.646993+00:00",
     "uid": "9ceb26e568588a5df22ef4857718b6c5e732196eb68e41a372bcbfad2c0786d9"
@@ -1580,7 +1673,7 @@
     "title": "Journée nationale de la transfo - Handicap : des intentions à l'action !",
     "link": "https://www.anap.fr/s/article/journee-nationale-de-la-transformation-du-handicap",
     "description": "La Journée nationale de la TRANSFO réunira le 4 février 2027 à Montrouge les acteurs du secteur médico-social pour partager des retours d’expériences concrets, des initiatives inspirantes et des outils opérationnels dédiés à la transformation de l’offre médico-sociale.",
-    "published": "2026-11-26T09:36:42+00:00",
+    "published": "2026-11-30T15:24:31+00:00",
     "first_seen": "2026-11-25T08:38:50.061274+00:00",
     "uid": "f67d868b4fbc710f77281ea6aa5cbf7985f60c501851f15e17799281120b77a5",
     "description_checked": true,
@@ -4950,7 +5043,7 @@
     "title": "Placement des enfants confiés à l’aide sociale à l’enfance en dehors de leur département d’origine",
     "link": "https://igas.gouv.fr/placement-des-enfants-confies-laide-sociale-lenfance-en-dehors-de-leur-departement-dorigine",
     "description": "L’Inspection générale des affaires sociales a réalisé une mission de contrôle thématique dans cinq départements, portant sur les enfants confiés à l’aide sociale à l’enfance (ASE) et accueillis hors du département auquel ils ont été confiés.",
-    "published": "2026-11-10T17:06:51+00:00",
+    "published": "2026-11-10T14:59:17+00:00",
     "first_seen": "2026-11-10T21:19:09.888711+00:00",
     "uid": "a8bd7336c4121e6f96372b251954f4748a68f20da86d270bdeff950c014bc453"
   },
@@ -9264,95 +9357,5 @@
     "published": "2026-10-26T12:55:09+00:00",
     "first_seen": "2026-10-26T13:12:07.670988+00:00",
     "uid": "fd54d3e2dd93b4445ccbadfb64254822ab9d14f8f1c99547dd3fe5c75a9d6b38"
-  },
-  "0013e06f2fec42f3394fdad0133ec7511669365bff3a3957bd9b92ca0da7709e": {
-    "source": "Outre-Mer 360°",
-    "title": "Le village de la Route du Rhum 2026, une vitrine pour « représenter l’excellence » et le savoir-faire local de Guadeloupe",
-    "link": "https://outremers360.com/bassin-atlantique-appli/le-village-de-la-route-du-rhum-2026-une-vitrine-pour-representer-lexcellence-et-le-savoir-faire-local-de-guadeloupe",
-    "description": "Sous le pavillon Îles de Guadeloupe du village de la Route du Rhum, à Saint-Malo, les 47 exposants venus de Guadeloupe sont largement sollicités par les visiteurs. Sur près de 1 000 m², rhums épicés, produits cosmétiques à base de plantes médicinales, confitures de...",
-    "published": "2026-10-26T10:59:48+00:00",
-    "first_seen": "2026-10-26T13:12:07.670988+00:00",
-    "uid": "0013e06f2fec42f3394fdad0133ec7511669365bff3a3957bd9b92ca0da7709e"
-  },
-  "6f2856c5011d70cea1e862983332d043b52ed3fa0665e2e1965203ec398c2316": {
-    "source": "Outre-Mer 360°",
-    "title": "Justice : « Renforcement des moyens » en Nouvelle-Calédonie avec l’installation de huit nouveaux magistrats",
-    "link": "https://outremers360.com/bassin-pacifique-appli/justice-renforcement-des-moyens-en-nouvelle-caledonie-avec-linstallation-de-huit-nouveaux-magistrats",
-    "description": "La cour d’appel et le tribunal de première instance de Nouméa tenaient une audience solennelle, ce lundi, pour installer dans leurs fonctions huit nouveaux magistrats. Au-delà du renouvellement des effectifs, il s’agit également d’un renforcement des moyens, à travers...",
-    "published": "2026-10-26T10:31:49+00:00",
-    "first_seen": "2026-10-26T13:12:07.670988+00:00",
-    "uid": "6f2856c5011d70cea1e862983332d043b52ed3fa0665e2e1965203ec398c2316"
-  },
-  "4dd8f553ebedd4d393abbc4c88c35ad5f3a0c87d7fa8625f40be05a090cb7769": {
-    "source": "Outre-Mer 360°",
-    "title": "Présidentielle 2027 : Marine Le Pen souhaite abolir la loi Hulot sur la fin de l'exploitation des hydrocarbures en France",
-    "link": "https://outremers360.com/bassin-atlantique-appli/presidentielle-2027-marine-le-pen-souhaite-abolir-la-loi-hulot-sur-la-fin-de-lexploitation-des-hydrocarbures-en-france",
-    "description": "Marine Le Pen a promis dimanche depuis Orléans de permettre de relancer la recherche et l'exploitation d'hydrocarbures « sur le sol français » si elle arrivait au pouvoir, en abolissant la loi Hulot, adoptée fin 2017.« Nous abolirons, par exemple, la stupide...",
-    "published": "2026-10-26T10:18:36+00:00",
-    "first_seen": "2026-10-26T13:12:07.670988+00:00",
-    "uid": "4dd8f553ebedd4d393abbc4c88c35ad5f3a0c87d7fa8625f40be05a090cb7769"
-  },
-  "e38a86ff941ab1954788b77e33db755a8dceab0dce4a23ba58047a68969bf962": {
-    "source": "Outre-Mer 360°",
-    "title": "Le département-région de Mayotte célèbre ses origines et la richesse de ses communautés pendant 3 jours",
-    "link": "https://outremers360.com/bassin-indien-appli/le-departement-region-de-mayotte-celebre-ses-origines-et-la-richesse-de-ses-communautes-pendant-3-jours",
-    "description": "Du 23 au 25 octobre, Mamoudzou a accueilli la troisième Conférence sur les civilisations du canal du Mozambique et la Rencontre desmondes. Entre débats historiques, découvertes culturelles et traditions partagées, ces deux événements ont mis en lumière l’histoire de...",
-    "published": "2026-10-26T09:47:15+00:00",
-    "first_seen": "2026-10-26T13:12:07.670988+00:00",
-    "uid": "e38a86ff941ab1954788b77e33db755a8dceab0dce4a23ba58047a68969bf962"
-  },
-  "fd028a513818d5300d868eea6c46bb9b1714365b1dff1369ab91f285a6118a8b": {
-    "source": "Outre-Mer 360°",
-    "title": "Polynésie : deux pêcheurs morts au large de Huahine, un rescapé",
-    "link": "https://outremers360.com/bassin-pacifique-appli/polynesie-deux-pecheurs-morts-au-large-de-huahine-un-rescape",
-    "description": "Les corps de deux pêcheurs partis samedi en mer par une météo difficile ont été retrouvés au large de l'île de Huahine, en Polynésie française, un troisième ayant été secouru après une nuit dans l'eau, a annoncé dimanche le Haut-Commissariat.Les secours ont été...",
-    "published": "2026-10-26T09:43:56+00:00",
-    "first_seen": "2026-10-26T13:12:07.670988+00:00",
-    "uid": "fd028a513818d5300d868eea6c46bb9b1714365b1dff1369ab91f285a6118a8b"
-  },
-  "7222e0651375f87a7b890bf7f9f2b6067efed41b08af24b1084ffbd3750a6656": {
-    "source": "Outre-Mer 360°",
-    "title": "Chlordécone aux Antilles : Le bilan 2024-2025 de la stratégie « pour poursuivre et renforcer l’action » contre ce pesticide publié",
-    "link": "https://outremers360.com/bassin-atlantique-appli/chlordecone-aux-antilles-le-gouvernement-publie-le-bilan-2024-2025-de-sa-strategie-pour-poursuivre-et-renforcer-laction-contre-ce-pesticide",
-    "description": "La directrice générale des Outre-mer et le directeur général de la santé viennent de publier le bilan 2024-2025 de la « Stratégie de lutte contre la pollution au chlordécone 2021-2027 ». Ce document présente les actions concrètes mises en œuvre pour...",
-    "published": "2026-10-26T09:09:19+00:00",
-    "first_seen": "2026-10-26T13:12:07.670988+00:00",
-    "uid": "7222e0651375f87a7b890bf7f9f2b6067efed41b08af24b1084ffbd3750a6656"
-  },
-  "18b67abf01873ff6014da7d453d3f237d077d9c6e0e179451d01e6167a38be19": {
-    "source": "Outre-Mer 360°",
-    "title": "La Réunion : 600 personnes réunies au Parc du Colosse, l’Union des Femmes Réunionnaises réaffirme ses combats pour l’égalité, la justice et la paix",
-    "link": "https://outremers360.com/bassin-indien-appli/la-reunion-600-personnes-reunies-au-parc-du-colosse-lunion-des-femmes-reunionnaises-reaffirme-ses-combats-pour-legalite-la-justice-et-la-paix",
-    "description": "Près de 600 adhérents et sympathisants de l'Union des femmes réunionnaises (UFR) se sont rassemblés dimanche 25 octobre 2026 au parc du Colosse, à Saint-André, à l'occasion de l'assemblée générale de l'association. Six motions y ont été présentées, de l'emploi local...",
-    "published": "2026-10-26T09:07:26+00:00",
-    "first_seen": "2026-10-26T13:12:07.670988+00:00",
-    "uid": "18b67abf01873ff6014da7d453d3f237d077d9c6e0e179451d01e6167a38be19"
-  },
-  "9eab0f257e12bf790a78121b5c8b28f9f36debbebdbc580d8b08777ebc8af26a": {
-    "source": "Outre-Mer 360°",
-    "title": "Présidentielle au Brésil : Contre toute attente, Lula réélu pour un quatrième mandat",
-    "link": "https://outremers360.com/bassin-atlantique-appli/presidentielle-au-bresil-contre-toute-attente-lula-reelu-pour-un-quatrieme-mandat",
-    "description": "Le président brésilien Luiz Inacio Lula da Silva a réussi un spectaculaire retour dimanche en remportant un nouveau mandat, mais son rival Flavio Bolsonaro a refusé d’accepter sa défaite et annoncé qu’il demanderait l’annulation du scrutin.Avec la victoire de Lula, le...",
-    "published": "2026-10-26T08:56:11+00:00",
-    "first_seen": "2026-10-26T13:12:07.670988+00:00",
-    "uid": "9eab0f257e12bf790a78121b5c8b28f9f36debbebdbc580d8b08777ebc8af26a"
-  },
-  "96cd6a8d386cc46f2725049b0bbc67d903a8cbf177543df8ccb3bca2a4ef19f6": {
-    "source": "Outre-Mer 360°",
-    "title": "Football : À seulement 14 ans, la Réunionnaise Loreliane Sarpedon rejoindra l’académie de l’OL Lyonnes en 2027 et devient ambassadrice pour la marque Puma",
-    "link": "https://outremers360.com/bassin-atlantique-appli/football-a-seulement-14-ans-la-reunionnaise-loreliane-sarpedon-rejoindra-lacademie-de-lol-lyonnes-en-2027-et-devient-ambassadrice-pour-la-marque-puma",
-    "description": "La jeune footballeuse réunionnaise Loreliane Sarpedon, licenciée à la JS Saint-Pierroise et pensionnaire du Pôle Espoirs de l’Océan Indien, intégrera l’académie de l’OL Lyonnes en juillet 2027. À 14 ans, elle a également signé un premier contrat d’ambassadrice...",
-    "published": "2026-10-26T08:45:21+00:00",
-    "first_seen": "2026-10-26T13:12:07.670988+00:00",
-    "uid": "96cd6a8d386cc46f2725049b0bbc67d903a8cbf177543df8ccb3bca2a4ef19f6"
-  },
-  "8af429dc9f89180c36d01a3c1266b98bd00a2c8ae38da54b9e9ba0a913ad9847": {
-    "source": "Outre-Mer 360°",
-    "title": "Les créatrices chorégraphiques et les artistes femmes au cœur de la scène à l’occasion de « L’Intervalle » - Biennale de danse de Martinique 2026",
-    "link": "https://outremers360.com/bassin-atlantique-appli/les-creatrices-choregraphiques-et-les-artistes-femmes-au-coeur-de-la-scene-a-loccasion-de-lintervalle-biennale-de-danse-de-martinique-2026",
-    "description": "Porté par la Maison Rouge : Maison des Arts, la Biennale de Danse de Martinique se réinvente et lance une édition baptisée « L’Intervalle » qui se déploiera dans cinq lieux sur l’île du 27 au 31 octobre 2026. Cinq jours de danse, de performance, de...",
-    "published": "2026-10-25T12:26:04+00:00",
-    "first_seen": "2026-10-25T16:24:38.358149+00:00",
-    "uid": "8af429dc9f89180c36d01a3c1266b98bd00a2c8ae38da54b9e9ba0a913ad9847"
   }
 }
