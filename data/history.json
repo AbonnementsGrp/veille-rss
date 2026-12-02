@@ -1,4 +1,100 @@
 {
+  "bcfd4075443aeb07953bb7997760e42c499cd7645aaacfcd89e70a1d57622346": {
+    "source": "CNSA - Actualités",
+    "title": "Avec Noée, la réadaptation professionnelle partage ses bonnes pratiques",
+    "link": "https://www.cnsa.fr/actualites/avec-noee-la-readaptation-professionnelle-partage-ses-bonnes-pratiques",
+    "description": "Soutenue par la CNSA, la Fédération nationale de la réadaptation professionnelle (Fagerh) lance Noée, un centre de ressources destiné à faire connaître les pratiques qui ont fait leurs preuves et à favoriser leur diffusion. Développé dans le cadre du projet Fagerh Boost Transfo, cet outil accompagne la transformation de la réadaptation professionnelle au bénéfice des parcours des personnes en situation de handicap.",
+    "published": "2026-12-01T16:04:35+00:00",
+    "first_seen": "2026-12-02T02:37:58.843009+00:00",
+    "uid": "bcfd4075443aeb07953bb7997760e42c499cd7645aaacfcd89e70a1d57622346"
+  },
+  "9d7285b6c2d15d27be26a7a64056968c2ae08e9e7cfca4b0201ba4119ee17a33": {
+    "source": "ANAP - Actualités",
+    "title": "La Centrale des Centrales : 20 centrales d’achats réunies dans un portail unique",
+    "link": "https://www.anap.fr/s/article/centrale-des-centrales-achats",
+    "description": "Mutualiser ses achats, c’est de l’argent gagné. Pour la première fois, La Centrale des Centrales réunit au même endroit les offres de 20 centrales d’achats nationales et régionales. Deux fiches pratiques l’accompagnent pour passer du repérage des offres à une véritable stratégie de mutualisation.",
+    "published": "2026-12-01T16:14:14+00:00",
+    "first_seen": "2026-12-02T02:37:45.642150+00:00",
+    "uid": "9d7285b6c2d15d27be26a7a64056968c2ae08e9e7cfca4b0201ba4119ee17a33",
+    "description_checked": true,
+    "title_checked": true,
+    "title_enriched": true
+  },
+  "36300712d07dc51dfd7e646ebbfcd2a02c5a92ae61d8bfe0989bc57053a6d940": {
+    "source": "ANAP - Actualités",
+    "title": "Coopérations territoriales : approfondissements thématiques",
+    "link": "https://www.anap.fr/s/article/cooperation-publication-1708",
+    "description": "Le guide des coopérations territoriales, co-édité par l'Anap et la DGOS, a pour objectif d'aider les établissements de santé et médico-sociaux et les Agences régionales de santé (ARS) dans le choix et la mise en œuvre de coopérations pour recomposer l'offre de soin.",
+    "published": "2026-12-01T14:32:01+00:00",
+    "first_seen": "2026-12-02T02:37:45.642150+00:00",
+    "uid": "36300712d07dc51dfd7e646ebbfcd2a02c5a92ae61d8bfe0989bc57053a6d940",
+    "description_checked": true,
+    "title_checked": true,
+    "title_enriched": true
+  },
+  "f4ab3a921f05fafdb4783c907f439517b26ce93675e91c88498c48a6e25eab88": {
+    "source": "Localtis - Jeunesse, éducation et formation",
+    "title": "Lycées bloqués : ce que l'inspection générale attend des régions et des préfectures",
+    "link": "https://www.banquedesterritoires.fr/lycees-bloques-ce-que-linspection-generale-attend-des-regions-et-des-prefectures",
+    "description": "Dans une synthèse remise au ministre de l'Éducation nationale, l'inspection générale décrit un mouvement lycéen devenu violent dans certains des 141 lycées signalés. Bâti dégradé, abords difficiles à sécuriser, implication directe ou indirecte d'élus ou de groupes politiques... le rapport décrit les contextes et facteurs explicatifs à ces blocages et revient sur les incidences du mouvement sur les équipes de direction. La mission préconise sept mesures et propose notamment d'associer régions et préfectures à un retour d'expérience.",
+    "published": "2026-12-01T15:22:14+00:00",
+    "first_seen": "2026-12-02T02:37:35.972999+00:00",
+    "uid": "f4ab3a921f05fafdb4783c907f439517b26ce93675e91c88498c48a6e25eab88"
+  },
+  "516b3201848b36ae606557ffeef11e25b8f0f4f31cb93bb52ed3e60838354b28": {
+    "source": "Localtis - Jeunesse, éducation et formation",
+    "title": "La chute des effectifs à l'école primaire se poursuit à un rythme soutenu",
+    "link": "https://www.banquedesterritoires.fr/la-chute-des-effectifs-lecole-primaire-se-poursuit-un-rythme-soutenu",
+    "description": "Les chiffres se suivent et se ressemblent pour la Depp (service statistique du ministère de l'Éducation nationale). Sa dernière note d'information, publiée le 1er décembre 2026, nous apprend qu'après les effectifs du second degré (lire notre article du 27 novembre), ce sont les effectifs du premier…",
+    "published": "2026-12-01T12:15:29+00:00",
+    "first_seen": "2026-12-02T02:37:35.972999+00:00",
+    "uid": "516b3201848b36ae606557ffeef11e25b8f0f4f31cb93bb52ed3e60838354b28"
+  },
+  "4baad735dcfc642ad0eb0f0aa549205479df98063810792e521792704ac38f4a": {
+    "source": "Localtis - Jeunesse, éducation et formation",
+    "title": "Derrière la compensation du service public de la petite enfance, l'enjeu du coût de la place pour les communes",
+    "link": "https://www.banquedesterritoires.fr/derriere-la-compensation-du-service-public-de-la-petite-enfance-lenjeu-du-cout-de-la-place-pour-les",
+    "description": "L'ambition du service public de la petite enfance (SPPE) est de garantir un mode d'accueil de qualité des jeunes enfants à toutes les familles qui le souhaitent. Mais le financement est-il à la hauteur de cette ambition ? Pour les communes et intercommunalités, l'enjeu est double : il y a celui de la compensation financière par l'État de l'attribution de nouvelles compétences – dont le périmètre et les modalités d'attribution évolueront en 2027 – et le financement en tant que tel des places d'accueil du jeune enfant. Lors du Congrès des maires, Daniel Cornalba, co-président du groupe de travail \"Petite enfance\" de l'AMF, a insisté sur la nécessité de faire en sorte que les sommes très importantes promises par l'État (+ 1,5 milliard entre 2023 et 2027) soient effectivement dépensées pour la petite enfance. La priorité est selon lui de consolider l'existant et de baisser le coût de fonctionnement de la place pour les communes, ce qui pourrait inciter les élus à en créer de nouvelles.",
+    "published": "2026-12-01T12:12:06+00:00",
+    "first_seen": "2026-12-02T02:37:35.972999+00:00",
+    "uid": "4baad735dcfc642ad0eb0f0aa549205479df98063810792e521792704ac38f4a"
+  },
+  "2abceeff001d8c6ad04c1464ec645f238b419b2d8e99e843ef1fc7312a58c508": {
+    "source": "Enfance & Jeunesse Infos - Veille juridique",
+    "title": "Audition d'un enfant victime à l'école : le Défenseur des droits rappelle la police à la loi",
+    "link": "https://www.enfancejeunesseinfos.fr/audition-dun-enfant-victime-a-lecole-le-defenseur-des-droits-rappelle-la-police-a-la-loi/",
+    "description": "Des policiers ont interrogé un enfant victime de violences intrafamiliales dans son école, sans adulte à ses côtés. Le préfet de police défend cette pratique. Le Défenseur des droits, lui, pointe plusieurs manquements.",
+    "published": "2026-11-30T09:23:29+00:00",
+    "first_seen": "2026-12-02T02:37:34.840784+00:00",
+    "uid": "2abceeff001d8c6ad04c1464ec645f238b419b2d8e99e843ef1fc7312a58c508"
+  },
+  "6440d176c292a0b00449c4035e4f351ae3248129b2fe2bb3ce37ddaf8ceb0dad": {
+    "source": "ADEME_Urbanisme, territoires et sols",
+    "title": "Imaginons Ensemble les Bâtiments de Demain - Veille prospective",
+    "link": "https://librairie.ademe.fr/urbanisme-territoires-et-sols/9801-imaginons-ensemble-les-batiments-de-demain-veille-prospective.html",
+    "description": "Cette veille prospective 2026 explore les grandes évolutions susceptibles de transformer le secteur du bâtiment et de l’immobilier à l’horizon 2050. Elle revient sur les dynamiques observées au cours des dernières décennies, analyse les principaux changements intervenus depuis 2020 et identifie les incertitudes qui structureront les trajectoires futures du secteur. Le document couvre une sélection de facteurs de la démarche ADEME-CSTB \"Imaginons Ensemble les Bâtiments de Demain\", notamment les politiques du logement, le financement de l’immobilier, l’organisation de la filière construction, les ressources économiques des ménages, les matériaux et équipements, l’occupation des bâtiments ainsi que les risques systémiques. Pour chaque thème, il met en évidence les tendances de fond, les signaux émergents, les scénarios tendanciels et les questions stratégiques qui pourraient influencer la transition écologique du bâtiment.",
+    "published": "2026-11-30T23:00:00+00:00",
+    "first_seen": "2026-12-02T02:37:29.636113+00:00",
+    "uid": "6440d176c292a0b00449c4035e4f351ae3248129b2fe2bb3ce37ddaf8ceb0dad"
+  },
+  "ea538ecd96bf67878ca0ab60c27187fe18c0639c888421b262cb21e4c92f7e1a": {
+    "source": "Outre-Mer 360°",
+    "title": "Essais nucléaires en Polynésie : Le gouvernement mis en échec, l'amélioration des indemnisations des victimes définitivement adoptée",
+    "link": "https://outremers360.com/bassin-pacifique-appli/essais-nucleaires-en-polynesie-le-gouvernement-mis-en-echec-lamelioration-des-indemnisations-des-victimes-definitivement-adoptee",
+    "description": "La proposition de loi visant à améliorer le dispositif d'indemnisation des victimes des essais nucléaires en Polynésie française a été définitivement adoptée ce mardi 1er décembre, après un examen en seconde lecture houleux, durant lequel les six amendements du...",
+    "published": "2026-12-01T18:35:09+00:00",
+    "first_seen": "2026-12-02T02:37:24.445272+00:00",
+    "uid": "ea538ecd96bf67878ca0ab60c27187fe18c0639c888421b262cb21e4c92f7e1a"
+  },
+  "fcddf80efc46b8c344e1f23399c18471350e3d9b7858071c94bc636dc3ce7005": {
+    "source": "Outre-Mer 360°",
+    "title": "Cadre financier pluriannuel : l'ensemble de la production locale d'Outre-mer saluent le soutien du Président et l'augmentation de son budget",
+    "link": "https://outremers360.com/bassin-atlantique-appli/cadre-financier-pluriannuel-lensemble-de-la-production-locale-doutre-mer-saluent-le-soutien-du-president-et-laugmentation-de-son-budget",
+    "description": "A l'issue du Conseil européen extraordinaire du 26 novembre, l’ensemble des organisations de producteurs agricoles des départements des Outre-mer saluent la position portée par Emmanuel Macron sur le POSEI et l'augmentation de son budget. Ils appellent à former une...",
+    "published": "2026-12-01T18:00:00+00:00",
+    "first_seen": "2026-12-02T02:37:24.445272+00:00",
+    "uid": "fcddf80efc46b8c344e1f23399c18471350e3d9b7858071c94bc636dc3ce7005"
+  },
   "7d097db507c41192223bc070353d03cc6ca2f5eae783b581d44356236ff3abb1": {
     "source": "IGAS",
     "title": "Assurance maladie obligatoire et complémentaires santé : un éclairage chiffré sur les scénarios d'évolution du financement des soins",
@@ -807,7 +903,7 @@
     "title": "UO Pharma : mieux valoriser l'ensemble des activités pharmaceutiques",
     "link": "https://www.anap.fr/s/article/pharma-bio-ste-publication-2795",
     "description": "L'unité d'œuvre Pharmacie mesure l'activité d'une pharmacie à usage intérieur sur une base objective. Outil de calcul et guide à télécharger.",
-    "published": "2026-11-27T17:49:05+00:00",
+    "published": "2026-12-01T16:45:36+00:00",
     "first_seen": "2026-11-28T07:52:46.661541+00:00",
     "uid": "0d435541d5b49aa16dde820b4ba88ac9120fe204596206d054cb19d2887ea115",
     "description_checked": true,
@@ -1094,7 +1190,7 @@
     "title": "Webconférence - IA en santé : découvrir des usages réels, obtenir des résultats concrets",
     "link": "https://www.anap.fr/s/article/webconference-ia-en-sante",
     "description": "L’IA en santé, concrètement, ça donne quoi ? Découvrez des usages issus du terrain et des ressources pour vous aider à passer à l’action.",
-    "published": "2026-11-05T08:39:19+00:00",
+    "published": "2026-12-01T15:08:07+00:00",
     "first_seen": "2026-11-27T12:25:44.225857+00:00",
     "uid": "35ee4feb15baada071c79f52b2d7f577e12d43895f5a19a215fafdbaff01fb0f",
     "description_checked": true,
@@ -9253,95 +9349,5 @@
     "published": "2026-10-28T15:07:13+00:00",
     "first_seen": "2026-10-28T20:16:54.745533+00:00",
     "uid": "74d4ed1165745a37748bd71ebeeb9e2c8fdfb627f32472391027d93f02888915"
-  },
-  "4e0763df3d801fead2ba9c89bb0453e51e5a8e2821c43dec3bc7d42a4343473a": {
-    "source": "Localtis - Jeunesse, éducation et formation",
-    "title": "Les élèves du primaire se sentent bien dans leur école",
-    "link": "https://www.banquedesterritoires.fr/les-eleves-du-primaire-se-sentent-bien-dans-leur-ecole",
-    "description": "Une immense majorité des élèves de CE2, CM1 et CM2 se sentent bien dans leur école, qu'elle soit publique ou privée, en éducation prioritaire ou non. La cantine est généralement appréciée, ce qui n'est pas le cas des toilettes.",
-    "published": "2026-10-28T10:23:39+00:00",
-    "first_seen": "2026-10-28T20:16:54.745533+00:00",
-    "uid": "4e0763df3d801fead2ba9c89bb0453e51e5a8e2821c43dec3bc7d42a4343473a"
-  },
-  "f4e95080f7ac7c15355b8023ffee92709c6d5a7cae769dedda8ba312f1163f10": {
-    "source": "Office français de la biodiversité",
-    "title": "OBSCAMe(+), mieux comprendre les captures accidentelles de mammifères marins et autres espèces protégées par les fileyeurs et chalutiers du golfe de Gascogne",
-    "link": "https://ofb.gouv.fr/obscame-mieux-comprendre-les-captures-accidentelles-de-mammiferes-marins-et-autres-especes",
-    "description": "OBSCAMe(+), mieux comprendre les captures accidentelles de mammifères marins et autres espèces protégées par les fileyeurs et chalutiers du golfe de Gascogne Activé Atlantique Face aux échouages et captures accidentelles de mammifères marins dans les eaux hexagonales françaises, il est urgent de mieux les comprendre pour agir et les réduire. L’Office français de la biodiversité (OFB) est engagé dans la recherche de solutions pour limiter l’impact de ces interactions sur les espèces protégées et l’activité de pêche maritime. Le programme OBSCAMe+ fait appel à des caméras embarquées sur les fileyeurs et les chalutiers du golfe de Gascogne pour mieux comprendre le phénomène de captures accidentelles de mammifères marins et d'autres espèces marines protégées. France hexagonale OBSCAMe(+), mieux comprendre les captures accidentelles de mammifères marins et autres espèces protégées par les fileyeurs et chalutiers du golfe de Gascogne Le programme OBSCAMe+ fait appel à des caméras embarquées sur les fileyeurs et les chalutiers du golfe de Gascogne pour mieux comprendre le phénomène Aller plus loin Plan d'action national pour réduire les captures accidentelles de petits cétacés dans le golfe de Gascogne (mer.gouv.fr) (ouverture dans une nouvelle fenêtre) Les espèces marines protégées en France - Identification et régime juridique Guides et protocoles L’objectif de ce guide est de fournir un outil de terrain pratique pour aider les agents de contrôle dans l’exercice de leurs missions de police de l’environnement en mer. Il répertorie l’ensemble des espèces marines protégées en droit français (hors les oiseaux), sous forme de fiches donnant des éléments d'identification des espèces et leur régime juridique. À disposition : le guide en intégral, ainsi que les parties découpées par",
-    "published": "2026-10-28T10:00:48+00:00",
-    "first_seen": "2026-10-28T20:16:48.491240+00:00",
-    "uid": "f4e95080f7ac7c15355b8023ffee92709c6d5a7cae769dedda8ba312f1163f10"
-  },
-  "3d05d1097099522cdf1e76b9a9d075072d45539049ab9f0ecda0431f787ab5c4": {
-    "source": "Outre-Mer 360°",
-    "title": "Budget Outre-mer : La ministre de l'Agriculture Annie Genevard conteste la baisse des 24 millions d'euros des crédits agricoles outre-mer",
-    "link": "https://outremers360.com/bassin-atlantique-appli/budget-outre-mer-la-ministre-de-lagriculture-annie-genevard-conteste-la-baisse-des-24-millions-deuros-des-credits-agricoles-outre-mer",
-    "description": "Interpellée à l'Assemblée nationale par le député martiniquais Marcelin Nadeau sur la baisse des crédits agricoles des Outre-mer, la ministre de l'Agriculture Annie Genevard conteste le chiffre de 24 millions d'euros avancé par les élus et les agriculteurs. La seule...",
-    "published": "2026-10-28T16:36:11+00:00",
-    "first_seen": "2026-10-28T20:16:41.227783+00:00",
-    "uid": "3d05d1097099522cdf1e76b9a9d075072d45539049ab9f0ecda0431f787ab5c4"
-  },
-  "eb7499feec1223f1ccc7f93a80d3421edf93631b2467ae464513b6e0303be8ad": {
-    "source": "Outre-Mer 360°",
-    "title": "Le journaliste Bruno Meyerfeld lauréat du 88e prix Albert Londres pour ses reportages sur les peuples indigènes au Brésil",
-    "link": "https://outremers360.com/bassin-atlantique-appli/le-journaliste-bruno-meyerfeld-laureat-du-88e-prix-albert-londres-pour-ses-reportages-sur-les-peuples-indigenes-du-bresil",
-    "description": "Le journaliste Bruno Meyerfeld a remporté mardi le 88e prix Albert Londres, récompense la plus prestigieuse du journalisme francophone, pour ses articles publiés dans Le Monde sur les peuples indigènes au Brésil, a annoncé le jury.\"Il y a de l'Albert Londres dans ces...",
-    "published": "2026-10-28T16:04:49+00:00",
-    "first_seen": "2026-10-28T20:16:41.227783+00:00",
-    "uid": "eb7499feec1223f1ccc7f93a80d3421edf93631b2467ae464513b6e0303be8ad"
-  },
-  "cb316da77f874fb0588c1be1c3ad37ee088f3522c0a70784c552a39fdab09b50": {
-    "source": "Outre-Mer 360°",
-    "title": "Le CESE appelle l’État à « reconnaître et relayer l’apport des Outre-mer » à la Francophonie",
-    "link": "https://outremers360.com/bassin-atlantique-appli/le-cese-appelle-letat-a-reconnaitre-et-relayer-lapport-des-outre-mer-a-la-francophonie",
-    "description": "À l’approche du XXème Sommet de la Francophonie au Cambodge, le CESE appelle la France à reconnaître et à relayer l’apport des Outre-mer à l’espace francophone. Dans une résolution, il propose de soutenir leurs coopérations régionales et de renforcer les échanges...",
-    "published": "2026-10-28T13:06:55+00:00",
-    "first_seen": "2026-10-28T20:16:41.227783+00:00",
-    "uid": "cb316da77f874fb0588c1be1c3ad37ee088f3522c0a70784c552a39fdab09b50"
-  },
-  "a83aad3baaad0e20a555e8cfdce2f0f2d7cd68e2c9d856d7b1162af34b8da1e5": {
-    "source": "Outre-Mer 360°",
-    "title": "Le Cercle Gastronomique des Chefs Créoles célèbre sa deuxième cérémonie d’intronisation à l’Hôtel de Ville de Paris",
-    "link": "https://outremers360.com/bassin-atlantique-appli/le-cercle-gastronomique-des-chefs-creoles-celebre-sa-deuxieme-ceremonie-dintronisation-a-lhotel-de-ville-de-paris",
-    "description": "Samedi 31 octobre 2026, à partir de 14 heures, le Cercle Gastronomique des Chefs Créoles donnera rendez-vous à l’Hôtel de Ville de Paris pour sa deuxième cérémonie d’intronisation. Un temps de reconnaissance et de partage consacré aux femmes et aux hommes qui font...",
-    "published": "2026-10-28T12:14:45+00:00",
-    "first_seen": "2026-10-28T20:16:41.227783+00:00",
-    "uid": "a83aad3baaad0e20a555e8cfdce2f0f2d7cd68e2c9d856d7b1162af34b8da1e5"
-  },
-  "1a86c7e9b5d597d49fac22704bb7bf9c164c230ddd94f9e85cff812037652f07": {
-    "source": "Outre-Mer 360°",
-    "title": "Jean-Christophe Sintive nommé commandant de la Gendarmerie Outre-mer",
-    "link": "https://outremers360.com/bassin-atlantique-appli/jean-christophe-sintive-nomme-commandant-de-la-gendarmerie-outre-mer",
-    "description": "Le général Jean-Christophe Sintive a été nommé commandant de la Gendarmerie Outre-mer, à l’issue du conseil des ministres, ce mercredi. Il succède au général Pierre Poty, en poste depuis janvier 2025.Général de division, chef adjoint de l’inspection générale de...",
-    "published": "2026-10-28T12:42:33+00:00",
-    "first_seen": "2026-10-28T12:58:55.171445+00:00",
-    "uid": "1a86c7e9b5d597d49fac22704bb7bf9c164c230ddd94f9e85cff812037652f07"
-  },
-  "6f520410c5adb21599a9bf2ef2c41b04ffce003c06ab3db79915862f3a335249": {
-    "source": "Outre-Mer 360°",
-    "title": "France – Fidji : dépôt au Sénat d’un projet de loi concernant la coopération en matière de défense et le statut des forces",
-    "link": "https://outremers360.com/bassin-atlantique-appli/france-fidji-depot-au-senat-dun-projet-de-loi-concernant-la-cooperation-en-matiere-de-defense-et-le-statut-des-forces",
-    "description": "Jean-Noël Barrot, ministre de l'Europe et des Affaires étrangères, a déposé au Sénat le 22 octobre 2026 un « Projet de loi autorisant l'approbation de l'accord entre le Gouvernement de la République française et le Gouvernement de la République des Fidji concernant...",
-    "published": "2026-10-28T11:47:33+00:00",
-    "first_seen": "2026-10-28T12:58:55.171445+00:00",
-    "uid": "6f520410c5adb21599a9bf2ef2c41b04ffce003c06ab3db79915862f3a335249"
-  },
-  "e4834bb3f3e9229b5e2a5791626fbbd507beed26ea60d90f626b6fbdf30a9425": {
-    "source": "Outre-Mer 360°",
-    "title": "Pacifique : Selon des généticiens, les populations de Hawaii et Rapa Nui viendraient de Mangareva en Polynésie française",
-    "link": "https://outremers360.com/bassin-pacifique-appli/pacifique-selon-des-geneticiens-les-populations-de-hawaii-et-rapa-nui-viendraient-de-mangareva-en-polynesie-francaise",
-    "description": "S’appuyant sur une analyse génétique de 1 050 Polynésiens, une étude, qui a fait la une du prestigieux magazine Science début octobre, détaille un nouveau modèle de migration par étapes du Pacifique. Les auteurs, principalement américains, estiment au passage que les...",
-    "published": "2026-10-28T10:47:36+00:00",
-    "first_seen": "2026-10-28T12:58:55.171445+00:00",
-    "uid": "e4834bb3f3e9229b5e2a5791626fbbd507beed26ea60d90f626b6fbdf30a9425"
-  },
-  "fbfe8894400fa3485be6882962c43fc95d4d275ab946e39204c79eaf790eb49f": {
-    "source": "Outre-Mer 360°",
-    "title": "La Réunion : Dans le Territoire de l’Ouest, le centre de tri du Port inaugure sa nouvelle chaîne",
-    "link": "https://outremers360.com/bassin-indien-appli/la-reunion-dans-le-territoire-de-louest-le-centre-de-tri-du-port-inaugure-sa-nouvelle-chaine",
-    "description": "Reconstruite en neuf mois pour plus de 13 millions d’euros, la nouvelle chaîne de tri du Port a été inaugurée mardi 27 octobre. Exploitée par Cycléa pour le compte d’ILEVA, elle est conçue pour traiter tous les emballages et papiers concernés par les consignes de tri...",
-    "published": "2026-10-28T10:27:21+00:00",
-    "first_seen": "2026-10-28T12:58:55.171445+00:00",
-    "uid": "fbfe8894400fa3485be6882962c43fc95d4d275ab946e39204c79eaf790eb49f"
   }
 }
