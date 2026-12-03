@@ -8,7 +8,546 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>fr</language>
-    <lastBuildDate>Tue, 01 Dec 2026 18:35:09 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 17:03:09 +0000</lastBuildDate>
+    <item>
+      <title>Réaliser un diagnostic QVT</title>
+      <link>https://www.anap.fr/s/article/rse-publication-2135</link>
+      <description>Cette fiche a été réalisée à l'occasion du Cercle Solutions Durable du 19 septembre 2017 à partir des échanges sur le thème de la Qualité de vie au travail. L'objectif est d'évaluer le niveau de QVT pour identifier les axes prioritaires d'amélioration.</description>
+      <guid isPermaLink="false">b5e9490eebfb009c13850fc60e8ffe3250cea5dc9abb1d999237a9d7075abe39</guid>
+      <pubDate>Wed, 02 Dec 2026 17:03:09 +0000</pubDate>
+    </item>
+    <item>
+      <title>Autodiagnostic des consultations externes</title>
+      <link>https://www.anap.fr/s/article/consultation-secretariat-publication-2070</link>
+      <description>Cet autodiagnostic permet de réaliser un diagnostic qualitatif de votre organisation et du fonctionnement de votre service. Vous pourrez identifier vos points forts et vos axes d'amélioration, vous situer par rapport aux bonnes pratiques organisationnelles et passer à l'action.</description>
+      <guid isPermaLink="false">9557b5a4c56040e6b4e5b3b48c847938cd47a9a97d4427555a9bbfdaf887cbcb</guid>
+      <pubDate>Wed, 02 Dec 2026 16:57:32 +0000</pubDate>
+    </item>
+    <item>
+      <title>Développer les compétences de management des équipes de stérilisation</title>
+      <link>https://www.anap.fr/s/article/pharma-bio-ste-publication-2649</link>
+      <description>La stérilisation se rapproche par plusieurs aspects d'une activité de production industrielle : C'est un processus qui transforme des produits entrants (compositions sales) en produits de sortie (compositions stériles) Elle utilise des équipements de lavage et de stérilisation, machines de production avec des caden...</description>
+      <guid isPermaLink="false">ed5a9aed5861e7bb5004c518c8e97bd0532d599c8378e8069f54df3365dc487d</guid>
+      <pubDate>Wed, 02 Dec 2026 16:38:53 +0000</pubDate>
+    </item>
+    <item>
+      <title>Homogénéiser et rationaliser le parc d'instruments et de compositions</title>
+      <link>https://www.anap.fr/s/article/pharma-bio-ste-publication-2647</link>
+      <description>La composition du parc d'instruments d'un établissement est amenée à être modifiée par l'évolution des activités, l'évolution des techniques ou encore l'arrivée/le départ de chirurgiens. Une réflexion autour de la constitution et du nombre de compositions est un enjeu clé pour optimiser la charge de travail du servi...</description>
+      <guid isPermaLink="false">8abc425e1a6c139e4fcbeaa745cea1e5fe56bb746c04e7ab7a6743eaafc4da2e</guid>
+      <pubDate>Wed, 02 Dec 2026 16:38:10 +0000</pubDate>
+    </item>
+    <item>
+      <title>Piloter l'activité de stérilisation</title>
+      <link>https://www.anap.fr/s/article/pharma-bio-ste-publication-2644</link>
+      <description>Le pilotage de la performance en stérilisation s'inscrit dans une démarche globale d'amélioration continue. Il permet de s'assurer que le service atteint les objectifs fixés en termes de qualité, de délais et de coûts. Ce pilotage se traduit opérationnellement par le suivi d'indicateurs de performance et de qualité ...</description>
+      <guid isPermaLink="false">c395e9d475e009fa842dcfeb0a734fe1c6961872e9998fc2a96f0bfda9eb413d</guid>
+      <pubDate>Wed, 02 Dec 2026 16:37:20 +0000</pubDate>
+    </item>
+    <item>
+      <title>Développer la culture de la qualité et de la gestion des risques en stérilisation</title>
+      <link>https://www.anap.fr/s/article/pharma-bio-ste-publication-2643</link>
+      <description>Les démarches d'amélioration de la qualité et de gestion des risques en stérilisation poursuivent deux objectifs principaux : Maitriser et sécuriser le processus Réduire les non conformités et améliorer l'efficience du processus Cette fiche présente deux aspects de la démarche qualité au sein d'un service de stér...</description>
+      <guid isPermaLink="false">a1a816609095a88fa02c8b9b4ac3057420363594bf5f8e1b216f5899331f58d1</guid>
+      <pubDate>Wed, 02 Dec 2026 16:36:48 +0000</pubDate>
+    </item>
+    <item>
+      <title>Outil d'analyse Urgences</title>
+      <link>https://www.anap.fr/s/article/urgences-publication-2635</link>
+      <description>Outil excel permettant une analyse de l'organisation d'un service d'urgence à partir du recueil d'indicateurs de delais de passage et de ressources- Version 2016</description>
+      <guid isPermaLink="false">aa9a4c8e3cfe84a1c65e92958448639122049a64784080addf17c48a3d7bdbf5</guid>
+      <pubDate>Wed, 02 Dec 2026 16:35:47 +0000</pubDate>
+    </item>
+    <item>
+      <title>La Centrale des Centrales : 20 centrales d’achats réunies dans un portail unique</title>
+      <link>https://www.anap.fr/s/article/centrale-des-centrales-achats</link>
+      <description>Mutualiser ses achats, c’est de l’argent gagné. Pour la première fois, La Centrale des Centrales réunit au même endroit les offres de 20 centrales d’achats nationales et régionales. Deux fiches pratiques l’accompagnent pour passer du repérage des offres à une véritable stratégie de mutualisation.</description>
+      <guid isPermaLink="false">9d7285b6c2d15d27be26a7a64056968c2ae08e9e7cfca4b0201ba4119ee17a33</guid>
+      <pubDate>Wed, 02 Dec 2026 16:32:18 +0000</pubDate>
+    </item>
+    <item>
+      <title>Jean-Baptiste Belley, premier député noir de France, fait son entrée symbolique à l'Assemblée nationale</title>
+      <link>https://outremers360.com/bassin-atlantique-appli/jean-baptiste-belley-premier-depute-noir-de-france-fait-son-entree-symbolique-a-lassemblee-nationale</link>
+      <description>Plus de deux siècles après avoir participé à la première abolition de l'esclavage, Jean-Baptiste Belley a désormais son portrait à l'entrée de l'Hémicycle de l'Assemblée nationale. Une reproduction du célèbre tableau réalisé par Anne-Louis Girodet à la fin du...</description>
+      <guid isPermaLink="false">164116925b0680a6c0b3d8c40d5d5cca055e1e08042656a35ed81a63dd2a0d21</guid>
+      <pubDate>Wed, 02 Dec 2026 16:26:56 +0000</pubDate>
+    </item>
+    <item>
+      <title>Nouvelle gouvernance et comptabilité analytique par pôles</title>
+      <link>https://www.anap.fr/s/article/pilotage-publication-2515</link>
+      <description>L'Anap a construit avec les Agences Régionales de Santé, les Conseils Départementaux, les organismes gestionnaires et les établissements et services médico-sociaux, un kit méthodologique d'appui à la mise en œuvre opérationnelle de la contractualisation.</description>
+      <guid isPermaLink="false">1ef9ef5c01df2a4a87555316ec63431402d6bc69c4c8233038caba5d75d8312f</guid>
+      <pubDate>Wed, 02 Dec 2026 16:06:02 +0000</pubDate>
+    </item>
+    <item>
+      <title>Modéliser le coût de prise en charge des escarres</title>
+      <link>https://www.anap.fr/s/article/gestion-des-lits-publication-2512</link>
+      <description>L'objectif de cet outil est de simuler le coût global de la prise en charge journalière des escarres. Ce travail collaboratif avec 8 services pilotes a permis : D'identifier les différents postes de coûts afférents aux trois types de soins relatifs aux escarres ....</description>
+      <guid isPermaLink="false">09a0bbcafba7762cbe42ffcfdbb8e784ac279bf0252d906aae62c31e35351743</guid>
+      <pubDate>Wed, 02 Dec 2026 16:05:23 +0000</pubDate>
+    </item>
+    <item>
+      <title>Mise en oeuvre de la comptabilité analytique hospitalière</title>
+      <link>https://www.anap.fr/s/article/pilotage-publication-2511</link>
+      <description>La comptabilité analytique hospitalière permet aux établissements de santé de connaître l'affectation interne de leurs ressources et de repérer, le cas échéant, l'origine des surcoûts associés à certaines activités. Afin d'assister les établissements dans l'élaboration et l'exploitation de la comptabilité analytiqu...</description>
+      <guid isPermaLink="false">fe98884c0ca98ecca9aa6f3a46974cadfcf0a404bcd4c797b4e6826495027b46</guid>
+      <pubDate>Wed, 02 Dec 2026 16:04:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>Journée nationale de la transfo - Handicap : des intentions à l'action !</title>
+      <link>https://www.anap.fr/s/article/journee-nationale-de-la-transformation-du-handicap</link>
+      <description>La Journée nationale de la TRANSFO réunira le 4 février 2027 à Montrouge les acteurs du secteur médico-social pour partager des retours d’expériences concrets, des initiatives inspirantes et des outils opérationnels dédiés à la transformation de l’offre médico-sociale.</description>
+      <guid isPermaLink="false">f67d868b4fbc710f77281ea6aa5cbf7985f60c501851f15e17799281120b77a5</guid>
+      <pubDate>Wed, 02 Dec 2026 16:04:02 +0000</pubDate>
+    </item>
+    <item>
+      <title>Mettre en place la réhabilitation psychosociale dans les territoires</title>
+      <link>https://www.anap.fr/s/article/parcours-publication-2510</link>
+      <description>Les pouvoirs publics ont souhaité promouvoir le déploiement des soins de réhabilitation psychosociale dans les projets territoriaux de santé mentale. Pour aider les professionnels à répondre à cette demande, l’Anap a souhaité proposer une démarche de structuration des dispositifs de réhabilitation psychosociale de p...</description>
+      <guid isPermaLink="false">edf4c87c956df415616dbc6f223879345e98946421f935ccee4a149c53f7eb65</guid>
+      <pubDate>Wed, 02 Dec 2026 16:03:53 +0000</pubDate>
+    </item>
+    <item>
+      <title>Le répertoire d'indicateurs : piloter l'activité et analyser l'efficience</title>
+      <link>https://www.anap.fr/s/article/pilotage-publication-2500</link>
+      <description>Le répertoire des indicateurs présente les indicateurs les plus robustes et les plus pertinents ayant été utilisés sur l'ensemble des chantiers MeaH (Mission Nationale d'appui à l''investissement hospitalier). Ce répertoire est une aide à la construction des outils de pilotage des établissements. Il vise à fournir ...</description>
+      <guid isPermaLink="false">3619f22d11d8e6e96dee161af1c39bead24dcc2ac16c31941f0d602f3dde98ee</guid>
+      <pubDate>Wed, 02 Dec 2026 16:03:30 +0000</pubDate>
+    </item>
+    <item>
+      <title>Fluidifier les parcours patients et les synergies entre acteurs</title>
+      <link>https://www.anap.fr/s/article/parcours-publication-2476</link>
+      <description>Cette publication présente une vingtaine d'initiatives prises par les acteurs sur leurs territoires pour surmonter les difficultés rencontrées afin de créer des collectifs de professionnels et permettre de fluidifier le parcours patient.</description>
+      <guid isPermaLink="false">6e20783fe508a3acb949e5d33f9add26b6b6e29063f273e1490237f5252e9af9</guid>
+      <pubDate>Wed, 02 Dec 2026 16:02:44 +0000</pubDate>
+    </item>
+    <item>
+      <title>Evaluer et analyser la performance d'un service de maternité</title>
+      <link>https://www.anap.fr/s/article/parcours-publication-2462</link>
+      <description>L'outil de diagnostic "Maternité" s'adresse aux professionnels exerçant au sein d'un pôle Femme-mère-enfant ou d'un service de gynécologie-obstétrique, ainsi qu'aux professionnels s'occupant de sa gestion.</description>
+      <guid isPermaLink="false">017194d830b2fbbc8611d461ce33ebcd494417ae8e9d94656b1b587e9588dd5b</guid>
+      <pubDate>Wed, 02 Dec 2026 16:02:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>Améliorer la prévention et la prise en charge des escarres</title>
+      <link>https://www.anap.fr/s/article/maternite-publication-2429</link>
+      <description>Cet ouvrage présente les différentes bonnes pratiques mises en œuvre par 8 équipes pilotes en 2008, afin de systématiser, d'homogénéiser, de tracer et d'améliorer les pratiques en matière de dépistage, de prévention et de traitement des escarres, à chaque étape du circuit du patient. Il étudie de quelle manière les ...</description>
+      <guid isPermaLink="false">b84b3b1f0578516dcf5d7a3e098f1422920b2d46cf87831e54f4c102bf872f91</guid>
+      <pubDate>Wed, 02 Dec 2026 16:01:41 +0000</pubDate>
+    </item>
+    <item>
+      <title>Outil de Représentation des Flux Entre Etablissements (ORFEE)</title>
+      <link>https://www.anap.fr/s/article/pilotage-publication-2517</link>
+      <description>ORFEE, co-construit avec l'ATIH, est un outil de mesure, de comparaison et d'analyse d'informations issues du Programme de médicalisation des systèmes d'information en médecine, chirurgie, obstétrique et odontologie (PMSI MCO) afin de décrire les liens directs entre établissements MCO et SSR par activité (ORL, gref...</description>
+      <guid isPermaLink="false">b49d9807ef2fd98181c31c6b30b8bcb46e94a1c842a72a14e6b17c6513ffa213</guid>
+      <pubDate>Wed, 02 Dec 2026 15:59:16 +0000</pubDate>
+    </item>
+    <item>
+      <title>Organisation des Centres Médico-Psychologiques - rapport final du chantier pilote (février 2008)</title>
+      <link>https://www.anap.fr/s/article/parcours-publication-2523</link>
+      <description>Huit Centres Médico-Psychologiques se sont engagés dans un chantier de 20 mois portant sur l'amélioration de leurs organisations et du service qu'ils produisent. Au cours de la première phase des travaux, ils ont identifié des objectifs pertinents sur lesquels focaliser leur action (maîtrise des délais, limitation d...</description>
+      <guid isPermaLink="false">1455e27bde3753c00d3c5dbee6bbde8901436c30172448fdae33a0d233fec02f</guid>
+      <pubDate>Wed, 02 Dec 2026 15:58:40 +0000</pubDate>
+    </item>
+    <item>
+      <title>Outil diagnostic de la prise en charge médicamenteuse du patient en HAD</title>
+      <link>https://www.anap.fr/s/article/pharma-bio-ste-publication-2533</link>
+      <description>Inter diag Médicaments HAD© est un outil pluridisciplinaire pour l'auto-évaluation et la gestion des risques liés à la prise en charge médicamenteuse adapté aux spécificités organisationnelles de l'HAD. Deux outils sont proposés: avec ou sans PUI</description>
+      <guid isPermaLink="false">9dba7470b7297d43086f932befbd8e5a2623a94ce20cef3d7270fbe6452564a8</guid>
+      <pubDate>Wed, 02 Dec 2026 15:58:08 +0000</pubDate>
+    </item>
+    <item>
+      <title>Performance Achats : les idées-clés</title>
+      <link>https://www.anap.fr/s/article/achats-publication-2539</link>
+      <description>Les fiches « 10 Idées-clés » présentent un point de processus achats ou un point métier achats. Réalisées à partir des travaux du Cercle Performance Achats, elles s'adressent aux Directeurs et aux Acheteurs.</description>
+      <guid isPermaLink="false">63c5d960b976e8609a7e07f31da5d8a63ffdddc7487e180b8686b6bfb7f42ec0</guid>
+      <pubDate>Wed, 02 Dec 2026 15:57:32 +0000</pubDate>
+    </item>
+    <item>
+      <title>Imagerie : radioprotection - services utilisant les RX - guide pratique</title>
+      <link>https://www.anap.fr/s/article/imagerie-publication-2547</link>
+      <description>La radioprotection permet aux patients et aux travailleurs d'être protégés des rayonnements ionisants dans le cadre des pratiques médicales les utilisant, sans en limiter leurs effets bénéfiques. Ce fascicule cherche à clarifier l'organisation des pratiques de radioprotection, ses règlements, ses acteurs (PSRPM, PCR...</description>
+      <guid isPermaLink="false">2e6f63ac3b3bc36e762894700abebf5560a4d1ba9cc0d5be17b46423109abe71</guid>
+      <pubDate>Wed, 02 Dec 2026 15:56:41 +0000</pubDate>
+    </item>
+    <item>
+      <title>Restitutions du Cercle Organisation du séjour hospitalier 2018</title>
+      <link>https://www.anap.fr/s/article/gestion-des-lits-publication-2620</link>
+      <description>Ces restitutions retracent les temps forts du Cercle Anap « Organisation du séjour hospitalier » du 20 novembre 2018, autour des retours d'expériences et ateliers présentés dans le cadre de trois thématiques : la chirurgie ambulatoire, l'hôpital de jour de médecine et l'organisation du séjour clinique. Cette édition …</description>
+      <guid isPermaLink="false">7635fd3a03d912b1f972c590fbbd9e042c1a23dc1028669e27cce679ed6702ed</guid>
+      <pubDate>Wed, 02 Dec 2026 15:54:41 +0000</pubDate>
+    </item>
+    <item>
+      <title>Enjeux de l'informatisation de la conciliation médicamenteuse</title>
+      <link>https://www.anap.fr/s/article/pharma-bio-ste-publication-2614</link>
+      <description>La coordination et la communication entre les professionnels de santé permettent de sécuriser la prise en charge pluriprofessionnelle des patients et favorisent la prévention de l'iatrogénie médicamenteuse. Ce document propose une réflexion sur l'apport du numérique dans la mise en œuvre de la conciliation médicamen...</description>
+      <guid isPermaLink="false">73246162252ce434ee5f0875fefceadf7e306a1e64050d0e8452edc7faec2f80</guid>
+      <pubDate>Wed, 02 Dec 2026 15:50:46 +0000</pubDate>
+    </item>
+    <item>
+      <title>Améliorer l'organisation des centres 15</title>
+      <link>https://www.anap.fr/s/article/urgences-publication-2423</link>
+      <description>Ce guide est le fruit des expériences, des réflexions et des actions de huit Centres 15 volontaires accompagnés par la MeaH entre mai 2006 et décembre 2007. La MeaH et huit équipes de professionnels de la régulation ont travaillé sur l'organisation interne des Centres 15. La question principale à laquelle le chanti...</description>
+      <guid isPermaLink="false">37729c6395e72669917582c48ccb952d20cda3961aaf768dee3e559542c41ef2</guid>
+      <pubDate>Wed, 02 Dec 2026 15:49:33 +0000</pubDate>
+    </item>
+    <item>
+      <title>Restitutions du 4ème Cercle solutions durables consacré aux plateaux médicotechniques : urgences</title>
+      <link>https://www.anap.fr/s/article/urgences-publication-2393</link>
+      <description>Le 4e cercle Solutions Durables, organisé le 12 mars 2019, a réuni plus de 200 professionnels des établissements de santé, publics comme privés. La thématique Urgences a traité le sujet "Quelle marge de manœuvre pour innover ?"</description>
+      <guid isPermaLink="false">b9bf45390b9ba952f55282378c1a0a23f17ce445aa0fb8d18a71da9e031d5632</guid>
+      <pubDate>Wed, 02 Dec 2026 15:48:51 +0000</pubDate>
+    </item>
+    <item>
+      <title>Urgences publication 2335</title>
+      <link>https://www.anap.fr/s/article/urgences-publication-2335</link>
+      <description>Source : ANAP - Actualités</description>
+      <guid isPermaLink="false">f94776f45bb1f7effc71835b7216e1585065c7de0fa1327631a6935d4d637c0c</guid>
+      <pubDate>Wed, 02 Dec 2026 15:45:05 +0000</pubDate>
+    </item>
+    <item>
+      <title>Urgences publication 2334</title>
+      <link>https://www.anap.fr/s/article/urgences-publication-2334</link>
+      <description>Source : ANAP - Actualités</description>
+      <guid isPermaLink="false">8057d3d397bb7a679fad2c4f9ad0e7667560128a03b65543bd1baa06bf725408</guid>
+      <pubDate>Wed, 02 Dec 2026 15:44:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>Urgences publication 2333</title>
+      <link>https://www.anap.fr/s/article/urgences-publication-2333</link>
+      <description>Source : ANAP - Actualités</description>
+      <guid isPermaLink="false">39dd372a50472b96ef82166e71d6ee139e18f672cafc18a08f77247924a9134d</guid>
+      <pubDate>Wed, 02 Dec 2026 15:43:30 +0000</pubDate>
+    </item>
+    <item>
+      <title>Urgences publication 2329</title>
+      <link>https://www.anap.fr/s/article/urgences-publication-2329</link>
+      <description>Source : ANAP - Actualités</description>
+      <guid isPermaLink="false">62040ec2f73c783909cd31c3d69dd79cabeda05aa2b4e3084e0f2f45ce55e107</guid>
+      <pubDate>Wed, 02 Dec 2026 15:42:50 +0000</pubDate>
+    </item>
+    <item>
+      <title>Consultation secretariat publication 2328</title>
+      <link>https://www.anap.fr/s/article/consultation-secretariat-publication-2328</link>
+      <description>Source : ANAP - Actualités</description>
+      <guid isPermaLink="false">26063e8c7d74a569234e46b835758ede8a1e1b0dc1a7cb938ce1479f2597faf4</guid>
+      <pubDate>Wed, 02 Dec 2026 15:42:12 +0000</pubDate>
+    </item>
+    <item>
+      <title>Pharma bio ste publication 2316</title>
+      <link>https://www.anap.fr/s/article/pharma-bio-ste-publication-2316</link>
+      <description>Source : ANAP - Actualités</description>
+      <guid isPermaLink="false">f293d3b748f563d1e5d9054d2f83bf00215f672e807777c38dddc951966bd1f5</guid>
+      <pubDate>Wed, 02 Dec 2026 15:41:39 +0000</pubDate>
+    </item>
+    <item>
+      <title>Ressourceshumaines publication 2306</title>
+      <link>https://www.anap.fr/s/article/ressourceshumaines-publication-2306</link>
+      <description>Source : ANAP - Actualités</description>
+      <guid isPermaLink="false">dc8c420fa54f0159ae8ad8ff1f8dc449d73efd5ebb91a2acd06d8963d93cc2f6</guid>
+      <pubDate>Wed, 02 Dec 2026 15:39:13 +0000</pubDate>
+    </item>
+    <item>
+      <title>Ressourceshumaines publication 2266</title>
+      <link>https://www.anap.fr/s/article/ressourceshumaines-publication-2266</link>
+      <description>Source : ANAP - Actualités</description>
+      <guid isPermaLink="false">e8be91e4bbb49f2098e3d3474f2e6c66bbaed706b8752d0e55b2593990be046f</guid>
+      <pubDate>Wed, 02 Dec 2026 15:38:17 +0000</pubDate>
+    </item>
+    <item>
+      <title>Urgences publication 2127</title>
+      <link>https://www.anap.fr/s/article/urgences-publication-2127</link>
+      <description>Source : ANAP - Actualités</description>
+      <guid isPermaLink="false">654977de81e823776de45b9222e9bf2fbdbd0d02bc9ed5d878297b6124e8af10</guid>
+      <pubDate>Wed, 02 Dec 2026 15:37:31 +0000</pubDate>
+    </item>
+    <item>
+      <title>Consultation secretariat publication 2118</title>
+      <link>https://www.anap.fr/s/article/consultation-secretariat-publication-2118</link>
+      <description>Source : ANAP - Actualités</description>
+      <guid isPermaLink="false">f14b03011d2d783cde6acbcb2c9221b866752fbb0a81eca1410c83a02051e53d</guid>
+      <pubDate>Wed, 02 Dec 2026 15:35:07 +0000</pubDate>
+    </item>
+    <item>
+      <title>Consultation secretariat publication 2040</title>
+      <link>https://www.anap.fr/s/article/consultation-secretariat-publication-2040</link>
+      <description>Source : ANAP - Actualités</description>
+      <guid isPermaLink="false">4007db69916ecb48a38d15aed23ed5b995747644e74aa14d211c495f9bc6e4f9</guid>
+      <pubDate>Wed, 02 Dec 2026 15:33:35 +0000</pubDate>
+    </item>
+    <item>
+      <title>Consultation secretariat publication 2039</title>
+      <link>https://www.anap.fr/s/article/consultation-secretariat-publication-2039</link>
+      <description>Source : ANAP - Actualités</description>
+      <guid isPermaLink="false">34ba13a787bee9a9accd31efba0baf719c5e638f936db2ffa05c7371e5a69a9b</guid>
+      <pubDate>Wed, 02 Dec 2026 15:32:42 +0000</pubDate>
+    </item>
+    <item>
+      <title>Imagerie publication 1976</title>
+      <link>https://www.anap.fr/s/article/imagerie-publication-1976</link>
+      <description>Source : ANAP - Actualités</description>
+      <guid isPermaLink="false">727a22b2a4fcddf1b51939b4769033bc1fd4ea5261634f1d1a42236929c60337</guid>
+      <pubDate>Wed, 02 Dec 2026 15:31:36 +0000</pubDate>
+    </item>
+    <item>
+      <title>Santé mentale des jeunes : les MJC et les PAEJ concluent un partenariat national</title>
+      <link>https://www.banquedesterritoires.fr/sante-mentale-des-jeunes-les-mjc-et-les-paej-concluent-un-partenariat-national</link>
+      <description>MJC de France et l'Association nationale des Points accueil-écoute jeunes (ANPAEJ) ont annoncé dans un communiqué commun avoir signé, le 26 novembre 2026, une convention de partenariat visant à "renforcer leurs coopérations dans les territoires", alors que la santé mentale est grande cause nationale…</description>
+      <guid isPermaLink="false">2f31c6544bf98cafa31d0ac02ac4acb4a58b89c4800a629c113a65b31884f7e0</guid>
+      <pubDate>Wed, 02 Dec 2026 15:28:55 +0000</pubDate>
+    </item>
+    <item>
+      <title>Urgences publication 1965</title>
+      <link>https://www.anap.fr/s/article/urgences-publication-1965</link>
+      <description>Source : ANAP - Actualités</description>
+      <guid isPermaLink="false">bea1c5708d279ae206ce1983181c9ab0efe594d306046db326e3bf72d8b1350f</guid>
+      <pubDate>Wed, 02 Dec 2026 15:26:41 +0000</pubDate>
+    </item>
+    <item>
+      <title>Ressourceshumaines publication 1964</title>
+      <link>https://www.anap.fr/s/article/ressourceshumaines-publication-1964</link>
+      <description>Source : ANAP - Actualités</description>
+      <guid isPermaLink="false">055d560a82051b7a6e6b84751096beace0e52fec2d3eb46e6b8c9f82ba25f7db</guid>
+      <pubDate>Wed, 02 Dec 2026 15:26:01 +0000</pubDate>
+    </item>
+    <item>
+      <title>Urgences publication 1962</title>
+      <link>https://www.anap.fr/s/article/urgences-publication-1962</link>
+      <description>Source : ANAP - Actualités</description>
+      <guid isPermaLink="false">938e9710f319ab8719b85f92e12520ee82caced758cd06a81cf364efa4c26d8a</guid>
+      <pubDate>Wed, 02 Dec 2026 15:25:10 +0000</pubDate>
+    </item>
+    <item>
+      <title>Urgences publication 1921</title>
+      <link>https://www.anap.fr/s/article/urgences-publication-1921</link>
+      <description>Source : ANAP - Actualités</description>
+      <guid isPermaLink="false">f37be2ffa3acc33d989d3d80178e78dff0e49acbb1999795c14b0928242992c9</guid>
+      <pubDate>Wed, 02 Dec 2026 15:24:37 +0000</pubDate>
+    </item>
+    <item>
+      <title>Urgences publication 1917</title>
+      <link>https://www.anap.fr/s/article/urgences-publication-1917</link>
+      <description>Source : ANAP - Actualités</description>
+      <guid isPermaLink="false">a5abba80db9684bee420ec2915fa7740951ed6f024594ed1a1aa74501592720d</guid>
+      <pubDate>Wed, 02 Dec 2026 15:24:11 +0000</pubDate>
+    </item>
+    <item>
+      <title>Urgences publication 1914</title>
+      <link>https://www.anap.fr/s/article/urgences-publication-1914</link>
+      <description>Source : ANAP - Actualités</description>
+      <guid isPermaLink="false">338e2cf6b5dcd031d317d5b71d3478e356c27150072be367ba3daaad22c489b4</guid>
+      <pubDate>Wed, 02 Dec 2026 15:23:31 +0000</pubDate>
+    </item>
+    <item>
+      <title>Urgences publication 1909</title>
+      <link>https://www.anap.fr/s/article/urgences-publication-1909</link>
+      <description>Source : ANAP - Actualités</description>
+      <guid isPermaLink="false">f19faea0a346c78729474ea07835c01530e72ae58823a7ed37b2eef25ed9ff25</guid>
+      <pubDate>Wed, 02 Dec 2026 15:23:02 +0000</pubDate>
+    </item>
+    <item>
+      <title>Urgences publication 1906</title>
+      <link>https://www.anap.fr/s/article/urgences-publication-1906</link>
+      <description>Source : ANAP - Actualités</description>
+      <guid isPermaLink="false">2a635a4ba6c067c0f419afd36ae7e9b5fadb33a6ae58b7ffdb9bc554bd5ff109</guid>
+      <pubDate>Wed, 02 Dec 2026 15:22:39 +0000</pubDate>
+    </item>
+    <item>
+      <title>Urgences publication 1886</title>
+      <link>https://www.anap.fr/s/article/urgences-publication-1886</link>
+      <description>Source : ANAP - Actualités</description>
+      <guid isPermaLink="false">0f624fee4eb16c2398afd00d0e8ac6d58ccf2cf3bdb002de4de013f1f5887fe1</guid>
+      <pubDate>Wed, 02 Dec 2026 15:22:09 +0000</pubDate>
+    </item>
+    <item>
+      <title>Webinaire - Les Rendez-Vous de la Transfo</title>
+      <link>https://www.anap.fr/s/article/webinaire-rdv-transfo</link>
+      <description>Transformer l'offre médico-sociale, ça ne se fait pas seul. L'Anap lance « Les Rendez-Vous de la Transfo », une communauté de pratiques ouverte à tous les ESMS. L'objectif ? Faire vivre les outils de l'Anap, partager ce qui fonctionne sur le terrain et enrichir collectivement les outils.</description>
+      <guid isPermaLink="false">908c16c5be426d9b20d0ae002a139d2ac41adcf2b25d206afe9d610eb0521b3f</guid>
+      <pubDate>Wed, 02 Dec 2026 15:01:14 +0000</pubDate>
+    </item>
+    <item>
+      <title>Cooperation publication 1875</title>
+      <link>https://www.anap.fr/s/article/cooperation-publication-1875</link>
+      <description>Source : ANAP - Actualités</description>
+      <guid isPermaLink="false">8581a1abd325b1acf0d13011035417bda0f6d1f53be8cf9913c9bdd68b4738aa</guid>
+      <pubDate>Wed, 02 Dec 2026 14:56:43 +0000</pubDate>
+    </item>
+    <item>
+      <title>Cooperation publication 1874</title>
+      <link>https://www.anap.fr/s/article/cooperation-publication-1874</link>
+      <description>Source : ANAP - Actualités</description>
+      <guid isPermaLink="false">2d9162902348dda55a949c3fb8c64a53416d8b99e950e53d1d867a3ee11683f5</guid>
+      <pubDate>Wed, 02 Dec 2026 14:56:13 +0000</pubDate>
+    </item>
+    <item>
+      <title>Cooperation publication 1872</title>
+      <link>https://www.anap.fr/s/article/cooperation-publication-1872</link>
+      <description>Source : ANAP - Actualités</description>
+      <guid isPermaLink="false">11ae46e4eb390f90ee57ee4e64b8235d48e8c26da9f653320acfe7f42d0bdafb</guid>
+      <pubDate>Wed, 02 Dec 2026 14:55:48 +0000</pubDate>
+    </item>
+    <item>
+      <title>Cooperation publication 1870</title>
+      <link>https://www.anap.fr/s/article/cooperation-publication-1870</link>
+      <description>Source : ANAP - Actualités</description>
+      <guid isPermaLink="false">f01573998f6096639e7b70898585d7e2178fe0d094dccb30a8d41e7d2ac7d824</guid>
+      <pubDate>Wed, 02 Dec 2026 14:55:18 +0000</pubDate>
+    </item>
+    <item>
+      <title>Cooperation publication 1869</title>
+      <link>https://www.anap.fr/s/article/cooperation-publication-1869</link>
+      <description>Source : ANAP - Actualités</description>
+      <guid isPermaLink="false">a278512455d23fc5c040f8f418cedb81e86eb1bd80545466c20f6ddde1a800cf</guid>
+      <pubDate>Wed, 02 Dec 2026 14:54:53 +0000</pubDate>
+    </item>
+    <item>
+      <title>Cooperation publication 1866</title>
+      <link>https://www.anap.fr/s/article/cooperation-publication-1866</link>
+      <description>Source : ANAP - Actualités</description>
+      <guid isPermaLink="false">c8d67aeca8400e10fa778fd4015c47f310943c50592581de090d366c9fb5cf98</guid>
+      <pubDate>Wed, 02 Dec 2026 14:54:27 +0000</pubDate>
+    </item>
+    <item>
+      <title>Urgences publication 1854</title>
+      <link>https://www.anap.fr/s/article/urgences-publication-1854</link>
+      <description>Source : ANAP - Actualités</description>
+      <guid isPermaLink="false">e7bcb9a03d511a4b344f27f7f2b75a118a71fd8b56138b4bae7c1ecded8aa17b</guid>
+      <pubDate>Wed, 02 Dec 2026 14:53:39 +0000</pubDate>
+    </item>
+    <item>
+      <title>Urgences publication 1835</title>
+      <link>https://www.anap.fr/s/article/urgences-publication-1835</link>
+      <description>Source : ANAP - Actualités</description>
+      <guid isPermaLink="false">b49d80379a796abdcc6cb4921ad45584641c4b2e521fd0dbcbefc5b7e303e034</guid>
+      <pubDate>Wed, 02 Dec 2026 14:52:45 +0000</pubDate>
+    </item>
+    <item>
+      <title>Urgences publication 1789</title>
+      <link>https://www.anap.fr/s/article/urgences-publication-1789</link>
+      <description>Source : ANAP - Actualités</description>
+      <guid isPermaLink="false">970ba45bfc2fa8f4f8265f5ceeb1cefad1d136067e4ba35f968c5c010210ad16</guid>
+      <pubDate>Wed, 02 Dec 2026 14:51:50 +0000</pubDate>
+    </item>
+    <item>
+      <title>L'État français devient le premier actionnaire du groupe minier Eramet</title>
+      <link>https://outremers360.com/bassin-pacifique-appli/letat-francais-devient-le-premier-actionnaire-du-groupe-minier-eramet</link>
+      <description>L'État français devient le premier actionnaire du groupe minier en difficulté Eramet, à l'issue de la clôture d'une augmentation de capital de 500 millions d'euros bruts lancée par le groupe mi-novembre, ont annoncé mercredi les deux parties."En devenant le premier...</description>
+      <guid isPermaLink="false">fe82e07c93df674b6e242fbb01e1a47f6abfe52f04a1fa91ccc1132c9087047d</guid>
+      <pubDate>Wed, 02 Dec 2026 13:28:16 +0000</pubDate>
+    </item>
+    <item>
+      <title>Mondiaux petit bassin : Le calédonien Maxime Grousset passe en demi-finales du 100 m nage libre</title>
+      <link>https://outremers360.com/bassin-pacifique-appli/mondiaux-petit-bassin-le-caledonien-maxime-grousset-passe-en-demi-finales-du-100-m-nage-libre</link>
+      <description>Le nageur calédonien Maxime Grousset s'est qualifié pour les demi-finales du 100 m nage libre, mercredi aux Championnats du monde de natation en petit bassin de Pékin.Avec un chrono de 46 sec 35, Maxime Grousset a pris le huitième temps des séries dominées par le Russe de...</description>
+      <guid isPermaLink="false">95d279139db9f4f10cff88d4f18fbe6d93e0137f915b429e451ec190bed92627</guid>
+      <pubDate>Wed, 02 Dec 2026 12:34:15 +0000</pubDate>
+    </item>
+    <item>
+      <title>La Réunion : un front commun des femmes contre le recul de leurs droits</title>
+      <link>https://outremers360.com/bassin-atlantique-appli/la-reunion-un-front-commun-des-femmes-contre-le-recul-de-leurs-droits</link>
+      <description>Des dirigeantes politiques, diplomates et militantes de quinze territoires de l'océan Indien et d'Afrique ont ouvert mercredi à Saint-Denis, chef-lieu de La Réunion, la première Conférence internationale des femmes de l'océan Indien (CIFOI) par une déclaration commune face...</description>
+      <guid isPermaLink="false">3b18f3acd3593ed96ce0ca1256a10b760fbc321386a4ad66cc95a389076be45e</guid>
+      <pubDate>Wed, 02 Dec 2026 12:19:51 +0000</pubDate>
+    </item>
+    <item>
+      <title>La Réunion : Le préfet lance la campagne antidrogue « Zéro drogue - Pa tèr la »</title>
+      <link>https://outremers360.com/bassin-indien-appli/la-reunion-le-prefet-lance-la-campagne-antidrogue-zero-drogue-pa-ter-la</link>
+      <description>Le préfet de La Réunion, Patrice Latron, a lancé mardi 1er décembre 2026 la campagne de communication « Zéro drogue - Pa tèr la », au centre commercial Leclerc La Réserve. Elle constitue une nouvelle étape de la Grande cause régionale 2026 consacrée à la lutte contre...</description>
+      <guid isPermaLink="false">35e8cc02a58e8dbb1e93f2a4b2e8e4cb4cfe9348a498ce23126645ee78573af5</guid>
+      <pubDate>Wed, 02 Dec 2026 11:07:32 +0000</pubDate>
+    </item>
+    <item>
+      <title>Trophées de l’Excellence Associative Ultramarine 2026 : Quatorze associations récompensées pour leur action de terrain</title>
+      <link>https://outremers360.com/bassin-atlantique-appli/trophees-de-lexcellence-associative-ultramarine-2026-quatorze-associations-recompensees-pour-leur-action-de-terrain</link>
+      <description>Prévenir l’obésité infantile, aider des jeunes à accéder aux institutions européennes, accompagner des habitants dans la rénovation de leur logement ou transmettre le patrimoine martiniquais. Le vendredi 27 novembre 2026, ces engagements ont été mis à l’honneur...</description>
+      <guid isPermaLink="false">f2a48cebf3c71abb3ab823942629fe62f1ed4a7541d5744b7772bea1286ee26f</guid>
+      <pubDate>Wed, 02 Dec 2026 10:40:10 +0000</pubDate>
+    </item>
+    <item>
+      <title>Filao Festival de Saint-Pierre – Martinique : Une 8 ème édition qui célèbre « l’ascension » des talents ultramarins</title>
+      <link>https://outremers360.com/bassin-atlantique-appli/filao-festival-de-saint-pierre-martinique-une-8-eme-edition-qui-celebre-lascension-des-talents-ultramarins</link>
+      <description>Sur le thème « Ascension », la 8 ème édition de Filao Festival portée par le contre-ténor martiniquais Fabrice di Falco et l’association LesContre Courants, investira plusieurs lieux emblématiques de la ville de Saint-Pierre, en Martinique, du 4 au 13...</description>
+      <guid isPermaLink="false">8978e0f65a6cd66a672c0b575806594698ad8bc2a3cb1f8c1ad022f07b3069bc</guid>
+      <pubDate>Wed, 02 Dec 2026 10:15:26 +0000</pubDate>
+    </item>
+    <item>
+      <title>Assistantes maternelles : IPERIA renforce son offre d’accompagnement des parcours professionnels</title>
+      <link>https://www.lesprosdelapetiteenfance.fr/assistantes-maternelles-iperia-renforce-son-offre-daccompagnement-des-parcours-professionnels/</link>
+      <description>En trois ans, 3 000 personnes ont bénéficié du Conseil en orientation et évolution professionnelle sectoriel (COEPS) proposé par IPERIA.</description>
+      <guid isPermaLink="false">516b9b5e80bf7af9269f0854ec5ed67ce30ff8348b9d56fea0ce46cafdbcc63d</guid>
+      <pubDate>Wed, 02 Dec 2026 09:57:44 +0000</pubDate>
+    </item>
+    <item>
+      <title>Contrôle de GIE Imagerie médicale de l'IHU de Strasbourg</title>
+      <link>https://igas.gouv.fr/controle-de-gie-imagerie-medicale-de-lihu-de-strasbourg</link>
+      <description>Source : IGAS</description>
+      <guid isPermaLink="false">95bfb03ad96fae1cc711edf9b03cf9f90a34579844dfc7692edeb9857423d8ba</guid>
+      <pubDate>Wed, 02 Dec 2026 09:52:27 +0000</pubDate>
+    </item>
+    <item>
+      <title>Soins critiques publication 2561</title>
+      <link>https://www.anap.fr/s/article/soins-critiques-publication-2561</link>
+      <description>Source : ANAP - Actualités</description>
+      <guid isPermaLink="false">505ab0b86d97be3353b1fd135351252daf9fd52062299b23ce439620c8f73732</guid>
+      <pubDate>Wed, 02 Dec 2026 09:30:43 +0000</pubDate>
+    </item>
+    <item>
+      <title>Soins critiques publication 2560</title>
+      <link>https://www.anap.fr/s/article/soins-critiques-publication-2560</link>
+      <description>Source : ANAP - Actualités</description>
+      <guid isPermaLink="false">ab2f630bd02ff9f8a8c0d2a95a9a3aeb03e8fd996d0bfb44cc45131b3975025f</guid>
+      <pubDate>Wed, 02 Dec 2026 09:30:12 +0000</pubDate>
+    </item>
+    <item>
+      <title>Présidentielle 2027 : le tourisme veut peser dans le débat</title>
+      <link>https://www.adn-tourisme.fr/presidentielle-2027-le-tourisme-veut-peser-dans-le-debat/</link>
+      <description>Sept candidats à l’élection présidentielle attendus le 1er décembre prochain au Grand Oral Tourisme pour présenter leur vision et leurs engagements pour le prochain quinquennat.</description>
+      <guid isPermaLink="false">4fdc4045248ac3bd28527ca11919de3336835ee05115bc017231c913bd589db4</guid>
+      <pubDate>Wed, 02 Dec 2026 09:08:49 +0000</pubDate>
+    </item>
+    <item>
+      <title>Mayotte: L'Etat dépéche 15 experts pour la reconstruction</title>
+      <link>https://outremers360.com/bassin-indien-appli/mayotte-letat-depeche-15-experts-pour-la-reconstruction</link>
+      <description>Reconstruction: 66 dossiers de reconstruction sont prêts à être engagés et pèsent un peu plus de 60,3 millions d'euros au total. Quinze journées de travail sont prévues du 1er au 23 décembre dans les cinq intercommunalités de Mayotte. Annoncée lundi 30 novembre par le...</description>
+      <guid isPermaLink="false">cf5bd5e9834ee3e7ef258a8291f9e6f115eab343a87ed34bf19029ddb14b51c7</guid>
+      <pubDate>Wed, 02 Dec 2026 09:00:11 +0000</pubDate>
+    </item>
+    <item>
+      <title>Pacifique : Les députés de Papouasie-Nouvelle-Guinée votent contre l’indépendance de Bougainville</title>
+      <link>https://outremers360.com/bassin-pacifique-appli/pacifique-les-deputes-de-papouasie-nouvelle-guinee-votent-contre-lindependance-de-bougainville</link>
+      <description>Le Parlement de Papouasie-Nouvelle-Guinée a voté, le mercredi 2 décembre, contre la ratification du résultat du référendum demandant l’indépendance de l’île de Bougainville.Une motion visant à ratifier le résultat du référendum de 2019 sur l’indépendance...</description>
+      <guid isPermaLink="false">ebdb6c0e080cc7a0893faf3999dca20510da9943f5f2ddaf75225f26d676bcff</guid>
+      <pubDate>Wed, 02 Dec 2026 08:31:15 +0000</pubDate>
+    </item>
+    <item>
+      <title>Présidentielle 2027 : Le Premier secrétaire du PS Olivier Faure à La Réunion pour parler vie chère et logement</title>
+      <link>https://outremers360.com/bassin-indien-appli/presidentielle-2027-le-premier-secretaire-du-ps-olivier-faure-a-la-reunion-pour-parler-vie-chere-et-logement</link>
+      <description>Le Premier secrétaire du Parti socialiste se rendra du jeudi 3 au samedi 5 décembre à La Réunion, à l’occasion d’un déplacement de campagne consacré à la vie chère et au logement.« Aux côtés d’Ericka Bareigts, maire de Saint-Denis, Olivier Faure ira à la...</description>
+      <guid isPermaLink="false">85bf12a3a71295c8814ac66a733f47c38fca37ffc063664381a95cfa00214179</guid>
+      <pubDate>Wed, 02 Dec 2026 07:35:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>Première Stratégie culture et Outre-mer 2026-2030 : la culture passe également par la valorisation des identités ultramarines, souligne le ministère de la Culture</title>
+      <link>https://outremers360.com/bassin-atlantique-appli/premiere-strategie-culture-et-outre-mer-2026-2030-la-culture-passe-egalement-par-la-valorisation-des-identites-ultramarines-souligne-le-ministere-de-la-culture</link>
+      <description>Dans un contexte où les échanges artistiques et culturels entre les territoires ultramarins et l’Hexagone demeurent limités, notamment en raison de contraintes géographiques et financières, le ministère de la Culture a présenté il y a quelques jours sa première...</description>
+      <guid isPermaLink="false">fb590781fe954cbed83fabf0861dfc3c79f64229865cd7c88306f0ebc72a4519</guid>
+      <pubDate>Wed, 02 Dec 2026 07:15:13 +0000</pubDate>
+    </item>
+    <item>
+      <title>The energy strategies of US BIG TECH companies</title>
+      <link>https://librairie.ademe.fr/societe-et-politiques-publiques/9811-the-energy-strategies-of-us-big-tech-companies.html</link>
+      <description>The AI revolution is profoundly reshaping the relationship between the digital and energy sectors. Long regarded as mere electricity consumers, major US technology companies (Google, Microsoft, Amazon, Meta, xAI and OpenAI, among others) now face a new strategic challenge: securing access to growing volumes of electricity to support the development of their digital infrastructure and AI capabilities. Beyond the question of supplying data centres with electricity, this report examines how the role of major technology companies within energy systems is changing. One of the study's principal findings is that Big Tech's influence now extends beyond the electricity generation market alone. These companies are assuming an increasingly important role in smart grid management and flexibility: demand forecasting and reduction, grid optimisation, distributed energy resource management, energy platforms and planning tools. They are also increasingly participating in electricity markets to adjust their power procurement, integrate their data centres more effectively into the grid and potentially generate revenue from these activities in the longer term.</description>
+      <guid isPermaLink="false">ed0bfb47675e4cc3b72d13d36aa451149235c3a2eba9e715fffb19e5c4a906ad</guid>
+      <pubDate>Tue, 01 Dec 2026 23:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Technical and economic analysis of low-tech industrial sectors in the western mediterranean. Executive summary</title>
+      <link>https://librairie.ademe.fr/societe-et-politiques-publiques/9815-technical-and-economic-analysis-of-low-tech-industrial-sectors-in-the-western-mediterranean-executive-summary.html</link>
+      <description>La Méditerranée est confrontée à des défis climatiques et environnementaux majeurs : réchauffement accéléré, raréfaction des ressources en eau, pollution plastique, dépendance aux énergies fossiles et aux importations. Dans ce contexte, cette étude explore des alternatives industrielles durables à travers des initiatives dites low-tech . Parmi plus de cent projets pouvant entrer dans cette catégorisation d’industrie low-tech, identifiés dans les neuf pays considérés (Algérie, Croatie, Espagne, France, Italie, Malte, Maroc, Slovénie, Tunisie), cette étude analyse six projets emblématiques respectant les principes de durabilité, d’accessibilité et d’utilité sociale et couvrant des secteurs clés comme la gestion de l’eau, l’énergie, le textile, l’agroalimentaire ou la construction. Elle évalue leur capacité à répondre aux enjeux de transition écologique, de résilience territoriale et d’autonomie économique. Les 6 projets sont : APOC - Réutilisation des eaux usées traitées pour l'agriculture dans une démarche low-tech - Tunisie FAREDEIC - Équipements solaires - Analyse technique et économique de filières industrielles low-tech - Maroc FOODTOPIA - Économie de la coopération alimentaire dans une démarche low-tech - Espagne KNOF - Économie circulaire dans une démarche low-tech - Slovénie KSAR TAFILELT - Aménagement urbain dans une démarche low-tech - Algérie VIRGOCOOP - Coopérative citoyenne de production de fibres textiles durables - France</description>
+      <guid isPermaLink="false">8a32216d055ad84ed1e811ac65c96905e28abbe5b5b31e2e239b82c627d94338</guid>
+      <pubDate>Tue, 01 Dec 2026 23:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Essais nucléaires en Polynésie : Le gouvernement mis en échec, l'amélioration des indemnisations des victimes définitivement adoptée</title>
       <link>https://outremers360.com/bassin-pacifique-appli/essais-nucleaires-en-polynesie-le-gouvernement-mis-en-echec-lamelioration-des-indemnisations-des-victimes-definitivement-adoptee</link>
@@ -24,20 +563,6 @@
       <pubDate>Tue, 01 Dec 2026 18:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>UO Pharma : mieux valoriser l'ensemble des activités pharmaceutiques</title>
-      <link>https://www.anap.fr/s/article/pharma-bio-ste-publication-2795</link>
-      <description>L'unité d'œuvre Pharmacie mesure l'activité d'une pharmacie à usage intérieur sur une base objective. Outil de calcul et guide à télécharger.</description>
-      <guid isPermaLink="false">0d435541d5b49aa16dde820b4ba88ac9120fe204596206d054cb19d2887ea115</guid>
-      <pubDate>Tue, 01 Dec 2026 16:45:36 +0000</pubDate>
-    </item>
-    <item>
-      <title>La Centrale des Centrales : 20 centrales d’achats réunies dans un portail unique</title>
-      <link>https://www.anap.fr/s/article/centrale-des-centrales-achats</link>
-      <description>Mutualiser ses achats, c’est de l’argent gagné. Pour la première fois, La Centrale des Centrales réunit au même endroit les offres de 20 centrales d’achats nationales et régionales. Deux fiches pratiques l’accompagnent pour passer du repérage des offres à une véritable stratégie de mutualisation.</description>
-      <guid isPermaLink="false">9d7285b6c2d15d27be26a7a64056968c2ae08e9e7cfca4b0201ba4119ee17a33</guid>
-      <pubDate>Tue, 01 Dec 2026 16:14:14 +0000</pubDate>
-    </item>
-    <item>
       <title>Avec Noée, la réadaptation professionnelle partage ses bonnes pratiques</title>
       <link>https://www.cnsa.fr/actualites/avec-noee-la-readaptation-professionnelle-partage-ses-bonnes-pratiques</link>
       <description>Soutenue par la CNSA, la Fédération nationale de la réadaptation professionnelle (Fagerh) lance Noée, un centre de ressources destiné à faire connaître les pratiques qui ont fait leurs preuves et à favoriser leur diffusion. Développé dans le cadre du projet Fagerh Boost Transfo, cet outil accompagne la transformation de la réadaptation professionnelle au bénéfice des parcours des personnes en situation de handicap.</description>
@@ -50,20 +575,6 @@
       <description>Dans une synthèse remise au ministre de l'Éducation nationale, l'inspection générale décrit un mouvement lycéen devenu violent dans certains des 141 lycées signalés. Bâti dégradé, abords difficiles à sécuriser, implication directe ou indirecte d'élus ou de groupes politiques... le rapport décrit les contextes et facteurs explicatifs à ces blocages et revient sur les incidences du mouvement sur les équipes de direction. La mission préconise sept mesures et propose notamment d'associer régions et préfectures à un retour d'expérience.</description>
       <guid isPermaLink="false">f4ab3a921f05fafdb4783c907f439517b26ce93675e91c88498c48a6e25eab88</guid>
       <pubDate>Tue, 01 Dec 2026 15:22:14 +0000</pubDate>
-    </item>
-    <item>
-      <title>Webconférence - IA en santé : découvrir des usages réels, obtenir des résultats concrets</title>
-      <link>https://www.anap.fr/s/article/webconference-ia-en-sante</link>
-      <description>L’IA en santé, concrètement, ça donne quoi ? Découvrez des usages issus du terrain et des ressources pour vous aider à passer à l’action.</description>
-      <guid isPermaLink="false">35ee4feb15baada071c79f52b2d7f577e12d43895f5a19a215fafdbaff01fb0f</guid>
-      <pubDate>Tue, 01 Dec 2026 15:08:07 +0000</pubDate>
-    </item>
-    <item>
-      <title>Coopérations territoriales : approfondissements thématiques</title>
-      <link>https://www.anap.fr/s/article/cooperation-publication-1708</link>
-      <description>Le guide des coopérations territoriales, co-édité par l'Anap et la DGOS, a pour objectif d'aider les établissements de santé et médico-sociaux et les Agences régionales de santé (ARS) dans le choix et la mise en œuvre de coopérations pour recomposer l'offre de soin.</description>
-      <guid isPermaLink="false">36300712d07dc51dfd7e646ebbfcd2a02c5a92ae61d8bfe0989bc57053a6d940</guid>
-      <pubDate>Tue, 01 Dec 2026 14:32:01 +0000</pubDate>
     </item>
     <item>
       <title>Nouvelle-Calédonie : Le vice-président de la Banque Européenne Investissement en mission sur le territoire les 2 et 3 décembre embre 2026</title>
@@ -283,20 +794,6 @@
       <pubDate>Mon, 30 Nov 2026 16:07:21 +0000</pubDate>
     </item>
     <item>
-      <title>Webinaire – Directives anticipées en psychiatrie : passer de l’intention à l’action</title>
-      <link>https://www.anap.fr/s/article/webinaire-directives-anticipees-psychiatrie</link>
-      <description>Transformez votre pratique ! Découvrez comment déployer concrètement les directives anticipées grâce aux retours d'expérience d'établissements pionniers et aux conseils d'experts du Collectif national DAP.</description>
-      <guid isPermaLink="false">2128c967a625228dbd89934d2ad34e8f51086c7033bd58746b084e145309de3b</guid>
-      <pubDate>Mon, 30 Nov 2026 15:54:05 +0000</pubDate>
-    </item>
-    <item>
-      <title>Journée nationale de la transfo - Handicap : des intentions à l'action !</title>
-      <link>https://www.anap.fr/s/article/journee-nationale-de-la-transformation-du-handicap</link>
-      <description>La Journée nationale de la TRANSFO réunira le 4 février 2027 à Montrouge les acteurs du secteur médico-social pour partager des retours d’expériences concrets, des initiatives inspirantes et des outils opérationnels dédiés à la transformation de l’offre médico-sociale.</description>
-      <guid isPermaLink="false">f67d868b4fbc710f77281ea6aa5cbf7985f60c501851f15e17799281120b77a5</guid>
-      <pubDate>Mon, 30 Nov 2026 15:24:31 +0000</pubDate>
-    </item>
-    <item>
       <title>Santé publique France : une nouvelle étape pour l’Agence nationale de santé publique</title>
       <link>https://igas.gouv.fr/sante-publique-france-une-nouvelle-etape-pour-lagence-nationale-de-sante-publique</link>
       <description>Le Gouvernement engage une évolution de l’organisation de Santé publique France afin de clarifier les responsabilités, de renforcer la préparation aux crises sanitaires et de mieux coordonner les politiques de prévention. Cette transformation s’inscrit dans la démarche « État efficace ».</description>
@@ -514,13 +1011,6 @@
       <pubDate>Sat, 28 Nov 2026 08:24:24 +0000</pubDate>
     </item>
     <item>
-      <title>IA en établissement de santé : la boîte à outils pour sécuriser vos usages</title>
-      <link>https://www.anap.fr/s/article/IA-en-%C3%A9tablissement-de-sante-la-bo%C3%AEte-a-outils-pour-securiser-vos-usages</link>
-      <description>L'IA transforme le système de santé. Êtes-vous prêt ? Cette boîte à outils accompagne directeurs et cadres des établissements sanitaires et médico-sociaux à chaque étape : sensibiliser, gouverner, former, choisir. Affiches interactives, modèles de charte IA, fiches de bonnes pratiques, grilles d'évaluation… Des outils clés en main pour déployer l'intelligence artificielle en santé de façon maîtrisée et sécurisée.</description>
-      <guid isPermaLink="false">d4ab6d55c39f89491eaec7f4fe8e17baedb1f30f1b08b374943591b230cae9f1</guid>
-      <pubDate>Fri, 27 Nov 2026 16:20:54 +0000</pubDate>
-    </item>
-    <item>
       <title>Sécurité, Cœur de ville, relance économique, nickel : À Paris, les maires calédoniens ont défendu leurs problématiques</title>
       <link>https://outremers360.com/bassin-pacifique-appli/securite-coeur-de-ville-relance-economique-nickel-a-paris-les-maires-caledoniens-ont-defendu-leurs-problematiques</link>
       <description>À l'occasion du Congrès des maires de France, une délégation d'élus calédoniens s'est rendue à Paris pour multiplier les échanges avec les responsables institutionnels. Budget des communes, troisième vague du plan de relance, revitalisation des centres-villes, sécurité...</description>
@@ -535,13 +1025,6 @@
       <pubDate>Fri, 27 Nov 2026 15:04:11 +0000</pubDate>
     </item>
     <item>
-      <title>Sobriété numérique : éteindre, réparer, recycler… et économiser</title>
-      <link>https://www.anap.fr/s/article/guide-numerique-responsable</link>
-      <description>Le numérique représente 4,4 % de l’empreinte carbone de la France. Dans un CHU moyen, l’informatique interne pèse à elle seule 5 % du bilan carbone. Ce guide propose des actions simples, souvent peu coûteuses, pour réduire cet impact, de l’achat des équipements jusqu’à leur fin de vie.</description>
-      <guid isPermaLink="false">0fb0511f22e13feb6644cff9db679e54ed6eea6a7dbd8a9f540bc7766b011b64</guid>
-      <pubDate>Fri, 27 Nov 2026 14:53:32 +0000</pubDate>
-    </item>
-    <item>
       <title>Laits infantiles : des PFAS retrouvés dans plus d’un quart des échantillons analysés en France</title>
       <link>https://www.lesprosdelapetiteenfance.fr/laits-infantiles-des-pfas-retrouves-dans-plus-dun-quart-des-echantillons-analyses-en-france/</link>
       <description>Dans un nouveau rapport consacré à la contamination de l’alimentation par les PFAS, l’association Générations Futures alerte notamment sur la présence de ces « polluants éternels » dans les laits infantiles.</description>
@@ -549,123 +1032,11 @@
       <pubDate>Fri, 27 Nov 2026 14:28:55 +0000</pubDate>
     </item>
     <item>
-      <title>Repères dimensionnels des établissements sanitaires</title>
-      <link>https://www.anap.fr/s/article/referentiel-organisationnel-et-surfacique-des-etablissements-sanitaires</link>
-      <description>L’Anap, en collaboration avec le Conseil Scientifique de l’Investissement en Santé, propose des repères dimensionnels pour les établissements sanitaires dans un format 100 % digital sur data.anap.fr.</description>
-      <guid isPermaLink="false">7f0ee3e0f95eaf7c186b2614614b9210703a9bd4d3be92863fcd1e6c47401978</guid>
-      <pubDate>Fri, 27 Nov 2026 14:17:15 +0000</pubDate>
-    </item>
-    <item>
-      <title>Autodiagnostic Projet immobilier Ehpad</title>
-      <link>https://www.anap.fr/s/article/autodiagnostic-projet-immobilier-ehpad</link>
-      <description>Cet autodiagnostic en ligne permet de qualifier les points clés d’un projet immobilier d’Ehpad tout au long de sa conceptualisation. Vous pourrez évaluer son positionnement territorial, analyser le caractère innovant du projet (dimensions immobilière et environnementale) et sa soutenabilité financière.</description>
-      <guid isPermaLink="false">29c0685b8302c22d915160c000cd8c83e5fa1f79bce2edf59db79a3afd32f9b3</guid>
-      <pubDate>Fri, 27 Nov 2026 14:16:28 +0000</pubDate>
-    </item>
-    <item>
-      <title>Simulateur du coût final d’une opération immobilière</title>
-      <link>https://www.anap.fr/s/article/simulateur-du-cout-final-d-une-operation-immobiliere</link>
-      <description>Cet outil de simulation financière simple et interactif permet de structurer et sécuriser un projet d’investissement immobilier. A destination des maitres d'ouvrage, il permet d'estimer rapidement le coût final d'une opération immobilière et de mesurer l’impact économique de la durée des travaux et de l'inflation.</description>
-      <guid isPermaLink="false">cb72c897c9502dff2ddbf6e3276f0502856542215f2e9f83ca8296b2bab42ddd</guid>
-      <pubDate>Fri, 27 Nov 2026 14:13:51 +0000</pubDate>
-    </item>
-    <item>
-      <title>Mesure de la satisfaction des salariés : panorama des solutions du marché</title>
-      <link>https://www.anap.fr/s/article/mesure-satisfaction-salaries-panorama-solutions-si</link>
-      <description>Ce panorama identifie les différentes solutions proposées sur le marché. Il propose une évaluation et une comparaison de leurs fonctionnalités, de leurs usages et de leur mise en œuvre.</description>
-      <guid isPermaLink="false">e45b9ba660f043c0c20f1ae6446688c929d2b186f7e9f72bd815d0351e5d951b</guid>
-      <pubDate>Fri, 27 Nov 2026 14:11:17 +0000</pubDate>
-    </item>
-    <item>
-      <title>Robots et automates : embarquez vers la logistique de demain</title>
-      <link>https://www.anap.fr/s/article/robots-et-automates-embarquez-vers-la-logistique-de-demain</link>
-      <description>Robots mobiles autonomes et robots en préparation pharmacie, prévention des TMS grâce aux exosquelettes, drones en logistique transports… Cette publication, co-réalisée avec le Resah, décrypte 15 innovations concrètes et réplicables pour automatiser la logistique hospitalière.</description>
-      <guid isPermaLink="false">3357a065aa0e5239f5b90cd76416ce75d7f679e6cf6bae83d378085fa24b5c64</guid>
-      <pubDate>Fri, 27 Nov 2026 14:09:35 +0000</pubDate>
-    </item>
-    <item>
-      <title>Boîte à outils pour mesurer et analyser le service rendu des Dispositifs d’Appui à la Coordination (DAC)</title>
-      <link>https://www.anap.fr/s/article/boite-a-outils-mesurer-analyser-service-rendu-dispositifs-appui-coordination-dac</link>
-      <description>Cette boîte à outils vous donne les clés pour mesurer et analyser le service rendu d’un DAC. Vous aurez une vision d’ensemble de la démarche à adopter et des données à recueillir afin de mesurer les bénéfices pour les personnes et leurs aidants, les professionnels, les territoires et vous lancer.</description>
-      <guid isPermaLink="false">2472498a88ad0841fb9544a16e46c0ffa2a14f2d419ad7b87f4d9189f4c01808</guid>
-      <pubDate>Fri, 27 Nov 2026 14:08:36 +0000</pubDate>
-    </item>
-    <item>
-      <title>Financer sa transition énergétique : les certificats d’économie ​d’énergie​ au CH de St-Lô (50)</title>
-      <link>https://www.anap.fr/s/article/financer-sa-transition-energetique-certificats-economie-energie</link>
-      <description>Cette fiche présente le retour d'expérience du CH Mémorial France Etats-Unis à St-Lô (50) et la valorisation des CEE qu'il a effectuée grâce à ses travaux d’isolation. Vous y trouverez des conseils pratiques pour réussir votre transition énergétique et améliorer votre situation économique.</description>
-      <guid isPermaLink="false">338add0b961fbe829a8e5041c02bfcc94fef9477f0e0cc4e5b639c57bb1bd1fc</guid>
-      <pubDate>Fri, 27 Nov 2026 14:06:33 +0000</pubDate>
-    </item>
-    <item>
-      <title>10 points essentiels pour maîtriser les coûts de votre projet</title>
-      <link>https://www.anap.fr/s/article/10-points-essentiels-pour-maitriser-les-couts-de-votre-projet</link>
-      <description>Cet outil fournit des conseils simples et pratiques pour gérer un projet immobilier et en maîtriser les coûts. 10 points clés, accompagnés d'outils de référence, rappellent les fondamentaux à suivre à chaque étape du projet.</description>
-      <guid isPermaLink="false">b45cc141796ee50bfccc49617025fbad02898e32ad2be0035a48beda43f5c2bc</guid>
-      <pubDate>Fri, 27 Nov 2026 14:04:18 +0000</pubDate>
-    </item>
-    <item>
-      <title>MOOC Gestion du temps et des activités</title>
-      <link>https://www.anap.fr/s/article/mooc-gestion-du-temps-et-des-activites</link>
-      <description>Vous gérez le planning d'un service sanitaire ou médico-social ? Ce parcours de formation en ligne conçu pour une progression pas à pas vous donnera les clés pour organiser et gérer efficacement le temps de travail de vos équipes.</description>
-      <guid isPermaLink="false">d5ceb58218cf09b40ebf605336e5c6a0d5777282ca1362fa0038eee6019aded4</guid>
-      <pubDate>Fri, 27 Nov 2026 14:03:05 +0000</pubDate>
-    </item>
-    <item>
-      <title>Guide « Logistique et pharmacie – Des robots à l’IA : innovations concrètes, résultats mesurables »</title>
-      <link>https://www.anap.fr/s/article/guide-logistique-pharmacie-robots-ia-innovations</link>
-      <description>Optimisez la gestion de votre logistique et pharmacie à usage intérieur grâce à l’automatisation, la digitalisation et l’intelligence artificielle.</description>
-      <guid isPermaLink="false">ea148878939b64a24813c0a9301e66986cc0a271dab5b4117ae61fb5f11273d1</guid>
-      <pubDate>Fri, 27 Nov 2026 14:01:59 +0000</pubDate>
-    </item>
-    <item>
       <title>Transat Café L'Or 2027 : départ du Havre le 31 octobre, la Martinique devient officiellement port d'attache tous les quatre ans</title>
       <link>https://outremers360.com/bassin-atlantique-appli/transat-cafe-lor-2027-depart-du-havre-le-31-octobre-la-martinique-devient-officiellement-port-dattache-tous-les-quatre-ans</link>
       <description>Le 31 octobre 2027, la Transat Café L'Or Le Havre Normandie s'élancera depuis la cité normande pour sa 18e édition. La Martinique, déjà terre d'arrivée des trois dernières éditions (2021, 2023, 2025), devient officiellement le port d'attache de la course tous les quatre...</description>
       <guid isPermaLink="false">ccc0a5fa797fb918da09473d29f636e04512d67b0b2a608a7216860bcf85b283</guid>
       <pubDate>Fri, 27 Nov 2026 13:54:28 +0000</pubDate>
-    </item>
-    <item>
-      <title>Plateforme Alimentation Durable : votre allié pour la transition écologique</title>
-      <link>https://www.anap.fr/s/article/plateforme-alimentation-durable</link>
-      <description>Découvrez la nouvelle plateforme de l’Anap dédiée à l’alimentation durable avec des outils pratiques pour réduire, valoriser et financer vos actions, avec un enjeu majeur : 1,5 milliard de repas servis chaque année dans le secteur.</description>
-      <guid isPermaLink="false">b275d77538061f4cb2e07425e9341624d62df78523cda67e1c61346b256d9546</guid>
-      <pubDate>Fri, 27 Nov 2026 13:39:31 +0000</pubDate>
-    </item>
-    <item>
-      <title>Reclassement pour inaptitude : un nouveau départ pour éviter la rupture</title>
-      <link>https://www.anap.fr/s/article/reclassement-pour-inaptitude</link>
-      <description>Le reclassement vise à maintenir en emploi un professionnel devenant inapte à sa fonction. Il repose sur une procédure formalisée, engageant l’employeur dans une recherche active et concertée de solutions adaptées. L’Anap propose une fiche pratique courte et opérationnelle pour adopter une approche pragmatique et juridiquement sécurisée.</description>
-      <guid isPermaLink="false">a2131238012b4b5cd6f1b1155d47f95ff31bcfee5a80e78d351f59aaac1e225b</guid>
-      <pubDate>Fri, 27 Nov 2026 13:36:11 +0000</pubDate>
-    </item>
-    <item>
-      <title>Plan de formation : alignez besoins individuels et stratégie d’établissement</title>
-      <link>https://www.anap.fr/s/article/plan-de-formation-alignez-besoins-individuels-et-strategie-d-etablissement</link>
-      <description>Dédiés aux différents volets de la performance, pour accompagner la transformation des établissements sanitaires et médico-sociales.</description>
-      <guid isPermaLink="false">26b54c784f1b3b6615d30613130f318ed1b646c73df9983ec380b890ea34737a</guid>
-      <pubDate>Fri, 27 Nov 2026 13:34:54 +0000</pubDate>
-    </item>
-    <item>
-      <title>Recruter, fidéliser : tout se joue dès le berceau</title>
-      <link>https://www.anap.fr/s/article/guide-petite-enfance</link>
-      <description>Ce guide pratique est à destination des directions et équipes RH pour développer une politique d’accueil du jeune enfant. Il permet de lever les freins à l’emploi et renforcer l’attractivité, la fidélisation et la qualité de vie au travail, grâce à des méthodes et retours d’expérience.</description>
-      <guid isPermaLink="false">19636bc2b3a01701c3eb1c8268053a274f1a1e36ab08ef4aafde4e76a54f600c</guid>
-      <pubDate>Fri, 27 Nov 2026 13:33:33 +0000</pubDate>
-    </item>
-    <item>
-      <title>HAD de Réadaptation : deux équipes, un seul objectif</title>
-      <link>https://www.anap.fr/s/article/had-de-readaptation-deux-equipes-un-seul-objectif</link>
-      <description>L'Anap vous propose une lecture simplifiée de l’HAD Réadaptation permettant aux équipes de se lancer dans le projet.</description>
-      <guid isPermaLink="false">2886310c1c7b1bb9e6de293fda815fde19ce72bfb8b6a35fdcbd28785e3484d6</guid>
-      <pubDate>Fri, 27 Nov 2026 13:32:23 +0000</pubDate>
-    </item>
-    <item>
-      <title>Réussir le virage ambulatoire en SMR : ce qui peut basculer et comment</title>
-      <link>https://www.anap.fr/s/article/reussir-le-virage-ambulatoire-en-smr-ce-qui-peut-basculer-et-comment</link>
-      <description>Ce guide propose aux professionnels une lecture simplifiée de l’HDJ SMR permettant aux équipes de se lancer dans le projet. Il permet de se projeter sur la mise en œuvre concrète de l'offre d'HDJ SMR, en complément de l'ATC HDJ SMR</description>
-      <guid isPermaLink="false">13333e3cbb4b54e448f7d393a6df4ed72437632caa5053fe85a7fc4fecac9e53</guid>
-      <pubDate>Fri, 27 Nov 2026 13:30:26 +0000</pubDate>
     </item>
     <item>
       <title>Présidentielle 2027 : Marine Le Pen présente son projet pour les Outre-mer structuré autour de la vie chère, de la sécurité et de la souveraineté maritime</title>
@@ -717,13 +1088,6 @@
       <pubDate>Fri, 27 Nov 2026 09:07:54 +0000</pubDate>
     </item>
     <item>
-      <title>Chirurgie 360 : 1ère journée nationale de la performance chirurgicale</title>
-      <link>https://www.anap.fr/s/article/chirurgie-360-1ere-journee-nationale-de-la-performance-chirurgicale</link>
-      <description>Chirurgie 360 aura lieu le 29 juin 2027 à Montrouge. Cette journée nationale réunira chirurgiens, anesthésistes, directions, cadres et professionnels du bloc opératoire pour partager des retours d’expérience, découvrir des modèles d’organisation éprouvés et repartir avec des solutions concrètes : mieux programmer les interventions, fluidifier les parcours chirurgicaux et piloter la performance du bloc.</description>
-      <guid isPermaLink="false">511075cc3c96b80414f5c34992e3745b2f6ce9c28e273efec062aaea13ab5ba4</guid>
-      <pubDate>Fri, 27 Nov 2026 08:55:50 +0000</pubDate>
-    </item>
-    <item>
       <title>Crèches : Label Vie propose un bonus-malus pour financer la qualité d’accueil</title>
       <link>https://www.lesprosdelapetiteenfance.fr/creches-label-vie-propose-un-bonus-malus-pour-financer-la-qualite-daccueil/</link>
       <description>Le 25 novembre, à l’occasion d’une rencontre organisée à l’Assemblée nationale avec Greenlobby, l’association Label Vie a présenté cinq propositions pour généraliser ce qu’elle appelle la « haute qualité d’accueil ».</description>
@@ -743,13 +1107,6 @@
       <description>Pour la 3ème année consécutive, le Salon des Auteurs en Off se déroulera les 28 et 29 novembre à Nouméa. Véritable vitrine de la filière du livre en Nouvelle-Calédonie, il est désormais bien installé dans le haut du calendrier culturel de l’archipel. Après le...</description>
       <guid isPermaLink="false">7b2f7c65a4fc80b6e2a889be54eaa59bbfaa35b0556edb9afa9e3edc26ded206</guid>
       <pubDate>Fri, 27 Nov 2026 08:39:49 +0000</pubDate>
-    </item>
-    <item>
-      <title>Votre Cockpit DATA Blocs</title>
-      <link>https://www.anap.fr/s/article/votre-cockpit-data-blocs-le-nouvel-outil-de-l-anap</link>
-      <description>Le nouvel outil de l’Anap qui calcule automatiquement les indicateurs clés de votre bloc opératoire.</description>
-      <guid isPermaLink="false">4b7b45ed008cf445ec90ab6d4d8a6afb7f712472567ec6ff0f8df242c15927b3</guid>
-      <pubDate>Fri, 27 Nov 2026 08:34:04 +0000</pubDate>
     </item>
     <item>
       <title>« On veut être entendus » : à Mayotte, des habitants bloquent les routes après « trois morts en une semaine »</title>
@@ -780,41 +1137,6 @@
       <pubDate>Thu, 26 Nov 2026 16:32:28 +0000</pubDate>
     </item>
     <item>
-      <title>Cadre juridique de la mobilité durable</title>
-      <link>https://www.anap.fr/s/article/cadre-juridique-fiche-mobilite-durable</link>
-      <description>Grâce à cette fiche juridique, maîtrisez en quelques minutes la règlementation relative aux mobilités durables. L’occasion également de retrouver nos autres fiches juridiques Développement Durable et les webinaires de démonstration.</description>
-      <guid isPermaLink="false">576a460ad629f85ba3b3bd19c9c83f790123e086f4e33bfebde8e7e63d735c9e</guid>
-      <pubDate>Thu, 26 Nov 2026 16:25:04 +0000</pubDate>
-    </item>
-    <item>
-      <title>Webinaire - Les Rendez-Vous de la Transfo</title>
-      <link>https://www.anap.fr/s/article/webinaire-rdv-transfo</link>
-      <description>Transformer l'offre médico-sociale, ça ne se fait pas seul. L'Anap lance « Les Rendez-Vous de la Transfo », une communauté de pratiques ouverte à tous les ESMS. L'objectif ? Faire vivre les outils de l'Anap, partager ce qui fonctionne sur le terrain et enrichir collectivement les outils.</description>
-      <guid isPermaLink="false">908c16c5be426d9b20d0ae002a139d2ac41adcf2b25d206afe9d610eb0521b3f</guid>
-      <pubDate>Thu, 26 Nov 2026 16:24:09 +0000</pubDate>
-    </item>
-    <item>
-      <title>En Nouvelle-Calédonie, le numérique pour préserver les langues kanak menacées</title>
-      <link>https://outremers360.com/bassin-pacifique-appli/en-nouvelle-caledonie-le-numerique-pour-preserver-les-langues-kanak-menacees</link>
-      <description>Officiellement lancé jeudi à Nouméa, un dictionnaire multilingue développé par l'université de la Nouvelle-Calédonie met gratuitement en ligne près de 88.000 mots pour contribuer à la sauvegarde des langues kanak, toutes "en danger", selon la coordinatrice du...</description>
-      <guid isPermaLink="false">e972f3311ae676762fef8358affefb86146b1c925270f75dce02c3e3fef18547</guid>
-      <pubDate>Thu, 26 Nov 2026 14:51:25 +0000</pubDate>
-    </item>
-    <item>
-      <title>3 minutes Planning : un générateur gratuit de plannings prévisionnelsORDR</title>
-      <link>https://www.anap.fr/s/article/3-minutes-planning-un-generateur-gratuit-de-plannings-previsionnels</link>
-      <description>Moins de temps sur les plannings, plus de temps pour les équipes : pour la première fois, un outil de l’Anap automatise la création des cycles de travail, du besoin du service jusqu’au planning mensuel nominatif.</description>
-      <guid isPermaLink="false">1c410b3bd8d2578769c26e7ced5ad7d4f6e72221787bff1ee58d55c9cc75bbd4</guid>
-      <pubDate>Thu, 26 Nov 2026 14:51:23 +0000</pubDate>
-    </item>
-    <item>
-      <title>Violences sexuelles et sexistes au travail : Repérer, informer, protéger.</title>
-      <link>https://www.anap.fr/s/article/violences-sexistes-et-sexuelles-au-travail-le-ministere-et-l-anap-lancent-l-application-agir-vss-sante</link>
-      <description>À l’occasion de la Journée internationale pour l’élimination de la violence à l’égard des femmes, le 25 novembre, le ministère de la Santé, des Familles, de l’Autonomie et des Personnes handicapées lance l’application « Agir VSS Santé ». Née aux Hospices Civils de Lyon (HCL), généralisée par l’Anap, l’application donne à chaque professionnel les repères pour ne plus rester démuni face aux violences sexistes et sexuelles au travail. Elle accompagne d’abord les victimes, et aide leur entourage pro</description>
-      <guid isPermaLink="false">42b2265a2add4976db1a05d47e4e984bba9d5aff2ad7045721736986ec2f605f</guid>
-      <pubDate>Thu, 26 Nov 2026 14:40:16 +0000</pubDate>
-    </item>
-    <item>
       <title>Petite enfance : la Cour des comptes appelle à revoir les priorités de financement</title>
       <link>https://www.lesprosdelapetiteenfance.fr/petite-enfance-la-cour-des-comptes-appelle-a-revoir-les-priorites-de-financement/</link>
       <description>Avec 17,1 milliards d’euros de dépenses publiques en 2024, mais une offre d’accueil en recul de 11 % depuis 2014, la Cour des comptes pointe un engagement financier important mais mal ajusté.</description>
@@ -822,179 +1144,11 @@
       <pubDate>Thu, 26 Nov 2026 14:33:24 +0000</pubDate>
     </item>
     <item>
-      <title>Présidentielle 2027 : l'ancienne ministre Brigitte Girardin rejoint la campagne de Dominique de Villepin</title>
-      <link>https://outremers360.com/bassin-atlantique-appli/presidentielle-2027-lancienne-ministre-brigitte-girardin-rejoint-la-campagne-de-dominique-de-villepin</link>
-      <description>L'ancienne ministre des Outre-mer revient sur le devant de la scène politique en rejoignant la campagne présidentielle de Dominique de Villepin, en tant que « porte-voix » du mouvement de l'ancien Premier ministre « La France Humaniste ». Le candidat a...</description>
-      <guid isPermaLink="false">fbac44f30fe0bea45b254ea3040e5ed71d2808e15ac802b6393a8d68d8974e72</guid>
-      <pubDate>Thu, 26 Nov 2026 13:51:12 +0000</pubDate>
-    </item>
-    <item>
-      <title>Sénat : Micheline Jacques reconduite à la présidence de la Délégation sénatoriale aux Outre-mer</title>
-      <link>https://outremers360.com/bassin-atlantique-appli/senat-micheline-jacques-reconduite-a-la-presidence-de-la-delegation-senatoriale-aux-outre-mer</link>
-      <description>La sénatrice de Saint-Barthélemy Micheline Jacques (Les Républicains) a été reconduite ce jeudi 26 novembre 2026 à la présidence de la Délégation sénatoriale aux Outre-mer, à l'occasion de la désignation du nouveau bureau. Elle poursuit ainsi un mandat engagé en...</description>
-      <guid isPermaLink="false">85586b69f8659c2456f7d4e9c5f765317b9ca5b1aa0c2bd76e0e3cf378bd6687</guid>
-      <pubDate>Thu, 26 Nov 2026 12:56:06 +0000</pubDate>
-    </item>
-    <item>
-      <title>Au Congrès des maires, Action Logement et les élus ultramarins face aux défis du logement</title>
-      <link>https://outremers360.com/bassin-atlantique-appli/au-congres-des-maires-action-logement-et-les-elus-ultramarins-face-aux-defis-du-logement</link>
-      <description>Vieillissement de la population, accès au logement des jeunes, difficultés foncières et urgence de construire : à l’occasion du Salon des maires et des collectivités locales, le groupe Action Logement a organisé, ce mercredi 25 novembre, une matinée consacrée aux...</description>
-      <guid isPermaLink="false">81aedafdc7c54930e40c63b06dae36f89b65597bdf9fe4c2e1c3d5c04a5dc608</guid>
-      <pubDate>Thu, 26 Nov 2026 12:19:16 +0000</pubDate>
-    </item>
-    <item>
-      <title>Aérien : Le 44ème A350 d'Air France baptisé « Bora Bora »</title>
-      <link>https://outremers360.com/bassin-pacifique-appli/aerien-le-44eme-a350-dair-france-baptise-bora-bora</link>
-      <description>Le 44ème A350-900 de la compagnie nationale porte le nom de l'île de Bora Bora en Polynésie française. En hommage à la Perle du Pacifique, l'appareil fait son entrée dans la flotte d'Air France alors que la compagnie fête les 40 ans de sa liaison...</description>
-      <guid isPermaLink="false">7e0830ba03bb22fc767f6c64ca8afc92c21acca98a6ca9d603432564d0fbecd7</guid>
-      <pubDate>Thu, 26 Nov 2026 10:20:37 +0000</pubDate>
-    </item>
-    <item>
-      <title>Observatoire des ruptures de parcours : une plateforme pour les DAC</title>
-      <link>https://www.anap.fr/s/article/plateforme-observatoire-ruptures-parcours-dac</link>
-      <description>Dédiés aux différents volets de la performance, pour accompagner la transformation des établissements sanitaires et médico-sociales.</description>
-      <guid isPermaLink="false">9238234d6ee549e737c7271dc4e11d51b839c09b925acfa34f07d1f6fe7fcecd</guid>
-      <pubDate>Thu, 26 Nov 2026 10:06:30 +0000</pubDate>
-    </item>
-    <item>
-      <title>Observatoire des surfaces et coûts immobiliers en établissements de santé OSCIMES®</title>
-      <link>https://www.anap.fr/s/article/immobilier-oscimes</link>
-      <description>L’Observatoire Immobilier de la Santé OSCIMES®, refondu en 2023, est le seul outil public permettant de partager les coûts de différents projets immobiliers en santé. Un outil unique et ouvert à tous pour appuyer vos simulations de coûts prévisionnels et d’évolution des prix.</description>
-      <guid isPermaLink="false">35cc4bc8bbed5dabe2a35f881f341a807e088f12f222198f1b70fc0789a2a03c</guid>
-      <pubDate>Thu, 26 Nov 2026 10:04:31 +0000</pubDate>
-    </item>
-    <item>
-      <title>Score.DD : l’outil national pour piloter votre transition écologique</title>
-      <link>https://www.anap.fr/s/article/rse-publication-1644</link>
-      <description>Évaluez vos pratiques en développement durable, identifiez vos priorités et structurez votre démarche grâce à l’outil Score.DD. Un autodiagnostic qui mesure vos avancées, votre conformité réglementaire et aide à planifier des actions concrètes en faveur d’une transformation durable.</description>
-      <guid isPermaLink="false">f1253a28cdecbfc883515555b4a0fd1d79089d84ecbe2d180aeee60dfefa603c</guid>
-      <pubDate>Thu, 26 Nov 2026 10:04:09 +0000</pubDate>
-    </item>
-    <item>
-      <title>EHPAD autosuffisant en énergie : guide et simulateur</title>
-      <link>https://www.anap.fr/s/article/ehpad-autosuffisant-en-energie-guide-et-simulateur</link>
-      <description>Face au réchauffement climatique, les EHPAD sont de plus en plus vulnérables. L’Anap propose un guide qui modélise un EHPAD capable de produire, stocker et piloter son énergie de façon autonome. Un simulateur est disponible pour évaluer les scénarios de rénovation, estimer les investissements et coûts associés.</description>
-      <guid isPermaLink="false">9977f3dcd2572e4b514d17b0b659a99e88c400dee4d2d4874e87ddcd720299d2</guid>
-      <pubDate>Thu, 26 Nov 2026 10:03:17 +0000</pubDate>
-    </item>
-    <item>
-      <title>Repères Dimensionnels DSI : un outil pour structurer efficacement votre DSI / DSN</title>
-      <link>https://www.anap.fr/s/article/reperes-dimensionnels-dsi-gouvernance-systeme-information-dsi-dsn</link>
-      <description>Découvrez "Repères Dimensionnels DSI", un outil simple et opérationnel pour construire un système d'information dimensionné à votre regroupement d’établissements de santé et gagnez en efficacité !</description>
-      <guid isPermaLink="false">af08e4100c87766465a35cfa2f71a65118b4425cbb86717948e0cef135883967</guid>
-      <pubDate>Thu, 26 Nov 2026 10:03:06 +0000</pubDate>
-    </item>
-    <item>
-      <title>Innovation collaborative : oubliez les post-its, appréciez le résultat !</title>
-      <link>https://www.anap.fr/s/article/guide-innovation-collaborative</link>
-      <description>Coordination territoriale des urgences, attractivité et fidélisation des professionnels, gouvernance de la transition écologique… Sur le terrain, l’Anap constate que l’innovation collaborative est déterminante pour débloquer les situations complexes, restaurer la coopération et remobiliser les équipes. Découvrez le nouveau guide dédié à l’innovation collaborative, accompagné de six retours d’expériences éprouvés.</description>
-      <guid isPermaLink="false">d82f188670ce9276f5da644c46e4c03c98ea17e902c78c9965296405fe77c978</guid>
-      <pubDate>Thu, 26 Nov 2026 10:02:51 +0000</pubDate>
-    </item>
-    <item>
-      <title>Plateforme Transition Écologique en Santé : votre centre de ressources national</title>
-      <link>https://www.anap.fr/s/article/plateforme-transition-ecologique-sante-etablissements</link>
-      <description>Le secteur de la santé représente 8 % de l’empreinte carbone nationale. Piloter la transition écologique, c’est agir pour l’environnement, la santé publique et la maîtrise des coûts. Cette plateforme vous guide à chaque étape : outils, actions concrètes, bonnes pratiques… Transformez votre établissement !</description>
-      <guid isPermaLink="false">f163d120763ac99615e57896201bee7c15f4f7a6af8083f67a7f43d56c84fdb6</guid>
-      <pubDate>Thu, 26 Nov 2026 10:02:39 +0000</pubDate>
-    </item>
-    <item>
-      <title>Communication Alternative et Améliorée (CAA) : Un droit, pas une option</title>
-      <link>https://www.anap.fr/s/article/communication-alternative-et-amelioree-un-droit-pas-une-option</link>
-      <description>Comment garantir à chaque personne accompagnée le droit fondamental de communiquer ? Ce guide vous donne les clés pour déployer la Communication Alternative et Améliorée (CAA) dans votre ESMS, quelle que soit votre situation de départ.</description>
-      <guid isPermaLink="false">4ad9ec9798d31ff8dccb0c84f4489b0ecd4c5b8c46cedec2be837b59b5147192</guid>
-      <pubDate>Thu, 26 Nov 2026 10:01:57 +0000</pubDate>
-    </item>
-    <item>
-      <title>Réduire ses coûts énergétiques en climat tropical</title>
-      <link>https://www.anap.fr/s/article/etablissements-sante-medico-sociaux-climat-tropical-maitriser-couts-energetiques</link>
-      <description>Face aux défis énergétiques des établissements sanitaires et médico-sociaux en climat tropical, l'Anap et l'AFD proposent un guide pratique pour optimiser leur performance et réduire la facture énergétique.</description>
-      <guid isPermaLink="false">642b9ed0f8aca7c81fe392235dc346e08d942ff30faf70d465e55ae545c4e404</guid>
-      <pubDate>Thu, 26 Nov 2026 09:44:39 +0000</pubDate>
-    </item>
-    <item>
-      <title>France 2030 : La Réunion obtient 2,5 millions d'euros pour son Pôle territorial des industries de l'image et de la musique, porté par la Région</title>
-      <link>https://outremers360.com/bassin-indien-appli/france-2030-la-reunion-obtient-2-5-millions-deuros-pour-son-pole-territorial-des-industries-de-limage-et-de-la-musique-porte-par-la-region</link>
-      <description>Le projet de Pôle territorial des industries de l'image et de la musique, porté par la Région Réunion et un consortium de partenaires, a été sélectionné mercredi 25 novembre dans le cadre de l'appel à projets France 2030 « Pôles territoriaux des industries culturelles...</description>
-      <guid isPermaLink="false">9412b2aca662baa44d87d597a5721e09633c26690a373b51ed67f8dce0847992</guid>
-      <pubDate>Thu, 26 Nov 2026 09:42:51 +0000</pubDate>
-    </item>
-    <item>
-      <title>La Région Réunion accueille la première Conférence internationale des femmes de l'océan Indien du 1er au 4 décembre</title>
-      <link>https://outremers360.com/bassin-indien-appli/la-region-reunion-accueille-la-premiere-conference-internationale-des-femmes-de-locean-indien-du-1er-au-4-decembre</link>
-      <description>La Région Réunion organise du mardi 1er au vendredi 4 décembre 2026, en partenariat avec la Commission de l'océan Indien (COI), la première Conférence internationale des femmes de l'océan Indien (CIFOI). Quatorze pays y seront représentés, avec 120 délégués...</description>
-      <guid isPermaLink="false">c8a73ed1e26fb67ce0d4192d3bfee5b5ed2e3f64a33cf0ada22092c9518d5315</guid>
-      <pubDate>Thu, 26 Nov 2026 09:41:56 +0000</pubDate>
-    </item>
-    <item>
-      <title>INTERVIEW EXCLUSIVE. « Il nous faut maintenant un budget garanti du POSEI pour les Outre-mer » a indiqué Olivier Fontaine, Président de la Chambre d'agriculture de La Réunion au Président Emmanuel Macron à l'Elysée</title>
-      <link>https://outremers360.com/bassin-atlantique-appli/interview-exclusive-il-nous-faut-maintenant-un-budget-garanti-du-posei-pour-les-outre-mer-a-indique-olivier-fontaine-president-de-la-chambre-dagriculture-de-la-reunion-au-president-emmanuel-macron-a-lelysee</link>
-      <description>Président de la Chambre d'agriculture de La Réunion et de la Commission outre-mer de Chambres d'agriculture France, Olivier Fontaine a été reçu ce mercredi à l'Élysée avec les organisations agricoles, à la veille du Conseil européen consacré au budget de l'Union pour...</description>
-      <guid isPermaLink="false">2f7481037b6107fe108f60f2df8f11678d5785ff237e064fa5ca21d16e244c07</guid>
-      <pubDate>Thu, 26 Nov 2026 09:29:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Armées : En Polynésie, la Marine se dote de drones et de robots pour intervenir jusqu’à 6 000 mètres de profondeur</title>
-      <link>https://outremers360.com/bassin-pacifique-appli/armees-en-polynesie-la-marine-se-dote-de-drones-et-de-robots-pour-intervenir-jusqua-6-000-metres-de-profondeur</link>
-      <description>De passage en Polynésie française à l’occasion du Western Pacific Naval Symposium (WPNS), organisé pour la première fois à Tahiti du 23 au 26 novembre sous la présidence française, l’amiral Christophe Cluzel, chef d’état-major de la Marine nationale, annonce le...</description>
-      <guid isPermaLink="false">1dff84d425643916c2be7f9b0d72a0b668d22640c17312989237e0070cfbe8c0</guid>
-      <pubDate>Thu, 26 Nov 2026 09:28:05 +0000</pubDate>
-    </item>
-    <item>
-      <title>Réorienter depuis les urgences : vers la bonne filière de soin</title>
-      <link>https://www.anap.fr/s/article/Reorienter-depuis-les-urgences-vers-la-bonne-filiere-de-soin</link>
-      <description>La réorientation depuis les urgences consiste à orienter un patient dont l’état ne relève pas de la médecine d’urgence vers le professionnel le plus adapté. Elle permet de préserver la capacité du service d’urgences à prendre en charge les patients dans les situations plus graves et/ou urgentes.</description>
-      <guid isPermaLink="false">3dd0eb62f66fc8876767160b92d21fa43f70df89d90d60210866c2715698f323</guid>
-      <pubDate>Thu, 26 Nov 2026 09:11:56 +0000</pubDate>
-    </item>
-    <item>
-      <title>Le premier référentiel national pour une imagerie et une radiologie éco-responsables</title>
-      <link>https://www.anap.fr/s/article/r%C3%A9f%C3%A9rentiel-national-imagerie-radiologie-%C3%A9co-responsables</link>
-      <description>L'imagerie médicale représente un gisement d'actions concrètes pour réduire l'empreinte environnementale des établissements de santé. Ce référentiel national, fruit d'une collaboration entre l'Anap, la SFR et le CERES, vous donne les clés pour passer à l'action de manière éco-responsable.</description>
-      <guid isPermaLink="false">767d56ab80512542c07ac3d0808a8f484a2778b291e42a4caf365a052a75b3cc</guid>
-      <pubDate>Thu, 26 Nov 2026 09:11:34 +0000</pubDate>
-    </item>
-    <item>
-      <title>Sur les traces du Développement Durable » : support d’animation d’ateliers</title>
-      <link>https://www.anap.fr/s/article/sur-les-traces-du-developpement-durable-support-d-animation-d-ateliers</link>
-      <description>Dédiés aux différents volets de la performance, pour accompagner la transformation des établissements sanitaires et médico-sociales.</description>
-      <guid isPermaLink="false">6bbc35e98e44053b9c2d7f97fb1911e363830326af97119618c40566d348e6ab</guid>
-      <pubDate>Thu, 26 Nov 2026 09:07:36 +0000</pubDate>
-    </item>
-    <item>
-      <title>Canicule : les réflexes à adopter</title>
-      <link>https://www.anap.fr/s/article/canicule-reflexes-adopter</link>
-      <description>En période de canicule, adoptez des gestes simples pour limiter l’impact de la chaleur dans votre établissement sanitaire ou médico-social.</description>
-      <guid isPermaLink="false">f98c8185fed327b132a5217749eeb2d3b3083054d4f4c2f313f4cf2fd9650937</guid>
-      <pubDate>Thu, 26 Nov 2026 09:06:58 +0000</pubDate>
-    </item>
-    <item>
-      <title>Réformer l'offre de soins : ce que l'Europe nous dit</title>
-      <link>https://www.anap.fr/s/article/reformer-l-offre-de-soins-ce-que-l-europe-nous-dit</link>
-      <description>Au cours des vingt dernières années, de nombreux pays européens ont engagé des réformes d’ampleur de leur système de santé. L’Anap a étudié les réformes menées dans 6 pays européens pour en comprendre les tenants et aboutissants</description>
-      <guid isPermaLink="false">4a41941a2245b158758c575dff8ed523f0e6933fd33f04fb37ce6ecf0a06a4eb</guid>
-      <pubDate>Thu, 26 Nov 2026 09:05:22 +0000</pubDate>
-    </item>
-    <item>
       <title>Bilan du suivi hivernal de la population de loups - Hiver 2020/2021</title>
       <link>https://ofb.gouv.fr/doc/bilan-du-suivi-hivernal-de-la-population-de-loups-hiver-20202021</link>
       <description>Bilan du suivi hivernal de la population de loups - Hiver 2020/2021 Aller plus loin Réseau Loup-lynx Connaissances, données &amp; diagnostics Contrôle &amp; règlementation Le réseau assure la surveillance de la population de loups et de lynx en France. Il vise à obtenir des informations scientifiques fiables et robustes concernant la répartition et les densités sur le territoire, ainsi que leurs évolutions. Mise à jour : 26 mai 2020 France hexagonale État de conservation du loup en France - Mise à jour 2025 de la viabilité démographique de la population sous régime de tirs dérogatoires Rapport d'étude &amp; expertise Ce rapport d’expertise porte sur la viabilité des populations de Loup gris ( Canis lupus ) en France à l’horizon 2035. Il associe une étude prospective des populations à une analyse des impacts des tirs dérogatoires, afin d'évaluer les probabilités d'évolution des effectifs de loups. Date d'édition : Septembre 2025 France hexagonale Mise en œuvre des tirs dérogatoires de loup. Éléments de sécurité Guides et protocoles Afin de mieux maîtriser la prédation du loup sur les troupeaux et mettre en place un protocole d'intervention, le plan national d’actions s’appuie sur les dérogations à la protection stricte du loup prévues par les réglementations communautaire et nationale. Ce document traite des règles élémentaires de sécurité à appliquer pour l’usage d’armes à feu dans le cadre des tirs dérogatoires de loup. Date d'édition : Décembre 2020 France entière Contenu précédent Contenu suivant Sommaire Une nouvelle saison de suivi s'achève Une saison hivernale particulièrement favorable au suivi du loup gris Le ralentissement de la progression démographique se confirme Un nombre de ZPP à la hausse : la France compte désormais 125 ZPP Plusieurs nouvelles meutes détectées au co</description>
       <guid isPermaLink="false">9ceb26e568588a5df22ef4857718b6c5e732196eb68e41a372bcbfad2c0786d9</guid>
       <pubDate>Thu, 26 Nov 2026 09:04:25 +0000</pubDate>
-    </item>
-    <item>
-      <title>1ère édition des Jeux des peuples du Maroni : Un véritable carrefour identitaire pour l’ouest guyanais</title>
-      <link>https://outremers360.com/bassin-atlantique-appli/1ere-edition-des-jeux-des-peuples-du-maroni-un-veritable-carrefour-identitaire-pour-louest-guyanais</link>
-      <description>Portée par le tissu associatif local et la ville de Saint-Laurent –du-Maroni avec pour ambition de rassembler tous les peuples du fleuve Maroni, la 1ère édition des Jeux des peuples du Maroni, se tiendra du 27 au 29 novembre 2026. Considéré comme des olympiades culturelles...</description>
-      <guid isPermaLink="false">71b7171ffdb21abc1a1197245758d0f736576f439cd6f3db16f27c09318944a8</guid>
-      <pubDate>Thu, 26 Nov 2026 08:39:47 +0000</pubDate>
-    </item>
-    <item>
-      <title>La Nouvelle-Calédonie entrouvre le monopole des télécommunications pour permettre l'arrivée de Starlink</title>
-      <link>https://outremers360.com/bassin-pacifique-appli/la-nouvelle-caledonie-entrouvre-le-monopole-des-telecommunications-pour-permettre-larrivee-de-starlink</link>
-      <description>L'ouverture à la concurrence du marché des télécommunications en Nouvelle-Calédonie a franchi une étape jeudi avec l'adoption d'un texte ouvrant la voie à l'arrivée d'opérateurs satellitaires comme Starlink, du milliardaire américain Elon Musk.Après près de trois ans...</description>
-      <guid isPermaLink="false">daf3a266791316623b41d24008035d0bb1033d4e9577cc998c0705f595b83e2d</guid>
-      <pubDate>Thu, 26 Nov 2026 08:29:14 +0000</pubDate>
     </item>
     <item>
       <title>Création pour l’enfance et la jeunesse : de quoi avons-nous peur ?</title>
@@ -1009,20 +1163,6 @@
       <description>Le projet AF Filières vise en premier lieu à fournir aux régions françaises un outil de gestion durable des filières biomasse (filières forêt-bois, agricoles et alimentaires), cohérent avec la vision nationale, à travers l’analyse systématique des flux de matières qu’elles mobilisent. Ce cœur de projet est complété par (i) des cas d’étude de couplage entre flux de matières, chaînes de valeur, emplois et pressions sur l’environnement et (ii) des tests de bilans matières infra-régionaux en Auvergne-Rhône-Alpes.</description>
       <guid isPermaLink="false">2b59f2230694afb69acb27f43d21f7f4041becbca1f0cb8e3d67790f69188c6a</guid>
       <pubDate>Wed, 25 Nov 2026 23:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Équipes mobiles en psychiatrie : 9 modèles, trouvez le vôtre</title>
-      <link>https://www.anap.fr/s/article/equipes-mobiles-en-psychiatrie-9-modeles-trouvez-le-votre</link>
-      <description>Quel modèle d’équipe mobile choisir ? Comment la dimensionner ? Comment l’articuler avec le CMP ? Pour aider les établissements qui créent ou restructurent une équipe mobile en psychiatrie, l’Anap publie un guide qui présente 9 modèles éprouvés, chacun illustré par un retour d’expérience de terrain.</description>
-      <guid isPermaLink="false">34f5fd0532c9e4ae122364992830d902e004ddc8d46e2d228fadb7406ab39eaf</guid>
-      <pubDate>Wed, 25 Nov 2026 16:29:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>Agir VSS Santé : l'application pour agir contre les violences sexistes et sexuelles au travail</title>
-      <link>https://www.anap.fr/s/article/agir-vss-sante-l-application-pour-agir-contre-les-violences-sexistes-et-sexuelles-au-travail</link>
-      <description>Gratuite et sans données personnelles, l'application mobile Agir VSS Santé donne à chaque professionnel des établissements sanitaires, sociaux et médico-sociaux les repères pour comprendre, réagir et orienter face aux violences sexistes et sexuelles au travail. Disponible sur iOS et Android.</description>
-      <guid isPermaLink="false">1e90dea57f11d0a564d6229c4c520707da275b0d1e11d787119c838d38a3b18d</guid>
-      <pubDate>Wed, 25 Nov 2026 16:23:05 +0000</pubDate>
     </item>
     <item>
       <title>Congrès des maires – Relations élus-Éducation nationale : en progrès mais peut mieux faire</title>
@@ -1046,13 +1186,6 @@
       <pubDate>Wed, 25 Nov 2026 12:32:58 +0000</pubDate>
     </item>
     <item>
-      <title>Comprendre le cadre juridique du Développement Durable en quelques minutes</title>
-      <link>https://www.anap.fr/s/article/comprendre-le-cadre-juridique-rse-en-quelques-minutes</link>
-      <description>Ces fiches rappellent le cadre juridique des principales réglementations Développement durable, actuelles et à venir, autour de 8 enjeux pour le secteur public et le secteur privé : les déchets, la restauration, l'énergie, la qualité de l’air intérieur, la mobilité, l'eau, la stratégie RSE, et les achats durables.</description>
-      <guid isPermaLink="false">095869384337e45ac36a0c5cb2709f1c6e385e3e260d8f0c0bc864e16e59a103</guid>
-      <pubDate>Wed, 25 Nov 2026 10:37:40 +0000</pubDate>
-    </item>
-    <item>
       <title>Caries du jeune enfant : la HAS associe les crèches et les PMI à la prévention</title>
       <link>https://www.lesprosdelapetiteenfance.fr/caries-du-jeune-enfant-la-has-associe-les-creches-a-la-prevention/</link>
       <description>Dans un communiqué publié le 23 novembre 2026, la Haute Autorité de santé (HAS) rappelle que la prévention des caries doit commencer dès l’apparition des premières dents. Et que les...</description>
@@ -1074,20 +1207,6 @@
       <pubDate>Tue, 24 Nov 2026 23:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Présidentielle 2027 : le tourisme veut peser dans le débat</title>
-      <link>https://www.adn-tourisme.fr/presidentielle-2027-le-tourisme-veut-peser-dans-le-debat/</link>
-      <description>Sept candidats à l’élection présidentielle attendus le 1er décembre prochain au Grand Oral Tourisme pour présenter leur vision et leurs engagements pour le prochain quinquennat.</description>
-      <guid isPermaLink="false">4fdc4045248ac3bd28527ca11919de3336835ee05115bc017231c913bd589db4</guid>
-      <pubDate>Tue, 24 Nov 2026 17:08:49 +0000</pubDate>
-    </item>
-    <item>
-      <title>Les Rendez-Vous juridiques de la Transition écologique</title>
-      <link>https://www.anap.fr/s/article/les-rendez-vous-juridiques-de-la-transition-ecologique</link>
-      <description>Actualités règlementaires, bonnes pratiques, conseils d’experts : face aux enjeux de la transition écologique, l’Anap vous propose une série de webinaires dédiés.</description>
-      <guid isPermaLink="false">b5f65da271c5aec1d66d271762c275b186fe4d684f243c1e539aeda92f509245</guid>
-      <pubDate>Tue, 24 Nov 2026 14:32:41 +0000</pubDate>
-    </item>
-    <item>
       <title>Salon des maires 2026 – "La situation de la jeunesse se dégrade à tous les niveaux", alerte l’Union nationale des missions locales</title>
       <link>https://www.banquedesterritoires.fr/la-situation-de-la-jeunesse-se-degrade-tous-les-niveaux-alerte-lunion-nationale-des-missions</link>
       <description>En marge du Congrès des maires et présidents d’intercommunalités de France, le président de l’Union nationale des missions locales, Stéphane Valli, a rappelé la hausse alarmante du chômage des jeunes et les difficultés aggravées qu’ils subissent sur fond d’inflation et d’une conjoncture économique dégradée.</description>
@@ -1107,13 +1226,6 @@
       <description>À force d’adapter leur projet aux attentes des financeurs, les organisations risquent-elles de perdre de vue ce qui les anime au départ ? Devenus incontournables dans le financement de l’action publique, les appels à projets imposent aux acteurs culturels et sociaux de jongler avec des injonctions contradictoires : coopérer tout en se faisant concurrence, innover tout en rentrant dans les cases. Joseph Petit décrypte les stratégies déployées pour décrocher des financements et interroge ce que ces dispositifs font aux projets, aux collectifs et à leur autonomie.</description>
       <guid isPermaLink="false">6f4ac166c368fcb13ac8df7d45641e401caf6a8636e4d3bc4cc9177efd300282</guid>
       <pubDate>Tue, 24 Nov 2026 13:27:24 +0000</pubDate>
-    </item>
-    <item>
-      <title>Mon Simulateur Ambulatoire</title>
-      <link>https://www.anap.fr/s/article/mon-simulateur-ambulatoire</link>
-      <description>Découvrez notre outil en ligne pour simuler une journée type en ambulatoire, visualiser les flux patients, tester différents scénarios et ajuster le dimensionnement en ressources. Une aide rapide pour optimiser l’organisation et améliorer la fluidité du parcours.</description>
-      <guid isPermaLink="false">5ab28ead887b45392b20189d61659c9a74484a82f1e90d0bc14e5a0496f8ad83</guid>
-      <pubDate>Tue, 24 Nov 2026 10:22:09 +0000</pubDate>
     </item>
     <item>
       <title>Les rivières à l’épreuve du changement climatique - Agir pour l’adaptation et la résilience</title>
@@ -1191,13 +1303,6 @@
       <description>Dans son premier rapport, la déléguée à la protection des enfants à l'école met en exergue les difficultés posées par la juxtaposition des temps scolaire et périscolaire dans le traitement des violences à l'école. Elle demande une coopération renforcée entre Éducation nationale et collectivités pour faire cesser une situation incompréhensible aux yeux des parents.</description>
       <guid isPermaLink="false">35db46bfbbb354d4e57a63f1609fb75b8286a25caab0e5cad2aaa7d47e882403</guid>
       <pubDate>Mon, 23 Nov 2026 09:37:22 +0000</pubDate>
-    </item>
-    <item>
-      <title>Systèmes d’information des ressources humaines : panorama des solutions du marché</title>
-      <link>https://www.anap.fr/s/article/sirh-panorama-solutions</link>
-      <description>Ayez une vision d’ensemble des solutions SIRH disponibles sur le marché avec la nouvelle édition de notre panorama. 20 solutions, 50 fonctionnalités, 10 domaines : de quoi repérer rapidement les offres adaptées à vos besoins et préparer votre projet SIRH.</description>
-      <guid isPermaLink="false">a3d1a8f434beaffc2ef143d3df7734cefd5839fbdf920b8de5ab01a09e30ddad</guid>
-      <pubDate>Mon, 23 Nov 2026 09:11:29 +0000</pubDate>
     </item>
     <item>
       <title>Stéphanie Rist veut faire des crèches familiales une solution d’avenir</title>
@@ -1347,13 +1452,6 @@
       <pubDate>Tue, 17 Nov 2026 23:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Webinaire : Activité et territoires d'intervention HAD : maîtrisez les outils nationaux</title>
-      <link>https://www.anap.fr/s/article/webinaire-activite-et-territoires-d-intervention</link>
-      <description>Analyse des données, compréhension des territoires et perspectives de développement : un webinaire pour mieux piloter l'activité de votre structure d'HAD.</description>
-      <guid isPermaLink="false">ba7f705485775bee4fd4da5e7059eb5c3f1618dc2e09970ae77f8c1c4785e13a</guid>
-      <pubDate>Tue, 17 Nov 2026 16:51:03 +0000</pubDate>
-    </item>
-    <item>
       <title>Santé mentale des enfants : l'Unicef alerte sur l'impact de la précarité et des violences</title>
       <link>https://www.banquedesterritoires.fr/sante-mentale-des-enfants-lunicef-alerte-sur-limpact-de-la-precarite-et-des-violences</link>
       <description>Précarité, violence, manque de soutien… tout cela a "des impacts très nets" sur la santé mentale des jeunes, selon un rapport dévoilé ce mardi 17 novembre par Unicef France, qui rappelle qu'un enfant sur trois présente au moins une difficulté psychique élevée.</description>
@@ -1422,20 +1520,6 @@
       <description>La décision d'exécution (UE) 2018/896 de la Commission, établissant la méthode de calcul de la consommation annuelle de sacs en plastique légers et modifiant la décision 2005/270/CE, impose aux États membres de calculer et déclarer leurs données sur la consommation annuelle de sacs en plastique légers sur leur territoire. Ce rapport présente ainsi l' estimation de la quantité annuelle, sur l'année 2024, de sacs en plastique légers consommés en France qui a été déclarée à la Commission européenne conformément à cette décision 2005/270/CE modifiée. L'objectif de cette déclaration est de suivre la performance des Etats membres par rapport à l'exigence de réduction de la directive (UE) 2015/720. En effet, la directive (UE) 2015/720, modifiant la directive 94/62/CE en ce qui concerne la réduction de la consommation de sacs en plastique légers (épaisseur inférieure à 50 microns), impose aux États membres de prendre des mesures pour réduire durablement la consommation de sacs en plastique légers sur leur territoire. Ces mesures sont destinées à ne pas dépasser un certain nombre de sacs en plastique légers par personne et par an, ou un objectif équivalent exprimé en poids.</description>
       <guid isPermaLink="false">0a5f0cd87c0f5ff1b5dfd370d91e52e0b09bd8be0a8b7d23ba30ccadc590e95f</guid>
       <pubDate>Mon, 16 Nov 2026 23:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>La Communication Alternative et Améliorée (CAA)</title>
-      <link>https://www.anap.fr/s/article/communication-alternative-adaptee-caa</link>
-      <description>Depuis juin 2025, la communication alternative et améliorée (CAA) est obligatoire dans tous les ESMS. Pour accompagner les établissements à structurer et déployer cette démarche, l'Anap publie un guide pratique accompagné d’un autodiagnostic, d'outils concrets, et de bonnes pratiques.</description>
-      <guid isPermaLink="false">7db71e7e9e1ebcfb1cb7d4448139aa5d4d5c9c59f53e91f18f6be452cd135a48</guid>
-      <pubDate>Mon, 16 Nov 2026 15:24:26 +0000</pubDate>
-    </item>
-    <item>
-      <title>Conférence Soins critiques et crise sanitaire : quels enseignements organisationnels au niveau européen ?</title>
-      <link>https://www.anap.fr/s/article/conference-soins-critiques-et-crise-sanitaire-quels-enseignements-organisationnels-au-niveau-europeen</link>
-      <description>Le 16 juin 2022 a eu lieu la conférence Soins critiques et crise sanitaire : quels enseignements organisationnels au niveau européen ?. Professionnels et experts ont confronté leurs expériences de la gestion de la crise sanitaire. Une belle façon d’initier une communauté européenne des soins critiques !</description>
-      <guid isPermaLink="false">dcd2b9f2aaa9364fa0acffe7b69331927ebcab452df3656a44d4eaa3914f2bc7</guid>
-      <pubDate>Mon, 16 Nov 2026 14:36:08 +0000</pubDate>
     </item>
     <item>
       <title>"On ne peut pas en rester là" : les régions remettent la pression sur l'État en matière d'orientation</title>
@@ -1543,27 +1627,6 @@
       <pubDate>Thu, 12 Nov 2026 14:46:03 +0000</pubDate>
     </item>
     <item>
-      <title>Appui terrain – Moins de carbone, plus d’économies</title>
-      <link>https://www.anap.fr/s/article/appui-terrain-moins-de-carbone-plus-d-economies</link>
-      <description>Et si la transition écologique devenait un levier d’économies pour votre établissement ? L’Anap vous accompagne pendant environ deux mois pour bâtir une feuille de route chiffrée et priorisée, qui conjugue gains financiers et bénéfices environnementaux.</description>
-      <guid isPermaLink="false">3d748f259b0cf9af18e853a983625962a6490242fca5bc5a45bdbc2a62629ff8</guid>
-      <pubDate>Thu, 12 Nov 2026 13:16:43 +0000</pubDate>
-    </item>
-    <item>
-      <title>Transition écologique à l’hôpital : 17 actions rentables</title>
-      <link>https://www.anap.fr/s/article/transition-ecologique-hopital-17-actions-rentables</link>
-      <description>Économies estimées, investissements, retour sur investissement : 17 actions chiffrées pour concilier transition écologique et équilibre budgétaire.</description>
-      <guid isPermaLink="false">6d43a285d5fbf47f61fe006644a5a2f89915ac9109065daad4cfe2607d3bd965</guid>
-      <pubDate>Thu, 12 Nov 2026 13:14:52 +0000</pubDate>
-    </item>
-    <item>
-      <title>Transition écologique : jusqu’à 1,5 million d’euros d’économies par an pour un hôpital</title>
-      <link>https://www.anap.fr/s/article/transition-ecologique-jusqu-a-1-5-million-d-euros-d-economies-par-an-pour-un-hopital</link>
-      <description>L’Anap lance un accompagnement collectif et met à disposition une infographie et une plateforme de financements pour aider les établissements à réduire leurs dépenses et leurs émissions.</description>
-      <guid isPermaLink="false">ffb2062ac52e6ae290cef21d9eabd69be369a6cca4aaf4b9339ae457f125462a</guid>
-      <pubDate>Thu, 12 Nov 2026 13:13:23 +0000</pubDate>
-    </item>
-    <item>
       <title>Baisse démographique : les classes multiniveaux en passe de devenir majoritaires</title>
       <link>https://www.banquedesterritoires.fr/baisse-demographique-les-classes-multiniveaux-en-passe-de-devenir-majoritaires</link>
       <description>Selon un rapport de l'IGÉSR, les classes multiniveaux représentent déjà près de la moitié des classes en France et devraient devenir majoritaires avec la baisse démographique. L'inspection invite le ministère de l'Éducation nationale et les collectivités à penser cette forme scolaire encore institutionnellement invisible.</description>
@@ -1606,13 +1669,6 @@
       <pubDate>Wed, 11 Nov 2026 23:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Appui terrain : Développer l’hospitalisation de jour en SMR</title>
-      <link>https://www.anap.fr/s/article/appui-terrain-hospitalisation-jour-smr-reforme</link>
-      <description>Obligatoire dans le cadre de la réforme, l’Anap vous accompagne pour développer une offre d’hospitalisation partielle en SMR. L’Anap vous propose un appui terrain pour structurer votre projet, intégrer les normes et obligations légales liées à la réforme.</description>
-      <guid isPermaLink="false">ad774e00f540c187b421b2ba818a2134d271ecc9ab540261cb31502aff9da6b7</guid>
-      <pubDate>Tue, 10 Nov 2026 16:16:37 +0000</pubDate>
-    </item>
-    <item>
       <title>Placement des enfants confiés à l’aide sociale à l’enfance en dehors de leur département d’origine</title>
       <link>https://igas.gouv.fr/placement-des-enfants-confies-laide-sociale-lenfance-en-dehors-de-leur-departement-dorigine</link>
       <description>L’Inspection générale des affaires sociales a réalisé une mission de contrôle thématique dans cinq départements, portant sur les enfants confiés à l’aide sociale à l’enfance (ASE) et accueillis hors du département auquel ils ont été confiés.</description>
@@ -1632,20 +1688,6 @@
       <description>Dans un rapport soulignant les limites du système socio-fiscal français par rapport à la diversité de situations que connaissent les jeunes adultes d'aujourd'hui, le Conseil de la famille du HCFEA formule des propositions pour ouvrir davantage le bénéfice de certaines aides aux jeunes qui en auraient le plus besoin.</description>
       <guid isPermaLink="false">c56fab39cd7e024b0873a00f7a5774ba4650655ae7348e7c50cae982539e48ac</guid>
       <pubDate>Tue, 10 Nov 2026 14:35:11 +0000</pubDate>
-    </item>
-    <item>
-      <title>Renforcer l'activité physique et sportive en ESSMS</title>
-      <link>https://www.anap.fr/s/article/R%C3%A9f%C3%A9rent-activit%C3%A9-sportive-et-physique-en-ESSMS</link>
-      <description>Découvrez une boîte à outils et deux livrets co-construits avec plus de 300 référents APS pour accompagner le déploiement de l’activité physique dans les établissements : affiches, modèles, fiches pratiques, FAQ interactive et ressources partenaires à découvrir.</description>
-      <guid isPermaLink="false">e10b1ca694b9e809a44a73add019658079da4ed6e253fe66fb79fe338afd7866</guid>
-      <pubDate>Tue, 10 Nov 2026 13:17:24 +0000</pubDate>
-    </item>
-    <item>
-      <title>Activité physique et sportive (APS) : des ressources pour accompagner les ESSMS</title>
-      <link>https://www.anap.fr/s/article/Activit%C3%A9-physique-et-sportive-APS-des-ressources-pour-accompagner-les-ESSMS</link>
-      <description>Sous le pilotage de la direction générale de la cohésion sociale (DGCS) et de la direction des sports, l’Anap accompagne le déploiement de l’APS dans l’ensemble des ESSMS avec des ressources, un webinaire et la création d’une communauté nationale des référents sport.</description>
-      <guid isPermaLink="false">5a5326f98be9cf77c5f713f77edbbaad31266c53f2436b2851037c2ec663e6aa</guid>
-      <pubDate>Tue, 10 Nov 2026 13:14:57 +0000</pubDate>
     </item>
     <item>
       <title>Appel à projets Mission Nature</title>
@@ -2031,20 +2073,6 @@
       <description>France Universités juge "un premier pas" les annonces faites le 26 octobre 2026 par les ministres de l'Éducation nationale et de l'Enseignement supérieur, en réponse au mouvement des lycéens et des étudiants (voir notre article du 27 octobre). Dans un communiqué publié le 28 octobre, l'association…</description>
       <guid isPermaLink="false">74d4ed1165745a37748bd71ebeeb9e2c8fdfb627f32472391027d93f02888915</guid>
       <pubDate>Wed, 28 Oct 2026 15:07:13 +0000</pubDate>
-    </item>
-    <item>
-      <title>Les élèves du primaire se sentent bien dans leur école</title>
-      <link>https://www.banquedesterritoires.fr/les-eleves-du-primaire-se-sentent-bien-dans-leur-ecole</link>
-      <description>Une immense majorité des élèves de CE2, CM1 et CM2 se sentent bien dans leur école, qu'elle soit publique ou privée, en éducation prioritaire ou non. La cantine est généralement appréciée, ce qui n'est pas le cas des toilettes.</description>
-      <guid isPermaLink="false">4e0763df3d801fead2ba9c89bb0453e51e5a8e2821c43dec3bc7d42a4343473a</guid>
-      <pubDate>Wed, 28 Oct 2026 10:23:39 +0000</pubDate>
-    </item>
-    <item>
-      <title>OBSCAMe(+), mieux comprendre les captures accidentelles de mammifères marins et autres espèces protégées par les fileyeurs et chalutiers du golfe de Gascogne</title>
-      <link>https://ofb.gouv.fr/obscame-mieux-comprendre-les-captures-accidentelles-de-mammiferes-marins-et-autres-especes</link>
-      <description>OBSCAMe(+), mieux comprendre les captures accidentelles de mammifères marins et autres espèces protégées par les fileyeurs et chalutiers du golfe de Gascogne Activé Atlantique Face aux échouages et captures accidentelles de mammifères marins dans les eaux hexagonales françaises, il est urgent de mieux les comprendre pour agir et les réduire. L’Office français de la biodiversité (OFB) est engagé dans la recherche de solutions pour limiter l’impact de ces interactions sur les espèces protégées et l’activité de pêche maritime. Le programme OBSCAMe+ fait appel à des caméras embarquées sur les fileyeurs et les chalutiers du golfe de Gascogne pour mieux comprendre le phénomène de captures accidentelles de mammifères marins et d'autres espèces marines protégées. France hexagonale OBSCAMe(+), mieux comprendre les captures accidentelles de mammifères marins et autres espèces protégées par les fileyeurs et chalutiers du golfe de Gascogne Le programme OBSCAMe+ fait appel à des caméras embarquées sur les fileyeurs et les chalutiers du golfe de Gascogne pour mieux comprendre le phénomène Aller plus loin Plan d'action national pour réduire les captures accidentelles de petits cétacés dans le golfe de Gascogne (mer.gouv.fr) (ouverture dans une nouvelle fenêtre) Les espèces marines protégées en France - Identification et régime juridique Guides et protocoles L’objectif de ce guide est de fournir un outil de terrain pratique pour aider les agents de contrôle dans l’exercice de leurs missions de police de l’environnement en mer. Il répertorie l’ensemble des espèces marines protégées en droit français (hors les oiseaux), sous forme de fiches donnant des éléments d'identification des espèces et leur régime juridique. À disposition : le guide en intégral, ainsi que les parties découpées par</description>
-      <guid isPermaLink="false">f4e95080f7ac7c15355b8023ffee92709c6d5a7cae769dedda8ba312f1163f10</guid>
-      <pubDate>Wed, 28 Oct 2026 10:00:48 +0000</pubDate>
     </item>
     <item>
       <title>Référentiel par catégorie de produit (RCP) d'un service de diffusion et distribution vidéo</title>
@@ -2866,20 +2894,6 @@
       <pubDate>Wed, 26 Aug 2026 22:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Région Grand Est : structuration d'une communauté numérique responsable</title>
-      <link>https://librairie.ademe.fr/societe-et-politiques-publiques/9530-region-grand-est-structuration-d-une-communaute-numerique-responsable.html</link>
-      <description>La Région Grand Est fait figure de territoire pilote du programme Alt Impact, co-porté par l’ADEME, le CNRS et l’INRIA pour aider les acteurs à maîtriser les impacts du numérique. Ce programme permet d’accompagner et de financer un poste de chargée de mission numérique responsable au sein de la Région pour trois ans (2025-2028). L'objectif est de lancer une dynamique régionale autour du numérique responsable afin de structurer une communauté d’acteurs et de promouvoir la thématique au niveau régional.</description>
-      <guid isPermaLink="false">6037572a61911d5857c30278e46217cc8ddffc0f6393fb26328b26f860a51458</guid>
-      <pubDate>Wed, 26 Aug 2026 22:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>La Rochelle : feuille de route sobriété numérique</title>
-      <link>https://librairie.ademe.fr/societe-et-politiques-publiques/9531-la-rochelle-feuille-de-route-sobriete-numerique.html</link>
-      <description>Pour atteindre la neutralité carbone en 2040 et respecter la loi REEN, l’agglomération de La Rochelle a lancé en 2024 une Stratégie numérique responsable au sein de laquelle la sobriété numérique constitue l’un des 6 axes. Ce retour d'expérience présente le contenu de la feuille de route sobriété numérique et le bilan des actions menées.</description>
-      <guid isPermaLink="false">2f83d5c6d1ad09c492bae637ce7781de8ef324d8b13e7ef076087674851e46f2</guid>
-      <pubDate>Wed, 26 Aug 2026 22:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Etude faisabilité pour l'utilisation de scanners enterrés pour suivi biodiversité des sols après phytoremédiation</title>
       <link>https://librairie.ademe.fr/urbanisme-territoires-et-sols/9526-etude-faisabilite-pour-l-utilisation-de-scanners-enterres-pour-suivi-biodiversite-des-sols-apres-phytoremediation.html</link>
       <description>Dans le contexte des sites et sols pollués (SSP), l'évaluation des trajectoires de restauration repose encore largement sur des indicateurs physico-chimiques, qui ne permettent pas toujours d'apprécier la récupération du fonctionnement biologique des sols. L'intégration d'indicateurs biologiques robustes constitue ainsi un enjeu majeur pour l'évaluation écologique des sols restaurés. Le projet CASCA a pour objectif de développer une méthode automatisée et non invasive de suivi de l'activité biologique des sols fondée sur l'imagerie optique in situ couplée à des approches d'intelligence artificielle. Le dispositif repose sur l'utilisation de scanners optiques enterrés permettant l'acquisition répétée d'images haute résolution directement dans la matrice du sol. Les images sont ensuite traitées par un pipeline automatisé combinant détection des changements entre images successives, extraction d'imagettes candidates et classification supervisée par apprentissage profond afin d'identifier les organismes présents. Les développements méthodologiques se sont appuyés sur une base de données de plus de cent mille imagettes annotées couvrant plusieurs dizaines de classes d'invertébrés du sol. Cette approche permet de transformer des images brutes acquises à haute fréquence temporelle en occurrences biologiques exploitables pour l'analyse écologique. Elle ouvre ainsi la possibilité de documenter de manière continue les dynamiques d'activité des communautés édaphiques, leurs variations saisonnières et leur réponse aux conditions environnementales locales. L'application du dispositif sur le site de Saint-Laurent-le-Minier ayant fait l'objet d'une réhabilitation écologique en 2019 constitue un premier cas d'étude permettant d'explorer plusieurs dimensions de la trajectoire de restaur</description>
@@ -3566,10 +3580,10 @@
       <pubDate>Sun, 22 Mar 2026 23:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>RAM2S - Analyses pour étudier l'impact des infrastructures sur l'environnement, avec des terrains d'expérimentation prévus</title>
-      <link>https://librairie.ademe.fr/urbanisme-territoires-et-sols/9162-ram2s-analyses-pour-etudier-l-impact-des-infrastructures-sur-l-environnement-avec-des-terrains-d-experimentation-prevus.html</link>
-      <description>Devant les défis complexes associant les aspects socio-économiques, environnementaux et techniques, le projet RAM2S (Risques Associés aux Mouvements de Sols et Solutions) vise à approfondir l'analyse de la vulnérabilité des constructions. L’objectif est de cibler les bâtiments à risque tout en élaborant des stratégies appropriées de remédiation et/ou de prévention, permettant ainsi d’anticiper de manière optimale les solutions nécessaires.</description>
-      <guid isPermaLink="false">95c4e9f78a32e7b8b90a1cc8622c5c6e6964d8a8e61db8642cbc872a6657eb50</guid>
+      <title>IRGAK - Développement d'une solution reposant sur l'inhibition du RGA par fixation d'ions potassium</title>
+      <link>https://librairie.ademe.fr/urbanisme-territoires-et-sols/9161-irgak-developpement-d-une-solution-reposant-sur-l-inhibition-du-rga-par-fixation-d-ions-potassium.html</link>
+      <description>L’objectif du projet est le développement d’une solution de traitement de sol à base d’eau et sulfate de potassium dissous, une source de potassium disponible, peu coûteuse, utilisée comme fertilisant en agriculture biologique.</description>
+      <guid isPermaLink="false">3fd2cb1c8b0ea051b468aff568403c675b57c43e047292e42ae956b8f8a7f209</guid>
       <pubDate>Thu, 19 Mar 2026 23:00:00 +0000</pubDate>
     </item>
     <item>
@@ -3594,10 +3608,10 @@
       <pubDate>Thu, 19 Mar 2026 23:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>IRGAK - Développement d'une solution reposant sur l'inhibition du RGA par fixation d'ions potassium</title>
-      <link>https://librairie.ademe.fr/urbanisme-territoires-et-sols/9161-irgak-developpement-d-une-solution-reposant-sur-l-inhibition-du-rga-par-fixation-d-ions-potassium.html</link>
-      <description>L’objectif du projet est le développement d’une solution de traitement de sol à base d’eau et sulfate de potassium dissous, une source de potassium disponible, peu coûteuse, utilisée comme fertilisant en agriculture biologique.</description>
-      <guid isPermaLink="false">3fd2cb1c8b0ea051b468aff568403c675b57c43e047292e42ae956b8f8a7f209</guid>
+      <title>RAM2S - Analyses pour étudier l'impact des infrastructures sur l'environnement, avec des terrains d'expérimentation prévus</title>
+      <link>https://librairie.ademe.fr/urbanisme-territoires-et-sols/9162-ram2s-analyses-pour-etudier-l-impact-des-infrastructures-sur-l-environnement-avec-des-terrains-d-experimentation-prevus.html</link>
+      <description>Devant les défis complexes associant les aspects socio-économiques, environnementaux et techniques, le projet RAM2S (Risques Associés aux Mouvements de Sols et Solutions) vise à approfondir l'analyse de la vulnérabilité des constructions. L’objectif est de cibler les bâtiments à risque tout en élaborant des stratégies appropriées de remédiation et/ou de prévention, permettant ainsi d’anticiper de manière optimale les solutions nécessaires.</description>
+      <guid isPermaLink="false">95c4e9f78a32e7b8b90a1cc8622c5c6e6964d8a8e61db8642cbc872a6657eb50</guid>
       <pubDate>Thu, 19 Mar 2026 23:00:00 +0000</pubDate>
     </item>
     <item>
@@ -3605,13 +3619,6 @@
       <link>https://librairie.ademe.fr/urbanisme-territoires-et-sols/9163-remed-rga-developpement-d-outil-d-aide-a-la-decision-pour-choisir-les-meilleures-solutions-de-prevention-remediation-du-rga.html</link>
       <description>Le projet a pour objectif de réduire les dégradations sur les constructions avec des structures/fondations vieillissantes et une multiplication/intensification des sollicitations liées aux variations hydriques du sol support.</description>
       <guid isPermaLink="false">50cb2944efaa57fa8b58d41eaa558b5b1fc8b48aeb66edeecdfebd7b71fa9c9a</guid>
-      <pubDate>Thu, 19 Mar 2026 23:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>SAFE RGA - Solutions innovantes d'Adaptation du bâti exposé à la sécheresse Face à l'Expansion du phénomène de RGA</title>
-      <link>https://librairie.ademe.fr/urbanisme-territoires-et-sols/9164-safe-rga-solutions-innovantes-d-adaptation-du-bati-expose-a-la-secheresse-face-a-l-expansion-du-phenomene-de-rga.html</link>
-      <description>Le projet vise à développer de nouvelles solutions innovantes pour l’adaptation des maisons exposées au RGA face au sécheresses de plus en plus intenses, longues et récurrentes sous l’effet du changement climatique.</description>
-      <guid isPermaLink="false">c5cb24f6c167460ce14f2cb8662ed21cd8da77b1fe2b7fcfef98c4310c5ff682</guid>
       <pubDate>Thu, 19 Mar 2026 23:00:00 +0000</pubDate>
     </item>
     <item>

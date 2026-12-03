@@ -8,7 +8,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>fr</language>
-    <lastBuildDate>Tue, 01 Dec 2026 15:22:14 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 15:28:55 +0000</lastBuildDate>
+    <item>
+      <title>Santé mentale des jeunes : les MJC et les PAEJ concluent un partenariat national</title>
+      <link>https://www.banquedesterritoires.fr/sante-mentale-des-jeunes-les-mjc-et-les-paej-concluent-un-partenariat-national</link>
+      <description>MJC de France et l'Association nationale des Points accueil-écoute jeunes (ANPAEJ) ont annoncé dans un communiqué commun avoir signé, le 26 novembre 2026, une convention de partenariat visant à "renforcer leurs coopérations dans les territoires", alors que la santé mentale est grande cause nationale…</description>
+      <guid isPermaLink="false">2f31c6544bf98cafa31d0ac02ac4acb4a58b89c4800a629c113a65b31884f7e0</guid>
+      <pubDate>Wed, 02 Dec 2026 15:28:55 +0000</pubDate>
+    </item>
     <item>
       <title>Lycées bloqués : ce que l'inspection générale attend des régions et des préfectures</title>
       <link>https://www.banquedesterritoires.fr/lycees-bloques-ce-que-linspection-generale-attend-des-regions-et-des-prefectures</link>
@@ -302,13 +309,6 @@
       <description>France Universités juge "un premier pas" les annonces faites le 26 octobre 2026 par les ministres de l'Éducation nationale et de l'Enseignement supérieur, en réponse au mouvement des lycéens et des étudiants (voir notre article du 27 octobre). Dans un communiqué publié le 28 octobre, l'association…</description>
       <guid isPermaLink="false">74d4ed1165745a37748bd71ebeeb9e2c8fdfb627f32472391027d93f02888915</guid>
       <pubDate>Wed, 28 Oct 2026 15:07:13 +0000</pubDate>
-    </item>
-    <item>
-      <title>Les élèves du primaire se sentent bien dans leur école</title>
-      <link>https://www.banquedesterritoires.fr/les-eleves-du-primaire-se-sentent-bien-dans-leur-ecole</link>
-      <description>Une immense majorité des élèves de CE2, CM1 et CM2 se sentent bien dans leur école, qu'elle soit publique ou privée, en éducation prioritaire ou non. La cantine est généralement appréciée, ce qui n'est pas le cas des toilettes.</description>
-      <guid isPermaLink="false">4e0763df3d801fead2ba9c89bb0453e51e5a8e2821c43dec3bc7d42a4343473a</guid>
-      <pubDate>Wed, 28 Oct 2026 10:23:39 +0000</pubDate>
     </item>
   </channel>
 </rss>

@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-02T02:38:04.787834+00:00",
+  "generated_at": "2026-12-03T02:24:21.938900+00:00",
   "sites_total": 17,
   "sites_ok": 17,
   "sites_error": 0,
   "sites_warning": 1,
-  "new_items": 10,
-  "merged_items": 544,
+  "new_items": 74,
+  "merged_items": 545,
   "themes": [
     "ANTIGUA",
     "Club RCB",
@@ -95,7 +95,7 @@
       "render": false,
       "status": "ok",
       "method": "flux officiel",
-      "items": 13,
+      "items": 12,
       "feed": "office-fran-ais-de-la-biodiversit.xml",
       "source_feed": "https://ofb.gouv.fr/rss.xml",
       "warnings": []
@@ -151,7 +151,7 @@
       "render": false,
       "status": "ok",
       "method": "flux détecté",
-      "items": 31,
+      "items": 32,
       "feed": "pros-petite-enfance.xml",
       "source_feed": "https://www.lesprosdelapetiteenfance.fr/actualites/feed/",
       "warnings": []
@@ -195,7 +195,7 @@
       "render": true,
       "status": "ok",
       "method": "plan de site",
-      "items": 59,
+      "items": 60,
       "feed": "anap.xml",
       "source_feed": "",
       "warnings": []
@@ -223,7 +223,7 @@
       "render": false,
       "status": "ok",
       "method": "flux officiel",
-      "items": 40,
+      "items": 41,
       "feed": "igas.xml",
       "source_feed": "https://igas.gouv.fr/rss.xml",
       "warnings": []
@@ -241,7 +241,7 @@
       "feed": "localtis-publics-fragiles.xml",
       "source_feed": "https://www.banquedesterritoires.fr/flux/publics-fragiles/localtis.xml",
       "warnings": [
-        "rien de neuf depuis 971 jours (seuil : 60)"
+        "rien de neuf depuis 972 jours (seuil : 60)"
       ]
     },
     {

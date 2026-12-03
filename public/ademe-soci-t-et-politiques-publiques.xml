@@ -8,7 +8,21 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>fr</language>
-    <lastBuildDate>Mon, 23 Nov 2026 23:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 23:00:00 +0000</lastBuildDate>
+    <item>
+      <title>The energy strategies of US BIG TECH companies</title>
+      <link>https://librairie.ademe.fr/societe-et-politiques-publiques/9811-the-energy-strategies-of-us-big-tech-companies.html</link>
+      <description>The AI revolution is profoundly reshaping the relationship between the digital and energy sectors. Long regarded as mere electricity consumers, major US technology companies (Google, Microsoft, Amazon, Meta, xAI and OpenAI, among others) now face a new strategic challenge: securing access to growing volumes of electricity to support the development of their digital infrastructure and AI capabilities. Beyond the question of supplying data centres with electricity, this report examines how the role of major technology companies within energy systems is changing. One of the study's principal findings is that Big Tech's influence now extends beyond the electricity generation market alone. These companies are assuming an increasingly important role in smart grid management and flexibility: demand forecasting and reduction, grid optimisation, distributed energy resource management, energy platforms and planning tools. They are also increasingly participating in electricity markets to adjust their power procurement, integrate their data centres more effectively into the grid and potentially generate revenue from these activities in the longer term.</description>
+      <guid isPermaLink="false">ed0bfb47675e4cc3b72d13d36aa451149235c3a2eba9e715fffb19e5c4a906ad</guid>
+      <pubDate>Tue, 01 Dec 2026 23:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Technical and economic analysis of low-tech industrial sectors in the western mediterranean. Executive summary</title>
+      <link>https://librairie.ademe.fr/societe-et-politiques-publiques/9815-technical-and-economic-analysis-of-low-tech-industrial-sectors-in-the-western-mediterranean-executive-summary.html</link>
+      <description>La Méditerranée est confrontée à des défis climatiques et environnementaux majeurs : réchauffement accéléré, raréfaction des ressources en eau, pollution plastique, dépendance aux énergies fossiles et aux importations. Dans ce contexte, cette étude explore des alternatives industrielles durables à travers des initiatives dites low-tech . Parmi plus de cent projets pouvant entrer dans cette catégorisation d’industrie low-tech, identifiés dans les neuf pays considérés (Algérie, Croatie, Espagne, France, Italie, Malte, Maroc, Slovénie, Tunisie), cette étude analyse six projets emblématiques respectant les principes de durabilité, d’accessibilité et d’utilité sociale et couvrant des secteurs clés comme la gestion de l’eau, l’énergie, le textile, l’agroalimentaire ou la construction. Elle évalue leur capacité à répondre aux enjeux de transition écologique, de résilience territoriale et d’autonomie économique. Les 6 projets sont : APOC - Réutilisation des eaux usées traitées pour l'agriculture dans une démarche low-tech - Tunisie FAREDEIC - Équipements solaires - Analyse technique et économique de filières industrielles low-tech - Maroc FOODTOPIA - Économie de la coopération alimentaire dans une démarche low-tech - Espagne KNOF - Économie circulaire dans une démarche low-tech - Slovénie KSAR TAFILELT - Aménagement urbain dans une démarche low-tech - Algérie VIRGOCOOP - Coopérative citoyenne de production de fibres textiles durables - France</description>
+      <guid isPermaLink="false">8a32216d055ad84ed1e811ac65c96905e28abbe5b5b31e2e239b82c627d94338</guid>
+      <pubDate>Tue, 01 Dec 2026 23:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Le climat change, les activités physiques et le sport aussi. Adaptons-nous dès aujourd'hui !</title>
       <link>https://librairie.ademe.fr/urbanisme-territoires-et-sols/9795-le-climat-change-les-activites-physiques-et-le-sport-aussi-adaptons-nous-des-aujourd-hui-.html</link>
@@ -413,20 +427,6 @@
       <link>https://librairie.ademe.fr/societe-et-politiques-publiques/9529-besancon-sobriete-energetique.html</link>
       <description>Depuis les années 2007 et à plus forte raison depuis la crise énergétique de 2022, la Ville et la Communauté Urbaine de Besançon ont adopté des mesures de réduction de la consommation d’énergie par la sobriété énergétique notamment. Aujourd’hui, la Ville de Besançon a les 5 étoiles du label Air Climat Energie du programme TETE. Ce retour d'expérience présente les actions et les retours sur cette politique de sobriété.</description>
       <guid isPermaLink="false">47c8489581e88dae6b0a8277107df5edaffc3f2f028a2a03f1fd9bd3e54779a2</guid>
-      <pubDate>Wed, 26 Aug 2026 22:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Région Grand Est : structuration d'une communauté numérique responsable</title>
-      <link>https://librairie.ademe.fr/societe-et-politiques-publiques/9530-region-grand-est-structuration-d-une-communaute-numerique-responsable.html</link>
-      <description>La Région Grand Est fait figure de territoire pilote du programme Alt Impact, co-porté par l’ADEME, le CNRS et l’INRIA pour aider les acteurs à maîtriser les impacts du numérique. Ce programme permet d’accompagner et de financer un poste de chargée de mission numérique responsable au sein de la Région pour trois ans (2025-2028). L'objectif est de lancer une dynamique régionale autour du numérique responsable afin de structurer une communauté d’acteurs et de promouvoir la thématique au niveau régional.</description>
-      <guid isPermaLink="false">6037572a61911d5857c30278e46217cc8ddffc0f6393fb26328b26f860a51458</guid>
-      <pubDate>Wed, 26 Aug 2026 22:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>La Rochelle : feuille de route sobriété numérique</title>
-      <link>https://librairie.ademe.fr/societe-et-politiques-publiques/9531-la-rochelle-feuille-de-route-sobriete-numerique.html</link>
-      <description>Pour atteindre la neutralité carbone en 2040 et respecter la loi REEN, l’agglomération de La Rochelle a lancé en 2024 une Stratégie numérique responsable au sein de laquelle la sobriété numérique constitue l’un des 6 axes. Ce retour d'expérience présente le contenu de la feuille de route sobriété numérique et le bilan des actions menées.</description>
-      <guid isPermaLink="false">2f83d5c6d1ad09c492bae637ce7781de8ef324d8b13e7ef076087674851e46f2</guid>
       <pubDate>Wed, 26 Aug 2026 22:00:00 +0000</pubDate>
     </item>
   </channel>
