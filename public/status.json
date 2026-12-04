@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-04T14:54:59.298400+00:00",
+  "generated_at": "2026-12-04T22:32:10.341901+00:00",
   "sites_total": 17,
   "sites_ok": 17,
   "sites_error": 0,
   "sites_warning": 1,
-  "new_items": 13,
-  "merged_items": 529,
+  "new_items": 5,
+  "merged_items": 526,
   "themes": [
     "ANTIGUA",
     "Club RCB",
@@ -123,7 +123,7 @@
       "render": false,
       "status": "ok",
       "method": "flux officiel",
-      "items": 20,
+      "items": 18,
       "feed": "enfance-jeunesse-veille-juridique.xml",
       "source_feed": "https://www.enfancejeunesseinfos.fr/tag/veille-juridique/feed/",
       "warnings": []
@@ -137,7 +137,7 @@
       "render": false,
       "status": "ok",
       "method": "flux officiel",
-      "items": 34,
+      "items": 33,
       "feed": "localtis-jeunesse-education-formation.xml",
       "source_feed": "https://www.banquedesterritoires.fr/flux/jeunesse-education-et-formation/localtis.xml",
       "warnings": []
@@ -195,7 +195,7 @@
       "render": true,
       "status": "ok",
       "method": "plan de site",
-      "items": 60,
+      "items": 57,
       "feed": "anap.xml",
       "source_feed": "",
       "warnings": []
