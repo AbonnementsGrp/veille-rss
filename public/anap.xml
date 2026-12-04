@@ -8,7 +8,49 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>fr</language>
-    <lastBuildDate>Wed, 02 Dec 2026 17:03:09 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 14:34:18 +0000</lastBuildDate>
+    <item>
+      <title>Blocs chirurgicaux : 3 jours pour gagner du temps opératoire</title>
+      <link>https://www.anap.fr/s/article/blocs-chirurgicaux-3-jours-pour-gagner-du-temps-operatoire</link>
+      <description>Une opportunité unique d’améliorer l’organisation et la performance de vos blocs. Bénéficiez d’un accompagnement par des experts et repartez avec des leviers opérationnels pour optimiser votre activité et fidéliser vos équipes.</description>
+      <guid isPermaLink="false">21dcf84394b7c950cbd009572ed422d1b84c010dc539aa0670e1604b60a7f451</guid>
+      <pubDate>Thu, 03 Dec 2026 14:34:18 +0000</pubDate>
+    </item>
+    <item>
+      <title>Le RDV des SAD : vous accompagner dans la mise en œuvre de la réforme</title>
+      <link>https://www.anap.fr/s/article/le-rdv-des-sad-vous-accompagner-dans-la-mise-en-oeuvre-de-la-reforme</link>
+      <description>Vous êtes concernés par la réforme des services autonomie à domicile (SAD) ? Inscrivez-vous pour découvrir des retours d’expériences inspirants et échanger entre pairs.</description>
+      <guid isPermaLink="false">15c46409025b5d50edf87c5eb7cd0c8ee0f1d98210195a45888cd22ed0857bab</guid>
+      <pubDate>Thu, 03 Dec 2026 13:36:30 +0000</pubDate>
+    </item>
+    <item>
+      <title>Achats hospitaliers et médico-sociaux : l'Anap lance la « Centrale des Centrales »</title>
+      <link>https://www.anap.fr/s/article/achats-hospitaliers-et-medico-sociaux-l-anap-lance-la-centrale-des--centrales</link>
+      <description>Vous cherchez une centrale d'achat pour votre établissement ? L'Anap lance « La Centrale des Centrales », un portail qui rassemble les offres de 20 centrales d'achat publiques et privées, nationales et régionales. Vous pouvez désormais comparer les offres, repérer les solutions proches de chez vous et choisir en toute connaissance de cause. Deux fiches pratiques vous aident aussi à construire votre stratégie de mutualisation.</description>
+      <guid isPermaLink="false">ef530f2f263a53ae161dc4e03403ea7bfca44e7edb9f0b0c4e13fb56d88dd8a7</guid>
+      <pubDate>Thu, 03 Dec 2026 13:03:17 +0000</pubDate>
+    </item>
+    <item>
+      <title>La Centrale des Centrales : 20 centrales d’achats réunies dans un portail unique</title>
+      <link>https://www.anap.fr/s/article/centrale-des-centrales-achats</link>
+      <description>Mutualiser ses achats, c’est de l’argent gagné. Pour la première fois, La Centrale des Centrales réunit au même endroit les offres de 20 centrales d’achats nationales et régionales. Deux fiches pratiques l’accompagnent pour passer du repérage des offres à une véritable stratégie de mutualisation.</description>
+      <guid isPermaLink="false">9d7285b6c2d15d27be26a7a64056968c2ae08e9e7cfca4b0201ba4119ee17a33</guid>
+      <pubDate>Thu, 03 Dec 2026 13:02:02 +0000</pubDate>
+    </item>
+    <item>
+      <title>Notes sur le prix des travaux pour les établissements pour personnes en situation de handicap</title>
+      <link>https://www.anap.fr/s/article/Note-prix-travaux-etablissements-handicap</link>
+      <description>Découvrez la deuxième note de conjoncture économique dédiée aux projets immobiliers d’établissements prenant en charge des personnes en situation de handicap.</description>
+      <guid isPermaLink="false">46d88eeffecb43686453482942decaa0b1d5e1f02a17b8489a9f0375de2b9a67</guid>
+      <pubDate>Thu, 03 Dec 2026 10:54:22 +0000</pubDate>
+    </item>
+    <item>
+      <title>Pensées Prospectives #11 - La lumière du jour</title>
+      <link>https://www.anap.fr/s/article/pensees-prospectives-11-la-lumiere-du-jour</link>
+      <description>Dédiés aux différents volets de la performance, pour accompagner la transformation des établissements sanitaires et médico-sociales.</description>
+      <guid isPermaLink="false">7a2098083406569d7231b80f627ab740e34bb1d03631f8dd019fc3b9989ce89f</guid>
+      <pubDate>Thu, 03 Dec 2026 09:22:19 +0000</pubDate>
+    </item>
     <item>
       <title>Réaliser un diagnostic QVT</title>
       <link>https://www.anap.fr/s/article/rse-publication-2135</link>
@@ -57,13 +99,6 @@
       <description>Outil excel permettant une analyse de l'organisation d'un service d'urgence à partir du recueil d'indicateurs de delais de passage et de ressources- Version 2016</description>
       <guid isPermaLink="false">aa9a4c8e3cfe84a1c65e92958448639122049a64784080addf17c48a3d7bdbf5</guid>
       <pubDate>Wed, 02 Dec 2026 16:35:47 +0000</pubDate>
-    </item>
-    <item>
-      <title>La Centrale des Centrales : 20 centrales d’achats réunies dans un portail unique</title>
-      <link>https://www.anap.fr/s/article/centrale-des-centrales-achats</link>
-      <description>Mutualiser ses achats, c’est de l’argent gagné. Pour la première fois, La Centrale des Centrales réunit au même endroit les offres de 20 centrales d’achats nationales et régionales. Deux fiches pratiques l’accompagnent pour passer du repérage des offres à une véritable stratégie de mutualisation.</description>
-      <guid isPermaLink="false">9d7285b6c2d15d27be26a7a64056968c2ae08e9e7cfca4b0201ba4119ee17a33</guid>
-      <pubDate>Wed, 02 Dec 2026 16:32:18 +0000</pubDate>
     </item>
     <item>
       <title>Nouvelle gouvernance et comptabilité analytique par pôles</title>
@@ -192,128 +227,128 @@
       <pubDate>Wed, 02 Dec 2026 15:48:51 +0000</pubDate>
     </item>
     <item>
-      <title>Urgences publication 2335</title>
+      <title>Retour d'expérience : Bénéfices d'un partenariat entre la Structure des Urgences, le Pôle Gérontologique et les partenaires extra-hospitaliers</title>
       <link>https://www.anap.fr/s/article/urgences-publication-2335</link>
-      <description>Source : ANAP - Actualités</description>
+      <description>Retour d'expérience dans le cadre du Cercle urgences organisé par l'Anap en 2018 : Bénéfices d'un partenariat entre la Structure des Urgences, le Pôle Gérontologique et les partenaires extra-hospitaliers - CH de Lisieux</description>
       <guid isPermaLink="false">f94776f45bb1f7effc71835b7216e1585065c7de0fa1327631a6935d4d637c0c</guid>
       <pubDate>Wed, 02 Dec 2026 15:45:05 +0000</pubDate>
     </item>
     <item>
-      <title>Urgences publication 2334</title>
+      <title>Exemple de mise en place d'une infirmière d'astreinte en EHPAD</title>
       <link>https://www.anap.fr/s/article/urgences-publication-2334</link>
-      <description>Source : ANAP - Actualités</description>
+      <description>Retour d'expérience dans le cadre du Cercle Urgence organisé par l'Anap en 2018 : Mise en place d'une infirmière d'astreinte en EHPAD - CH de Lourdes</description>
       <guid isPermaLink="false">8057d3d397bb7a679fad2c4f9ad0e7667560128a03b65543bd1baa06bf725408</guid>
       <pubDate>Wed, 02 Dec 2026 15:44:01 +0000</pubDate>
     </item>
     <item>
-      <title>Urgences publication 2333</title>
+      <title>Exemple de mise en place d'une fonction Cadre de flux aux urgences</title>
       <link>https://www.anap.fr/s/article/urgences-publication-2333</link>
-      <description>Source : ANAP - Actualités</description>
+      <description>Retour d'expérience du SAU du Havre dans le cadre du Cercle urgences organisé par l'Anap en 2018. "Mise en place d'une fonction de cadre de flux aux urgences"</description>
       <guid isPermaLink="false">39dd372a50472b96ef82166e71d6ee139e18f672cafc18a08f77247924a9134d</guid>
       <pubDate>Wed, 02 Dec 2026 15:43:30 +0000</pubDate>
     </item>
     <item>
-      <title>Urgences publication 2329</title>
+      <title>Restitution du Cercle Urgences : Améliorer ses relations internes et s'ouvrir sur son environnement</title>
       <link>https://www.anap.fr/s/article/urgences-publication-2329</link>
-      <description>Source : ANAP - Actualités</description>
+      <description>Le 2e cercle Solutions Durables, organisé le 2 juillet 2018, comprenait un atelier Urgences, qui a traité la problématique de l'amélioration des relations internes et de l'ouverture sur l'environnement.</description>
       <guid isPermaLink="false">62040ec2f73c783909cd31c3d69dd79cabeda05aa2b4e3084e0f2f45ce55e107</guid>
       <pubDate>Wed, 02 Dec 2026 15:42:50 +0000</pubDate>
     </item>
     <item>
-      <title>Consultation secretariat publication 2328</title>
+      <title>Restitution du Cercle Consultations : Pourquoi et comment améliorer les interactions opérationnelles avec les acteurs internes et externes ?</title>
       <link>https://www.anap.fr/s/article/consultation-secretariat-publication-2328</link>
-      <description>Source : ANAP - Actualités</description>
+      <description>Le 2e cercle Solutions Durables, organisé le 2 juillet 2018, comprenait un atelier Consultations externes, qui a traité la problématique de l'amélioration des interactions entre les acteurs internes et externes.</description>
       <guid isPermaLink="false">26063e8c7d74a569234e46b835758ede8a1e1b0dc1a7cb938ce1479f2597faf4</guid>
       <pubDate>Wed, 02 Dec 2026 15:42:12 +0000</pubDate>
     </item>
     <item>
-      <title>Pharma bio ste publication 2316</title>
+      <title>Evaluer et gérer les risques liés à la prise en charge médicamenteuse en établissement de santé</title>
       <link>https://www.anap.fr/s/article/pharma-bio-ste-publication-2316</link>
-      <description>Source : ANAP - Actualités</description>
+      <description>L'inter Diag médicament est un outil d'auto-évaluation et de gestion des risques liés à la prise en charge médicamenteuse des patients au niveau de l'Unité de Soins.</description>
       <guid isPermaLink="false">f293d3b748f563d1e5d9054d2f83bf00215f672e807777c38dddc951966bd1f5</guid>
       <pubDate>Wed, 02 Dec 2026 15:41:39 +0000</pubDate>
     </item>
     <item>
-      <title>Ressourceshumaines publication 2306</title>
+      <title>Outil de création d'un cycle de travail</title>
       <link>https://www.anap.fr/s/article/ressourceshumaines-publication-2306</link>
-      <description>Source : ANAP - Actualités</description>
+      <description>Dans le cadre de l'annualisation du temps de travail prévue par le Ségur de la Santé, l'Anap a adapté son outil de conception d'un cycle de travail. Pour concevoir et mettre en place des cycles de travail adaptés à l'organisation de l'activité de votre établissement.</description>
       <guid isPermaLink="false">dc8c420fa54f0159ae8ad8ff1f8dc449d73efd5ebb91a2acd06d8963d93cc2f6</guid>
       <pubDate>Wed, 02 Dec 2026 15:39:13 +0000</pubDate>
     </item>
     <item>
-      <title>Ressourceshumaines publication 2266</title>
+      <title>Modèle de charte de fonctionnement du service</title>
       <link>https://www.anap.fr/s/article/ressourceshumaines-publication-2266</link>
-      <description>Source : ANAP - Actualités</description>
+      <description>La charte a pour objet de régir les règles d'organisation et de fonctionnement du service et de mettre en place un « code de bonne conduite » transparent, équitable et applicable à tous les professionnels.</description>
       <guid isPermaLink="false">e8be91e4bbb49f2098e3d3474f2e6c66bbaed706b8752d0e55b2593990be046f</guid>
       <pubDate>Wed, 02 Dec 2026 15:38:17 +0000</pubDate>
     </item>
     <item>
-      <title>Urgences publication 2127</title>
+      <title>Urgences : exemples de démarches de circuit court</title>
       <link>https://www.anap.fr/s/article/urgences-publication-2127</link>
-      <description>Source : ANAP - Actualités</description>
+      <description>Retour d'expérience du CH Emile Durkheim d'Epinal et du CH de Nevers sur la mise en place et le fonctionnement du circuit court</description>
       <guid isPermaLink="false">654977de81e823776de45b9222e9bf2fbdbd0d02bc9ed5d878297b6124e8af10</guid>
       <pubDate>Wed, 02 Dec 2026 15:37:31 +0000</pubDate>
     </item>
     <item>
-      <title>Consultation secretariat publication 2118</title>
+      <title>Outil d'analyse détaillée des consultations externes</title>
       <link>https://www.anap.fr/s/article/consultation-secretariat-publication-2118</link>
-      <description>Source : ANAP - Actualités</description>
+      <description>Cet outil permet de réaliser un diagnostic détaillé de l'activité d'un point de consultations : activité réalisée, personnel affecté, profil des consultants, attractivité et typologie de patient . Une fois les données renseignées, l'outil vous restitue des tableaux de bord avec des indicateurs d'efficience opération</description>
       <guid isPermaLink="false">f14b03011d2d783cde6acbcb2c9221b866752fbb0a81eca1410c83a02051e53d</guid>
       <pubDate>Wed, 02 Dec 2026 15:35:07 +0000</pubDate>
     </item>
     <item>
-      <title>Consultation secretariat publication 2040</title>
+      <title>Consultations externes : exemple de circuit patient</title>
       <link>https://www.anap.fr/s/article/consultation-secretariat-publication-2040</link>
-      <description>Source : ANAP - Actualités</description>
+      <description>Ce document propose le retour d'expérience d'un CH sur la construction des étapes du circuit patient.</description>
       <guid isPermaLink="false">4007db69916ecb48a38d15aed23ed5b995747644e74aa14d211c495f9bc6e4f9</guid>
       <pubDate>Wed, 02 Dec 2026 15:33:35 +0000</pubDate>
     </item>
     <item>
-      <title>Consultation secretariat publication 2039</title>
+      <title>Consultations externes : exemple de parcours patient</title>
       <link>https://www.anap.fr/s/article/consultation-secretariat-publication-2039</link>
-      <description>Source : ANAP - Actualités</description>
+      <description>Ce document propose le retour d'expérience d'un CH sur la construction des étapes du circuit patient.</description>
       <guid isPermaLink="false">34ba13a787bee9a9accd31efba0baf719c5e638f936db2ffa05c7371e5a69a9b</guid>
       <pubDate>Wed, 02 Dec 2026 15:32:42 +0000</pubDate>
     </item>
     <item>
-      <title>Imagerie publication 1976</title>
+      <title>Cercle Imagerie : "la Téléradiologie et les nouvelles pratiques au service de la coopération"</title>
       <link>https://www.anap.fr/s/article/imagerie-publication-1976</link>
-      <description>Source : ANAP - Actualités</description>
+      <description>Le 2ème cercle consacré à la téléradiologie et les nouvelles pratiques au service de la coopération, organisé le 31 mars 2017, visait à favoriser l'échange et le partage d'expériences entre les professionnels de terrain, ainsi qu'à mettre en lumière des pratiques organisationnelles innovantes sur ce thème.</description>
       <guid isPermaLink="false">727a22b2a4fcddf1b51939b4769033bc1fd4ea5261634f1d1a42236929c60337</guid>
       <pubDate>Wed, 02 Dec 2026 15:31:36 +0000</pubDate>
     </item>
     <item>
-      <title>Urgences publication 1965</title>
+      <title>Outil d'auto-évaluation de l'équipe managériale : guide méthodo</title>
       <link>https://www.anap.fr/s/article/urgences-publication-1965</link>
-      <description>Source : ANAP - Actualités</description>
+      <description>Guide méthodologique de l'outil d'auto-évaluation de l'équipe managériale DE PÔLE.</description>
       <guid isPermaLink="false">bea1c5708d279ae206ce1983181c9ab0efe594d306046db326e3bf72d8b1350f</guid>
       <pubDate>Wed, 02 Dec 2026 15:26:41 +0000</pubDate>
     </item>
     <item>
-      <title>Ressourceshumaines publication 1964</title>
+      <title>Outil d'auto-évaluation de l'équipe managériale</title>
       <link>https://www.anap.fr/s/article/ressourceshumaines-publication-1964</link>
-      <description>Source : ANAP - Actualités</description>
+      <description>Cet outil d'autoévaluation a pour objectif de proposer au management de pôle hospitalier une autoévaluation afin de : évaluer la qualité du mode de collaboration au sein du quatuor, telle que perçue par les acteurs , favoriser la prise de recul, l'échange et la réflexion collective en faveur d'un management de pôle ...</description>
       <guid isPermaLink="false">055d560a82051b7a6e6b84751096beace0e52fec2d3eb46e6b8c9f82ba25f7db</guid>
       <pubDate>Wed, 02 Dec 2026 15:26:01 +0000</pubDate>
     </item>
     <item>
-      <title>Urgences publication 1962</title>
+      <title>Définir des règles de management et les appliquer</title>
       <link>https://www.anap.fr/s/article/urgences-publication-1962</link>
-      <description>Source : ANAP - Actualités</description>
+      <description>"Kit Outil" et fiche pratique générique rappelant quelques principes de base de management de service et proposant un outil d'autoévaluation pour les managers de Pôle (quatuor administratif, médical et paramédical).</description>
       <guid isPermaLink="false">938e9710f319ab8719b85f92e12520ee82caced758cd06a81cf364efa4c26d8a</guid>
       <pubDate>Wed, 02 Dec 2026 15:25:10 +0000</pubDate>
     </item>
     <item>
-      <title>Urgences publication 1921</title>
+      <title>Outil de calcul des besoins en ETP pour un service de soins</title>
       <link>https://www.anap.fr/s/article/urgences-publication-1921</link>
-      <description>Source : ANAP - Actualités</description>
+      <description>Outil de calcul des postes nécessaires en fonction des maquettes d'organisation d'un service de soins.</description>
       <guid isPermaLink="false">f37be2ffa3acc33d989d3d80178e78dff0e49acbb1999795c14b0928242992c9</guid>
       <pubDate>Wed, 02 Dec 2026 15:24:37 +0000</pubDate>
     </item>
     <item>
-      <title>Urgences publication 1917</title>
+      <title>Exemple de proposition d'organisation cible SAU-SAMU-SMUR</title>
       <link>https://www.anap.fr/s/article/urgences-publication-1917</link>
-      <description>Source : ANAP - Actualités</description>
+      <description>Dédiés aux différents volets de la performance, pour accompagner la transformation des établissements sanitaires et médico-sociales.</description>
       <guid isPermaLink="false">a5abba80db9684bee420ec2915fa7740951ed6f024594ed1a1aa74501592720d</guid>
       <pubDate>Wed, 02 Dec 2026 15:24:11 +0000</pubDate>
     </item>
@@ -393,41 +428,6 @@
       <description>Source : ANAP - Actualités</description>
       <guid isPermaLink="false">c8d67aeca8400e10fa778fd4015c47f310943c50592581de090d366c9fb5cf98</guid>
       <pubDate>Wed, 02 Dec 2026 14:54:27 +0000</pubDate>
-    </item>
-    <item>
-      <title>Urgences publication 1854</title>
-      <link>https://www.anap.fr/s/article/urgences-publication-1854</link>
-      <description>Source : ANAP - Actualités</description>
-      <guid isPermaLink="false">e7bcb9a03d511a4b344f27f7f2b75a118a71fd8b56138b4bae7c1ecded8aa17b</guid>
-      <pubDate>Wed, 02 Dec 2026 14:53:39 +0000</pubDate>
-    </item>
-    <item>
-      <title>Urgences publication 1835</title>
-      <link>https://www.anap.fr/s/article/urgences-publication-1835</link>
-      <description>Source : ANAP - Actualités</description>
-      <guid isPermaLink="false">b49d80379a796abdcc6cb4921ad45584641c4b2e521fd0dbcbefc5b7e303e034</guid>
-      <pubDate>Wed, 02 Dec 2026 14:52:45 +0000</pubDate>
-    </item>
-    <item>
-      <title>Urgences publication 1789</title>
-      <link>https://www.anap.fr/s/article/urgences-publication-1789</link>
-      <description>Source : ANAP - Actualités</description>
-      <guid isPermaLink="false">970ba45bfc2fa8f4f8265f5ceeb1cefad1d136067e4ba35f968c5c010210ad16</guid>
-      <pubDate>Wed, 02 Dec 2026 14:51:50 +0000</pubDate>
-    </item>
-    <item>
-      <title>Soins critiques publication 2561</title>
-      <link>https://www.anap.fr/s/article/soins-critiques-publication-2561</link>
-      <description>Source : ANAP - Actualités</description>
-      <guid isPermaLink="false">505ab0b86d97be3353b1fd135351252daf9fd52062299b23ce439620c8f73732</guid>
-      <pubDate>Wed, 02 Dec 2026 09:30:43 +0000</pubDate>
-    </item>
-    <item>
-      <title>Soins critiques publication 2560</title>
-      <link>https://www.anap.fr/s/article/soins-critiques-publication-2560</link>
-      <description>Source : ANAP - Actualités</description>
-      <guid isPermaLink="false">ab2f630bd02ff9f8a8c0d2a95a9a3aeb03e8fd996d0bfb44cc45131b3975025f</guid>
-      <pubDate>Wed, 02 Dec 2026 09:30:12 +0000</pubDate>
     </item>
   </channel>
 </rss>

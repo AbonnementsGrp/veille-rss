@@ -1,10 +1,313 @@
 {
+  "4b840927b0b05db3055b6456151a7384ffccb885830b2e388a2deab9b7b957ca": {
+    "source": "IGAS",
+    "title": "Dix ans de rapports de l’Igas sur l’apprentissage",
+    "link": "https://igas.gouv.fr/dix-ans-de-rapports-de-ligas-sur-lapprentissage",
+    "description": "",
+    "published": "2026-09-29T08:28:00+00:00",
+    "first_seen": "2026-12-04T04:22:02.690469+00:00",
+    "uid": "4b840927b0b05db3055b6456151a7384ffccb885830b2e388a2deab9b7b957ca"
+  },
+  "6a6a02eb2f27376792fbe9b107fae6c98fcb27e5f88ce7d0544435b61fe77a13": {
+    "source": "IGAS",
+    "title": "L'Igas recrute six Inspecteurs ou Inspectrices",
+    "link": "https://igas.gouv.fr/ligas-recrute-six-inspecteurs-ou-inspectrices",
+    "description": "",
+    "published": "2026-09-25T09:45:57+00:00",
+    "first_seen": "2026-12-04T04:22:02.690469+00:00",
+    "uid": "6a6a02eb2f27376792fbe9b107fae6c98fcb27e5f88ce7d0544435b61fe77a13"
+  },
+  "15c46409025b5d50edf87c5eb7cd0c8ee0f1d98210195a45888cd22ed0857bab": {
+    "source": "ANAP - Actualités",
+    "title": "Le RDV des SAD : vous accompagner dans la mise en œuvre de la réforme",
+    "link": "https://www.anap.fr/s/article/le-rdv-des-sad-vous-accompagner-dans-la-mise-en-oeuvre-de-la-reforme",
+    "description": "Vous êtes concernés par la réforme des services autonomie à domicile (SAD) ? Inscrivez-vous pour découvrir des retours d’expériences inspirants et échanger entre pairs.",
+    "published": "2026-12-03T13:36:30+00:00",
+    "first_seen": "2026-12-04T04:20:33.026236+00:00",
+    "uid": "15c46409025b5d50edf87c5eb7cd0c8ee0f1d98210195a45888cd22ed0857bab",
+    "description_checked": true,
+    "title_checked": true,
+    "title_enriched": true
+  },
+  "ef530f2f263a53ae161dc4e03403ea7bfca44e7edb9f0b0c4e13fb56d88dd8a7": {
+    "source": "ANAP - Actualités",
+    "title": "Achats hospitaliers et médico-sociaux : l'Anap lance la « Centrale des Centrales »",
+    "link": "https://www.anap.fr/s/article/achats-hospitaliers-et-medico-sociaux-l-anap-lance-la-centrale-des--centrales",
+    "description": "Vous cherchez une centrale d'achat pour votre établissement ? L'Anap lance « La Centrale des Centrales », un portail qui rassemble les offres de 20 centrales d'achat publiques et privées, nationales et régionales. Vous pouvez désormais comparer les offres, repérer les solutions proches de chez vous et choisir en toute connaissance de cause. Deux fiches pratiques vous aident aussi à construire votre stratégie de mutualisation.",
+    "published": "2026-12-03T13:03:17+00:00",
+    "first_seen": "2026-12-04T04:20:33.026236+00:00",
+    "uid": "ef530f2f263a53ae161dc4e03403ea7bfca44e7edb9f0b0c4e13fb56d88dd8a7",
+    "description_checked": true,
+    "title_checked": true,
+    "title_enriched": true
+  },
+  "46d88eeffecb43686453482942decaa0b1d5e1f02a17b8489a9f0375de2b9a67": {
+    "source": "ANAP - Actualités",
+    "title": "Notes sur le prix des travaux pour les établissements pour personnes en situation de handicap",
+    "link": "https://www.anap.fr/s/article/Note-prix-travaux-etablissements-handicap",
+    "description": "Découvrez la deuxième note de conjoncture économique dédiée aux projets immobiliers d’établissements prenant en charge des personnes en situation de handicap.",
+    "published": "2026-12-03T10:54:22+00:00",
+    "first_seen": "2026-12-04T04:20:33.026236+00:00",
+    "uid": "46d88eeffecb43686453482942decaa0b1d5e1f02a17b8489a9f0375de2b9a67",
+    "description_checked": true,
+    "title_checked": true,
+    "title_enriched": true
+  },
+  "7a2098083406569d7231b80f627ab740e34bb1d03631f8dd019fc3b9989ce89f": {
+    "source": "ANAP - Actualités",
+    "title": "Pensées Prospectives #11 - La lumière du jour",
+    "link": "https://www.anap.fr/s/article/pensees-prospectives-11-la-lumiere-du-jour",
+    "description": "Dédiés aux différents volets de la performance, pour accompagner la transformation des établissements sanitaires et médico-sociales.",
+    "published": "2026-12-03T09:22:19+00:00",
+    "first_seen": "2026-12-04T04:20:33.026236+00:00",
+    "uid": "7a2098083406569d7231b80f627ab740e34bb1d03631f8dd019fc3b9989ce89f",
+    "description_checked": true,
+    "title_checked": true,
+    "title_enriched": true
+  },
+  "22eda3fff292be2dc7d00107a9d9f130f4ae521d7a75a957ed15782fc15c49c8": {
+    "source": "Les Pros de la Petite Enfance",
+    "title": "Pénurie de professionnels : la CNAF élargit son enquête 2026 aux crèches familiales",
+    "link": "https://www.lesprosdelapetiteenfance.fr/recrutement-et-remplacement-en-creche-la-cnaf-elargit-son-enquete-2026-a-laccueil-familial/",
+    "description": "Dès le 7 décembre prochain, le service statistique de la CNAF lance sa grande enquête 2026 pour évaluer les besoins en professionnels dans les EAJE. Et cette année, même l’accueil...",
+    "published": "2026-12-03T16:21:30+00:00",
+    "first_seen": "2026-12-04T04:20:19.332881+00:00",
+    "uid": "22eda3fff292be2dc7d00107a9d9f130f4ae521d7a75a957ed15782fc15c49c8",
+    "description_checked": true
+  },
+  "5d4674a180cf0081e419a7cbc932ebcda9fdb5b55509cd0343281bccb49714a4": {
+    "source": "Les Pros de la Petite Enfance",
+    "title": "Sanctions en crèche : le Conseil d’État rejette les recours de la FFEC et de Crèche Entreprendre",
+    "link": "https://www.lesprosdelapetiteenfance.fr/sanctions-en-creche-le-conseil-detat-rejette-les-recours-de-la-ffec-et-de-creche-entreprendre/",
+    "description": "C’était passé inaperçu. Le 29 octobre 2026, le Conseil d’État a intégralement rejeté les deux recours déposés par la Fédération française des entreprises de crèches (FFEC) et l’association Crèche Entreprendre...",
+    "published": "2026-12-03T14:52:21+00:00",
+    "first_seen": "2026-12-04T04:20:19.332881+00:00",
+    "uid": "5d4674a180cf0081e419a7cbc932ebcda9fdb5b55509cd0343281bccb49714a4",
+    "description_checked": true
+  },
+  "df2c02552b8365c461a25379cf1189dcf25da3da20874cca419919b4d6b6816c": {
+    "source": "Les Pros de la Petite Enfance",
+    "title": "Écrans avant 3 ans : leurs effets sur le développement du jeune enfant",
+    "link": "https://www.lesprosdelapetiteenfance.fr/ecrans-avant-3-ans-leurs-effets-sur-le-developpement-du-jeune-enfant/",
+    "description": "Cette révision scientifique synthétise les résultats des dernières études sur l'impact des écrans sur les très jeunes enfants. Sont particulièrement pointés o leurs effets sur le langage, la motricité et le sommeil ainsi que sur les relations parents-enfants.",
+    "published": "2026-12-03T11:39:25+00:00",
+    "first_seen": "2026-12-04T04:20:19.332881+00:00",
+    "uid": "df2c02552b8365c461a25379cf1189dcf25da3da20874cca419919b4d6b6816c",
+    "description_checked": true
+  },
+  "e8eecea572a3ca102ed63c8f79c914d0a1e899145fd9d0dcf9d1441dcbfe1720": {
+    "source": "Localtis - Jeunesse, éducation et formation",
+    "title": "Baisse démographique : la Cour des comptes propose ses pistes pour un système scolaire plus efficient",
+    "link": "https://www.banquedesterritoires.fr/baisse-demographique-la-cour-des-comptes-propose-ses-pistes-pour-un-systeme-scolaire-plus-efficient",
+    "description": "Face à la baisse drastique de ses effectifs, l'école française se trouve à la croisée des chemins : doit-elle en profiter pour réaliser des économies budgétaires ou, au contraire, améliorer les conditions d'enseignement ? Dans une note de synthèse, la Cour des comptes avance des propositions sur le sujet.",
+    "published": "2026-12-03T14:36:26+00:00",
+    "first_seen": "2026-12-04T04:20:17.183423+00:00",
+    "uid": "e8eecea572a3ca102ed63c8f79c914d0a1e899145fd9d0dcf9d1441dcbfe1720"
+  },
+  "b986fd14867da61624f6d52abe64d06b43e96ed11d1ee17d876c2575e5f114f2": {
+    "source": "Enfance & Jeunesse Infos - Veille juridique",
+    "title": "Enfants protégés : le « parcours de soins coordonné » attendu dans tous les départements dès 2027",
+    "link": "https://www.enfancejeunesseinfos.fr/enfants-proteges-le-parcours-de-soins-coordonne-attendu-dans-tous-les-departements-des-2027/",
+    "description": "Dès 2027, chaque territoire devra disposer d'une structure chargée d'organiser le suivi médical des jeunes de l'ASE, un an plus tôt que prévu. L'agence régionale de santé (ARS), qui sélectionne ces opérateurs, devra relancer un appel à candidatures si aucun n'est retenu.",
+    "published": "2026-11-30T17:05:26+00:00",
+    "first_seen": "2026-12-04T04:20:16.237515+00:00",
+    "uid": "b986fd14867da61624f6d52abe64d06b43e96ed11d1ee17d876c2575e5f114f2"
+  },
+  "55f4b2444d9b5e88d357d4d607c50034dc91165efbfe350c97fa0abeddcbc000": {
+    "source": "Observatoire de la culture",
+    "title": "Free parties : la pénalisation d’un mouvement culturel",
+    "link": "https://www.observatoire-culture.net/free-parties-penalisation-mouvement-culturel/",
+    "description": "Malgré leur reconnaissance officielle comme pratique culturelle, les free parties font l’objet d’un cadre législatif strict et répressif. La loi RIPOST adoptée en 2026 alourdit notamment les sanctions contre les organisateur·ice·s et les participant·e·s. Une pénalisation qui fragilise tout un mouvement culturel porteur d’un modèle d’autogestion, de transmission et d’émancipation, situé hors des normes marchandes et institutionnelles.",
+    "published": "2026-12-03T09:21:34+00:00",
+    "first_seen": "2026-12-04T04:20:15.575316+00:00",
+    "uid": "55f4b2444d9b5e88d357d4d607c50034dc91165efbfe350c97fa0abeddcbc000"
+  },
+  "e7567a6f9f6f3bbd942513e0a5df0c75829406b850171db478cae967927feec8": {
+    "source": "ADEME_Société et politiques publiques",
+    "title": "Piscines publiques : économiser l'eau et l'énergie - Guide pratique pour réduire les consommations et maîtriser les coûts",
+    "link": "https://librairie.ademe.fr/batiment/9820-piscines-publiques-economiser-l-eau-et-l-energie-guide-pratique-pour-reduire-les-consommations-et-maitriser-les-couts.html",
+    "description": "Ce guide est un outil opérationnel et pragmatique indispensable pour accompagner les maîtres d’ouvrage, élus, gestionnaires et exploitants dans la transition énergétique et environnementale des piscines publiques françaises. Il a vocation à renforcer la place de cet équipement essentiel dans les territoires au regard des services qu’il rend aux citoyens: lieu refuge de rafraîchissement, lieu sportif, convivial, lieu de lutte contre les noyades... Face à un parc particulièrement vieillissant, reposant sur des équipements qui consomment quatre à cinq fois plus d’énergie qu’un bâtiment public standard, à surface de plancher équivalente, l’optimisation énergétique de ces structures est devenue une priorité budgétaire et écologique majeure pour les collectivités. Par ailleurs, face à la raréfaction de la ressource en eau, une adaptation de ces équipements, constituant souvent le premier poste de consommation d’eau des communes, sera indispensable. À cette réalité financière s’ajoute une forte contrainte réglementaire : le Dispositif Éco-énergie tertiaire impose des réductions drastiques des consommations d’énergie de 40 % d’ici 2030 et de 60 % à l’horizon 2050 pour tous les bâtiments de plus de 1 000 m2. Beaucoup de piscines sont donc concernées. Pour répondre à ces défis, cet ouvrage propose une approche concrète au travers d’un panel de solutions techniques et organisationnelles dont le choix sera à prioriser en fonction des spécificités locales et des typologies de piscines concernées. Il présente aussi les différents montages juridiques et financiers permettant d’en assurer la gestion. Enfin, ces propos sont illustrés par des retours d’expérience concrets sur tout le territoire métropolitain.",
+    "published": "2026-12-02T23:00:00+00:00",
+    "first_seen": "2026-12-04T04:20:11.064044+00:00",
+    "uid": "e7567a6f9f6f3bbd942513e0a5df0c75829406b850171db478cae967927feec8"
+  },
+  "25e60850d11b24d0acb3f9a4fd9836eb3f4cf1c9a0942fb2c456e5970cb929a0": {
+    "source": "ADEME_Société et politiques publiques",
+    "title": "Datacenters IT & IA Anticiper l'impact à horizon 2035",
+    "link": "https://librairie.ademe.fr/energies/9739-datacenters-it-ia-anticiper-l-impact-a-horizon-2035.html",
+    "description": "Cartographier et anticiper projets de data centers IA à horizon 2035 :et évaluer les besoins techniques associés (foncier, puissance électrique, refroidissement avancé. Analyser les besoins de renouvellement des infrastructures existantes (refroidissement, ASI, groupes électrogènes) pour gagner en performance et en résilience. Actualiser les économies d’énergie mobilisables à l’échelle nationale et identifier les nouvelles solutions technologiques au service de l’efficience. Étudier la consommation réelle des serveurs, en particulier IA, et proposer des indicateurs pertinents pour mesurer l’efficacité énergétique de la partie IT.",
+    "published": "2026-11-01T23:00:00+00:00",
+    "first_seen": "2026-12-04T04:20:11.064044+00:00",
+    "uid": "25e60850d11b24d0acb3f9a4fd9836eb3f4cf1c9a0942fb2c456e5970cb929a0"
+  },
+  "c594f5e4504ddaae2bd99dccaf19647e29be6a421c11b9284bb5b07a3fbadc9d": {
+    "source": "ADEME_Société et politiques publiques",
+    "title": "Sobriété : Comprendre et Agir",
+    "link": "https://librairie.ademe.fr/societe-et-politiques-publiques/9730-sobriete-comprendre-et-agir.html",
+    "description": "Infographie sur la sobriété dans les territoires qui répond aux 3 questions suivantes : Que constate t-on ? Pourquoi agir ? Comment agir ?",
+    "published": "2026-10-28T23:00:00+00:00",
+    "first_seen": "2026-12-04T04:20:11.064044+00:00",
+    "uid": "c594f5e4504ddaae2bd99dccaf19647e29be6a421c11b9284bb5b07a3fbadc9d"
+  },
+  "2482ab3fcaa38efca7a6f2fdd23d745ee9c0b46a60878572bbef4eca4b5b2e3e": {
+    "source": "ADEME_Société et politiques publiques",
+    "title": "Engager et impliquer mes élus dans le programme Territoire Engagé Transition Ecologique",
+    "link": "https://librairie.ademe.fr/societe-et-politiques-publiques/9733-engager-et-impliquer-mes-elus-dans-le-programme-territoire-engage-transition-ecologique.html",
+    "description": "Infographie sur l'engagement des élus dans le programme TETE qui répond aux 3 questions suivantes : Que constate t-on ? Pourquoi agir ? Comment agir ?",
+    "published": "2026-10-28T23:00:00+00:00",
+    "first_seen": "2026-12-04T04:20:11.064044+00:00",
+    "uid": "2482ab3fcaa38efca7a6f2fdd23d745ee9c0b46a60878572bbef4eca4b5b2e3e"
+  },
+  "774c6bd9f369cc5621a8b5a2c053c985157f1013be5a26896373fcd032eb946d": {
+    "source": "ADEME_Energie",
+    "title": "Bois Énergie : Comment concilier la valorisation d'une ressource locale avec les enjeux climatiques et de la qualité de l'air ?",
+    "link": "https://librairie.ademe.fr/energies/9816-bois-energie-comment-concilier-la-valorisation-d-une-ressource-locale-avec-les-enjeux-climatiques-et-de-la-qualite-de-l-air-.html",
+    "description": "Le bois, première énergie renouvelable en France, allie avantages économiques (coût réduit, emplois locaux) et écologiques (réduction des énergies fossiles), mais son exploitation et sa combustion soulèvent des défis majeurs : préservation des forêts fragilisées par le climat et réduction des particules fines. Cette note synthétique, rédigée par l'ADEME et Atmo Auvergne-Rhône-Alpes, apporte un éclairage partagé sur les conditions nécessaires pour développer le bois énergie de manière cohérente avec les enjeux de gestion durable des forêts, de décarbonation et d'amélioration de la qualité de l'air. Elle révèle des solutions concrètes pour agir : accélérer le remplacement des appareils anciens, privilégier les chaufferies collectives équipées de filtres, et adopter des bonnes pratiques (bois sec, allumage par le haut), tout en optimisant la gestion forestière pour garantir une ressource durable. Une lecture essentielle pour les décideurs publics et les acteurs locaux, qui montre comment concilier transition énergétique, santé publique et souveraineté.",
+    "published": "2026-12-02T23:00:00+00:00",
+    "first_seen": "2026-12-04T04:20:10.429764+00:00",
+    "uid": "774c6bd9f369cc5621a8b5a2c053c985157f1013be5a26896373fcd032eb946d"
+  },
+  "d7565e5de390d7738547f64e105eee48f82a62ba3505bd47e4a1658460454913": {
+    "source": "ADEME_Energie",
+    "title": "Piscines publiques : économiser l'eau et l'énergie - Guide pratique pour réduire les consommations et maîtriser les coûts",
+    "link": "https://librairie.ademe.fr/batiment/9820-piscines-publiques-economiser-l-eau-et-l-energie-guide-pratique-pour-reduire-les-consommations-et-maitriser-les-couts.html",
+    "description": "Ce guide est un outil opérationnel et pragmatique indispensable pour accompagner les maîtres d’ouvrage, élus, gestionnaires et exploitants dans la transition énergétique et environnementale des piscines publiques françaises. Il a vocation à renforcer la place de cet équipement essentiel dans les territoires au regard des services qu’il rend aux citoyens: lieu refuge de rafraîchissement, lieu sportif, convivial, lieu de lutte contre les noyades... Face à un parc particulièrement vieillissant, reposant sur des équipements qui consomment quatre à cinq fois plus d’énergie qu’un bâtiment public standard, à surface de plancher équivalente, l’optimisation énergétique de ces structures est devenue une priorité budgétaire et écologique majeure pour les collectivités. Par ailleurs, face à la raréfaction de la ressource en eau, une adaptation de ces équipements, constituant souvent le premier poste de consommation d’eau des communes, sera indispensable. À cette réalité financière s’ajoute une forte contrainte réglementaire : le Dispositif Éco-énergie tertiaire impose des réductions drastiques des consommations d’énergie de 40 % d’ici 2030 et de 60 % à l’horizon 2050 pour tous les bâtiments de plus de 1 000 m2. Beaucoup de piscines sont donc concernées. Pour répondre à ces défis, cet ouvrage propose une approche concrète au travers d’un panel de solutions techniques et organisationnelles dont le choix sera à prioriser en fonction des spécificités locales et des typologies de piscines concernées. Il présente aussi les différents montages juridiques et financiers permettant d’en assurer la gestion. Enfin, ces propos sont illustrés par des retours d’expérience concrets sur tout le territoire métropolitain.",
+    "published": "2026-12-02T23:00:00+00:00",
+    "first_seen": "2026-12-04T04:20:10.429764+00:00",
+    "uid": "d7565e5de390d7738547f64e105eee48f82a62ba3505bd47e4a1658460454913"
+  },
+  "7111e8c5a57f46ac907bd0c054faf7706fdede095513aa7ff84b7fa7917227e1": {
+    "source": "ADEME_Energie",
+    "title": "Datacenters IT & IA Anticiper l'impact à horizon 2035",
+    "link": "https://librairie.ademe.fr/energies/9739-datacenters-it-ia-anticiper-l-impact-a-horizon-2035.html",
+    "description": "Cartographier et anticiper projets de data centers IA à horizon 2035 :et évaluer les besoins techniques associés (foncier, puissance électrique, refroidissement avancé. Analyser les besoins de renouvellement des infrastructures existantes (refroidissement, ASI, groupes électrogènes) pour gagner en performance et en résilience. Actualiser les économies d’énergie mobilisables à l’échelle nationale et identifier les nouvelles solutions technologiques au service de l’efficience. Étudier la consommation réelle des serveurs, en particulier IA, et proposer des indicateurs pertinents pour mesurer l’efficacité énergétique de la partie IT.",
+    "published": "2026-11-01T23:00:00+00:00",
+    "first_seen": "2026-12-04T04:20:10.429764+00:00",
+    "uid": "7111e8c5a57f46ac907bd0c054faf7706fdede095513aa7ff84b7fa7917227e1"
+  },
+  "346a67b16249c43d88092bf0c0917d0748bdc7c4bb321cb983c89bf91e41c904": {
+    "source": "ADEME_Energie",
+    "title": "Géothermie : comprendre et agir",
+    "link": "https://librairie.ademe.fr/energies/9727-geothermie-comprendre-et-agir.html",
+    "description": "Infographie sur la géothermie qui répond aux 3 questions suivantes : Que constate t-on ? Pourquoi agir ? Comment agir ?",
+    "published": "2026-10-28T23:00:00+00:00",
+    "first_seen": "2026-12-04T04:20:10.429764+00:00",
+    "uid": "346a67b16249c43d88092bf0c0917d0748bdc7c4bb321cb983c89bf91e41c904"
+  },
+  "8653f52494a822600c7eda4c23ab1cf37a305ffe880efefc4dbd2a79d4b5b6e1": {
+    "source": "ADEME_Changement climatique",
+    "title": "Piscines publiques : économiser l'eau et l'énergie - Guide pratique pour réduire les consommations et maîtriser les coûts",
+    "link": "https://librairie.ademe.fr/batiment/9820-piscines-publiques-economiser-l-eau-et-l-energie-guide-pratique-pour-reduire-les-consommations-et-maitriser-les-couts.html",
+    "description": "Ce guide est un outil opérationnel et pragmatique indispensable pour accompagner les maîtres d’ouvrage, élus, gestionnaires et exploitants dans la transition énergétique et environnementale des piscines publiques françaises. Il a vocation à renforcer la place de cet équipement essentiel dans les territoires au regard des services qu’il rend aux citoyens: lieu refuge de rafraîchissement, lieu sportif, convivial, lieu de lutte contre les noyades... Face à un parc particulièrement vieillissant, reposant sur des équipements qui consomment quatre à cinq fois plus d’énergie qu’un bâtiment public standard, à surface de plancher équivalente, l’optimisation énergétique de ces structures est devenue une priorité budgétaire et écologique majeure pour les collectivités. Par ailleurs, face à la raréfaction de la ressource en eau, une adaptation de ces équipements, constituant souvent le premier poste de consommation d’eau des communes, sera indispensable. À cette réalité financière s’ajoute une forte contrainte réglementaire : le Dispositif Éco-énergie tertiaire impose des réductions drastiques des consommations d’énergie de 40 % d’ici 2030 et de 60 % à l’horizon 2050 pour tous les bâtiments de plus de 1 000 m2. Beaucoup de piscines sont donc concernées. Pour répondre à ces défis, cet ouvrage propose une approche concrète au travers d’un panel de solutions techniques et organisationnelles dont le choix sera à prioriser en fonction des spécificités locales et des typologies de piscines concernées. Il présente aussi les différents montages juridiques et financiers permettant d’en assurer la gestion. Enfin, ces propos sont illustrés par des retours d’expérience concrets sur tout le territoire métropolitain.",
+    "published": "2026-12-02T23:00:00+00:00",
+    "first_seen": "2026-12-04T04:20:08.431603+00:00",
+    "uid": "8653f52494a822600c7eda4c23ab1cf37a305ffe880efefc4dbd2a79d4b5b6e1"
+  },
+  "52ccc21a81179461cdcb49b5f05a3523a3274f6cfcb19bf3a4a167ea583b0ac2": {
+    "source": "ADEME_Changement climatique",
+    "title": "Acteurs du secteur des travaux publics : S'adapter pour faire face au changement climatique",
+    "link": "https://librairie.ademe.fr/changement-climatique/9728-acteurs-du-secteur-des-travaux-publics-s-adapter-pour-faire-face-au-changement-climatique.html",
+    "description": "Afin d’accompagner les acteurs des travaux publics dans la construction de leur stratégie d’adaptation aux impacts du changement climatique, la Fédération Nationale des Travaux Publics (FNTP) a développé un guide méthodologique dédié au secteur, avec l’accompagnement méthodologique de l’ADEME, ainsi que le soutien de la Direction générale des entreprises (DGE). Ce guide s’appuie également sur les contributions et retours d’expérience d’entreprises et d’acteurs de la filière, afin d’illustrer les enjeux et les solutions par des exemples issus du terrain. Le premier chapitre rappelle les enjeux clés liés à l’adaptation de la filière des travaux publics. Le second chapitre présente une méthode en 4 étapes pour déployer une démarche d’adaptation. Enfin, les troisième et quatrième chapitres mettent en avant les impacts du changement du climatique sur les entreprises des travaux publics ainsi que sur les infrastructures, et proposent des solutions d’adaptation qui peuvent être déployées.",
+    "published": "2026-10-28T23:00:00+00:00",
+    "first_seen": "2026-12-04T04:20:08.431603+00:00",
+    "uid": "52ccc21a81179461cdcb49b5f05a3523a3274f6cfcb19bf3a4a167ea583b0ac2"
+  },
+  "5b44ba015cbeed7c9e883e9b3052ea84ce0a302bafe9a5ea149c8ce68b631eb1": {
+    "source": "Outre-Mer 360°",
+    "title": "Restitution des restes humains Kali'na et Arawak : Emmanuel Macron reconnaît les « crimes qui ont été commis » et souhaite « que ça ne s'arrête pas là »",
+    "link": "https://outremers360.com/bassin-atlantique-appli/restitution-des-restes-humains-kalina-et-arawak-emmanuel-macron-reconnait-les-crimes-qui-ont-ete-commis-et-souhaite-que-ca-ne-sarrete-pas-la",
+    "description": "Quelques heures avant la cérémonie de restitution des restes humains Kali'na et Arawak, le chef de l'Etat a reçu à l'Elysée une délégation représentant ces peuples amérindiens de Guyane, menée par la présidente de l'association Moliko Alet+Po, Corinne...",
+    "published": "2026-12-03T18:36:48+00:00",
+    "first_seen": "2026-12-04T04:20:07.635909+00:00",
+    "uid": "5b44ba015cbeed7c9e883e9b3052ea84ce0a302bafe9a5ea149c8ce68b631eb1"
+  },
+  "794c724ca4905b0c69782e91d3365cff814baa8980603d992d5c62e7d98bbc05": {
+    "source": "Outre-Mer 360°",
+    "title": "L'Assemblée nationale vote la proposition de loi visant à réparer les préjudices de l'esclavage",
+    "link": "https://outremers360.com/bassin-atlantique-appli/lassemblee-nationale-vote-la-proposition-de-loi-visant-a-reparer-les-prejudices-de-lesclavage",
+    "description": "La proposition de loi du député Steevy Gustave sur la traite et l'esclavage avait été adoptée en première lecture, ce jeudi à l'Assemblée. « Personne n'a voté contre ce texte », a salué, ému, le député de l'Essonne d'origine martiniquaise.Son texte...",
+    "published": "2026-12-03T17:41:20+00:00",
+    "first_seen": "2026-12-04T04:20:07.635909+00:00",
+    "uid": "794c724ca4905b0c69782e91d3365cff814baa8980603d992d5c62e7d98bbc05"
+  },
+  "9366026ece610a62dc466b65503c88d74d994ac54d40751239d7653610d87452": {
+    "source": "Outre-Mer 360°",
+    "title": "Signature du contrat d’objectifs et de moyens 2027-2029 de l’AFD : un nouveau cap pour la banque publique d’investissement solidaire et stratégique de la France",
+    "link": "https://outremers360.com/bassin-atlantique-appli/signature-du-contrat-dobjectifs-et-de-moyens-2027-2029-de-lafd-un-nouveau-cap-pour-la-banque-publique-dinvestissement-solidaire-et-strategique-de-la-france",
+    "description": "Jean-Noël Barrot, ministre de l’Europe et des Affaires étrangères, Naïma Moutchou, ministre des Outre-mer, et Christophe Lecourtier, directeur général du groupe Agence française de développement (AFD), ont signé ce mardi 1er décembre, au Quai d’Orsay, le nouveau...",
+    "published": "2026-12-03T12:44:15+00:00",
+    "first_seen": "2026-12-04T04:20:07.635909+00:00",
+    "uid": "9366026ece610a62dc466b65503c88d74d994ac54d40751239d7653610d87452"
+  },
+  "78e10b19cc70363444c1aedcfdea9555e20ffe21a7117652b110b0632cacf612": {
+    "source": "Outre-Mer 360°",
+    "title": "Polynésie : Le gouvernement local accorde 1 milliard de Fcfp de défiscalisation pour un hôtel 4 étoiles à Raiatea",
+    "link": "https://outremers360.com/bassin-pacifique-appli/polynesie-le-gouvernement-local-accorde-1-milliard-de-fcfp-de-defiscalisation-pour-un-hotel-4-etoiles-a-raiatea",
+    "description": "Un resort « éco-responsable » de 60 clés -55 chambre sur trois niveaux et 5 villas individuelles-, doté d’un spa, d’un restaurant et d’un centre immersive dédié à la biologie marine, doit s’installer en bord de lagon, à l’entrée Ouest de Uturoa,...",
+    "published": "2026-12-03T10:40:20+00:00",
+    "first_seen": "2026-12-04T04:20:07.635909+00:00",
+    "uid": "78e10b19cc70363444c1aedcfdea9555e20ffe21a7117652b110b0632cacf612"
+  },
+  "cc5fbba68373f5cf0f5646629bca7b3151b465b9f2a27a447a0ab050fc66b71c": {
+    "source": "Outre-Mer 360°",
+    "title": "L’écrivain haïtien Louis Philippe Dalembert, auteur d’expression française et créole internationalement reconnu, élu juré du Prix Goncourt",
+    "link": "https://outremers360.com/bassin-atlantique-appli/lecrivain-haitien-louis-philippe-dalembert-auteur-dexpression-francaise-et-creole-internationalement-reconnu-elu-jure-du-prix-goncourt",
+    "description": "L’Académie Goncourt vient d’élire, à l’unanimité, l’écrivain haïtien Louis-Philippe Dalembert membre du Prix Goncourt. Poète, essayiste, romancier, nouvelliste et journaliste, auteur francophone internationalement reconnu, le lauréat du Prix Goncourt de la poésie...",
+    "published": "2026-12-03T10:21:37+00:00",
+    "first_seen": "2026-12-04T04:20:07.635909+00:00",
+    "uid": "cc5fbba68373f5cf0f5646629bca7b3151b465b9f2a27a447a0ab050fc66b71c"
+  },
+  "fcf22d2e14ec048689d5ea5e42dbf92c9c8b2c040d7b6b991b94054a8cae5803": {
+    "source": "Outre-Mer 360°",
+    "title": "Cyberattaque au CHU de Guadeloupe : la chimiothérapie de nouveau suspendue",
+    "link": "https://outremers360.com/bassin-atlantique-appli/cyberattaque-au-chu-de-guadeloupe-la-chimiotherapie-de-nouveau-suspendue",
+    "description": "La chirurgie reprend progressivement et les consultations sont maintenues. La chimiothérapie a toutefois été interrompue de nouveau et la radiothérapie reste suspendue. Un sujet de notre partenaire RCI Guadeloupe. Le CHU de la Guadeloupe et l’Agence régionale de...",
+    "published": "2026-12-03T10:16:55+00:00",
+    "first_seen": "2026-12-04T04:20:07.635909+00:00",
+    "uid": "fcf22d2e14ec048689d5ea5e42dbf92c9c8b2c040d7b6b991b94054a8cae5803"
+  },
+  "2c722d15442c4a9623e896aaba2acb8ac2b9c360633b5f1ebf0aff4e09c1facb": {
+    "source": "Outre-Mer 360°",
+    "title": "À Mayotte, policiers et gendarmes mobilisés pour « insécuriser les délinquants »",
+    "link": "https://outremers360.com/bassin-indien-appli/a-mayotte-policiers-et-gendarmes-mobilises-pour-insecuriser-les-delinquants",
+    "description": "Deux grenades lacrymogènes retentissent dans les hauteurs de Tsoundzou 1, à Mayotte. Alors que plusieurs affrontements entre bandes rivales ont récemment eu lieu dans ce village de Mamoudzou, 115 policiers et gendarmes sont en pleine opération de lutte contre la délinquance...",
+    "published": "2026-12-03T09:25:33+00:00",
+    "first_seen": "2026-12-04T04:20:07.635909+00:00",
+    "uid": "2c722d15442c4a9623e896aaba2acb8ac2b9c360633b5f1ebf0aff4e09c1facb"
+  },
+  "4a8a4ecd2d612466f0a3c7d44115e6b6deeb899e8d11cabedb4291730a1f8233": {
+    "source": "Outre-Mer 360°",
+    "title": "Présidentielle 2027 : En Guadeloupe, Jordan Bardella fait campagne sur l'eau, la vie chère et l'insécurité",
+    "link": "https://outremers360.com/bassin-atlantique-appli/presidentielle-2027-en-guadeloupe-jordan-bardella-fait-campagne-sur-leau-la-vie-chere-et-linsecurite",
+    "description": "Le président du Rassemblement national, Jordan Bardella, a défendu mercredi soir la candidature de Marine Le Pen lors d'un déplacement en Guadeloupe, après la Martinique, en promettant des mesures sur l'eau ou encore la vie chère dans le département ultramarin. Aux...",
+    "published": "2026-12-03T08:51:32+00:00",
+    "first_seen": "2026-12-04T04:20:07.635909+00:00",
+    "uid": "4a8a4ecd2d612466f0a3c7d44115e6b6deeb899e8d11cabedb4291730a1f8233"
+  },
+  "abc3ba140e74176f8105b5f41272517053cce19626f27ad7407e6fb7669f88ae": {
+    "source": "Outre-Mer 360°",
+    "title": "« Il faut faire les politiques avec les jeunes », déclare le délégué interministériel à la Jeunesse, Thibault de Saint-Pol, en visite en Guyane",
+    "link": "https://outremers360.com/bassin-atlantique-appli/il-faut-faire-les-politiques-avec-les-jeunes-declare-le-delegue-interministeriel-a-la-jeunesse-thibault-de-saint-pol-en-visite-en-guyane",
+    "description": "Thibault de Saint-Pol, délégué interministériel à la jeunesse, est en Guyane toute cette semaine. Hier soir, à l'Accordeur, il a rencontré les associations qui travaillent avec les jeunes. Au menu des échanges : engagement, mobilité et emploi. Un sujet de notre...",
+    "published": "2026-12-03T08:48:39+00:00",
+    "first_seen": "2026-12-04T04:20:07.635909+00:00",
+    "uid": "abc3ba140e74176f8105b5f41272517053cce19626f27ad7407e6fb7669f88ae"
+  },
+  "0d3574cfd8a320219665029203f6e3c4d70a3a290c63de49505c4a460352b6a5": {
+    "source": "Outre-Mer 360°",
+    "title": "Sauvegarder la LBU, faire évoluer l’ANRU, programmation pluriannuelle : Dominique Joly, président de l’ARMOS, veut mobiliser tous les leviers pour répondre à l’urgence du logement social",
+    "link": "https://outremers360.com/bassin-atlantique-appli/sauvegarder-la-lbu-faire-evoluer-lanru-programmation-pluriannuelle-dominique-joly-president-de-larmos-veut-mobiliser-tous-les-leviers-pour-repondre-a-lurgence-du-logement-social",
+    "description": "Élu le 20 novembre dernier à la présidence de l’Association régionale des maîtres d’ouvrages sociaux (ARMOS) de Guadeloupe pour un mandat de trois ans, Dominique Joly succède à Thierry Romanos président de l’USHOM. Dans un contexte de raréfaction des financements...",
+    "published": "2026-12-03T08:11:52+00:00",
+    "first_seen": "2026-12-04T04:20:07.635909+00:00",
+    "uid": "0d3574cfd8a320219665029203f6e3c4d70a3a290c63de49505c4a460352b6a5"
+  },
   "95bfb03ad96fae1cc711edf9b03cf9f90a34579844dfc7692edeb9857423d8ba": {
     "source": "IGAS",
     "title": "Contrôle de GIE Imagerie médicale de l'IHU de Strasbourg",
     "link": "https://igas.gouv.fr/controle-de-gie-imagerie-medicale-de-lihu-de-strasbourg",
-    "description": "",
-    "published": "2026-12-02T09:52:27+00:00",
+    "description": "L’Inspection générale des affaires sociales (IGAS) et l’Inspection générale de l’éducation, du sport et de la recherche (IGÉSR) publient leur rapport de contrôle du GIE d’imagerie médicale de l’Institut hospitalo-universitaire (IHU) de Strasbourg. Cette publication est accompagnée de l’avis de la commission des suites, qui présente l’état de mise en œuvre des recommandations et des mesures de mise en conformité.",
+    "published": "2026-12-02T15:54:32+00:00",
     "first_seen": "2026-12-03T02:24:17.254943+00:00",
     "uid": "95bfb03ad96fae1cc711edf9b03cf9f90a34579844dfc7692edeb9857423d8ba"
   },
@@ -298,165 +601,219 @@
   },
   "f94776f45bb1f7effc71835b7216e1585065c7de0fa1327631a6935d4d637c0c": {
     "source": "ANAP - Actualités",
-    "title": "Urgences publication 2335",
+    "title": "Retour d'expérience : Bénéfices d'un partenariat entre la Structure des Urgences, le Pôle Gérontologique et les partenaires extra-hospitaliers",
     "link": "https://www.anap.fr/s/article/urgences-publication-2335",
-    "description": "",
+    "description": "Retour d'expérience dans le cadre du Cercle urgences organisé par l'Anap en 2018 : Bénéfices d'un partenariat entre la Structure des Urgences, le Pôle Gérontologique et les partenaires extra-hospitaliers - CH de Lisieux",
     "published": "2026-12-02T15:45:05+00:00",
     "first_seen": "2026-12-03T02:22:43.914608+00:00",
-    "uid": "f94776f45bb1f7effc71835b7216e1585065c7de0fa1327631a6935d4d637c0c"
+    "uid": "f94776f45bb1f7effc71835b7216e1585065c7de0fa1327631a6935d4d637c0c",
+    "description_checked": true,
+    "title_checked": true,
+    "title_enriched": true
   },
   "8057d3d397bb7a679fad2c4f9ad0e7667560128a03b65543bd1baa06bf725408": {
     "source": "ANAP - Actualités",
-    "title": "Urgences publication 2334",
+    "title": "Exemple de mise en place d'une infirmière d'astreinte en EHPAD",
     "link": "https://www.anap.fr/s/article/urgences-publication-2334",
-    "description": "",
+    "description": "Retour d'expérience dans le cadre du Cercle Urgence organisé par l'Anap en 2018 : Mise en place d'une infirmière d'astreinte en EHPAD - CH de Lourdes",
     "published": "2026-12-02T15:44:01+00:00",
     "first_seen": "2026-12-03T02:22:43.914608+00:00",
-    "uid": "8057d3d397bb7a679fad2c4f9ad0e7667560128a03b65543bd1baa06bf725408"
+    "uid": "8057d3d397bb7a679fad2c4f9ad0e7667560128a03b65543bd1baa06bf725408",
+    "description_checked": true,
+    "title_checked": true,
+    "title_enriched": true
   },
   "39dd372a50472b96ef82166e71d6ee139e18f672cafc18a08f77247924a9134d": {
     "source": "ANAP - Actualités",
-    "title": "Urgences publication 2333",
+    "title": "Exemple de mise en place d'une fonction Cadre de flux aux urgences",
     "link": "https://www.anap.fr/s/article/urgences-publication-2333",
-    "description": "",
+    "description": "Retour d'expérience du SAU du Havre dans le cadre du Cercle urgences organisé par l'Anap en 2018. \"Mise en place d'une fonction de cadre de flux aux urgences\"",
     "published": "2026-12-02T15:43:30+00:00",
     "first_seen": "2026-12-03T02:22:43.914608+00:00",
-    "uid": "39dd372a50472b96ef82166e71d6ee139e18f672cafc18a08f77247924a9134d"
+    "uid": "39dd372a50472b96ef82166e71d6ee139e18f672cafc18a08f77247924a9134d",
+    "description_checked": true,
+    "title_checked": true,
+    "title_enriched": true
   },
   "62040ec2f73c783909cd31c3d69dd79cabeda05aa2b4e3084e0f2f45ce55e107": {
     "source": "ANAP - Actualités",
-    "title": "Urgences publication 2329",
+    "title": "Restitution du Cercle Urgences : Améliorer ses relations internes et s'ouvrir sur son environnement",
     "link": "https://www.anap.fr/s/article/urgences-publication-2329",
-    "description": "",
+    "description": "Le 2e cercle Solutions Durables, organisé le 2 juillet 2018, comprenait un atelier Urgences, qui a traité la problématique de l'amélioration des relations internes et de l'ouverture sur l'environnement.",
     "published": "2026-12-02T15:42:50+00:00",
     "first_seen": "2026-12-03T02:22:43.914608+00:00",
-    "uid": "62040ec2f73c783909cd31c3d69dd79cabeda05aa2b4e3084e0f2f45ce55e107"
+    "uid": "62040ec2f73c783909cd31c3d69dd79cabeda05aa2b4e3084e0f2f45ce55e107",
+    "description_checked": true,
+    "title_checked": true,
+    "title_enriched": true
   },
   "26063e8c7d74a569234e46b835758ede8a1e1b0dc1a7cb938ce1479f2597faf4": {
     "source": "ANAP - Actualités",
-    "title": "Consultation secretariat publication 2328",
+    "title": "Restitution du Cercle Consultations : Pourquoi et comment améliorer les interactions opérationnelles avec les acteurs internes et externes ?",
     "link": "https://www.anap.fr/s/article/consultation-secretariat-publication-2328",
-    "description": "",
+    "description": "Le 2e cercle Solutions Durables, organisé le 2 juillet 2018, comprenait un atelier Consultations externes, qui a traité la problématique de l'amélioration des interactions entre les acteurs internes et externes.",
     "published": "2026-12-02T15:42:12+00:00",
     "first_seen": "2026-12-03T02:22:43.914608+00:00",
-    "uid": "26063e8c7d74a569234e46b835758ede8a1e1b0dc1a7cb938ce1479f2597faf4"
+    "uid": "26063e8c7d74a569234e46b835758ede8a1e1b0dc1a7cb938ce1479f2597faf4",
+    "description_checked": true,
+    "title_checked": true,
+    "title_enriched": true
   },
   "f293d3b748f563d1e5d9054d2f83bf00215f672e807777c38dddc951966bd1f5": {
     "source": "ANAP - Actualités",
-    "title": "Pharma bio ste publication 2316",
+    "title": "Evaluer et gérer les risques liés à la prise en charge médicamenteuse en établissement de santé",
     "link": "https://www.anap.fr/s/article/pharma-bio-ste-publication-2316",
-    "description": "",
+    "description": "L'inter Diag médicament est un outil d'auto-évaluation et de gestion des risques liés à la prise en charge médicamenteuse des patients au niveau de l'Unité de Soins.",
     "published": "2026-12-02T15:41:39+00:00",
     "first_seen": "2026-12-03T02:22:43.914608+00:00",
-    "uid": "f293d3b748f563d1e5d9054d2f83bf00215f672e807777c38dddc951966bd1f5"
+    "uid": "f293d3b748f563d1e5d9054d2f83bf00215f672e807777c38dddc951966bd1f5",
+    "description_checked": true,
+    "title_checked": true,
+    "title_enriched": true
   },
   "dc8c420fa54f0159ae8ad8ff1f8dc449d73efd5ebb91a2acd06d8963d93cc2f6": {
     "source": "ANAP - Actualités",
-    "title": "Ressourceshumaines publication 2306",
+    "title": "Outil de création d'un cycle de travail",
     "link": "https://www.anap.fr/s/article/ressourceshumaines-publication-2306",
-    "description": "",
+    "description": "Dans le cadre de l'annualisation du temps de travail prévue par le Ségur de la Santé, l'Anap a adapté son outil de conception d'un cycle de travail. Pour concevoir et mettre en place des cycles de travail adaptés à l'organisation de l'activité de votre établissement.",
     "published": "2026-12-02T15:39:13+00:00",
     "first_seen": "2026-12-03T02:22:43.914608+00:00",
-    "uid": "dc8c420fa54f0159ae8ad8ff1f8dc449d73efd5ebb91a2acd06d8963d93cc2f6"
+    "uid": "dc8c420fa54f0159ae8ad8ff1f8dc449d73efd5ebb91a2acd06d8963d93cc2f6",
+    "description_checked": true,
+    "title_checked": true,
+    "title_enriched": true
   },
   "e8be91e4bbb49f2098e3d3474f2e6c66bbaed706b8752d0e55b2593990be046f": {
     "source": "ANAP - Actualités",
-    "title": "Ressourceshumaines publication 2266",
+    "title": "Modèle de charte de fonctionnement du service",
     "link": "https://www.anap.fr/s/article/ressourceshumaines-publication-2266",
-    "description": "",
+    "description": "La charte a pour objet de régir les règles d'organisation et de fonctionnement du service et de mettre en place un « code de bonne conduite » transparent, équitable et applicable à tous les professionnels.",
     "published": "2026-12-02T15:38:17+00:00",
     "first_seen": "2026-12-03T02:22:43.914608+00:00",
-    "uid": "e8be91e4bbb49f2098e3d3474f2e6c66bbaed706b8752d0e55b2593990be046f"
+    "uid": "e8be91e4bbb49f2098e3d3474f2e6c66bbaed706b8752d0e55b2593990be046f",
+    "description_checked": true,
+    "title_checked": true,
+    "title_enriched": true
   },
   "654977de81e823776de45b9222e9bf2fbdbd0d02bc9ed5d878297b6124e8af10": {
     "source": "ANAP - Actualités",
-    "title": "Urgences publication 2127",
+    "title": "Urgences : exemples de démarches de circuit court",
     "link": "https://www.anap.fr/s/article/urgences-publication-2127",
-    "description": "",
+    "description": "Retour d'expérience du CH Emile Durkheim d'Epinal et du CH de Nevers sur la mise en place et le fonctionnement du circuit court",
     "published": "2026-12-02T15:37:31+00:00",
     "first_seen": "2026-12-03T02:22:43.914608+00:00",
-    "uid": "654977de81e823776de45b9222e9bf2fbdbd0d02bc9ed5d878297b6124e8af10"
+    "uid": "654977de81e823776de45b9222e9bf2fbdbd0d02bc9ed5d878297b6124e8af10",
+    "description_checked": true,
+    "title_checked": true,
+    "title_enriched": true
   },
   "f14b03011d2d783cde6acbcb2c9221b866752fbb0a81eca1410c83a02051e53d": {
     "source": "ANAP - Actualités",
-    "title": "Consultation secretariat publication 2118",
+    "title": "Outil d'analyse détaillée des consultations externes",
     "link": "https://www.anap.fr/s/article/consultation-secretariat-publication-2118",
-    "description": "",
+    "description": "Cet outil permet de réaliser un diagnostic détaillé de l'activité d'un point de consultations : activité réalisée, personnel affecté, profil des consultants, attractivité et typologie de patient . Une fois les données renseignées, l'outil vous restitue des tableaux de bord avec des indicateurs d'efficience opération",
     "published": "2026-12-02T15:35:07+00:00",
     "first_seen": "2026-12-03T02:22:43.914608+00:00",
-    "uid": "f14b03011d2d783cde6acbcb2c9221b866752fbb0a81eca1410c83a02051e53d"
+    "uid": "f14b03011d2d783cde6acbcb2c9221b866752fbb0a81eca1410c83a02051e53d",
+    "description_checked": true,
+    "title_checked": true,
+    "title_enriched": true
   },
   "4007db69916ecb48a38d15aed23ed5b995747644e74aa14d211c495f9bc6e4f9": {
     "source": "ANAP - Actualités",
-    "title": "Consultation secretariat publication 2040",
+    "title": "Consultations externes : exemple de circuit patient",
     "link": "https://www.anap.fr/s/article/consultation-secretariat-publication-2040",
-    "description": "",
+    "description": "Ce document propose le retour d'expérience d'un CH sur la construction des étapes du circuit patient.",
     "published": "2026-12-02T15:33:35+00:00",
     "first_seen": "2026-12-03T02:22:43.914608+00:00",
-    "uid": "4007db69916ecb48a38d15aed23ed5b995747644e74aa14d211c495f9bc6e4f9"
+    "uid": "4007db69916ecb48a38d15aed23ed5b995747644e74aa14d211c495f9bc6e4f9",
+    "description_checked": true,
+    "title_checked": true,
+    "title_enriched": true
   },
   "34ba13a787bee9a9accd31efba0baf719c5e638f936db2ffa05c7371e5a69a9b": {
     "source": "ANAP - Actualités",
-    "title": "Consultation secretariat publication 2039",
+    "title": "Consultations externes : exemple de parcours patient",
     "link": "https://www.anap.fr/s/article/consultation-secretariat-publication-2039",
-    "description": "",
+    "description": "Ce document propose le retour d'expérience d'un CH sur la construction des étapes du circuit patient.",
     "published": "2026-12-02T15:32:42+00:00",
     "first_seen": "2026-12-03T02:22:43.914608+00:00",
-    "uid": "34ba13a787bee9a9accd31efba0baf719c5e638f936db2ffa05c7371e5a69a9b"
+    "uid": "34ba13a787bee9a9accd31efba0baf719c5e638f936db2ffa05c7371e5a69a9b",
+    "description_checked": true,
+    "title_checked": true,
+    "title_enriched": true
   },
   "727a22b2a4fcddf1b51939b4769033bc1fd4ea5261634f1d1a42236929c60337": {
     "source": "ANAP - Actualités",
-    "title": "Imagerie publication 1976",
+    "title": "Cercle Imagerie : \"la Téléradiologie et les nouvelles pratiques au service de la coopération\"",
     "link": "https://www.anap.fr/s/article/imagerie-publication-1976",
-    "description": "",
+    "description": "Le 2ème cercle consacré à la téléradiologie et les nouvelles pratiques au service de la coopération, organisé le 31 mars 2017, visait à favoriser l'échange et le partage d'expériences entre les professionnels de terrain, ainsi qu'à mettre en lumière des pratiques organisationnelles innovantes sur ce thème.",
     "published": "2026-12-02T15:31:36+00:00",
     "first_seen": "2026-12-03T02:22:43.914608+00:00",
-    "uid": "727a22b2a4fcddf1b51939b4769033bc1fd4ea5261634f1d1a42236929c60337"
+    "uid": "727a22b2a4fcddf1b51939b4769033bc1fd4ea5261634f1d1a42236929c60337",
+    "description_checked": true,
+    "title_checked": true,
+    "title_enriched": true
   },
   "bea1c5708d279ae206ce1983181c9ab0efe594d306046db326e3bf72d8b1350f": {
     "source": "ANAP - Actualités",
-    "title": "Urgences publication 1965",
+    "title": "Outil d'auto-évaluation de l'équipe managériale : guide méthodo",
     "link": "https://www.anap.fr/s/article/urgences-publication-1965",
-    "description": "",
+    "description": "Guide méthodologique de l'outil d'auto-évaluation de l'équipe managériale DE PÔLE.",
     "published": "2026-12-02T15:26:41+00:00",
     "first_seen": "2026-12-03T02:22:43.914608+00:00",
-    "uid": "bea1c5708d279ae206ce1983181c9ab0efe594d306046db326e3bf72d8b1350f"
+    "uid": "bea1c5708d279ae206ce1983181c9ab0efe594d306046db326e3bf72d8b1350f",
+    "description_checked": true,
+    "title_checked": true,
+    "title_enriched": true
   },
   "055d560a82051b7a6e6b84751096beace0e52fec2d3eb46e6b8c9f82ba25f7db": {
     "source": "ANAP - Actualités",
-    "title": "Ressourceshumaines publication 1964",
+    "title": "Outil d'auto-évaluation de l'équipe managériale",
     "link": "https://www.anap.fr/s/article/ressourceshumaines-publication-1964",
-    "description": "",
+    "description": "Cet outil d'autoévaluation a pour objectif de proposer au management de pôle hospitalier une autoévaluation afin de : évaluer la qualité du mode de collaboration au sein du quatuor, telle que perçue par les acteurs , favoriser la prise de recul, l'échange et la réflexion collective en faveur d'un management de pôle ...",
     "published": "2026-12-02T15:26:01+00:00",
     "first_seen": "2026-12-03T02:22:43.914608+00:00",
-    "uid": "055d560a82051b7a6e6b84751096beace0e52fec2d3eb46e6b8c9f82ba25f7db"
+    "uid": "055d560a82051b7a6e6b84751096beace0e52fec2d3eb46e6b8c9f82ba25f7db",
+    "description_checked": true,
+    "title_checked": true,
+    "title_enriched": true
   },
   "938e9710f319ab8719b85f92e12520ee82caced758cd06a81cf364efa4c26d8a": {
     "source": "ANAP - Actualités",
-    "title": "Urgences publication 1962",
+    "title": "Définir des règles de management et les appliquer",
     "link": "https://www.anap.fr/s/article/urgences-publication-1962",
-    "description": "",
+    "description": "\"Kit Outil\" et fiche pratique générique rappelant quelques principes de base de management de service et proposant un outil d'autoévaluation pour les managers de Pôle (quatuor administratif, médical et paramédical).",
     "published": "2026-12-02T15:25:10+00:00",
     "first_seen": "2026-12-03T02:22:43.914608+00:00",
-    "uid": "938e9710f319ab8719b85f92e12520ee82caced758cd06a81cf364efa4c26d8a"
+    "uid": "938e9710f319ab8719b85f92e12520ee82caced758cd06a81cf364efa4c26d8a",
+    "description_checked": true,
+    "title_checked": true,
+    "title_enriched": true
   },
   "f37be2ffa3acc33d989d3d80178e78dff0e49acbb1999795c14b0928242992c9": {
     "source": "ANAP - Actualités",
-    "title": "Urgences publication 1921",
+    "title": "Outil de calcul des besoins en ETP pour un service de soins",
     "link": "https://www.anap.fr/s/article/urgences-publication-1921",
-    "description": "",
+    "description": "Outil de calcul des postes nécessaires en fonction des maquettes d'organisation d'un service de soins.",
     "published": "2026-12-02T15:24:37+00:00",
     "first_seen": "2026-12-03T02:22:43.914608+00:00",
-    "uid": "f37be2ffa3acc33d989d3d80178e78dff0e49acbb1999795c14b0928242992c9"
+    "uid": "f37be2ffa3acc33d989d3d80178e78dff0e49acbb1999795c14b0928242992c9",
+    "description_checked": true,
+    "title_checked": true,
+    "title_enriched": true
   },
   "a5abba80db9684bee420ec2915fa7740951ed6f024594ed1a1aa74501592720d": {
     "source": "ANAP - Actualités",
-    "title": "Urgences publication 1917",
+    "title": "Exemple de proposition d'organisation cible SAU-SAMU-SMUR",
     "link": "https://www.anap.fr/s/article/urgences-publication-1917",
-    "description": "",
+    "description": "Dédiés aux différents volets de la performance, pour accompagner la transformation des établissements sanitaires et médico-sociales.",
     "published": "2026-12-02T15:24:11+00:00",
     "first_seen": "2026-12-03T02:22:43.914608+00:00",
-    "uid": "a5abba80db9684bee420ec2915fa7740951ed6f024594ed1a1aa74501592720d"
+    "uid": "a5abba80db9684bee420ec2915fa7740951ed6f024594ed1a1aa74501592720d",
+    "description_checked": true,
+    "title_checked": true,
+    "title_enriched": true
   },
   "338e2cf6b5dcd031d317d5b71d3478e356c27150072be367ba3daaad22c489b4": {
     "source": "ANAP - Actualités",
@@ -752,7 +1109,7 @@
     "title": "La Centrale des Centrales : 20 centrales d’achats réunies dans un portail unique",
     "link": "https://www.anap.fr/s/article/centrale-des-centrales-achats",
     "description": "Mutualiser ses achats, c’est de l’argent gagné. Pour la première fois, La Centrale des Centrales réunit au même endroit les offres de 20 centrales d’achats nationales et régionales. Deux fiches pratiques l’accompagnent pour passer du repérage des offres à une véritable stratégie de mutualisation.",
-    "published": "2026-12-02T16:32:18+00:00",
+    "published": "2026-12-03T13:02:02+00:00",
     "first_seen": "2026-12-02T02:37:45.642150+00:00",
     "uid": "9d7285b6c2d15d27be26a7a64056968c2ae08e9e7cfca4b0201ba4119ee17a33",
     "description_checked": true,
@@ -4371,7 +4728,7 @@
     "title": "Blocs chirurgicaux : 3 jours pour gagner du temps opératoire",
     "link": "https://www.anap.fr/s/article/blocs-chirurgicaux-3-jours-pour-gagner-du-temps-operatoire",
     "description": "Une opportunité unique d’améliorer l’organisation et la performance de vos blocs. Bénéficiez d’un accompagnement par des experts et repartez avec des leviers opérationnels pour optimiser votre activité et fidéliser vos équipes.",
-    "published": "2026-10-13T12:59:15+00:00",
+    "published": "2026-12-03T14:34:18+00:00",
     "first_seen": "2026-11-19T11:43:19.854403+00:00",
     "uid": "21dcf84394b7c950cbd009572ed422d1b84c010dc539aa0670e1604b60a7f451",
     "description_checked": true,
@@ -9092,312 +9449,5 @@
     "published": "2026-11-04T10:12:08+00:00",
     "first_seen": "2026-11-04T17:16:25.781984+00:00",
     "uid": "c1b0404b8c825f504a232746ae9d0f52f5d13d3213a4914603fa032d5a400a7d"
-  },
-  "3e018a324948294530a8c796a78b4b93078ab23663d6915b3cf867ede39e7d70": {
-    "source": "Outre-Mer 360°",
-    "title": "Aérien : Air Tahiti Nui annonce le wifi Starlink gratuit à bord dès 2027",
-    "link": "https://outremers360.com/bassin-pacifique-appli/aerien-air-tahiti-nui-annonce-le-wifi-starlink-gratuit-a-bord-des-2027",
-    "description": "La compagnie internationale polynésienne a annoncé la signature d'un accord avec l'entreprise américaine SpaceX afin d'équiper ses quatre Boeing 787-9 du Wifi Starlink « ultra haut débit » et gratuit, dès 2027.Air Tahiti Nui devient ainsi la première compagnie...",
-    "published": "2026-11-04T09:53:05+00:00",
-    "first_seen": "2026-11-04T17:16:25.781984+00:00",
-    "uid": "3e018a324948294530a8c796a78b4b93078ab23663d6915b3cf867ede39e7d70"
-  },
-  "5da44822f36ac58366ba08f122267007805b2cd100d1b7ad13349e114a0692a1": {
-    "source": "Outre-Mer 360°",
-    "title": "Le Sénat a adopté une proposition de loi visant à résoudre le « fléau » des désordres fonciers outre-mer",
-    "link": "https://outremers360.com/bassin-atlantique-appli/le-senat-a-adopte-une-proposition-de-loi-visant-a-resoudre-le-fleau-des-desordres-fonciers-outre-mer",
-    "description": "Présentée par le sénateur socialiste de Guadeloupe, Victorin Lurel, le Sénat a adopté mardi en première lecture, une proposition de loi visant à résoudre le « fléau » des désordres fonciers en Outre-mer, et notamment l'indivision successorale.« En...",
-    "published": "2026-11-04T09:25:16+00:00",
-    "first_seen": "2026-11-04T17:16:25.781984+00:00",
-    "uid": "5da44822f36ac58366ba08f122267007805b2cd100d1b7ad13349e114a0692a1"
-  },
-  "4090c567e419edde5740b15aec2c29127c32cb0a174f59e8d527b62241540065": {
-    "source": "Outre-Mer 360°",
-    "title": "Aérien : Aircalin récompensée à Singapour pour le financement de son A350-900",
-    "link": "https://outremers360.com/bassin-pacifique-appli/aerien-aircalin-recompensee-a-singapour-pour-le-financement-de-son-a350-900",
-    "description": "Aircalin a reçu le 3 novembre à Singapour le prix du Financement structuré de l’année en Asie Pacifique (Asia-Pacific Structured Finance Deal of the Year), décerné par le magazine Airline Economics lors de ses Aviation 100 Asia-Pacific Awards. Ce prix récompense le...",
-    "published": "2026-11-04T08:42:35+00:00",
-    "first_seen": "2026-11-04T17:16:25.781984+00:00",
-    "uid": "4090c567e419edde5740b15aec2c29127c32cb0a174f59e8d527b62241540065"
-  },
-  "6f8c13f555f91b6b5a4fc14c39dc5cb49a587ffb891cb95545bb6a738742e190": {
-    "source": "Outre-Mer 360°",
-    "title": "Rachat des rhums La Mauny, Trois-Rivières et Duquesne : le préfet autorise l’opération avec 160 hectares de compensation",
-    "link": "https://outremers360.com/bassin-atlantique-appli/rachat-des-rhums-la-mauny-trois-rivieres-et-duquesne-le-prefet-autorise-loperation-avec-160-hectares-de-compensation",
-    "description": "Le rachat de Bellonie et Bourdillon Successeurs (BBS) par Les Bienheureux est désormais autorisé. Le préfet de la Martinique a validé ce mardi (3 novembre) la cession des parts détenues par Campari, en reprenant intégralement la compensation de 160 hectares demandée par la...",
-    "published": "2026-11-04T08:11:57+00:00",
-    "first_seen": "2026-11-04T17:16:25.781984+00:00",
-    "uid": "6f8c13f555f91b6b5a4fc14c39dc5cb49a587ffb891cb95545bb6a738742e190"
-  },
-  "fa7751a0d7706afb1ffe698e12ca4b2e04d89fd6d122e3652552bf0aaae2bccf": {
-    "source": "Outre-Mer 360°",
-    "title": "Énergies en Nouvelle-Calédonie : Après neuf mois de travaux, la première centrale solaire de Koné inaugurée",
-    "link": "https://outremers360.com/bassin-pacifique-appli/energies-en-nouvelle-caledonie-apres-neuf-mois-de-travaux-la-premiere-centrale-solaire-de-kone-inauguree",
-    "description": "Construite par TotalEnergies, elle compte 5 720 panneaux et produira chaque année l’équivalent de la consommation électrique de 5 000 habitants. Elle a été inaugurée le mardi 3 novembre, en présences d'élus et de responsables coutumiers. Un sujet de...",
-    "published": "2026-11-04T07:32:19+00:00",
-    "first_seen": "2026-11-04T17:16:25.781984+00:00",
-    "uid": "fa7751a0d7706afb1ffe698e12ca4b2e04d89fd6d122e3652552bf0aaae2bccf"
-  },
-  "bd53b7e45e1a5f3263553a761c1f2fe07824a8b5443b9c41b6fdb7871303bac6": {
-    "source": "Outre-Mer 360°",
-    "title": "DOSSIER 3/4. Alimentation durable dans les Outre-mer : Pour l’agriculteur Thierry Lison de Loma, « il y a encore de gros efforts à faire pour sensibiliser la population et promouvoir le bio dans le Pacifique »",
-    "link": "https://outremers360.com/bassin-atlantique-appli/dossier-3-4-alimentation-durable-dans-les-outre-mer-pour-lagriculteur-thierry-lison-de-loma-il-y-a-encore-de-gros-efforts-a-faire-pour-sensibiliser-la-population-et-promouvoir-le-bio-dans-le-pacifique",
-    "description": "En Polynésie, alors que le Pays prévoyait d’atteindre 25% de production bio en 2030, les chiffres sont encore bien en dessous de l’objectif annoncé, avec seulement 7 et 9 % des surfaces en agriculture biologique. Si les chiffres s’améliorent, les freins à cette...",
-    "published": "2026-11-04T06:57:06+00:00",
-    "first_seen": "2026-11-04T17:16:25.781984+00:00",
-    "uid": "bd53b7e45e1a5f3263553a761c1f2fe07824a8b5443b9c41b6fdb7871303bac6"
-  },
-  "511075cc3c96b80414f5c34992e3745b2f6ce9c28e273efec062aaea13ab5ba4": {
-    "source": "ANAP - Actualités",
-    "title": "Chirurgie 360 : 1ère journée nationale de la performance chirurgicale",
-    "link": "https://www.anap.fr/s/article/chirurgie-360-1ere-journee-nationale-de-la-performance-chirurgicale",
-    "description": "Chirurgie 360 aura lieu le 29 juin 2027 à Montrouge. Cette journée nationale réunira chirurgiens, anesthésistes, directions, cadres et professionnels du bloc opératoire pour partager des retours d’expérience, découvrir des modèles d’organisation éprouvés et repartir avec des solutions concrètes : mieux programmer les interventions, fluidifier les parcours chirurgicaux et piloter la performance du bloc.",
-    "published": "2026-11-27T08:55:50+00:00",
-    "first_seen": "2026-11-04T06:26:26.750514+00:00",
-    "uid": "511075cc3c96b80414f5c34992e3745b2f6ce9c28e273efec062aaea13ab5ba4",
-    "description_checked": true,
-    "title_checked": true,
-    "title_enriched": true
-  },
-  "af27ca12080846acd5078214e7717c710d95ac167fbb41cd1fb25b28f17fb2e1": {
-    "source": "ANAP - Actualités",
-    "title": "Mesures ou Directives anticipées en psychiatrie",
-    "link": "https://www.anap.fr/s/article/mesures-directives-anticipees-psychiatrie-guide",
-    "description": "Découvrez notre guide sur la mise en place des mesures ou directives anticipées en psychiatrie au sein de son établissement. Trois retours d'expérience concrets pour passer de l'intention à l'action.",
-    "published": "2026-10-16T10:15:07+00:00",
-    "first_seen": "2026-11-03T23:25:41.209872+00:00",
-    "uid": "af27ca12080846acd5078214e7717c710d95ac167fbb41cd1fb25b28f17fb2e1",
-    "description_checked": true,
-    "title_checked": true,
-    "title_enriched": true
-  },
-  "d958e65ebaabf2144d7fb50e9926fae5c1d519ce348cafde1bd48ad97b64a372": {
-    "source": "Localtis - Jeunesse, éducation et formation",
-    "title": "La liste des 200 lycées à rénover en priorité dévoilée par le ministère de l'Education nationale",
-    "link": "https://www.banquedesterritoires.fr/la-liste-des-200-lycees-renover-en-priorite-devoilee-par-le-ministere-de-leducation-nationale",
-    "description": "Le ministère de l'Éducation nationale a transmis ce 3 novembre 2026 la liste des 200 lycées jugés prioritaires pour des opérations de réparation ou de rénovation, établie à partir de la consultation des lycéens. Les trois régions les plus peuplées – Île-de-France (31), Auvergne-Rhône-Alpes (27) et Occitanie (26) – concentrent plus de 40% des établissements. Le plan, évalué à 4 milliards d'euros, doit s'appuyer sur un relèvement du plafond du Livret A. La région Grand Est, qui compte 16 lycées dans la liste, conteste la méthode.",
-    "published": "2026-11-03T15:31:57+00:00",
-    "first_seen": "2026-11-03T23:25:35.382812+00:00",
-    "uid": "d958e65ebaabf2144d7fb50e9926fae5c1d519ce348cafde1bd48ad97b64a372"
-  },
-  "87334ebe3dbe3c777803519b422d64efa45b8b9c3df6f5067287beab0c7589ab": {
-    "source": "Localtis - Jeunesse, éducation et formation",
-    "title": "Le Sénat adopte le projet de loi Protection des enfants",
-    "link": "https://www.banquedesterritoires.fr/le-senat-adopte-le-projet-de-loi-protection-des-enfants",
-    "description": "Après avoir rétabli l'imprescriptibilité des crimes sexuels sur mineurs et la création d'une ordonnance de sûreté de l'enfant, les sénateurs ont approuvé, ce 3 novembre 2026, le projet de loi relatif à la protection des enfants. Ils ont toutefois été nombreux à alerter sur les moyens nécessaires pour mettre en œuvre les dispositions votées, notamment dans le champ de la justice.",
-    "published": "2026-11-03T15:09:34+00:00",
-    "first_seen": "2026-11-03T23:25:35.382812+00:00",
-    "uid": "87334ebe3dbe3c777803519b422d64efa45b8b9c3df6f5067287beab0c7589ab"
-  },
-  "fb6a317df659f3f6e04bb441f1cc0df7ffd305427e1d97f79c414a6be2512dfe": {
-    "source": "Observatoire de la culture",
-    "title": "Légitimer les pratiques artistiques non professionnelles",
-    "link": "https://www.observatoire-culture.net/legitimer-pratiques-artistiques-non-professionnelles/",
-    "description": "Cet épisode du 57’ s’inscrit dans la continuité du numéro 65 de la revue l’Observatoire « Enseignements artistiques : refonder les héritages ». Nous y discutons de la place des pratiques artistiques en amateur, massives dans la population mais encore trop souvent périphériques voire invisibles dans les institutions culturelles. Leur accorder de la valeur et de […]",
-    "published": "2026-09-30T07:36:57+00:00",
-    "first_seen": "2026-11-03T23:25:33.704791+00:00",
-    "uid": "fb6a317df659f3f6e04bb441f1cc0df7ffd305427e1d97f79c414a6be2512dfe"
-  },
-  "6638dbeb10dcb75e959617767960ddf43cb8ae3be4d33ca811a7cd36d40043d7": {
-    "source": "ADEME_Urbanisme, territoires et sols",
-    "title": "Le sol dans les stratégies territoriales : de la planification au projet d'aménagement - Pourquoi et comment ?",
-    "link": "https://librairie.ademe.fr/urbanisme-territoires-et-sols/9744-le-sol-dans-les-strategies-territoriales-de-la-planification-au-projet-d-amenagement-pourquoi-et-comment--9791029727863.html",
-    "description": "Ce guide met à disposition des territoires une méthode opérationnelle pour évaluer les fonctions écologiques des sols et les intégrer dans les stratégies territoriales. Il permet d'articuler les connaissances scientifiques des sols, leur représentation cartographique et les décisions d’aménagement, afin de favoriser la sobriété foncière et de renforcer la résilience des territoires. Sa mise en œuvre repose sur plusieurs actions complémentaires : intégrer le diagnostic des sols dès les premières étapes des projets, croiser les données pédologiques avec les enjeux liés à l’eau, à la biodiversité et au climat, renforcer les compétences des acteurs territoriaux et inscrire durablement ces pratiques dans les dispositifs réglementaires et les démarches de planification.",
-    "published": "2026-11-02T23:00:00+00:00",
-    "first_seen": "2026-11-03T23:25:28.023423+00:00",
-    "uid": "6638dbeb10dcb75e959617767960ddf43cb8ae3be4d33ca811a7cd36d40043d7"
-  },
-  "18c7bde46689f6f550e8d96a555a5c1fa52a555f46fc134ef9e774ddae83992f": {
-    "source": "Outre-Mer 360°",
-    "title": "La ministre des Outre-mer Naïma Moutchou et le ministre délégué chargé de l'Europe Benjamin Haddad en Guadeloupe les 5 et 6 novembre",
-    "link": "https://outremers360.com/bassin-atlantique-appli/le-ministre-des-outre-mer-naima-moutchou-et-le-ministre-de-leurope-et-des-affaires-etrangeres-benjamin-haddad-en-guadeloupe-les-5-et-6-novembre",
-    "description": "La ministre des Outre-mer Naïma Moutchou ainsi que le ministre délégué auprès du ministre de l'Europe et des Affaires étrangères, chargé de l'Europe Benjamin Haddad effectuent un déplacement cette fin de semaine en Guadeloupe, dans le cadre de la 30ème conférence...",
-    "published": "2026-11-03T21:30:45+00:00",
-    "first_seen": "2026-11-03T23:25:23.227601+00:00",
-    "uid": "18c7bde46689f6f550e8d96a555a5c1fa52a555f46fc134ef9e774ddae83992f"
-  },
-  "953c2978c4d9f63663eaa69f8263ad55ca567b1e83a8a3e071187deae01512bf": {
-    "source": "Les Pros de la Petite Enfance",
-    "title": "Le Sénat a adopté le projet de loi pour la protection des enfants",
-    "link": "https://www.lesprosdelapetiteenfance.fr/le-senat-a-adopte-le-projet-de-loi-pour-la-protection-des-enfants/",
-    "description": "A la quasi-unanimité (260 voix pour et 1 voix contre), le Sénat vient d’adopter le projet de loi relatif à la protection des enfants. Un vote solennel qui laissait peu de doutes, après une semaine de débats tranchés. La prochaine étape en commission mixte paritaire, probablement pas avant janvier 2027.",
-    "published": "2026-11-03T15:59:17+00:00",
-    "first_seen": "2026-11-03T17:04:44.865488+00:00",
-    "uid": "953c2978c4d9f63663eaa69f8263ad55ca567b1e83a8a3e071187deae01512bf",
-    "description_checked": true
-  },
-  "037dd60a6a098c4c9c7fc4cc9f27e4497dbc9bdf8417a223f5dfe37be73d501d": {
-    "source": "ADEME_Changement climatique",
-    "title": "Méthodologie ACT Pas-à-Pas - Version 2.1",
-    "link": "https://librairie.ademe.fr/changement-climatique/9743-methodologie-act-pas-a-pas-version-21.html",
-    "description": "La méthodologie ACT Pas-à-Pas Climat , dans sa seconde version, accompagne les organisations dans la construction d’un plan de transition climatique combinant décarbonation et adaptation au changement climatique . Elle propose une démarche structurée, progressive et modulable : à partir d’un inventaire des émissions de gaz à effet de serre et d’un diagnostic des risques climatiques physiques, les organisations identifient leurs enjeux, définissent une vision climatique de long terme, élaborent leur stratégie, puis construisent un plan d’action pilotable et financé. Destinée aux consultant·es accompagnant les organisations, cette nouvelle version d'ACT Pas-à-Pas intègre, entre autres, enjeux d’adaptation, risques de transition, gouvernance, financement et suivi dans le temps. Elle permet ainsi de bâtir un plan de transition robuste, cohérent et adapté aux spécificités de chaque organisation.",
-    "published": "2026-11-02T23:00:00+00:00",
-    "first_seen": "2026-11-03T17:04:32.698113+00:00",
-    "uid": "037dd60a6a098c4c9c7fc4cc9f27e4497dbc9bdf8417a223f5dfe37be73d501d"
-  },
-  "592eef8da609ac2736a97acb69c212f42a588a2a2bf3bf85a63a70ddb677eba3": {
-    "source": "Outre-Mer 360°",
-    "title": "Avec « La Réunion Excellence », la Région Réunion poursuit son ambition de faire rayonner les filières végétales réunionnaises à l'international",
-    "link": "https://outremers360.com/bassin-indien-appli/avec-la-reunion-excellence-la-region-reunion-poursuit-son-ambition-de-faire-rayonner-les-filieres-vegetales-reunionnaises-a-linternational",
-    "description": "La Région Réunion organise, du lundi 2 au vendredi 6 novembre 2026, « La Réunion Excellence », un Business Tour consacré à la cosmétique, à la parfumerie et à la nutraceutique. Des décideurs, acheteurs et experts doivent y rencontrer producteurs et...",
-    "published": "2026-11-03T12:06:16+00:00",
-    "first_seen": "2026-11-03T17:04:31.219718+00:00",
-    "uid": "592eef8da609ac2736a97acb69c212f42a588a2a2bf3bf85a63a70ddb677eba3"
-  },
-  "4080944d6184e6be5778c0399d0eddad00384ac86c1941068fe29362e4eff630": {
-    "source": "Outre-Mer 360°",
-    "title": "Salon du Livre Jeunesse Afro-Caribéen : Une 11 ème édition pour célébrer la créativité et la puissance des histoires afro- caribéennes qui inspirent les jeunes générations",
-    "link": "https://outremers360.com/bassin-atlantique-appli/salon-du-livre-jeunesse-afro-caribeen-une-11-eme-edition-pour-celebrer-la-creativite-et-la-puissance-des-histoires-afro-caribeennes-qui-inspirent-les-jeunes-generations",
-    "description": "Porté par l’association « D’un Livre à l’Autre », le Salon du Livre jeunesse Afro-Caribéen revient pour une 11 ème édition qui se déroulera du 6 au 8 novembre 2026 dans les anciens locaux de l’Immeuble Tati, à Paris (ERRATUM: le salon est finalement...",
-    "published": "2026-11-03T12:04:08+00:00",
-    "first_seen": "2026-11-03T17:04:31.219718+00:00",
-    "uid": "4080944d6184e6be5778c0399d0eddad00384ac86c1941068fe29362e4eff630"
-  },
-  "1ea0a33dfa63c7d32ea67cd21bcfd0f9624fbae383461aa0906bf46f6bf5c2de": {
-    "source": "Outre-Mer 360°",
-    "title": "Aérien : Madagascar Airlines redevient Air Madagascar, relance Moroni, et vise La Réunion, Marseille et l’Asie",
-    "link": "https://outremers360.com/bassin-indien-appli/aerien-madagascar-airlines-redevient-air-madagascar-relance-moroni-et-vise-la-reunion-marseille-et-lasie",
-    "description": "Toujours en redressement, la compagnie nationale de la Grande Île reprend son nom Air Madagascar et a relancé ses vols vers Moroni, capitale des Comores, depuis Mahajanga. Elle vise également une desserte de La Réunion, de Marseille, de Bangkok et Guangzhou en...",
-    "published": "2026-11-03T11:42:41+00:00",
-    "first_seen": "2026-11-03T17:04:31.219718+00:00",
-    "uid": "1ea0a33dfa63c7d32ea67cd21bcfd0f9624fbae383461aa0906bf46f6bf5c2de"
-  },
-  "2cb8682044270ec469f4606a8c5b9241c59f6ca5218db375d08f78b904136e1d": {
-    "source": "Outre-Mer 360°",
-    "title": "Desserte maritime en Nouvelle-Calédonie : Le « Grand Sud » va remplacer le « Betico 2 » entre Nouméa et l’île des Pins",
-    "link": "https://outremers360.com/bassin-pacifique-appli/desserte-maritime-en-nouvelle-caledonie-le-grand-sud-va-remplacer-le-betico-2-entre-noumea-et-lile-des-pins",
-    "description": "Un catamaran de 290 places, construit il y a deux ans, va remplacer le « Betico 2 » sur la liaison Nouméa-île des Pins, au plus tard en mai 2027. La province Sud a en effet attribué l’exploitation de la desserte maritime à un nouveau prestataire, Carsud, pour...",
-    "published": "2026-11-03T10:46:00+00:00",
-    "first_seen": "2026-11-03T17:04:31.219718+00:00",
-    "uid": "2cb8682044270ec469f4606a8c5b9241c59f6ca5218db375d08f78b904136e1d"
-  },
-  "078cb990f160aa6eac7598d2ac8f2c19e09da044bdf7358cdb5fd6b8d436da07": {
-    "source": "Outre-Mer 360°",
-    "title": "Polynésie : To’a Shade, des parasols en matériaux locaux pour protéger les coraux",
-    "link": "https://outremers360.com/bassin-pacifique-appli/polynesie-toa-shade-des-parasols-en-materiaux-locaux-pour-proteger-les-coraux",
-    "description": "Post-doctorante à Moorea, Claire Boitel porte le projet To’a Shade : des parasols en matière naturelle destinés à faire de l’ombre aux coraux. Avant de les déployer sur les pépinières du Criobe lors du super El Niño de février 2027, la chercheuse teste trois...",
-    "published": "2026-11-03T09:46:12+00:00",
-    "first_seen": "2026-11-03T17:04:31.219718+00:00",
-    "uid": "078cb990f160aa6eac7598d2ac8f2c19e09da044bdf7358cdb5fd6b8d436da07"
-  },
-  "3906fa63068bfc4f2959658ddc4280c5d0aff6b373fa984c217cb562ab2d7796": {
-    "source": "Outre-Mer 360°",
-    "title": "Régis Chancel prend la tête d’Electricité de Mayotte (EDM)",
-    "link": "https://outremers360.com/bassin-indien-appli/regis-chancel-prend-la-tete-delectricite-de-mayotte-edm",
-    "description": "Électricité de Mayotte change de dirigeant. Régis Chancel a pris ses fonctions le 1er novembre, succédant à Raphaël Ruat. Avec plus de vingt-cinq ans dans l’énergie, il devra poursuivre la transformation de l’entreprise, sécuriser le système électrique et...",
-    "published": "2026-11-03T08:36:50+00:00",
-    "first_seen": "2026-11-03T17:04:31.219718+00:00",
-    "uid": "3906fa63068bfc4f2959658ddc4280c5d0aff6b373fa984c217cb562ab2d7796"
-  },
-  "a8d6ed3d7254563eda1d9bcc47bccf5d1eac83defd9dfeaf9224d78db400faaf": {
-    "source": "Outre-Mer 360°",
-    "title": "Énergies : Dans l’ouest de la Guyane, Voltalia pose la première pierre de sa future centrale hybride Sainte-Anne",
-    "link": "https://outremers360.com/bassin-atlantique-appli/energies-dans-louest-de-la-guyane-voltalia-pose-la-premiere-pierre-de-sa-future-centrale-hybride-sainte-anne",
-    "description": "Le producteur d’énergies a posé la première pierre de sa future centrale hybride Sainte-Anne dans l'ouest guyanais, le 27 octobre dernier. La centrale devrait produire 50 GWh d'électricité par an, et sa mise en service est prévue en 2028. « D'un...",
-    "published": "2026-11-03T08:17:33+00:00",
-    "first_seen": "2026-11-03T17:04:31.219718+00:00",
-    "uid": "a8d6ed3d7254563eda1d9bcc47bccf5d1eac83defd9dfeaf9224d78db400faaf"
-  },
-  "8dd8b4dddc9a85c360c93e43e14f2eecf3014e605e1ebeec9cfca33803b67b8b": {
-    "source": "Outre-Mer 360°",
-    "title": "A Mayotte, l'ampleur des feux éprouve les pompiers, le brûlis en question",
-    "link": "https://outremers360.com/bassin-indien-appli/a-mayotte-lampleur-des-feux-eprouve-les-pompiers-le-brulis-en-question",
-    "description": "Avec une soixantaine d'hommes engagés depuis samedi, quatorze feux de végétation dimanche et d'épais nuages de fumée, les sapeurs-pompiers de Mayotte se démènent à nouveau contre les flammes, deux mois après un week-end noir.Près de 30 hectares ont déjà brûlé dans...",
-    "published": "2026-11-03T08:00:17+00:00",
-    "first_seen": "2026-11-03T17:04:31.219718+00:00",
-    "uid": "8dd8b4dddc9a85c360c93e43e14f2eecf3014e605e1ebeec9cfca33803b67b8b"
-  },
-  "613a02f610b8dae12ff88a45aa0d7b933f4d7d04d551e9470cc2418845fa2722": {
-    "source": "Outre-Mer 360°",
-    "title": "DOSSIER 2/4. Alimentation durable dans les Outre-mer : La restauration collective, un levier majeur pour la transition",
-    "link": "https://outremers360.com/bassin-atlantique-appli/dossier-2-4-alimentation-durable-dans-les-outre-mer-la-restauration-collective-un-levier-majeur-pour-la-transition",
-    "description": "Crèches, cantines scolaires et universitaires, hôpitaux, restaurants d’entreprises… La restauration collective est un acteur majeur de la transition vers une alimentation plus durable dans les Outre-mer. Les initiatives en ce sens se multiplient et les cuisines centrales...",
-    "published": "2026-11-03T07:28:08+00:00",
-    "first_seen": "2026-11-03T17:04:31.219718+00:00",
-    "uid": "613a02f610b8dae12ff88a45aa0d7b933f4d7d04d551e9470cc2418845fa2722"
-  },
-  "0e9af53db0a8e266f0e92c16546f7be55ed02ce91d48896b7dfdf285327ac223": {
-    "source": "ANAP - Actualités",
-    "title": "Webinaire : Développement durable et Certification HAS : les outils de l’Anap pour vous aider",
-    "link": "https://www.anap.fr/s/article/Webinaire-D%C3%A9veloppement-durable-et-Certification-HAS-les-outils-de-l-Anap-pour-vous-aider",
-    "description": "Le manuel de certification HAS des établissements sanitaires intègre de nombreux critères et éléments liés au développement durable. Préparez-vous à ces critères grâce aux outils de l’Anap !",
-    "published": "2026-11-02T16:56:15+00:00",
-    "first_seen": "2026-11-03T06:51:09.481299+00:00",
-    "uid": "0e9af53db0a8e266f0e92c16546f7be55ed02ce91d48896b7dfdf285327ac223",
-    "description_checked": true,
-    "title_checked": true,
-    "title_enriched": true
-  },
-  "35cc4bc8bbed5dabe2a35f881f341a807e088f12f222198f1b70fc0789a2a03c": {
-    "source": "ANAP - Actualités",
-    "title": "Observatoire des surfaces et coûts immobiliers en établissements de santé OSCIMES®",
-    "link": "https://www.anap.fr/s/article/immobilier-oscimes",
-    "description": "L’Observatoire Immobilier de la Santé OSCIMES®, refondu en 2023, est le seul outil public permettant de partager les coûts de différents projets immobiliers en santé. Un outil unique et ouvert à tous pour appuyer vos simulations de coûts prévisionnels et d’évolution des prix.",
-    "published": "2026-11-26T10:04:31+00:00",
-    "first_seen": "2026-11-03T06:51:09.481299+00:00",
-    "uid": "35cc4bc8bbed5dabe2a35f881f341a807e088f12f222198f1b70fc0789a2a03c",
-    "description_checked": true,
-    "title_checked": true,
-    "title_enriched": true
-  },
-  "f98c8185fed327b132a5217749eeb2d3b3083054d4f4c2f313f4cf2fd9650937": {
-    "source": "ANAP - Actualités",
-    "title": "Canicule : les réflexes à adopter",
-    "link": "https://www.anap.fr/s/article/canicule-reflexes-adopter",
-    "description": "En période de canicule, adoptez des gestes simples pour limiter l’impact de la chaleur dans votre établissement sanitaire ou médico-social.",
-    "published": "2026-11-26T09:06:58+00:00",
-    "first_seen": "2026-11-03T06:51:09.481299+00:00",
-    "uid": "f98c8185fed327b132a5217749eeb2d3b3083054d4f4c2f313f4cf2fd9650937",
-    "description_checked": true,
-    "title_checked": true,
-    "title_enriched": true
-  },
-  "2dc9d256247110e3f2cadb17ac0e451d584559585150cd399f9be2f4bda8dcc3": {
-    "source": "ANAP - Actualités",
-    "title": "Appel à projets : Achats innovants dans les établissements de santé",
-    "link": "https://www.anap.fr/s/article/appel-a-projets-achats-innovants",
-    "description": "En partenariat avec l'Agence de l'innovation en santé (AIS) et la Direction générale de l'offre de soins (DGOS), l’Anap lance un appel à projets pour accélérer l'adoption d’innovations matures dans les établissements sanitaires et structures médico-sociales via la commande publique.",
-    "published": "2026-10-21T10:08:36+00:00",
-    "first_seen": "2026-11-02T21:44:02.748296+00:00",
-    "uid": "2dc9d256247110e3f2cadb17ac0e451d584559585150cd399f9be2f4bda8dcc3",
-    "description_checked": true,
-    "title_checked": true,
-    "title_enriched": true
-  },
-  "5812bc3f6c3dce4bd5d001e232274eede4ce3caa4377ac9e9ed1d4750e059dc2": {
-    "source": "Localtis - Jeunesse, éducation et formation",
-    "title": "Abus sexuels dans le périscolaire : un rapport pour traiter un mal national",
-    "link": "https://www.banquedesterritoires.fr/abus-sexuels-dans-le-periscolaire-un-rapport-pour-traiter-un-mal-national",
-    "description": "La mission sénatoriale sur la prévention et le traitement des violences dans les accueils périscolaires pointe les raisons qui ont conduit à plusieurs enquêtes pénales à Paris, ainsi qu'une situation préoccupante partout en France. Les réponses qu'elle appelle sont souvent législatives, mais relèvent aussi de l'action des collectivités employeuses.",
-    "published": "2026-11-02T14:43:39+00:00",
-    "first_seen": "2026-11-02T21:43:56.287344+00:00",
-    "uid": "5812bc3f6c3dce4bd5d001e232274eede4ce3caa4377ac9e9ed1d4750e059dc2"
-  },
-  "e4d1670994d518cc92eac31127b215e885a452d1f773429e9c94e54086b51d66": {
-    "source": "Localtis - Jeunesse, éducation et formation",
-    "title": "Démographie : la grande \"bascule\" est perçue différemment selon les générations",
-    "link": "https://www.banquedesterritoires.fr/demographie-la-grande-bascule-est-percue-differemment-selon-les-generations",
-    "description": "Pour une majorité des moins de 35 ans, la baisse de la natalité est autant un problème pour l'économie qu'une \"bonne nouvelle pour l'environnement\", là où les plus âgés sont davantage concentrés sur l'équation économique, selon le sondage Cese-Ipsos sur l'état de la France publié le 28 octobre. Dans son rapport annuel, le Conseil économique, social et environnemental (Cese) analyse les conséquences de la \"bascule démographique\" sur l'économie, l'emploi, l'environnement et la cohésion sociale, appelant les autorités à planifier davantage et à utiliser les \"dividendes\" de cette transition en faveur notamment de l'éducation.",
-    "published": "2026-11-02T14:29:10+00:00",
-    "first_seen": "2026-11-02T21:43:56.287344+00:00",
-    "uid": "e4d1670994d518cc92eac31127b215e885a452d1f773429e9c94e54086b51d66"
-  },
-  "6b9c5a950ecd77ea7ea4543967ecac9b6ec355cc949ecdd7707b5362827572a5": {
-    "source": "Outre-Mer 360°",
-    "title": "La Réunion manque de places en Ehpad, alerte la Chambre régionale des comptes",
-    "link": "https://outremers360.com/bassin-indien-appli/la-reunion-manque-de-places-en-ehpad-alerte-la-chambre-regionale-des-comptes",
-    "description": "Le département de La Réunion accuse un important retard dans l'accueil en établissement des personnes âgées dépendantes et gère ses aides à domicile sans cadre réglementaire actualisé face au vieillissement rapide de sa population, relève lundi la Chambre régionale...",
-    "published": "2026-11-02T13:39:41+00:00",
-    "first_seen": "2026-11-02T21:43:42.684760+00:00",
-    "uid": "6b9c5a950ecd77ea7ea4543967ecac9b6ec355cc949ecdd7707b5362827572a5"
-  },
-  "5c46ba246eb27d8c62a6e81f1a274c0b15cfe438ae385f14d91796187975797b": {
-    "source": "Outre-Mer 360°",
-    "title": "Demain, Festival International du Film documentaire Outre-mer 2026 : Le Festival des festivals qui rassemble à Paris des histoires et des récits du réel des territoires ultramarins",
-    "link": "https://outremers360.com/bassin-atlantique-appli/demain-festival-international-du-film-documentaire-outre-mer-2026-le-festival-des-festivals-qui-rassemble-a-paris-des-histoires-et-des-recits-du-reel-des-territoires-ultramarins",
-    "description": "Du 4 au 8 novembre 2026, le Pôle Outre-mer de France Télévisions propose, en partenariat avec le Forum Images, la 2ème édition de « Demain, Festival International du Film documentaire Outre-mer » à Paris. Documentaires, conférences, exposition photos, concerts,...",
-    "published": "2026-11-02T12:19:54+00:00",
-    "first_seen": "2026-11-02T21:43:42.684760+00:00",
-    "uid": "5c46ba246eb27d8c62a6e81f1a274c0b15cfe438ae385f14d91796187975797b"
   }
 }
