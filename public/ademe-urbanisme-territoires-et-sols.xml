@@ -269,17 +269,17 @@
       <pubDate>Sun, 21 Jun 2026 22:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Avis de l'ADEME : Agir pour rafraîchir durablement nos villes et villages</title>
-      <link>https://librairie.ademe.fr/urbanisme-territoires-et-sols/9422-avis-de-l-ademe-agir-pour-rafraichir-durablement-nos-villes-et-villages.html</link>
-      <description>L’intensification des conséquences du changement climatique, et en particulier celles liées à la surchauffe urbaine, impose une mutation structurelle et profonde de nos modèles d'aménagement. Le rafraîchissement urbain, au-delà du confort, s’inscrit dans la nécessité de préserver la santé des populations et d’anticiper les actions d’atténuation et d’adaptation au changement climatique pour les années à venir. L’avis de l’ADEME se décline en six messages clés pour guider l’action publique, prévenir les investissements inadaptés et faire évoluer durablement les stratégies d’adaptation pour préserver nos cadres de vie.</description>
-      <guid isPermaLink="false">b2bcfcb43081c1af1e52a7ab6e7d56df6d9b0ec6dc655e3bc53f2e29b204c638</guid>
-      <pubDate>Wed, 17 Jun 2026 22:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>QUAntification des incertitudes et Sensibilité des modèles de Prédiction d'Epuisement des Zones sources</title>
       <link>https://librairie.ademe.fr/urbanisme-territoires-et-sols/9424-quantification-des-incertitudes-et-sensibilite-des-modeles-de-prediction-d-epuisement-des-zones-sources.html</link>
       <description>Dans le domaine des Sites et Sols Pollués (SSP), dans le cadre de Plans de gestion (PG) et de Plans de conception des travaux (PCT), les modèles numériques de prédiction de l’évolution des zones sources de pollution situées dans les matrices de sols sont utiles pour disposer d’éléments techniques pour le choix et le dimensionnement des solutions de gestion (estimation de l’efficacité, durées et coûts de traitement nécessaires pour alimenter le bilan coûts/avantages, …). La modélisation numérique est un outil puissant, capable de tenir compte de l’hétérogénéité des milieux (par exemple une nappe d’eau souterraine influencée par de multiples pompages, drains ou parois étanches) et de la complexité des processus quand les méthodes empiriques ou analytiques sont limitées. A ce jour, les modèles numériques ne sont pas toujours utilisés dans les études commerciales pour plusieurs raisons : temps de réalisation et complexité de mise en oeuvre importants, incertitudes sur les résultats insuffisamment maîtrisées, déficit de caractérisation des paramètres. Dans ce contexte, le projet QUASPER vise à faciliter et à sécuriser la réalisation des études de modélisation du devenir des sources de pollution. Pour cela, plusieurs axes de travail ont été adoptés : l’amélioration de la compréhension des paramètres clés qui pilotent l’évolution des zones sources de pollution ; l’identification des situations dans lesquelles une simplification de la modélisation est possible et ; la quantification systématique des incertitudes sur les résultats de modélisation.</description>
       <guid isPermaLink="false">b517f0d17a08f495f780a5961e5cb842b445570b56a342f67777ac5834b56cf5</guid>
+      <pubDate>Wed, 17 Jun 2026 22:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Avis de l'ADEME : Agir pour rafraîchir durablement nos villes et villages</title>
+      <link>https://librairie.ademe.fr/urbanisme-territoires-et-sols/9422-avis-de-l-ademe-agir-pour-rafraichir-durablement-nos-villes-et-villages.html</link>
+      <description>L’intensification des conséquences du changement climatique, et en particulier celles liées à la surchauffe urbaine, impose une mutation structurelle et profonde de nos modèles d'aménagement. Le rafraîchissement urbain, au-delà du confort, s’inscrit dans la nécessité de préserver la santé des populations et d’anticiper les actions d’atténuation et d’adaptation au changement climatique pour les années à venir. L’avis de l’ADEME se décline en six messages clés pour guider l’action publique, prévenir les investissements inadaptés et faire évoluer durablement les stratégies d’adaptation pour préserver nos cadres de vie.</description>
+      <guid isPermaLink="false">b2bcfcb43081c1af1e52a7ab6e7d56df6d9b0ec6dc655e3bc53f2e29b204c638</guid>
       <pubDate>Wed, 17 Jun 2026 22:00:00 +0000</pubDate>
     </item>
     <item>
@@ -388,10 +388,10 @@
       <pubDate>Sun, 22 Mar 2026 23:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>IRGAK - Développement d'une solution reposant sur l'inhibition du RGA par fixation d'ions potassium</title>
-      <link>https://librairie.ademe.fr/urbanisme-territoires-et-sols/9161-irgak-developpement-d-une-solution-reposant-sur-l-inhibition-du-rga-par-fixation-d-ions-potassium.html</link>
-      <description>L’objectif du projet est le développement d’une solution de traitement de sol à base d’eau et sulfate de potassium dissous, une source de potassium disponible, peu coûteuse, utilisée comme fertilisant en agriculture biologique.</description>
-      <guid isPermaLink="false">3fd2cb1c8b0ea051b468aff568403c675b57c43e047292e42ae956b8f8a7f209</guid>
+      <title>REMED RGA - Développement d'outil d'aide à la décision pour choisir les meilleures solutions de prévention/remédiation du RGA</title>
+      <link>https://librairie.ademe.fr/urbanisme-territoires-et-sols/9163-remed-rga-developpement-d-outil-d-aide-a-la-decision-pour-choisir-les-meilleures-solutions-de-prevention-remediation-du-rga.html</link>
+      <description>Le projet a pour objectif de réduire les dégradations sur les constructions avec des structures/fondations vieillissantes et une multiplication/intensification des sollicitations liées aux variations hydriques du sol support.</description>
+      <guid isPermaLink="false">50cb2944efaa57fa8b58d41eaa558b5b1fc8b48aeb66edeecdfebd7b71fa9c9a</guid>
       <pubDate>Thu, 19 Mar 2026 23:00:00 +0000</pubDate>
     </item>
     <item>
@@ -416,17 +416,17 @@
       <pubDate>Thu, 19 Mar 2026 23:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>IRGAK - Développement d'une solution reposant sur l'inhibition du RGA par fixation d'ions potassium</title>
+      <link>https://librairie.ademe.fr/urbanisme-territoires-et-sols/9161-irgak-developpement-d-une-solution-reposant-sur-l-inhibition-du-rga-par-fixation-d-ions-potassium.html</link>
+      <description>L’objectif du projet est le développement d’une solution de traitement de sol à base d’eau et sulfate de potassium dissous, une source de potassium disponible, peu coûteuse, utilisée comme fertilisant en agriculture biologique.</description>
+      <guid isPermaLink="false">3fd2cb1c8b0ea051b468aff568403c675b57c43e047292e42ae956b8f8a7f209</guid>
+      <pubDate>Thu, 19 Mar 2026 23:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>RAM2S - Analyses pour étudier l'impact des infrastructures sur l'environnement, avec des terrains d'expérimentation prévus</title>
       <link>https://librairie.ademe.fr/urbanisme-territoires-et-sols/9162-ram2s-analyses-pour-etudier-l-impact-des-infrastructures-sur-l-environnement-avec-des-terrains-d-experimentation-prevus.html</link>
       <description>Devant les défis complexes associant les aspects socio-économiques, environnementaux et techniques, le projet RAM2S (Risques Associés aux Mouvements de Sols et Solutions) vise à approfondir l'analyse de la vulnérabilité des constructions. L’objectif est de cibler les bâtiments à risque tout en élaborant des stratégies appropriées de remédiation et/ou de prévention, permettant ainsi d’anticiper de manière optimale les solutions nécessaires.</description>
       <guid isPermaLink="false">95c4e9f78a32e7b8b90a1cc8622c5c6e6964d8a8e61db8642cbc872a6657eb50</guid>
-      <pubDate>Thu, 19 Mar 2026 23:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>REMED RGA - Développement d'outil d'aide à la décision pour choisir les meilleures solutions de prévention/remédiation du RGA</title>
-      <link>https://librairie.ademe.fr/urbanisme-territoires-et-sols/9163-remed-rga-developpement-d-outil-d-aide-a-la-decision-pour-choisir-les-meilleures-solutions-de-prevention-remediation-du-rga.html</link>
-      <description>Le projet a pour objectif de réduire les dégradations sur les constructions avec des structures/fondations vieillissantes et une multiplication/intensification des sollicitations liées aux variations hydriques du sol support.</description>
-      <guid isPermaLink="false">50cb2944efaa57fa8b58d41eaa558b5b1fc8b48aeb66edeecdfebd7b71fa9c9a</guid>
       <pubDate>Thu, 19 Mar 2026 23:00:00 +0000</pubDate>
     </item>
   </channel>

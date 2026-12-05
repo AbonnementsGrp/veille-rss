@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-04T22:32:10.341901+00:00",
+  "generated_at": "2026-12-05T07:51:24.669712+00:00",
   "sites_total": 17,
   "sites_ok": 17,
   "sites_error": 0,
   "sites_warning": 1,
-  "new_items": 5,
-  "merged_items": 526,
+  "new_items": 4,
+  "merged_items": 528,
   "themes": [
     "ANTIGUA",
     "Club RCB",
@@ -195,7 +195,7 @@
       "render": true,
       "status": "ok",
       "method": "plan de site",
-      "items": 57,
+      "items": 59,
       "feed": "anap.xml",
       "source_feed": "",
       "warnings": []
