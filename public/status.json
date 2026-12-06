@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-06T07:38:22.659702+00:00",
+  "generated_at": "2026-12-06T17:55:19.936352+00:00",
   "sites_total": 17,
   "sites_ok": 17,
   "sites_error": 0,
   "sites_warning": 1,
-  "new_items": 0,
+  "new_items": 7,
   "merged_items": 522,
   "themes": [
     "ANTIGUA",
@@ -241,7 +241,7 @@
       "feed": "localtis-publics-fragiles.xml",
       "source_feed": "https://www.banquedesterritoires.fr/flux/publics-fragiles/localtis.xml",
       "warnings": [
-        "rien de neuf depuis 975 jours (seuil : 60)"
+        "rien de neuf depuis 976 jours (seuil : 60)"
       ]
     },
     {
