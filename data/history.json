@@ -1,4 +1,40 @@
 {
+  "2d5f2df7b68e2f5bebe304dc950420c8cf1c4ff1121356726ed304fe8ecb3c01": {
+    "source": "Observatoire de la culture",
+    "title": "Réinventer le modèle économique du théâtre public ?",
+    "link": "https://www.observatoire-culture.net/reinventer-modele-economique-theatre-public/",
+    "description": "Des directeur·rices de théâtres publics partent avant la fin de leur mandat, fatigué·es d’avoir à tenir des équations financières impossibles. Plusieurs ont, en effet, annoncé un départ anticipé depuis 2025. Parmi les raisons invoquées « l’impossibilité budgétaire de mener à bien leurs missions ». Un mouvement préoccupant pour le secteur culturel. Quelles tensions économiques pèsent sur la […]",
+    "published": "2026-11-05T09:07:27+00:00",
+    "first_seen": "2026-12-06T00:08:10.094576+00:00",
+    "uid": "2d5f2df7b68e2f5bebe304dc950420c8cf1c4ff1121356726ed304fe8ecb3c01"
+  },
+  "58350dc50749b9ae7cd1cd39489a08c71b308d7c01027951d9e06bbd5823702f": {
+    "source": "ADEME_Energie",
+    "title": "Enquête sur les prix des combustibles bois en 2025",
+    "link": "https://librairie.ademe.fr/energies/9748-enquete-sur-les-prix-des-combustibles-bois-en-2025.html",
+    "description": "L'étude présente les prix des combustibles bois en 2025. Un premier rapport évalue le niveau des prix en 2025 des combustibles bois pour les particuliers (chauffage domestique au bois), pour les combustibles couramment consommés (bois bûches, granulés, bûches et bûchettes reconstituées.). Différents facteurs de variation des prix (impact de la région de commercialisation, période de commercialisation, qualité et essences des bois, certification...) sont étudiés. Le second rapport est consacré à la présentation et à l'analyse des prix des combustibles pour les marchés collectif et industriel (plaquettes forestières, plaquettes de scierie, sciures, broyats de recyclage, écorces, granulés..) Dans chacun des rapports, les prix des combustibles bois sont comparés à ceux des autres énergies couramment utilisées.",
+    "published": "2026-11-04T23:00:00+00:00",
+    "first_seen": "2026-12-06T00:08:04.063771+00:00",
+    "uid": "58350dc50749b9ae7cd1cd39489a08c71b308d7c01027951d9e06bbd5823702f"
+  },
+  "4e22618edb056ed110206462a174c03a5b8644e93fd572f5c52b9e86bb69c838": {
+    "source": "Outre-Mer 360°",
+    "title": "Innovation en Outre-mer : Le vice-président du Gouvernement de la Nouvelle-Calédonie Christopher Gygès aux SPID 2026 à Tahiti, annonce une agence de l'attractivité qui suivra le Choose New Caledonia Summit",
+    "link": "https://outremers360.com/bassin-pacifique-appli/innovation-en-outre-mer-le-vice-president-du-gouvernement-de-la-nouvelle-caledonie-christopher-gyges-aux-spid-2026-a-tahiti-annonce-une-agence-de-lattractivite-qui-suivra-le-choose-new-caledonia-summit",
+    "description": "Présent aux South Pacific Innovation Days (SPID 2026), organisés par la French Tech Polynésie à Tahiti du 2 au 4 décembre, Christopher Gygès, le vice-président du Gouvernement de la Nouvelle-Calédonie, défend un marché commun du Pacifique. Il présente aussi...",
+    "published": "2026-12-05T18:02:22+00:00",
+    "first_seen": "2026-12-06T00:07:59.898180+00:00",
+    "uid": "4e22618edb056ed110206462a174c03a5b8644e93fd572f5c52b9e86bb69c838"
+  },
+  "10c1e65b5edb3f5ba5bacbe3b0e467c19e6e4cccfdf1d08cd9a3946c4acbf4be": {
+    "source": "Outre-Mer 360°",
+    "title": "INTERVIEW EXCLUSIVE. « L’autre étranger » de Raphaël Confiant : « j'ai considéré qu'il y avait un impensé, un sous-texte dans le roman de Camus », explique l’écrivain martiniquais",
+    "link": "https://outremers360.com/bassin-atlantique-appli/interview-lautre-etranger-de-raphael-confiant-jai-considere-quil-y-avait-un-impense-un-sous-texte-dans-le-roman-de-camus-explique-lecrivain-martiniquais",
+    "description": "Caraïbéditions viennent de publier récemment un nouvel ouvrage du Martiniquais Raphaël Confiant, intitulé L’autre étranger. Ce livre est un palimpseste, comme dit l’auteur, une recomposition transverse du célèbre « L’étranger » d’Albert Camus. Sauf...",
+    "published": "2026-12-05T07:00:56+00:00",
+    "first_seen": "2026-12-06T00:07:59.898180+00:00",
+    "uid": "10c1e65b5edb3f5ba5bacbe3b0e467c19e6e4cccfdf1d08cd9a3946c4acbf4be"
+  },
   "16b2e9790feca37fdfd7f375c071301d59018e80f9246eeaeb42451f80069a80": {
     "source": "Outre-Mer 360°",
     "title": "Mondiaux petit bassin : Le Calédonien Maxime Grousset sacré sur 100 m papillon",
@@ -9446,42 +9482,5 @@
     "description_checked": true,
     "title_checked": true,
     "title_enriched": true
-  },
-  "ebad04042910b06e10b17805cc990cab9eaf63be6454165b778ff35db785acf7": {
-    "source": "Localtis - Jeunesse, éducation et formation",
-    "title": "Liste des 200 lycées à rénover : Régions de France dénonce une \"méthode inacceptable\"",
-    "link": "https://www.banquedesterritoires.fr/liste-des-200-lycees-renover-regions-de-france-denonce-une-methode-inacceptable",
-    "description": "Dans un courrier à l’attention du ministre de l'Éducation nationale en cours de signature ce jeudi 5 novembre après-midi, les présidents de région fustigent la publication par le ministère de l'Éducation nationale d'une liste de 200 lycées \"prioritaires\" pour des travaux, établie à partir de la plateforme Agora et sans consultation préalable des régions. Ils rejettent tout observatoire national du bâti scolaire et dénoncent, encore une fois, les ponctions budgétaires de l'État.",
-    "published": "2026-11-05T14:57:33+00:00",
-    "first_seen": "2026-11-05T23:51:59.381198+00:00",
-    "uid": "ebad04042910b06e10b17805cc990cab9eaf63be6454165b778ff35db785acf7"
-  },
-  "4c791dfe43e54e01a8148702eb5dc069a5f8021693ea9849691550181e7065a6": {
-    "source": "Localtis - Jeunesse, éducation et formation",
-    "title": "Sport-santé : une nouvelle certification d'État pour mieux collaborer avec l'écosystème local",
-    "link": "https://www.banquedesterritoires.fr/sport-sante-une-nouvelle-certification-detat-pour-mieux-collaborer-avec-lecosysteme-local",
-    "description": "Un arrêté publié au Journal officiel du 1er novembre porte création du certificat complémentaire \"Sport-Santé\" au BPJEPS (brevet professionnel de la jeunesse, de l'éducation populaire et du sport) spécialité \"éducateur sportif\", au Dejeps (diplôme d'État de la jeunesse, de l'éducation populaire…",
-    "published": "2026-11-05T13:31:45+00:00",
-    "first_seen": "2026-11-05T23:51:59.381198+00:00",
-    "uid": "4c791dfe43e54e01a8148702eb5dc069a5f8021693ea9849691550181e7065a6"
-  },
-  "c967cf3020a5fe07d3b5dbaf098e66d4ffd3a6cb6751553b3ca2df8415ac9bfa": {
-    "source": "Outre-Mer 360°",
-    "title": "CPRUP 2026 : les acteurs économiques des RUP interpellent les institutions sur l’accès aux fonds européens, l’avenir du POSEI et l’octroi de mer",
-    "link": "https://outremers360.com/bassin-atlantique-appli/cprup-2026-les-acteurs-economiques-des-rup-interpellent-les-institutions-sur-lacces-aux-fonds-europeens-lavenir-du-posei-et-loctroi-de-mer",
-    "description": "En marge de la Conférence des Présidents des régions ultrapériphériques (CPRUP), organisée sous présidence guadeloupéenne, des députés européens, la Direction générale des Outre-mer (DGOM) et l’unité RUP de la DG REGIO de la Commission européenne ont rencontré...",
-    "published": "2026-11-05T19:40:10+00:00",
-    "first_seen": "2026-11-05T23:51:45.569294+00:00",
-    "uid": "c967cf3020a5fe07d3b5dbaf098e66d4ffd3a6cb6751553b3ca2df8415ac9bfa"
-  },
-  "866f56db1ca9e9fe65571e6b91931ab6fa0f7e6e3084026b4d6092676b11cfc5": {
-    "source": "Les Pros de la Petite Enfance",
-    "title": "Attractivité des métiers d’assistante maternelle et d’assistant familial : une étude bientôt finalisée",
-    "link": "https://www.lesprosdelapetiteenfance.fr/attractivite-des-metiers-dassistante-maternelle-et-dassistant-familial-une-etude-bientot-finalisee/",
-    "description": "La DGCS a demandé une étude sur l'attractivité des métiers de l'accueil individuel : assistante maternelle et assistant familial. L'idée : mieux connaître les professionnels en exercice et les freins empêchant l'entrée dans ces métiers. Les premières tendances battent en brèche pas mal de clichés sur ces professions.",
-    "published": "2026-11-05T14:56:19+00:00",
-    "first_seen": "2026-11-05T17:26:10.006173+00:00",
-    "uid": "866f56db1ca9e9fe65571e6b91931ab6fa0f7e6e3084026b4d6092676b11cfc5",
-    "description_checked": true
   }
 }
