@@ -8,7 +8,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>fr</language>
-    <lastBuildDate>Sun, 06 Dec 2026 12:42:10 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 19:06:27 +0000</lastBuildDate>
+    <item>
+      <title>Écologie : menaces sur les mangroves et forêts marécageuses des Antilles françaises, selon l’UICN</title>
+      <link>https://outremers360.com/bassin-atlantique-appli/ecologie-menaces-sur-les-mangroves-et-forets-marecageuses-des-antilles-francaises-selon-luicn</link>
+      <description>« Les mangroves et forêts marécageuses des Antilles françaises fortement menacées, selon la Liste rouge des écosystèmes en France ». C’est le titre d’une étude du comité français de l’Union internationale pour la conservation de la nature (UICN),...</description>
+      <guid isPermaLink="false">57bd3e9918f94ca320fd28584722a1abe4a9b6660802b7cee90a7c9a1e44679e</guid>
+      <pubDate>Sun, 06 Dec 2026 19:06:27 +0000</pubDate>
+    </item>
     <item>
       <title>Deux ans après le cyclone Chido, la reconstruction de Mayotte avance difficilement</title>
       <link>https://outremers360.com/bassin-indien-appli/deux-ans-apres-le-cyclone-chido-la-reconstruction-de-mayotte-avance-difficilement</link>
@@ -414,13 +421,6 @@
       <description>À la veille de la seconde lecture, à l’Assemblée nationale de la proposition de réforme de la loi Morin, le président du Pays et celui de l’Assemblée ont tous deux adressé un courrier au président de la République Emmanuel Macron. Moetai Brotherson y fait part de son...</description>
       <guid isPermaLink="false">3da8ee82ce75565f08b1b30793c0e90ec4510059890dc67a55c09f452cf98704</guid>
       <pubDate>Tue, 01 Dec 2026 08:04:47 +0000</pubDate>
-    </item>
-    <item>
-      <title>En Outre-mer, des vulnérabilités modérées s’agissant du blanchiment de capitaux, et faibles pour le financement du terrorisme, analyse la Direction générale du Trésor</title>
-      <link>https://outremers360.com/bassin-atlantique-appli/en-outre-mer-des-vulnerabilites-moderees-sagissant-du-blanchiment-de-capitaux-et-faibles-pour-le-financement-du-terrorisme-analyse-la-direction-generale-du-tresor</link>
-      <description>La Direction générale du Trésor vient de publier, en collaboration avec Tracfin (le Service de renseignement financier de Bercy), un nouveau rapport sur les menaces et vulnérabilités auxquelles la France est exposée en matière de blanchiment de capitaux (BC) et de...</description>
-      <guid isPermaLink="false">3a08117ae6f9fb06432b900a40179ff102a2ad9d6e142ddded4f268798851ff8</guid>
-      <pubDate>Tue, 01 Dec 2026 07:30:59 +0000</pubDate>
     </item>
   </channel>
 </rss>
