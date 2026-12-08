@@ -8,7 +8,21 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>fr</language>
-    <lastBuildDate>Wed, 02 Dec 2026 23:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 23:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Lettre d'information ADEME Bourgogne-Franche-Comté n°41</title>
+      <link>https://librairie.ademe.fr/societe-et-politiques-publiques/9828-lettre-d-information-ademe-bourgogne-franche-comte-n41.html</link>
+      <description>Au sommaire : A la une : Électrifier et s’adapter au climat Zoom : Les nouveautés de Décarb flash L’ADEME, acteur du plan Électrifions la France Témoignage : Énergie et écoconception, même cap ! - Question à Céline Fleury-Mathieu, dirigeante de IMASONIC Un nouvel appui aux TPE/PME Canicules : les collectivités s’adaptent Bienvenue Marie ! Marie Kientz a pris ses fonctions de directrice régionale de l’ADEME BFC en juin 2026 En chiffres La trajectoire de transition écologique en Bourgogne-Franche-Comté</description>
+      <guid isPermaLink="false">44b67a90c8e7a84d47029e63f0bce2041cb6d8596feb72ae41d561a223c50c8e</guid>
+      <pubDate>Mon, 07 Dec 2026 23:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Identifying and reporting external dependencies in climate transition plans : a practical guide</title>
+      <link>https://librairie.ademe.fr/societe-et-politiques-publiques/9829-identifying-and-reporting-external-dependencies-in-climate-transition-plans-a-practical-guide.html</link>
+      <description>The implementation of a company's transition plan depends on many external factors : public policy environment, available technologies, existing infrastructures, access to resources or market developments. Identifying these dependencies is key to reinforce a transition plan's credibility. This guide developed by ADEME in partnership with WWF, is a companion document that summarizes the key elements companies should publish for their climate transition plan dependency analysis, in accordance with the Corporate Sustainability Reporting Directive (CSRD). The guide offers a two-step approach : identifying the external dependencies on which the transition plan's implementation rely, then reporting key dependencies clearly and usefuly. This guide provides practical tools including a list of EU-level public policy tables for 5 key sectors of the economy and a tabular disclosure framework to assist companies in disclosing their external dependencies.</description>
+      <guid isPermaLink="false">7a7cd2e1fcc30edf69cbcb75c61f298fdacb02c15ec172b6c160dca0f0c791ee</guid>
+      <pubDate>Mon, 07 Dec 2026 23:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Piscines publiques : économiser l'eau et l'énergie - Guide pratique pour réduire les consommations et maîtriser les coûts</title>
       <link>https://librairie.ademe.fr/batiment/9820-piscines-publiques-economiser-l-eau-et-l-energie-guide-pratique-pour-reduire-les-consommations-et-maitriser-les-couts.html</link>
@@ -414,20 +428,6 @@
       <description>En 2025, l’opération « Choisir la sobriété » débute, une démarche transversale menée avec l’ensemble des directions de Haute Corrèze Communauté pour construire une culture commune à l’échelle de l’administration et du territoire. Cette même année, la collectivité participe à l’expérimentation TGSOB de l’ADEME dans le souhait de consolider sa démarche et la mobilisation interne comme externe. Son objectif à terme étant « d’embarquer l’ensemble de [leur] écosystème territorial dans une dynamique de sobriété choisie et partagée ».</description>
       <guid isPermaLink="false">578a30db9955d68263a213d5f9797b8feeb564def2054937620ff26be6d132da</guid>
       <pubDate>Thu, 27 Aug 2026 22:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Communauté de Communes du Clunisois : faire de la sobriété sans le dire, par l'exemple et la pratique</title>
-      <link>https://librairie.ademe.fr/societe-et-politiques-publiques/9547-communaute-de-communes-du-clunisois-faire-de-la-sobriete-sans-le-dire-par-l-exemple-et-la-pratique.html</link>
-      <description>La Communauté de Communes du Clunisois a mis en place plusieurs actions de sobriété foncière puis énergétique. Après avoir réalisé un état des lieux de ses pratiques, la collectivité a décidé de former ses agents en interne et de proposer des animations à destination des habitants sur la sobriété.</description>
-      <guid isPermaLink="false">582dd60061e71c365603ab9f56dab580108873fdbe621e0dd7fc8ffe8bd1de38</guid>
-      <pubDate>Thu, 27 Aug 2026 22:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Sitcom Côte Sud des Landes : le défi sobriété heureuse</title>
-      <link>https://librairie.ademe.fr/societe-et-politiques-publiques/9528-sitcom-cote-sud-des-landes-le-defi-sobriete-heureuse.html</link>
-      <description>Afin d’engager une réflexion d’amont sur les modes de vie et de mobiliser l’ensemble des acteurs du territoire, le Sitcom Cote Sud des Landes a intégré un objectif de sensibilisation des habitants aux pratiques de sobriété par l’organisation d’un défi citoyen. En plus d’initier les habitants à la démarche de sobriété par l’expérimentation de nouvelles façons de vivre dans différents domaines (alimentation, mobilité, numérique…), le défi « Sobriété heureuse » met en avant le caractère convivial et désirable de la sobriété grâce à des rencontres ludiques et festives.</description>
-      <guid isPermaLink="false">14cc4e86074557265893b80ec71a244949ed52c0795f3bdc2cfce5b939f1ea75</guid>
-      <pubDate>Wed, 26 Aug 2026 22:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
