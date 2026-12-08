@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-07T22:55:25.728410+00:00",
+  "generated_at": "2026-12-08T10:58:34.195578+00:00",
   "sites_total": 17,
-  "sites_ok": 17,
-  "sites_error": 0,
+  "sites_ok": 16,
+  "sites_error": 1,
   "sites_warning": 1,
-  "new_items": 20,
-  "merged_items": 527,
+  "new_items": 10,
+  "merged_items": 525,
   "themes": [
     "ANTIGUA",
     "Club RCB",
@@ -137,7 +137,7 @@
       "render": false,
       "status": "ok",
       "method": "flux officiel",
-      "items": 32,
+      "items": 30,
       "feed": "localtis-jeunesse-education-formation.xml",
       "source_feed": "https://www.banquedesterritoires.fr/flux/jeunesse-education-et-formation/localtis.xml",
       "warnings": []
@@ -165,10 +165,11 @@
         "La restauration collective"
       ],
       "render": false,
-      "status": "ok",
-      "method": "flux officiel",
+      "status": "error",
+      "method": "historique conservé",
       "items": 5,
       "feed": "c2l-restauration-collective.xml",
+      "error": "403 Client Error: Forbidden for url: https://www.c2lsolutions.fr/category/la-restauration-collective-actualites/",
       "source_feed": "https://c2lsolutions.fr/feed/?post_type=post",
       "warnings": []
     },
@@ -241,7 +242,7 @@
       "feed": "localtis-publics-fragiles.xml",
       "source_feed": "https://www.banquedesterritoires.fr/flux/publics-fragiles/localtis.xml",
       "warnings": [
-        "rien de neuf depuis 977 jours (seuil : 60)"
+        "rien de neuf depuis 978 jours (seuil : 60)"
       ]
     },
     {
