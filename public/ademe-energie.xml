@@ -8,7 +8,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>fr</language>
-    <lastBuildDate>Sun, 06 Dec 2026 23:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 23:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Vers l'autonomie énergétique de Tahiti à l'horizon 2039</title>
+      <link>https://librairie.ademe.fr/energies/9831-vers-l-autonomie-energetique-de-tahiti-a-l-horizon-2039.html</link>
+      <description>Cette étude analyse six scénarios permettant d’atteindre un mix électrique très fortement renouvelable à Tahiti à l’horizon 2039. Elle permet ainsi d’évaluer les enjeux d’un développement massif des énergies renouvelables électriques sur l’équilibre offre-demande et la stabilité du réseau, particulièrement important dans un contexte insulaire non interconnecté. Le rapport complet décrit les grands axes méthodologiques, les hypothèses structurantes des scénarios prospectifs, les résultats des optimisations-simulations ainsi que leurs analyses économiques. Le détail de l’ensemble des hypothèses, méthodes de calcul et résultats de simulation figure dans la partie annexe. Une synthèse de l’étude est également disponible. Les hypothèses et les résultats présentés dans cette étude n’engagent que la responsabilité de l’ADEME et de la Polynésie française, commanditaire et co-financeur de l’étude. Les résultats dépendent de nombreuses hypothèses prospectives, et sont donc intrinsèquement dotés d’un certain niveau d’incertitude. Ces travaux n’ont pas vocation à être prescriptifs mais visent à éclairer les acteurs des implications techniques et économiques de différents scénarios contrastés de prospective énergétique et à alimenter les futurs travaux de planification énergétique menés à Tahiti.</description>
+      <guid isPermaLink="false">229e27b6222ace1aafdb508f6596e5da73c630e44d9afab1689d03adad2640ce</guid>
+      <pubDate>Tue, 08 Dec 2026 23:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Suivi technique, économique et environnemental de 5 installations de méthanisation 2024</title>
       <link>https://librairie.ademe.fr/economie-circulaire-et-dechets/9823-suivi-technique-economique-et-environnemental-de-5-installations-de-methanisation-2024.html</link>
@@ -421,13 +428,6 @@
       <description>Le projet de recherche FELeaks fait suite au projet de recherche TrackyLeaks qui a permis le développement d’une méthode d’estimation des flux de méthane appliqués aux émissions fugitives des sites de méthanisation et à son application sur un site. Dans le cadre du projet FELeaks, la méthode d’estimation des flux a été améliorée, notamment sa rapidité, sa robustesse mais aussi sur sa polyvalence. Suite à la définition d’une typologie des installations françaises, une campagne de mesures a été organisée sur 15 sites représentatifs. Les facteurs d’émissions mesurés sont généralement faibles (moins de 0,5% pour une large majorité des sites) mais quelques rejets ponctuels plus importants ont pu être observés. Ainsi, la surveillance d’une unité de méthanisation apparaît primordiale dans la limitation des émissions fugitives. Pour accompagner la filière et aider les exploitants et les constructeurs, un guide conseils a été développé.</description>
       <guid isPermaLink="false">c528fbc29b7e48ad9305c57f5c58e818a4bb266c4093c2f45ad353ffd706e956</guid>
       <pubDate>Thu, 09 Jul 2026 22:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Evaluation France 2030 - Innovations technologiques clés pour la décarbonation du secteur de l'énergie</title>
-      <link>https://librairie.ademe.fr/societe-et-politiques-publiques/9483-evaluation-france-2030-innovations-technologiques-cles-pour-la-decarbonation-du-secteur-de-l-energie.html</link>
-      <description>En 2021, le gouvernement français lançait le plan d’investissement France 2030, une initiative dotée de 54 milliards d’euros visant à soutenir les technologies innovantes pour renforcer la compétitivité industrielle et technologique du pays, tout en accélérant la transition écologique. Ces investissements visent à répondre aux grands défis de la France – souveraineté, relance industrielle et décarbonation - à travers le développement de technologies innovantes dans des secteurs clés comme l’énergie, la santé, les transports, le spatial et l’agriculture entre autres secteurs. France 2030 consacre un volet important à la décarbonation avec l’objectif d’y flécher 50 % de ses crédits, afin de répondre aux besoins massifs d’investissements nécessaires pour décarboner l’économie française. Ce plan constitue un des leviers stratégiques pour aligner la France avec ses objectifs climatiques nationaux (SNBC 3) et européens (Fit for 55). France 2030 applique également le principe du DNSH (Do No Significant Harm) selon lequel aucune dépense ne doit avoir d’impact négatif significatif sur l’environnement. Plus généralement, France 2030 s’inscrit dans un contexte européen marqué par une attention accrue à la compétitivité des entreprises européennes, dans la lignée des recommandations du rapport Draghi et de la boussole de compétitivité de la Commission européenne. Dans ce cadre, le Comité de surveillance des investissements d’avenir, le Secrétariat général pour l’investissement (SGPI) et l’ADEME ont mandaté le consortium Deloitte Finance et GAC Group pour réaliser une évaluation in itinere du soutien apporté par France 2030 à la production d’énergie décarbonée. Plus précisément, France 2030 étant principalement une politique de soutien à l’off re, il s’agit ici d’évaluer le soutien</description>
-      <guid isPermaLink="false">37e5c7661d49fef03f0cbf70e974253f7ae5cb7c6e0db46a12e308d75c4a4898</guid>
-      <pubDate>Wed, 08 Jul 2026 22:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

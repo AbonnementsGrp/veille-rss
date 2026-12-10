@@ -1,4 +1,700 @@
 {
+  "1744854c397c255289f311ed2dde919cb78db6868440166e2e7fecd4f19b66fc": {
+    "source": "CNSA - Actualités",
+    "title": "TND : ce que 10 ans de recherche nous apprennent sur l'accompagnement",
+    "link": "https://www.cnsa.fr/actualites/tnd-ce-que-10-ans-de-recherche-nous-apprennent-sur-laccompagnement",
+    "description": "La CNSA publie, en partenariat avec l’Institut pour la recherche en santé publique (IReSP), un livret présentant les synthèses des projets de recherche qu’elle a soutenus entre 2017 et 2025 sur les troubles du neurodéveloppement (TND). Destiné principalement aux représentants des personnes concernées, aux professionnels, aux décideurs publics et aux chercheurs, il rassemble les principaux résultats de ces travaux et fait émerger plusieurs pistes pour les recherches futures.",
+    "published": "2026-12-09T11:21:38+00:00",
+    "first_seen": "2026-12-10T03:08:07.594080+00:00",
+    "uid": "1744854c397c255289f311ed2dde919cb78db6868440166e2e7fecd4f19b66fc"
+  },
+  "75f485ba1ecc5c2d7eabb4428cdc240d69adeaeb0f5ca7f808f044a60e88ed1c": {
+    "source": "ANAP - Actualités",
+    "title": "Expérience patient et usager : 4 piliers pour en faire un levier de performance",
+    "link": "https://www.anap.fr/s/article/experience-patient-et-usager-4-piliers-pour-en-faire-un-levier-de-performance",
+    "description": "Ce guide introductif vous apporte une définition de l’expérience patient et usager. Il présente ensuite 4 grandes actions à prendre en compte dans une démarche d’expérience patient pour transformer votre organisation et améliorer la prise en charge.",
+    "published": "2026-12-09T17:13:05+00:00",
+    "first_seen": "2026-12-10T03:06:27.978222+00:00",
+    "uid": "75f485ba1ecc5c2d7eabb4428cdc240d69adeaeb0f5ca7f808f044a60e88ed1c",
+    "description_checked": true,
+    "title_checked": true,
+    "title_enriched": true
+  },
+  "40b07bb1d386a75e3f3b7aa212620330219364ceee2b455e9741380ea7100ff4": {
+    "source": "ANAP - Actualités",
+    "title": "Évaluer les actions de pharmacie clinique",
+    "link": "https://www.anap.fr/s/article/evaluer-les-actions-de-pharmacie-clinique",
+    "description": "La pharmacie clinique optimise la prise en charge thérapeutique, à chaque étape du parcours de soins. Cet outil d’autodiagnostic permet d'en évaluer les actions pour sécuriser les prescriptions, la pertinence et l'efficience du recours aux produits de santé.",
+    "published": "2026-12-09T17:12:35+00:00",
+    "first_seen": "2026-12-10T03:06:27.978222+00:00",
+    "uid": "40b07bb1d386a75e3f3b7aa212620330219364ceee2b455e9741380ea7100ff4",
+    "description_checked": true,
+    "title_checked": true,
+    "title_enriched": true
+  },
+  "fb781a99272c8927f7d67d0fff049b1760a388bd63881561c8884c4a568c6482": {
+    "source": "ANAP - Actualités",
+    "title": "Traitement automatique du langage naturel : partout dans nos vies, demain dans vos établissements",
+    "link": "https://www.anap.fr/s/article/traitement-automatique-du-langage-naturel",
+    "description": "Le 8 décembre 2022, l'Anap a organisé une webconférence sur la thématique du Traitement Automatique du Langage Naturel (TAL) plus couramment appelé le NLP pour Natural Language Processing. Consultez la synthèse de cette webconférence.",
+    "published": "2026-12-09T17:11:22+00:00",
+    "first_seen": "2026-12-10T03:06:27.978222+00:00",
+    "uid": "fb781a99272c8927f7d67d0fff049b1760a388bd63881561c8884c4a568c6482",
+    "description_checked": true,
+    "title_checked": true,
+    "title_enriched": true
+  },
+  "e08e1a3b3a0c70413e2bc095390d856873f801208356db8fd73342900fcbc2b2": {
+    "source": "ANAP - Actualités",
+    "title": "Calcul de l'obligation annuelle de travail",
+    "link": "https://www.anap.fr/s/article/calcul-obligation-annuelle-de-travail-oat",
+    "description": "Cet outil, mis à jour dans le cadre de l'annualisation du temps de travail prévue par le Ségur de la Santé, permet de calculer l'obligation annuelle de travail des salariés au sein de votre structure et de prendre en compte le calendrier de l'année concernée (jours fériés, années bissextiles,...).",
+    "published": "2026-12-09T17:10:20+00:00",
+    "first_seen": "2026-12-10T03:06:27.978222+00:00",
+    "uid": "e08e1a3b3a0c70413e2bc095390d856873f801208356db8fd73342900fcbc2b2",
+    "description_checked": true,
+    "title_checked": true,
+    "title_enriched": true
+  },
+  "6f77f5d83b2d3d9285934180398545a4fe53bb18820137ce36e053227586ffdb": {
+    "source": "ANAP - Actualités",
+    "title": "Recours à l’HAD depuis les établissements médico-sociaux",
+    "link": "https://www.anap.fr/s/article/Recours-%C3%A0-l-HAD-depuis-les-%C3%A9tablissements-m%C3%A9dico-sociaux",
+    "description": "Cette fiche pratique permet aux médecins généralistes, médecins coordonnateurs et équipes des établissements médico-sociaux d’évaluer rapidement l’éligibilité des patients pour une prise en charge en HAD.",
+    "published": "2026-12-09T17:08:43+00:00",
+    "first_seen": "2026-12-10T03:06:27.978222+00:00",
+    "uid": "6f77f5d83b2d3d9285934180398545a4fe53bb18820137ce36e053227586ffdb",
+    "description_checked": true,
+    "title_checked": true,
+    "title_enriched": true
+  },
+  "3619e94c07a531033b489d82774608eda5abfbbd174733f71227b7d0b5c76784": {
+    "source": "ANAP - Actualités",
+    "title": "Managers : évaluez vos pratiques pour les améliorer",
+    "link": "https://www.anap.fr/s/article/ressourceshumaines-publication-2860",
+    "description": "Évaluez en 15 minutes votre pratique managériale et identifiez vos axes de progrès. Cet autodiagnostic en ligne, structuré en 9 chapitres, vous permettra de faire le point et vous donne des clés et conseils pour aller plus loin, conforter vos pratiques, les faire évoluer.",
+    "published": "2026-12-09T17:04:18+00:00",
+    "first_seen": "2026-12-10T03:06:27.978222+00:00",
+    "uid": "3619e94c07a531033b489d82774608eda5abfbbd174733f71227b7d0b5c76784",
+    "description_checked": true,
+    "title_checked": true,
+    "title_enriched": true
+  },
+  "240aa6ce0769aa8332f072185d115ff041f004e69c33bdf1e82bacb924e0d079": {
+    "source": "ANAP - Actualités",
+    "title": "Évaluer le circuit des Médicaments de thérapie innovante (MTI)",
+    "link": "https://www.anap.fr/s/article/evaluer-le-circuit-des-medicaments-de-therapie-Innovante-mti",
+    "description": "Les Médicaments de Thérapie Innovante (MTI) représentent une nouvelle catégorie de médicaments qui révolutionnent la prise en charge de nombreuses pathologies. Cet outil d'autodiagnostic permet d'évaluer et de sécuriser le circuit hospitalier innovant et complexe des MTI.",
+    "published": "2026-12-09T17:01:46+00:00",
+    "first_seen": "2026-12-10T03:06:27.978222+00:00",
+    "uid": "240aa6ce0769aa8332f072185d115ff041f004e69c33bdf1e82bacb924e0d079",
+    "description_checked": true,
+    "title_checked": true,
+    "title_enriched": true
+  },
+  "6dec2f302a5d46b585437e0e4248be7be7bbdfe45cff274f6c9440bc206e41f3": {
+    "source": "ANAP - Actualités",
+    "title": "Transformation de l'offre médico-sociale : dynamiques partenariales",
+    "link": "https://www.anap.fr/s/article/transformation-offre-medico-sociale-dynamiques-partenariales",
+    "description": "Un retour d'expérience sur les coopérations à l'échelle du territoire. Découvrez le témoignage de l'UNAPEI 17 (La Rochelle) et leur collaboration avec un centre social. Quels bénéfices pour les enfants accompagnés et les professionnels du médico-social et du droit commun ?",
+    "published": "2026-12-09T16:59:47+00:00",
+    "first_seen": "2026-12-10T03:06:27.978222+00:00",
+    "uid": "6dec2f302a5d46b585437e0e4248be7be7bbdfe45cff274f6c9440bc206e41f3",
+    "description_checked": true,
+    "title_checked": true,
+    "title_enriched": true
+  },
+  "2c4d66fe4d26e19a80e5b971d32069ef0f44584b0ab41558454949a2d83bc049": {
+    "source": "ANAP - Actualités",
+    "title": "Transformation de l'offre médico-sociale : coordonner les parcours",
+    "link": "https://www.anap.fr/s/article/transformation-offre-medico-sociale-coordonner-les-parcours",
+    "description": "Un retour d'expérience pour illustrer les nouvelles fonctions de coordination au service du parcours des personnes en situation de handicap. Découvrez le témoignage du Dispositif de l'ADEI 17 (Jonzac).",
+    "published": "2026-12-09T16:59:12+00:00",
+    "first_seen": "2026-12-10T03:06:27.978222+00:00",
+    "uid": "2c4d66fe4d26e19a80e5b971d32069ef0f44584b0ab41558454949a2d83bc049",
+    "description_checked": true,
+    "title_checked": true,
+    "title_enriched": true
+  },
+  "2652afeddd127d66b5f4797c44c4723f0eed987f5047348ecfda6801e67e4c9e": {
+    "source": "ANAP - Actualités",
+    "title": "L'abonnement des charges : mode d'emploi",
+    "link": "https://www.anap.fr/s/article/abonnement-des-charges-mode-d-emploi",
+    "description": "Préparez votre budget et suivez votre EPRD rapidement et facilement avec l'abonnement des charges. Cette publication vous donne les clés pour adopter cette technique et simplifier votre clôture annuelle.",
+    "published": "2026-12-09T16:58:29+00:00",
+    "first_seen": "2026-12-10T03:06:27.978222+00:00",
+    "uid": "2652afeddd127d66b5f4797c44c4723f0eed987f5047348ecfda6801e67e4c9e",
+    "description_checked": true,
+    "title_checked": true,
+    "title_enriched": true
+  },
+  "9d71c0c5d9164e881c95ebb74b6ae857de19000cae7888ba8ab9c95f053eb528": {
+    "source": "ANAP - Actualités",
+    "title": "Transformation de l'offre médico-sociale : concepts et enjeux",
+    "link": "https://www.anap.fr/s/article/transformation-offre-medico-sociale-concepts-et-enjeux",
+    "description": "Un retour d'expérience sur les enjeux de la transformation de l'offre dans le champ du handicap. Découvrez le témoignage de l'Association Marguerite Sinclair (Mulhouse) vers une démarche d'apprentissage collectif.",
+    "published": "2026-12-09T16:57:50+00:00",
+    "first_seen": "2026-12-10T03:06:27.978222+00:00",
+    "uid": "9d71c0c5d9164e881c95ebb74b6ae857de19000cae7888ba8ab9c95f053eb528",
+    "description_checked": true,
+    "title_checked": true,
+    "title_enriched": true
+  },
+  "94c5fd465e5e630ce3762f6b00a9b03f14e81e143548317752184c29eb959dd3": {
+    "source": "ANAP - Actualités",
+    "title": "Guide des indicateurs en imagerie",
+    "link": "https://www.anap.fr/s/article/guide-des-indicateurs-en-imagerie",
+    "description": "Cet outil liste les indicateurs fréquemment suivis pour un service d'imagerie et décrit leur mode de calcul.",
+    "published": "2026-12-09T16:55:53+00:00",
+    "first_seen": "2026-12-10T03:06:27.978222+00:00",
+    "uid": "94c5fd465e5e630ce3762f6b00a9b03f14e81e143548317752184c29eb959dd3",
+    "description_checked": true,
+    "title_checked": true,
+    "title_enriched": true
+  },
+  "ae4747c53a6e3aa74b3a477121150a72dd1979d7c9b08ed744e4cd069639f665": {
+    "source": "ANAP - Actualités",
+    "title": "Dons et mécénat : se lancer pour valoriser et financer ses projets",
+    "link": "https://www.anap.fr/s/article/dons-et-mecenat-se-lancer-pour-valoriser-et-financer-ses-projets",
+    "description": "Vous souhaitez vous lancer dans la collecte de dons et le mécénat ? Ce guide vous accompagne dans votre réflexion pour initier une démarche. Synthétique, pratique et illustré, il permet de vous lancer et de pérenniser vos actions.",
+    "published": "2026-12-09T16:55:00+00:00",
+    "first_seen": "2026-12-10T03:06:27.978222+00:00",
+    "uid": "ae4747c53a6e3aa74b3a477121150a72dd1979d7c9b08ed744e4cd069639f665",
+    "description_checked": true,
+    "title_checked": true,
+    "title_enriched": true
+  },
+  "51b1e93e3bcd7130f7624dfd324b639a930bc40dab4027b8a860a42d2e11390a": {
+    "source": "ANAP - Actualités",
+    "title": "Exemple de cahier de liaison Urgences-Equipe de l'Unité Mobile Gériatrique",
+    "link": "https://www.anap.fr/s/article/urgences-publication-2353",
+    "description": "Exemple de cahier de liaison Urgences-Équipe de l'Unité Mobile Gériatrique - présenté à l'occasion du Cercle Urgences organisé par l'Anap en 2018",
+    "published": "2026-12-09T16:54:25+00:00",
+    "first_seen": "2026-12-10T03:06:27.978222+00:00",
+    "uid": "51b1e93e3bcd7130f7624dfd324b639a930bc40dab4027b8a860a42d2e11390a",
+    "description_checked": true,
+    "title_checked": true,
+    "title_enriched": true
+  },
+  "1c914f5a96fb06c118a0d4001a6ff658ce0b60f8d38595287f47563e923c6816": {
+    "source": "ANAP - Actualités",
+    "title": "Coopérations territoriales : formes juridiques",
+    "link": "https://www.anap.fr/s/article/cooperation-publication-1706",
+    "description": "Le guide des coopérations territoriales, co-édité par l'Anap et la DGOS, a pour objectif d'aider les établissements de santé et médico-sociaux et les Agences régionales de santé (ARS) dans le choix et la mise en œuvre de coopérations pour recomposer l'offre de soin au service d'une meilleure réponse aux besoins de ...",
+    "published": "2026-12-09T16:52:45+00:00",
+    "first_seen": "2026-12-10T03:06:27.978222+00:00",
+    "uid": "1c914f5a96fb06c118a0d4001a6ff658ce0b60f8d38595287f47563e923c6816",
+    "description_checked": true,
+    "title_checked": true,
+    "title_enriched": true
+  },
+  "ead535b539e9b2f60744854d49cbe9baf6e1695a759778fcf7e1ef07928e7c00": {
+    "source": "ANAP - Actualités",
+    "title": "Webconférence Finances - Trésorerie : Libérer du cash sans attendre l’équilibre",
+    "link": "https://www.anap.fr/s/article/webconference-finances-tresorerie-liberer-du-cash-sans-attendre-l-equilibre",
+    "description": "Facturation, recouvrement, stocks, dettes : la webconférence Anap le 27 janvier à 13h pour libérer le cash de votre bilan. Inscrivez-vous !",
+    "published": "2026-12-09T16:48:41+00:00",
+    "first_seen": "2026-12-10T03:06:27.978222+00:00",
+    "uid": "ead535b539e9b2f60744854d49cbe9baf6e1695a759778fcf7e1ef07928e7c00",
+    "description_checked": true,
+    "title_checked": true,
+    "title_enriched": true
+  },
+  "d8fdc2a708b2e2381be1a6991690d06dc96b709023dd4a4e11b314318a8d49b7": {
+    "source": "ANAP - Actualités",
+    "title": "Mettre en œuvre une démarche RSE : pourquoi et comment",
+    "link": "https://www.anap.fr/s/article/rse-publication-2859",
+    "description": "Cette production 100 % numérique vous donne les clés d'une démarche RSE réussie dans une logique d'amélioration continue, étape par étape. Vous pourrez comprendre le contexte réglementaire qui impacte le secteur de la santé en matière environnementale et appréhender les enjeux d'une démarche RSE",
+    "published": "2026-12-09T16:30:41+00:00",
+    "first_seen": "2026-12-10T03:06:27.978222+00:00",
+    "uid": "d8fdc2a708b2e2381be1a6991690d06dc96b709023dd4a4e11b314318a8d49b7",
+    "description_checked": true,
+    "title_checked": true,
+    "title_enriched": true
+  },
+  "881ae9636c2fd3ec99773059b7c99e4768e62a5e32dfe4c919b30c4199d87440": {
+    "source": "ANAP - Actualités",
+    "title": "Kit d'outils pour le responsable SI en structure médico-sociale - Dimension 2 : Adéquation fonctionnelle",
+    "link": "https://www.anap.fr/s/article/numerique-publication-2838",
+    "description": "\"Pratiques de management SI\" est la dimension 1 du \"kit d'outils pour le responsable SI en structure médico-sociale\". Vous souhaitez améliorer votre niveau de gestion SI ? Avec ce kit, vérifiez que l'ensemble de vos pratiques encadrant vos activités SI offre un niveau de performance optimal en permanence.",
+    "published": "2026-12-09T16:29:54+00:00",
+    "first_seen": "2026-12-10T03:06:27.978222+00:00",
+    "uid": "881ae9636c2fd3ec99773059b7c99e4768e62a5e32dfe4c919b30c4199d87440",
+    "description_checked": true,
+    "title_checked": true,
+    "title_enriched": true
+  },
+  "126a367c9bef91f25b14be0dbc7bc8db67569ef3450d800c843fdcac690bc3f7": {
+    "source": "ANAP - Actualités",
+    "title": "Kit d'outils pour le responsable SI en structure médico-sociale - Dimension 2 : Adéquation fonctionnelle",
+    "link": "https://www.anap.fr/s/article/numerique-publication-2837",
+    "description": "Responsable ou directeur du système d'information exerçant dans le secteur médico-social, cet autodiagnostic vous permet d'évaluer le niveau de gestion SI de votre OG : management SI, adéquation fonctionnelle et de l'infrastructure, qualité de service, sécurité du SI, éthique et développement durable, performance.",
+    "published": "2026-12-09T16:28:56+00:00",
+    "first_seen": "2026-12-10T03:06:27.978222+00:00",
+    "uid": "126a367c9bef91f25b14be0dbc7bc8db67569ef3450d800c843fdcac690bc3f7",
+    "description_checked": true,
+    "title_checked": true,
+    "title_enriched": true
+  },
+  "429d5f0cc585cdb0d6f66d41b908d1b624ee02e84d4cf82677e2bfb9bdf89819": {
+    "source": "ANAP - Actualités",
+    "title": "Définir le niveau de gestion SI d'un organisme gestionnaire médico-social",
+    "link": "https://www.anap.fr/s/article/numerique-publication-2836",
+    "description": "Responsable ou directeur du système d'information exerçant dans le secteur médico-social, cet autodiagnostic vous permet d'évaluer le niveau de gestion SI de votre OG : management, adéquation fonctionnelle et de l'infrastructure, qualité de service, sécurité, éthique, performance.",
+    "published": "2026-12-09T16:28:14+00:00",
+    "first_seen": "2026-12-10T03:06:27.978222+00:00",
+    "uid": "429d5f0cc585cdb0d6f66d41b908d1b624ee02e84d4cf82677e2bfb9bdf89819",
+    "description_checked": true,
+    "title_checked": true,
+    "title_enriched": true
+  },
+  "0e0d3cfd172df79f08739d4e81a69cf79b51ea3d9077fc060a2785189f0859f3": {
+    "source": "ANAP - Actualités",
+    "title": "Boîte à outils pour informatiser la programmation des ressources et l'agenda du patient (domaine D4 du programme HOP'EN)",
+    "link": "https://www.anap.fr/s/article/numerique-publication-2776",
+    "description": "Cette boîte à outils s'adresse aux chefs de projets HOP'EN qui souhaitent s'engager dans une trajectoire pour atteindre les cibles d'usage du domaine 4 « Programmer les ressources et partager l'agenda du patient ».",
+    "published": "2026-12-09T16:27:34+00:00",
+    "first_seen": "2026-12-10T03:06:27.978222+00:00",
+    "uid": "0e0d3cfd172df79f08739d4e81a69cf79b51ea3d9077fc060a2785189f0859f3",
+    "description_checked": true,
+    "title_checked": true,
+    "title_enriched": true
+  },
+  "754b10fb99479228b750afcebf65fc8c33bfb82554f8f4da1410888af0601b3f": {
+    "source": "ANAP - Actualités",
+    "title": "Boîte à outils pour l'intégration des résultats d'examens (domaine D1 du programme HOP'EN)",
+    "link": "https://www.anap.fr/s/article/numerique-publication-2774",
+    "description": "Cette boîte à outils s'adresse aux chefs de projets HOP'EN qui souhaitent s'engager dans une trajectoire pour atteindre les cibles d'usage du domaine 1 « Partager les résultats d'imagerie, biologie et anatomopathologie ».",
+    "published": "2026-12-09T16:27:02+00:00",
+    "first_seen": "2026-12-10T03:06:27.978222+00:00",
+    "uid": "754b10fb99479228b750afcebf65fc8c33bfb82554f8f4da1410888af0601b3f",
+    "description_checked": true,
+    "title_checked": true,
+    "title_enriched": true
+  },
+  "d5f6440fc267afd50c76cc62cb12c9c6f65a7388ec97d7220f9be856e06c7652": {
+    "source": "ANAP - Actualités",
+    "title": "Un cycle de webinaires pour réinventer l'offre médico-sociale",
+    "link": "https://www.anap.fr/s/article/pilotage-publication-2761",
+    "description": "3 webinaires d'une heure chacun pour comprendre les enjeux et les impacts de la transformation du secteur du handicap et mettre en place une plateforme de services coordonnés.",
+    "published": "2026-12-09T16:25:09+00:00",
+    "first_seen": "2026-12-10T03:06:27.978222+00:00",
+    "uid": "d5f6440fc267afd50c76cc62cb12c9c6f65a7388ec97d7220f9be856e06c7652",
+    "description_checked": true,
+    "title_checked": true,
+    "title_enriched": true
+  },
+  "85192f50b5e4571d37504f3877f1a1ead29e943ffab2083e001afe7e4e2d4c35": {
+    "source": "ANAP - Actualités",
+    "title": "Maîtriser le risque de corruption dans le cycle de l'achat public : guide de l'AFA",
+    "link": "https://www.anap.fr/s/article/achats-publication-2753",
+    "description": "La Direction des achats de l'État et l'Agence française anticorruption publient un guide pratique pour prévenir, détecter et agir face aux risques de corruption, de favoritisme, de prise illégale d'intérêts ou de détournement de fonds publics.",
+    "published": "2026-12-09T16:23:18+00:00",
+    "first_seen": "2026-12-10T03:06:27.978222+00:00",
+    "uid": "85192f50b5e4571d37504f3877f1a1ead29e943ffab2083e001afe7e4e2d4c35",
+    "description_checked": true,
+    "title_checked": true,
+    "title_enriched": true
+  },
+  "b862c7f85e99b6a482d03d65e289061856fccbd890e9a2f89f3fb59a2864c6e9": {
+    "source": "ANAP - Actualités",
+    "title": "Pharmacie : fiches pratiques",
+    "link": "https://www.anap.fr/s/article/pharma-bio-ste-publication-2708",
+    "description": "L'Anap a mené des travaux en 2019 avec un groupe utilisateurs dans le domaine de la pharmacie afin d'identifier les besoins des professionnels, consolider, stabiliser, structurer et tester des solutions. Sous forme de kits pédagogiques, ces fiches pratiques prennent en comptent les besoins terrain.",
+    "published": "2026-12-09T16:22:28+00:00",
+    "first_seen": "2026-12-10T03:06:27.978222+00:00",
+    "uid": "b862c7f85e99b6a482d03d65e289061856fccbd890e9a2f89f3fb59a2864c6e9",
+    "description_checked": true,
+    "title_checked": true,
+    "title_enriched": true
+  },
+  "6be513c246bcdbb3ed10c852d4f9e54dfefec663ef6fcdf6c2258294a8a79701": {
+    "source": "ANAP - Actualités",
+    "title": "Pharma bio ste publication 2707",
+    "link": "https://www.anap.fr/s/article/pharma-bio-ste-publication-2707",
+    "description": "",
+    "published": "2026-12-09T16:21:05+00:00",
+    "first_seen": "2026-12-10T03:06:27.978222+00:00",
+    "uid": "6be513c246bcdbb3ed10c852d4f9e54dfefec663ef6fcdf6c2258294a8a79701"
+  },
+  "e1cef7047fdc646849c103b77a4d8c1f73e05e4cee11cab49b6c2b498c4caf8f": {
+    "source": "ANAP - Actualités",
+    "title": "Parcours publication 2652",
+    "link": "https://www.anap.fr/s/article/parcours-publication-2652",
+    "description": "",
+    "published": "2026-12-09T16:20:07+00:00",
+    "first_seen": "2026-12-10T03:06:27.978222+00:00",
+    "uid": "e1cef7047fdc646849c103b77a4d8c1f73e05e4cee11cab49b6c2b498c4caf8f"
+  },
+  "990dac2820a0337cae204f9fa06119417e905319ad6de4416f4922ef47447a65": {
+    "source": "ANAP - Actualités",
+    "title": "Pilotage publication 2633",
+    "link": "https://www.anap.fr/s/article/pilotage-publication-2633",
+    "description": "",
+    "published": "2026-12-09T16:18:56+00:00",
+    "first_seen": "2026-12-10T03:06:27.978222+00:00",
+    "uid": "990dac2820a0337cae204f9fa06119417e905319ad6de4416f4922ef47447a65"
+  },
+  "61bee1c25d178e4430525aa71bf98e30a2921aa6d27aa114ad2362d173c4307a": {
+    "source": "ANAP - Actualités",
+    "title": "Pilotage publication 2632",
+    "link": "https://www.anap.fr/s/article/pilotage-publication-2632",
+    "description": "",
+    "published": "2026-12-09T16:18:18+00:00",
+    "first_seen": "2026-12-10T03:06:27.978222+00:00",
+    "uid": "61bee1c25d178e4430525aa71bf98e30a2921aa6d27aa114ad2362d173c4307a"
+  },
+  "3c8ea1b4ae0d4d266b0d9be23fd32650b476d15659744cc6972a835a6a1e0109": {
+    "source": "ANAP - Actualités",
+    "title": "Urgences publication 2370",
+    "link": "https://www.anap.fr/s/article/urgences-publication-2370",
+    "description": "",
+    "published": "2026-12-09T16:17:40+00:00",
+    "first_seen": "2026-12-10T03:06:27.978222+00:00",
+    "uid": "3c8ea1b4ae0d4d266b0d9be23fd32650b476d15659744cc6972a835a6a1e0109"
+  },
+  "029572367de0f6f461cf9d5ada243ff8fb6f6c0abef880dbabfce54ad9f7896d": {
+    "source": "ANAP - Actualités",
+    "title": "Pharma bio ste publication 2321",
+    "link": "https://www.anap.fr/s/article/pharma-bio-ste-publication-2321",
+    "description": "",
+    "published": "2026-12-09T16:16:54+00:00",
+    "first_seen": "2026-12-10T03:06:27.978222+00:00",
+    "uid": "029572367de0f6f461cf9d5ada243ff8fb6f6c0abef880dbabfce54ad9f7896d"
+  },
+  "c7d0b32a3704f65fd635e12c09e2c28b0b710fe1bd1925560d38f6c65538b981": {
+    "source": "ANAP - Actualités",
+    "title": "Afr publication 2307",
+    "link": "https://www.anap.fr/s/article/afr-publication-2307",
+    "description": "",
+    "published": "2026-12-09T16:13:03+00:00",
+    "first_seen": "2026-12-10T03:06:27.978222+00:00",
+    "uid": "c7d0b32a3704f65fd635e12c09e2c28b0b710fe1bd1925560d38f6c65538b981"
+  },
+  "7014128e168d7ee534458b58d3871258d54d4b4cb7a09e2fb4a63a285b717e9b": {
+    "source": "ANAP - Actualités",
+    "title": "Ressourceshumaines publication 2137",
+    "link": "https://www.anap.fr/s/article/ressourceshumaines-publication-2137",
+    "description": "",
+    "published": "2026-12-09T16:11:50+00:00",
+    "first_seen": "2026-12-10T03:06:27.978222+00:00",
+    "uid": "7014128e168d7ee534458b58d3871258d54d4b4cb7a09e2fb4a63a285b717e9b"
+  },
+  "a694cf7c1ed4cc8a5f4615d48a2c2fa19836da0a0aa2066821aa7c1e6dd804e8": {
+    "source": "Localtis - Jeunesse, éducation et formation",
+    "title": "EU Kids Act : le Sénat veut déplacer la responsabilité vers les plateformes",
+    "link": "https://www.banquedesterritoires.fr/eu-kids-act-le-senat-veut-deplacer-la-responsabilite-vers-les-plateformes",
+    "description": "La commission des affaires européennes du Sénat a adopté une proposition de résolution sur l'EU Kids Act, le règlement européen sur la protection des mineurs en ligne proposé le 17 septembre 2026. Les sénateurs le soutiennent, mais veulent dépasser la seule question de l'âge d'accès aux réseaux sociaux. Leur priorité : contraindre les plateformes à concevoir des services sûrs, plutôt que de faire peser l'effort sur les enfants et les familles.",
+    "published": "2026-12-09T15:08:06+00:00",
+    "first_seen": "2026-12-10T03:06:18.626935+00:00",
+    "uid": "a694cf7c1ed4cc8a5f4615d48a2c2fa19836da0a0aa2066821aa7c1e6dd804e8"
+  },
+  "dca33ab762d96e98121ca12b9cf69e9cec47b948461a95473a73742c6e2578c4": {
+    "source": "Localtis - Jeunesse, éducation et formation",
+    "title": "Forfait communal et d'externat : le gouvernement botte de nouveau en touche",
+    "link": "https://www.banquedesterritoires.fr/forfait-communal-et-dexternat-le-gouvernement-botte-de-nouveau-en-touche",
+    "description": "Alors que l'Enseignement catholique réclame depuis plus d'un an 900 millions d'euros aux collectivités territoriales au titre des forfaits communal et d'externat, le Sénat a rejeté deux amendements visant à mieux connaître les bases de calcul de ces contributions. Le gouvernement renvoie les établissements à la sagesse des préfets.",
+    "published": "2026-12-09T14:59:31+00:00",
+    "first_seen": "2026-12-10T03:06:18.626935+00:00",
+    "uid": "dca33ab762d96e98121ca12b9cf69e9cec47b948461a95473a73742c6e2578c4"
+  },
+  "cf72a2a3196fb30723be07378630cdbb25fdf87255979f55317900cf93404602": {
+    "source": "Localtis - Jeunesse, éducation et formation",
+    "title": "Accueil petite enfance : une forte hétérogénéité de l'offre entre les grandes villes et d'un quartier à l'autre",
+    "link": "https://www.banquedesterritoires.fr/accueil-petite-enfance-une-forte-heterogeneite-de-loffre-entre-les-grandes-villes-et-dun-quartier",
+    "description": "Contrairement à une idée reçue, les grandes villes ne sont pas les mieux loties en matière de modes de garde des enfants de moins de trois ans, si l'on considère uniquement la densité de l'offre. L'Insee publie des données qui mettent en évidence des potentiels d'accueil très différents d'une grande ville à l'autre et d'un quartier à l'autre. L'implantation de l'offre dépend également du prix de l'immobilier : davantage de crèches dans les quartiers les plus chers, davantage d'assistantes maternelles dans les quartiers les plus abordables.",
+    "published": "2026-12-09T08:31:44+00:00",
+    "first_seen": "2026-12-10T03:06:18.626935+00:00",
+    "uid": "cf72a2a3196fb30723be07378630cdbb25fdf87255979f55317900cf93404602"
+  },
+  "dd5b1310f4ba30223e2e5f8db94e3f3ddd4e7a36a34ac1bb1c7d44a5fa7979a3": {
+    "source": "Enfance & Jeunesse Infos - Veille juridique",
+    "title": "Pouponnières : un décret fixe les normes des locaux accueillant les tout-petits de l'ASE",
+    "link": "https://www.enfancejeunesseinfos.fr/pouponnieres-un-decret-fixe-les-normes-des-locaux-accueillant-les-tout-petits-de-lase/",
+    "description": "Un décret publié au Journal officiel le 5 décembre oblige les pouponnières de l'aide sociale à l'enfance (ASE) à revoir leurs locaux. Ses exigences vont bien au-delà de l'aménagement des chambres.",
+    "published": "2026-12-07T13:06:39+00:00",
+    "first_seen": "2026-12-10T03:06:17.742897+00:00",
+    "uid": "dd5b1310f4ba30223e2e5f8db94e3f3ddd4e7a36a34ac1bb1c7d44a5fa7979a3"
+  },
+  "7f4d0e9285a0c9dbdb41ce626f0b1288226b072b0b1caa633167aae916659e8e": {
+    "source": "Enfance & Jeunesse Infos - Veille juridique",
+    "title": "Assistants familiaux : le Conseil d'État précise quand suspendre l'agrément « en cas d'urgence »",
+    "link": "https://www.enfancejeunesseinfos.fr/assistants-familiaux-le-conseil-detat-precise-quand-suspendre-lagrement-en-cas-durgence/",
+    "description": "Soupçons de maltraitance, signalements… Avant de suspendre l'agrément d'un assistant familial, l'administration doit-elle vérifier elle-même les faits ? Le Conseil d'État vient de répondre, en précisant les obligations des départements.",
+    "published": "2026-12-07T10:30:30+00:00",
+    "first_seen": "2026-12-10T03:06:17.742897+00:00",
+    "uid": "7f4d0e9285a0c9dbdb41ce626f0b1288226b072b0b1caa633167aae916659e8e"
+  },
+  "30d077108d42bd11fa88cfa5e7dce1cab53f311ff83e9ccfd48b742e8c34c4f1": {
+    "source": "Office français de la biodiversité",
+    "title": "« Attention, on marche sur des œufs ! » : la protection des nids porte ses fruits",
+    "link": "https://ofb.gouv.fr/actualites/attention-on-marche-sur-des-oeufs-la-protection-des-nids-porte-ses-fruits",
+    "description": "« Attention, on marche sur des œufs ! » : la protection des nids porte ses fruits Depuis 2020, la campagne « Attention, on marche sur des œufs ! » mobilise de nombreux partenaires et acteurs de terrain pour protéger les nids des oiseaux et des tortues marines qui pondent sur nos plages. Après sept éditions, les résultats sont plus qu’encourageants. Partager la plage avec la faune sauvage Du printemps à l’été, les gravelots, sternes et tortues marines pondent sur les plages, à quelques pas des promeneurs. Ces nids sont extrêmement vulnérables. Les oiseaux pondent directement sur le sable ou les galets et leurs œufs se confondent avec le décor. Ce camouflage les protège des prédateurs, mais pas des chiens ou du piétinement des promeneurs. Les tortues, elles, enfouissent leurs œufs dans le sable, où rien ne les signale. Pour protéger ces espèces sensibles, la campagne « Attention, on marche sur des œufs ! » a vu le jour en mai 2020, à la suite du déconfinement, et est reconduite chaque année au printemps. Sur le terrain, les équipes repèrent et suivent les nids, les protègent si nécessaire et sensibilisent les usagers de la plage en allant à leur rencontre. En Hexagone, 19 espèces d'oiseaux et 1 espèce de tortue marine sont concernées. En Outre-mer, ce sont 14 espèces d'oiseaux et 4 de tortues marines. Les gestes demandés aux usagers sont simples : rester sur les sentiers balisés, éviter le haut de plage, les dunes et la laisse de mer ou tenir son chien en laisse. Des effets mesurables Depuis la mise en place de la campagne « Attention, on marche sur des œufs ! », les bilans annuels indiquent que les mesures de protection et de sensibilisation font la différence. Dans le Parc naturel marin de l'estuaire de la Gironde et de la mer des Pertuis, les comptages de juillet sont",
+    "published": "2026-12-09T08:14:55+00:00",
+    "first_seen": "2026-12-10T03:06:14.219809+00:00",
+    "uid": "30d077108d42bd11fa88cfa5e7dce1cab53f311ff83e9ccfd48b742e8c34c4f1"
+  },
+  "ab15453d643ace0ad96b1ce35b0cd5e53d6c0b4ab44218fb6a0e6996ca444dbe": {
+    "source": "ADEME_Société et politiques publiques",
+    "title": "La stratégie énergétique des BIG TECH états-uniennes",
+    "link": "https://librairie.ademe.fr/societe-et-politiques-publiques/9763-la-strategie-energetique-des-big-tech-etats-uniennes.html",
+    "description": "La révolution de l’IA est en train de modifier profondément les équilibres entre numérique et énergie. Longtemps considérées comme de simples consommatrices d’électricité, les grandes entreprises technologiques états-uniennes (Google, Microsoft, Amazon, Meta, xAI ou encore OpenAI) font désormais face à une contrainte stratégique nouvelle : garantir l’accès à des volumes croissants d’électricité pour soutenir le développement de leurs infrastructures numériques et de leurs capacités d’IA. Au-delà de la seule question de l'approvisionnement électrique des centres de données, ce rapport s'interroge sur la transformation du rôle des grandes entreprises technologiques au sein des systèmes énergétiques. L’un des enseignements majeurs de cette étude est que l’influence des Big Tech dépasse désormais le seul marché de la production énergétique. Elles occupent une place croissante dans la maîtrise des smarts grids et de la flexibilité : prévision et réduction de la demande, optimisation des réseaux, gestion de ressources énergétiques distribuées, plateformes énergétiques et outils de planification. Ces entreprises se positionnent également de manière croissante sur les marchés de l’électricité, pour ajuster leur approvisionnement énergétique, mieux intégrer leurs centres de données au réseau électrique, et potentiellement à terme dégager des revenus de cette activité",
+    "published": "2026-11-11T23:00:00+00:00",
+    "first_seen": "2026-12-10T03:06:12.853910+00:00",
+    "uid": "ab15453d643ace0ad96b1ce35b0cd5e53d6c0b4ab44218fb6a0e6996ca444dbe"
+  },
+  "229e27b6222ace1aafdb508f6596e5da73c630e44d9afab1689d03adad2640ce": {
+    "source": "ADEME_Energie",
+    "title": "Vers l'autonomie énergétique de Tahiti à l'horizon 2039",
+    "link": "https://librairie.ademe.fr/energies/9831-vers-l-autonomie-energetique-de-tahiti-a-l-horizon-2039.html",
+    "description": "Cette étude analyse six scénarios permettant d’atteindre un mix électrique très fortement renouvelable à Tahiti à l’horizon 2039. Elle permet ainsi d’évaluer les enjeux d’un développement massif des énergies renouvelables électriques sur l’équilibre offre-demande et la stabilité du réseau, particulièrement important dans un contexte insulaire non interconnecté. Le rapport complet décrit les grands axes méthodologiques, les hypothèses structurantes des scénarios prospectifs, les résultats des optimisations-simulations ainsi que leurs analyses économiques. Le détail de l’ensemble des hypothèses, méthodes de calcul et résultats de simulation figure dans la partie annexe. Une synthèse de l’étude est également disponible. Les hypothèses et les résultats présentés dans cette étude n’engagent que la responsabilité de l’ADEME et de la Polynésie française, commanditaire et co-financeur de l’étude. Les résultats dépendent de nombreuses hypothèses prospectives, et sont donc intrinsèquement dotés d’un certain niveau d’incertitude. Ces travaux n’ont pas vocation à être prescriptifs mais visent à éclairer les acteurs des implications techniques et économiques de différents scénarios contrastés de prospective énergétique et à alimenter les futurs travaux de planification énergétique menés à Tahiti.",
+    "published": "2026-12-08T23:00:00+00:00",
+    "first_seen": "2026-12-10T03:06:12.254504+00:00",
+    "uid": "229e27b6222ace1aafdb508f6596e5da73c630e44d9afab1689d03adad2640ce"
+  },
+  "ea99d79447ffbd957314f6c208f4209f36233b51d6750c9ecc25f6fe24935a2d": {
+    "source": "ADEME_Energie",
+    "title": "ADEME Magazine n°182 octobre 2026",
+    "link": "https://librairie.ademe.fr/energies/9616-ademe-magazine-n182-octobre-2026.html",
+    "description": "Pétrole, gaz, charbon : notre dépendance aux énergies fossiles est à la fois un enjeu climatique, économique et industriel. Utilisés comme sources d’énergie ou comme matières premières, ils contribuent fortement aux émissions de gaz à effet de serre et nous exposent aux fluctuations des prix et des approvisionnements. Réduire cette dépendance, c’est donc aussi renforcer notre résilience et la maîtrise de nos ressources. Pour y parvenir, plusieurs leviers peuvent être mobilisés : développer les énergies renouvelables, électrifier les transports, les bâtiments et l’industrie, améliorer l’efficacité énergétique et faire évoluer nos modes de production et de consommation. Déjà à l’œuvre dans les territoires et les entreprises, ces transformations sont au cœur de ce numéro, qui explore les conditions nécessaires pour accélérer et montre comment la transition énergétique peut aussi contribuer à renforcer la compétitivité et la souveraineté de notre économie. À découvrir dans le magazine : Dans la Creuse, la chaleur change de source Géothermie, chaudière à bois, récupération de chaleur : en milieu rural, des solutions locales permettent de remplacer les énergies fossiles. Ce reportage montre comment collectivités, entreprises et l’ADEME conjuguent leurs expertises pour faire émerger ces projets sur le terrain. Un territoire zéro fossile, ça ressemble à quoi ? La France s’est fixé un calendrier pour sortir progressivement du charbon, du pétrole et du gaz. Cette infographie présente les principaux leviers pour y parvenir : énergies renouvelables, mobilités décarbonées, bâtiments plus sobres, agriculture et industrie en transformation. La sortie des fossiles, une opportunité pour tous Partout en France, des solutions se développent pour réduire l’usage des fossiles. Trois initiat",
+    "published": "2026-09-29T22:00:00+00:00",
+    "first_seen": "2026-12-10T03:06:12.254504+00:00",
+    "uid": "ea99d79447ffbd957314f6c208f4209f36233b51d6750c9ecc25f6fe24935a2d"
+  },
+  "fcdd83b84cf6ed234a3fd77fa1d32cbffe9cc7865ef137b4e8ec3de8058a6722": {
+    "source": "ADEME_Energie",
+    "title": "Branchements électriques des consommateurs",
+    "link": "https://librairie.ademe.fr/energies/9622-branchements-electriques-des-consommateurs.html",
+    "description": "Le dimensionnement du réseau consiste à ajuster les capacités du réseau aux besoins des utilisateurs, consommateurs et/ou producteurs selon des critères socio-économiques. Ces choix sont ensuite déclinés sous forme de règles de dimensionnement permettant de définir les caractéristiques techniques des différents éléments constituant le réseau. Dans un contexte de pénétration du PV diffus en autoconsommation et de déploiement des flexibilités et des nouveaux usages électriques, l’ADEME a mené une étude visant à évaluer les impacts techniques et économiques de l’évolution des flux et son effet sur la pointe de consommation d'un résidentiel individuel ou collectif, dimensionnante pour la partie du réseau dite de « branchement ».",
+    "published": "2026-09-28T22:00:00+00:00",
+    "first_seen": "2026-12-10T03:06:12.254504+00:00",
+    "uid": "fcdd83b84cf6ed234a3fd77fa1d32cbffe9cc7865ef137b4e8ec3de8058a6722"
+  },
+  "022b03eb85d02fcdcc10d06c36ce2bacaf7b910d100db7c318feab51c5101c2d": {
+    "source": "ADEME_Energie",
+    "title": "L'eau, ressource pour la filière hydrogène : état des lieux des enjeux",
+    "link": "https://librairie.ademe.fr/societe-et-politiques-publiques/9618-l-eau-ressource-pour-la-filiere-hydrogene-etat-des-lieux-des-enjeux.html",
+    "description": "Cet état des lieux analyse l'importance stratégique de la ressource en eau comme composante essentielle de la production d'hydrogène. Il apporte des éléments sur : les besoins en eau des technologies existantes en distinguant les prélèvements bruts de la consommation nette (rejets déduits) ; les principaux postes de consommations et les leviers pour les limiter ; les éléments à prendre en compte pour évaluer la criticité de la ressource en eau à l’échelle du projet ou de territoires.",
+    "published": "2026-09-24T22:00:00+00:00",
+    "first_seen": "2026-12-10T03:06:12.254504+00:00",
+    "uid": "022b03eb85d02fcdcc10d06c36ce2bacaf7b910d100db7c318feab51c5101c2d"
+  },
+  "b01861549f29235d3bffde63532406cc51a91a1feea26d1f51a00eeae5947b0b": {
+    "source": "ADEME_Energie",
+    "title": "Présentation des offres ADEME aux entreprises en Centre-Val de Loire",
+    "link": "https://librairie.ademe.fr/agriculture-alimentation-foret-bioeconomie/9609-presentation-des-offres-ademe-aux-entreprises-en-centre-val-de-loire.html",
+    "description": "Présentation des différentes offres ADEME à destination des entreprises",
+    "published": "2026-09-21T22:00:00+00:00",
+    "first_seen": "2026-12-10T03:06:12.254504+00:00",
+    "uid": "b01861549f29235d3bffde63532406cc51a91a1feea26d1f51a00eeae5947b0b"
+  },
+  "53d5d69c25c1cab22712639a71b4641029f2320b74c244fd75983985a1a16124": {
+    "source": "ADEME_Energie",
+    "title": "Présentation des offres ADEME à destination des collectivités en Centre-Val de Loire",
+    "link": "https://librairie.ademe.fr/agriculture-alimentation-foret-bioeconomie/9610-presentation-des-offres-ademe-a-destination-des-collectivites-en-centre-val-de-loire.html",
+    "description": "Présentation des offres ADEME dédiées aux collectivités",
+    "published": "2026-09-21T22:00:00+00:00",
+    "first_seen": "2026-12-10T03:06:12.254504+00:00",
+    "uid": "53d5d69c25c1cab22712639a71b4641029f2320b74c244fd75983985a1a16124"
+  },
+  "0870b94047bf5fd0eb1d6571ab78109f666c3e213c45eb3d123da802d664b51b": {
+    "source": "ADEME_Energie",
+    "title": "Eolien terrestre et Cigogne noire",
+    "link": "https://librairie.ademe.fr/energies/9606-eolien-terrestre-et-cigogne-noire.html",
+    "description": "Cette synthèse bibliographique a été réalisée en appui aux réflexions du groupe de travail national (GT) « Cigogne noire ( Ciconia nigra (L.)) et éolien terrestre » mis en place fin 2025 par les Ministères chargés de la biodiversité, de la prévention des risques et de l’énergie. Elle dresse un état des lieux de la connaissance issue de la littérature scientifique à date et de retours d'expériences sur : la biologie, l'écologie et l'état de conservation en Europe de l'espèce ; ses interactions potentielles avec l'éolien terrestre et impacts pouvant en résulter ; et les pistes de solutions pour y remédier.",
+    "published": "2026-09-20T22:00:00+00:00",
+    "first_seen": "2026-12-10T03:06:12.254504+00:00",
+    "uid": "0870b94047bf5fd0eb1d6571ab78109f666c3e213c45eb3d123da802d664b51b"
+  },
+  "68976ebda25370494343018d37276eab43db5db31950ede30cd215d94ade6df3": {
+    "source": "ADEME_Energie",
+    "title": "Traçabilités de l'électricité et du gaz",
+    "link": "https://librairie.ademe.fr/energies/9607-tracabilites-de-l-electricite-et-du-gaz.html",
+    "description": "Une “garantie d’origine” (GO) est un certificat de traçabilité de l’électricité ou du gaz pouvant être émis par le producteur, pour une unité d’énergie (MWh), par exemple renouvelable. Une fois émise, cette GO peut être achetée par un consommateur d’électricité ou de gaz cherchant à flécher cette production vers ses propres consommations d’électricité ou de gaz, dans le but de s’en attribuer certaines caractéristiques – par exemple, le caractère « renouvelable » de l’énergie produite : la GO est alors dite “annulée”. Les garanties d’origine peuvent être achetées seules, ou être associées à un achat d’énergie dans le cadre de Power Purchase Agreement (PPA) ou Biomethane Purchase Agreement (BPA). Les caractéristiques de ces mécanismes de traçabilité sont ainsi décisives pour apprécier la pertinence de l’utilisation de certificats pour l’attribution fléchée d’émissions de gaz à effet de serre. La traçabilité des énergies de réseaux s’est progressivement mise en place à partir de 2001 dans l’Union Européenne (électricité puis gaz) via les GO, avec un objectif double : Permettre l’attribution des bénéfices environnementaux de productions renouvelables peu carbonées à certains consommateurs ayant acquis ces garanties d’origine ; Susciter des investissements dans de nouvelles installations de production renouvelable. Ce dispositif de marché, qui a pour but de donner la possibilité aux acteurs européens de revendiquer une consommation d’électricité renouvelable via l’achat de certificats, peut-il être utilisé lorsque l’on réalise une analyse de cycle de vie ou un bilan d’émissions de gaz à effet de serre, pour évaluer l’impact environnemental d’un produit, d’un service, d’un projet ou d’une organisation ? Actuellement, les positions des référentiels d’évaluation environnemental",
+    "published": "2026-09-20T22:00:00+00:00",
+    "first_seen": "2026-12-10T03:06:12.254504+00:00",
+    "uid": "68976ebda25370494343018d37276eab43db5db31950ede30cd215d94ade6df3"
+  },
+  "8179bdef6ee044765f60310de6fcbb6436f08bde57e55080ed6715f255cadecc": {
+    "source": "ADEME_Energie",
+    "title": "Journées Françaises de l'Evaluation 2025 : \"Evaluation et Transition(s)\"",
+    "link": "https://librairie.ademe.fr/societe-et-politiques-publiques/9500-journees-francaises-de-l-evaluation-2025-evaluation-et-transitions.html",
+    "description": "Organisées tous les deux ans par la Société Française de l’Évaluation (SFE), les Journées Françaises de l’Évaluation réunissent près de 400 participants issus des collectivités, de la recherche, des institutions publiques et du monde de l’évaluation. Cet événement national vise à renforcer la place de l’évaluation dans la décision publique, à valoriser son utilité et à favoriser le partage de pratiques entre acteurs. À travers des conférences, des échanges scientifiques, des témoignages, des visites de terrain et des interventions de personnalités reconnues, les JFE permettent d’explorer les grands enjeux contemporains des politiques publiques, notamment ceux liés aux transitions. Elles contribuent également à lever les freins au développement de l’évaluation, à mieux outiller les collectivités et à rapprocher les acteurs territoriaux et nationaux de la recherche. Les interventions font enfin l’objet d’une valorisation scientifique à travers la publication d’actes, afin de prolonger les réflexions et de laisser un héritage durable.",
+    "published": "2026-09-10T22:00:00+00:00",
+    "first_seen": "2026-12-10T03:06:12.254504+00:00",
+    "uid": "8179bdef6ee044765f60310de6fcbb6436f08bde57e55080ed6715f255cadecc"
+  },
+  "0b9ac8f0abbc497bc0398387ea87fcb54e2e84fc383e41838711c3d0395b386e": {
+    "source": "ADEME_Energie",
+    "title": "Crèche - Halte-garderie à Marvejols (48). Chaufferie géothermique sur sondes",
+    "link": "https://librairie.ademe.fr/energies/9578-creche-halte-garderie-a-marvejols-48-chaufferie-geothermique-sur-sondes.html",
+    "description": "Construite en 2015, la crèche–halte-garderie de Marvejols accueille jusqu’à 55 enfants de 0 à 4 ans. Afin de remplacer une installation aérothermique devenue peu fiable, la Communauté de Communes du Gévaudan a réalisé une étude de faisabilité comparant plusieurs solutions de chauffage. À l’issue de cette analyse, une installation géothermique sur sondes verticales a été retenue. Quatre forages de 140 m et une pompe à chaleur de 40 kW assurent désormais le chauffage du bâtiment, tandis que le géocooling permet son rafraîchissement en été, garantissant un confort thermique optimal toute l’année. Cette fiche présente le projet, les principales données techniques et un témoignage de la collectivité.",
+    "published": "2026-09-10T22:00:00+00:00",
+    "first_seen": "2026-12-10T03:06:12.254504+00:00",
+    "uid": "0b9ac8f0abbc497bc0398387ea87fcb54e2e84fc383e41838711c3d0395b386e"
+  },
+  "241f712ee468a3243ea3a784113e64268fb9e5dce3b83af26ef16b56f1e64e88": {
+    "source": "ADEME_Energie",
+    "title": "Baromètre - les Français et les énergies – vague 12",
+    "link": "https://librairie.ademe.fr/energies/9576-barometre-les-francais-et-les-energies-vague-12.html",
+    "description": "L’écart de perception entre la filière solaire photovoltaïque et la filière nucléaire se résorbe en partie. Les Français affirment en majorité leur volonté que le nucléaire et les filières renouvelables coexistent dans le mix électrique. Les Français sont de moins en moins convaincus que la sobriété constitue la réponse au réchauffement climatique ou même la garantie de la souveraineté énergétique de la France. A la place, de plus en plus de Français plaident pour le développement de technologiques qui apporteront des solutions à ces enjeux. Malgré un large soutien au développement local des énergies renouvelables et une volonté d'investissement citoyen, l'engagement réel reste faible. Le manque d'information sur les projets disponibles est un frein majeur à la participation. L’acceptabilité des projets ENR dans les territoires de résidence diminue, et même fortement pour certaines filières.",
+    "published": "2026-09-09T22:00:00+00:00",
+    "first_seen": "2026-12-10T03:06:12.254504+00:00",
+    "uid": "241f712ee468a3243ea3a784113e64268fb9e5dce3b83af26ef16b56f1e64e88"
+  },
+  "cac9c19073cc294ce3fc6ea26ae294db60f87d261bd67ffbd9ae923b937fafbd": {
+    "source": "ADEME_Energie",
+    "title": "Evaluation environnementale d'options de valorisation du CO2 de méthanisation",
+    "link": "https://librairie.ademe.fr/agriculture-alimentation-foret-bioeconomie/9561-evaluation-environnementale-d-options-de-valorisation-du-co2-de-methanisation.html",
+    "description": "Cette étude s’appuie sur l’Analyse de Cycle de Vie (ACV) pour évaluer la pertinence environnementale d’associer à des installations de méthanisation des procédés de capture et de valorisation du CO₂. Dans un contexte où la pratique émerge et certains acteurs commencent à structurer la filière, les impacts environnementaux (charges, bénéfices) associés à différentes options de valorisation de CO₂ de méthanisation sont quantifiés et comparés à des processus conventionnels. Trois types de filières sont évalués : utilisation brute (ex : gazéification de boisson, serres agricoles), transformation (ex : méthanation, production de méthanol) et séquestration (carbonatation des déchets béton, séquestration géologique). Les filières d’utilisation brute présentent des bénéfices climatiques faibles à modérés, avec peu de transferts d’impacts, et sont particulièrement pertinentes dans le cadre d’une valorisation locale limitant le transport du CO₂.Les filières de transformation et de séquestration offrent les meilleurs potentiels climatiques, mais peuvent générer des transferts d’impacts significatifs. Leurs performances dépendent fortement des choix technologiques, de la maturité des procédés, de la logistique, de la consommation d’énergie et des produits substitués, ce qui justifie une évaluation au cas par cas.",
+    "published": "2026-09-03T22:00:00+00:00",
+    "first_seen": "2026-12-10T03:06:12.254504+00:00",
+    "uid": "cac9c19073cc294ce3fc6ea26ae294db60f87d261bd67ffbd9ae923b937fafbd"
+  },
+  "490ec5788c49146cde175f6a19f128aca54f078595189a88c077d388706f6aff": {
+    "source": "ADEME_Energie",
+    "title": "CAP sur la géothermie en Bourgogne-Franche-Comté !",
+    "link": "https://librairie.ademe.fr/energies/9558-cap-sur-la-geothermie-en-bourgogne-franche-comte-.html",
+    "description": "Ce nouveau numéro de POL’EN met en lumière le potentiel de la géothermie en Bourgogne-Franche-Comté comme levier majeur de la transition énergétique. Energie renouvelable, faiblement émettrice de gaz à effet de serre, la géothermie constitue une solution performante pour produire chauffage, eau chaude et rafraîchissement. Ce numéro présente le potentiel régional, le cadre réglementaire, les dispositifs d’accompagnement et les aides financières mobilisables. Il souligne également la volonté des acteurs publics et professionnels de structurer la filière afin d’accélérer le développement de cette énergie et contribuer à la décarbonation de la production de chaleur sur le territoire. La dynamique en faveur de la géothermie est lancée en Bourgogne-Franche-Comté ! Au sommaire : Edito Violaine DĖMARET, Préfète de la Région Bourgogne-Franche-Comté Jérôme DURAIN, Président de la Région Bourgogne-Franche-Comté La géothermie, une énergie renouvelable venue de la Terre Les facteurs de réussite Les points de vigilance Le potentiel géothermique de notre région Interview : Chloé MORALES, Géologue - BRGM Bourgogne-Franche-Comté Géothermie de surface & réglementation Natacha WNUK, Chargée de mission mine, après-mine et géothermie - DREAL BFC L'accompagnement des projets : le réseau des animateurs énergies renouvelables Interview : Eve-Anne RASTEL, Animatrice énergies renouvelables au Département de Saône-et-Loire Monter mon projet : les 6 étapes clés Les responsabilités des maîtres d'ouvrages Les professionnels de la géothermie Le réseau Géoartisan Franck SMEKTALA, Directeur INGEN Géosciences - Représentant AFPG BFC Les aides financières Laura ROUVELIN, Ingénieure Chaleur renouvelable, référente géothermie - ADEME BFC Vos interlocuteurs, Sites internet, Publications",
+    "published": "2026-09-02T22:00:00+00:00",
+    "first_seen": "2026-12-10T03:06:12.254504+00:00",
+    "uid": "490ec5788c49146cde175f6a19f128aca54f078595189a88c077d388706f6aff"
+  },
+  "7980b2dae861134a2c8c5846ee4fe5b4234d8293831afebd2fb245937dcbd532": {
+    "source": "ADEME_Energie",
+    "title": "Bilan thématique Technologies Avancées pour les Systèmes Energétiques (TASE) - Appels à projets “DEMO TASE” et “PME TASE”",
+    "link": "https://librairie.ademe.fr/energies/9515-bilan-thematique-technologies-avancees-pour-les-systemes-energetiques-tase-appels-a-projets-demo-tase-et-pme-tase-9791029727412.html",
+    "description": "Ce document présente le Bilan thématique des Appels à projets \"DEMO TASE\" (Développement de briques technologiques et démonstrateurs pour les systèmes énergétiques) et \"PME TASE\" (Développement de briques technologiques par des PME pour les systèmes énergétiques) du plan d'investissement France 2030. 73 projets ont été déposés depuis 2022 sur l’appel à projets DEMO TASE. 46 projets ont été retenus pour financement (dont 5 projets abandonnés). Les projets retenus pour financement regroupent 93 bénéficiaires directement aidés à hauteur de 193 M€ pour un budget total des projets de 381 M€, pour une durée moyenne des projets de 43 mois. 58 projets ont été déposés depuis 2022 sur l’appel à projet PME TASE. 18 projets ont été retenus pour financement (dont 2 projets abandonnés). Les projets retenus pour financement regroupent 18 bénéficiaires directement aidés à hauteur de 5,16 M€ pour un budget total des projets de 13,92 M€, pour une durée moyenne des projets de 31 mois. Les appels à projets visent à soutenir l’innovation en développant des briques technologiques et en réalisant des démonstrateurs proches du déploiement industriel sur trois secteurs démontrant un fort potentiel de transformation de notre économie et de notre société et une capacité à devenir des relais robustes de croissance économique : L’éolien flottant qui est un marché émergent prometteur, pour lequel la France possède un savoir-faire technologique fort et un potentiel de développement significatif ; Le photovoltaïque (PV) dont les prévisions de croissance sont très ambitieuses pour la prochaine décennie ; Les réseaux énergétiques, qui vont connaître des transformations importantes et pour lesquels la France possède un savoir-faire technologique reconnu mondialement. Les pompes à chaleur (PAC), qui jouen",
+    "published": "2026-08-20T22:00:00+00:00",
+    "first_seen": "2026-12-10T03:06:12.254504+00:00",
+    "uid": "7980b2dae861134a2c8c5846ee4fe5b4234d8293831afebd2fb245937dcbd532"
+  },
+  "e1774352ba9595d54775d80396833f5da1f0c81274ff55563e7ef264693dffeb": {
+    "source": "ADEME_Energie",
+    "title": "Résidence pour séniors à Rignac (12). Production de chaleur et de froid",
+    "link": "https://librairie.ademe.fr/energies/9493-residence-pour-seniors-a-rignac-12-production-de-chaleur-et-de-froid.html",
+    "description": "Construite à l’initiative de la commune de Rignac (12), la résidence seniors comprend 18 logements de type T2 et T3. Répartie sur trois niveaux, elle développe une surface de 1 600 m² à chauffer et à rafraîchir . La volonté du Maître d’Ouvrage était de travailler sur le confort d’été. C’est une des raisons du choix de la géothermie. Cette solution présente un taux de couverture des besoins en chauffage estimé à 99 % et de 100 % en rafraîchissement . La diffusion de la chaleur est assurée par des radiateurs et des planchers chauffants/rafraîchissants . Cette fiche présente l’opération, les données clés du projet et ses caractéristiques techniques.",
+    "published": "2026-08-09T22:00:00+00:00",
+    "first_seen": "2026-12-10T03:06:12.254504+00:00",
+    "uid": "e1774352ba9595d54775d80396833f5da1f0c81274ff55563e7ef264693dffeb"
+  },
+  "d5b9a3613454a5a367348d7dc1a9a003502b7b0960a9292cf90e77afe43b3f91": {
+    "source": "ADEME_Energie",
+    "title": "Bâtiment d'accueil et de restauration. Camping Les sous-bois du lac à Chastanier (48)",
+    "link": "https://librairie.ademe.fr/energies/9513-batiment-d-accueil-et-de-restauration-camping-les-sous-bois-du-lac-a-chastanier-48.html",
+    "description": "Le camping Les Sous-Bois du Lac, basé à Chastanier en Lozère (48), dispose d’un bâtiment d’accueil et de restauration de 320 m². Engagé dans une démarche écologique globale, le camping a naturellement entrepris de remplacer le chauffage au fioul du bâtiment d’accueil. L’installation d’un système de géothermie permet désormais de décarboner le chauffage de ce bâtiment et de s’affranchir des énergies fossiles, tout en maîtrisant durablement les dépenses énergétiques. Une étude de faisabilité a été réalisée en octobre 2023, elle a permis de dimensionner l’installation, d’estimer l’investissement et les économies d’exploitation attendues. Trois forages de 140 m de profondeur ont été réalisés et une pompe à chaleur eau glycolée de 17.5 kW a été installée, couplée à un ballon tampon de 300 litres. Cette fiche présente le projet, apporte les principales données techniques ainsi que le témoignage de la gérante du camping.",
+    "published": "2026-08-09T22:00:00+00:00",
+    "first_seen": "2026-12-10T03:06:12.254504+00:00",
+    "uid": "d5b9a3613454a5a367348d7dc1a9a003502b7b0960a9292cf90e77afe43b3f91"
+  },
+  "a67ba3ea98fca5fc02e095b7870b48946eb521432e951472c26318df9b40a758": {
+    "source": "ADEME_Energie",
+    "title": "Défis et perspectives du CCUS : présentation de l'avis ADEME",
+    "link": "https://librairie.ademe.fr/industrie-et-production-durable/9502-defis-et-perspectives-du-ccus-presentation-de-l-avis-ademe.html",
+    "description": "L’ADEME publie un nouvel avis d’expert analysant le contexte et les évolutions récentes du positionnement du captage et stockage du carbone (CCS) et de l’utilisation du CO₂ (CCU) dans les politiques publiques européennes et nationales. Ce document actualise l’étude de 2020 sur le potentiel de ces technologies pour décarboner l’industrie, et l’enrichit d’une analyse sur leur rôle dans la décarbonation des secteurs utilisateurs de produits issus de CO₂ capté (mobilité lourde : aérien, maritime). Le support du webinaire de présentation a pour objectif de présenter les principaux enseignements de cet avis.",
+    "published": "2026-07-29T22:00:00+00:00",
+    "first_seen": "2026-12-10T03:06:12.254504+00:00",
+    "uid": "a67ba3ea98fca5fc02e095b7870b48946eb521432e951472c26318df9b40a758"
+  },
+  "d15ff9aa289d541982805239fc106afb68b2e008f7ae238e34e22a0703f38d45": {
+    "source": "ADEME_Energie",
+    "title": "PROCÉDURE DE MISE EN CONCURRENCE AVEC DIALOGUE CONCURRENTIEL - SOUTIEN A LA PRODUCTION D'HYDROGÈNE RENOUVELABLE OU BAS-CARBONE",
+    "link": "https://librairie.ademe.fr/energies/9499-procedure-de-mise-en-concurrence-avec-dialogue-concurrentiel-soutien-a-la-production-d-hydrogene-renouvelable-ou-bas-carbone.html",
+    "description": "L’ADEME, en appui à la DGEC, réalise l’analyse des offres reçues à la première période du dispositif de soutien à la production d’hydrogène renouvelable ou bas carbone par électrolyse de l’eau. Le présent rapport détaille l’analyse des offres reçues, et la proposition de sélection des trois meilleures offres.",
+    "published": "2026-07-26T22:00:00+00:00",
+    "first_seen": "2026-12-10T03:06:12.254504+00:00",
+    "uid": "d15ff9aa289d541982805239fc106afb68b2e008f7ae238e34e22a0703f38d45"
+  },
+  "d86f2d8b151893fb4df313a688d16b4a499520363600ab3a33776f4a1b8580df": {
+    "source": "ADEME_Energie",
+    "title": "Demain mon territoire",
+    "link": "https://librairie.ademe.fr/societe-et-politiques-publiques/9105-demain-mon-territoire-9791029725425.html",
+    "description": "L’urgence environnementale figure parmi les principales sources de préoccupation des Français. À leur échelle, tous œuvrent à faire mieux en matière de protection de l’environnement et préservation des ressources et de la biodiversité. Mais on le sait, sans action volontariste au plus près des territoires, le défi est plus compliqué à relever. Avec ce recueil « Demain mon territoire », l’ADEME et l’OFB souhaitent partager des clés pour que les élus puissent intégrer cette dimension environnementale lors des nouveaux mandats et proposer des actions concrètes pour leur territoire. Chacune des 23 fiches de ce recueil valorise des solutions mises en place dans des communes et intercommunalités de différentes tailles où elles ont donné des résultats. Elles montrent qu’il est possible d’envisager une ville plus sobre en carbone, avec des gains en matière de lien social, de qualité de vie et de dynamisme économique. Ce pari d’un avenir meilleur, nous pouvons tous le tenir. Plus encore, avec vous.",
+    "published": "2026-07-15T22:00:00+00:00",
+    "first_seen": "2026-12-10T03:06:12.254504+00:00",
+    "uid": "d86f2d8b151893fb4df313a688d16b4a499520363600ab3a33776f4a1b8580df"
+  },
+  "93b05dd9ea87c2416668fdbb321b8faa5b78ab54469b8b0d57ffc3e331569b66": {
+    "source": "ADEME_Energie",
+    "title": "Financement des installations de méthanisation : diagnostic, analyse des dispositifs et recommandation d'actions",
+    "link": "https://librairie.ademe.fr/energies/9487-financement-des-installations-de-methanisation-diagnostic-analyse-des-dispositifs-et-recommandation-d-actions.html",
+    "description": "La filière biométhane constitue un levier stratégique pour la transition des territoires et de l'agriculture française, en contribuant simultanément à la décarbonation, à la souveraineté énergétique, à la valorisation des coproduits et déchets organiques. Elle contribue également au développement économique des territoires. Malgré ces atouts, son changement d’échelle reste freiné par des difficultés structurelles d’accès au financement. Comparée aux autres énergies renouvelables, la méthanisation est perçue par les financeurs comme plus complexe et plus risquée, en raison de coûts d’investissement élevés, d’une phase de développement longue et jugée risquée, de modèles économiques très dépendants de dispositifs de soutien encore insuffisamment lisibles, et d’une technicité exigeante en phase d’exploitation. Ces facteurs se traduisent par une mobilisation limitée des investisseurs privés ainsi que des exigences bancaires strictes et renforcées notamment en matière de fonds propres. L’étude réalisée met en évidence un certain nombre de freins financiers, économiques, réglementaires, techniques et territoriaux. Elle souligne également l’enjeu majeur que représente la conversion des installations de cogénération vers l’injection. Pour répondre à ces constats, huit recommandations structurantes sont proposées. Elles visent à renforcer la visibilité pluriannuelle des dispositifs, diversifier les sources de financement, améliorer la rentabilité et la performance des installations, sécuriser les cadres contractuels, développer la gouvernance collective, renforcer l’ancrage territorial des projets, réussir les conversions de cogénération et simplifier les procédures administratives. Les objectifs sont de réduire durablement le risque perçu par les financeurs, sécuriser l’investi",
+    "published": "2026-07-09T22:00:00+00:00",
+    "first_seen": "2026-12-10T03:06:12.254504+00:00",
+    "uid": "93b05dd9ea87c2416668fdbb321b8faa5b78ab54469b8b0d57ffc3e331569b66"
+  },
+  "c528fbc29b7e48ad9305c57f5c58e818a4bb266c4093c2f45ad353ffd706e956": {
+    "source": "ADEME_Energie",
+    "title": "Installations de méthanisation : facteurs d'émission des fuites biogaz",
+    "link": "https://librairie.ademe.fr/energies/9489-installations-de-methanisation-facteurs-d-emission-des-fuites-biogaz.html",
+    "description": "Le projet de recherche FELeaks fait suite au projet de recherche TrackyLeaks qui a permis le développement d’une méthode d’estimation des flux de méthane appliqués aux émissions fugitives des sites de méthanisation et à son application sur un site. Dans le cadre du projet FELeaks, la méthode d’estimation des flux a été améliorée, notamment sa rapidité, sa robustesse mais aussi sur sa polyvalence. Suite à la définition d’une typologie des installations françaises, une campagne de mesures a été organisée sur 15 sites représentatifs. Les facteurs d’émissions mesurés sont généralement faibles (moins de 0,5% pour une large majorité des sites) mais quelques rejets ponctuels plus importants ont pu être observés. Ainsi, la surveillance d’une unité de méthanisation apparaît primordiale dans la limitation des émissions fugitives. Pour accompagner la filière et aider les exploitants et les constructeurs, un guide conseils a été développé.",
+    "published": "2026-07-09T22:00:00+00:00",
+    "first_seen": "2026-12-10T03:06:12.254504+00:00",
+    "uid": "c528fbc29b7e48ad9305c57f5c58e818a4bb266c4093c2f45ad353ffd706e956"
+  },
+  "1365884c0853681b97ec687966a403ad5c39347ba10c83ad3ddb1e9cabb2f51c": {
+    "source": "ADEME_Changement climatique",
+    "title": "GRAINE 2019 - TreCEffiQuaS",
+    "link": "https://librairie.ademe.fr/agriculture-alimentation-foret-bioeconomie/9239-graine-2019-treceffiquas.html",
+    "description": "Le projet TreCEffiQuaS s’appuyant sur des recherches menées sur le chêne français démontre qu’une immense majorité du bois dit de qualité secondaire peut effectivement être transformée en matériau bois beaucoup plus performant. Grâce à de nouvelles méthodes de classement à l’aide de scanners industriels plus efficaces que les méthodes visuelles et à des outils d’optimisation innovants, les chercheurs de l’ENSAM de Cluny ouvrent la voie à une application du bois de chêne en matériaux de construction de façon plus durable et plus efficace de nos ressources forestières.",
+    "published": "2026-06-01T22:00:00+00:00",
+    "first_seen": "2026-12-10T03:06:10.568150+00:00",
+    "uid": "1365884c0853681b97ec687966a403ad5c39347ba10c83ad3ddb1e9cabb2f51c"
+  },
+  "318b8965a713a3077164472ef2b199ededb4412924aeaa7d11fdf04e73d23d2c": {
+    "source": "ADEME_Changement climatique",
+    "title": "Projet EcoBioMAx - Eco-extraction de biomasse maximisée par couplage bi-vis/micro-ondes",
+    "link": "https://librairie.ademe.fr/agriculture-alimentation-foret-bioeconomie/9248-projet-ecobiomax-eco-extraction-de-biomasse-maximisee-par-couplage-bi-vis-micro-ondes.html",
+    "description": "L’objectif du projet est de développer une filière chimie biosourcée pour offrir des alternatives aux usages traditionnels du châtaignier, dont la qualité n'est plus suffisante. Grâce à sa richesse en ellagitannins, le bois peut être valorisé dans des secteurs tels que le biocontrôle, la cosmétique et l’agroalimentaire. Le projet ÉcoBioMax étudie la combinaison de l’extraction par micro-ondes et de l’extrusion bi-vis pour maximiser les rendements et tendre vers le zéro déchet.",
+    "published": "2026-06-01T22:00:00+00:00",
+    "first_seen": "2026-12-10T03:06:10.568150+00:00",
+    "uid": "318b8965a713a3077164472ef2b199ededb4412924aeaa7d11fdf04e73d23d2c"
+  },
+  "18bfbcb7ed63501fe48441a62691ff26424a300208e16b25463a319b060a7eac": {
+    "source": "Outre-Mer 360°",
+    "title": "« Je me sacrifie pour acheter de l'eau» : en Guadeloupe, la galère des robinets à sec",
+    "link": "https://outremers360.com/bassin-atlantique-appli/je-me-sacrifie-pour-acheter-de-leau-en-guadeloupe-la-galere-des-robinets-a-sec",
+    "description": "«On n'a jamais d'eau dans les robinets», lâche Marie-Fabienne Ajas, habitante des Abymes, en Guadeloupe. Privée d'eau depuis plus d'un an, cette fonctionnaire de 52 ans incarne le quotidien des 40% d'usagers soumis aux coupures tournantes en 2026.L'archipel ne manque pourtant...",
+    "published": "2026-12-09T16:43:00+00:00",
+    "first_seen": "2026-12-10T03:06:09.522338+00:00",
+    "uid": "18bfbcb7ed63501fe48441a62691ff26424a300208e16b25463a319b060a7eac"
+  },
+  "5f729e66324397a4cdc2199b35b6341501572cca24f94e380deb920353296f34": {
+    "source": "Outre-Mer 360°",
+    "title": "Un chercheur polynésien étudie l'histoire des essais nucléaires à travers les récits et narrations autochtones mā’ohi",
+    "link": "https://outremers360.com/bassin-pacifique-appli/un-chercheur-polynesien-etudie-lhistoire-des-essais-nucleaires-a-travers-les-recits-et-narrations-autochtones-maohi",
+    "description": "Ancien professeur des écoles devenu doctorant à l'université de Hambourg, Tamatoa Tepuhiarii consacre sa thèse aux récits autochtones mā’ohi sur le nucléaire. Chants, poèmes, témoignages : il défend la reconnaissance de l'oralité et du vécu des populations comme une...",
+    "published": "2026-12-09T14:45:00+00:00",
+    "first_seen": "2026-12-10T03:06:09.522338+00:00",
+    "uid": "5f729e66324397a4cdc2199b35b6341501572cca24f94e380deb920353296f34"
+  },
+  "cdb492ff16a025e67191c9671de4e680a23bc737f579a637673e1f57c5285593": {
+    "source": "Outre-Mer 360°",
+    "title": "La Réunion : L'hôpital de Cilaos, premier établissement de l'île à décrocher le label France Santé",
+    "link": "https://outremers360.com/bassin-indien-appli/la-reunion-lhopital-de-cilaos-premier-etablissement-de-lile-a-decrocher-le-label-france-sante",
+    "description": "L'hôpital de Cilaos est devenu lundi 7 décembre 2026 le premier établissement hospitalier de La Réunion labellisé « France Santé », en présence de Jean-Jacques Coiplet, directeur général de l'Agence régionale de santé (ARS) La Réunion. L'ARS a assorti la...",
+    "published": "2026-12-09T14:27:39+00:00",
+    "first_seen": "2026-12-10T03:06:09.522338+00:00",
+    "uid": "cdb492ff16a025e67191c9671de4e680a23bc737f579a637673e1f57c5285593"
+  },
+  "f11186686d205e03afab176d1598c35007bc813cc17f435d922cb29aeac4c287": {
+    "source": "Outre-Mer 360°",
+    "title": "Polynésie : Le radar de surveillance spatiale Rehua, de l'entreprise Look Up, entre en service",
+    "link": "https://outremers360.com/bassin-pacifique-appli/polynesie-le-radar-de-surveillance-spatiale-rehua-de-lentreprise-look-up-entre-en-service",
+    "description": "Look Up, entreprise française spécialisée dans la surveillance et la sécurité spatiales, a annoncé depuis la Spacepower Conference d’Orlando la mise en service de son deuxième radar de surveillance spatiale, à Tahiti, en Polynésie française. Baptisé Rehua (SORASYS...",
+    "published": "2026-12-09T13:05:45+00:00",
+    "first_seen": "2026-12-10T03:06:09.522338+00:00",
+    "uid": "f11186686d205e03afab176d1598c35007bc813cc17f435d922cb29aeac4c287"
+  },
+  "66a2a9330a1c406c347004a5208e37ed875949c80b80e83b92a16fff5554db65": {
+    "source": "Outre-Mer 360°",
+    "title": "Energies : Albioma devient officiellement titulaire de cinq permis exclusifs de recherches (PER) de géothermie en Martinique",
+    "link": "https://outremers360.com/bassin-atlantique-appli/energies-albioma-devient-officiellement-titulaire-de-cinq-permis-exclusifs-de-recherches-per-de-geothermie-en-martinique",
+    "description": "Le producteur français d'énergies renouvelables Albioma, très présent en Outre-mer, a annoncé obtenir officiellement la titularisation de cinq permis exclusifs de recherches (PER) de géothermie en Martinique.L’octroi des permis « Pointe Sud-Ouest » et « Cœur...",
+    "published": "2026-12-09T12:05:05+00:00",
+    "first_seen": "2026-12-10T03:06:09.522338+00:00",
+    "uid": "66a2a9330a1c406c347004a5208e37ed875949c80b80e83b92a16fff5554db65"
+  },
   "506180e48fe53cdfd28ebfa999311fee5cf10c20eba63bd691a4a2b988dc02f7": {
     "source": "ANAP - Actualités",
     "title": "Suractivité : exemple de tableau décisionnel",
@@ -4591,7 +5287,7 @@
     "title": "Journée nationale de la transfo - Handicap : des intentions à l'action !",
     "link": "https://www.anap.fr/s/article/journee-nationale-de-la-transformation-du-handicap",
     "description": "La Journée nationale de la TRANSFO réunira le 4 février 2027 à Montrouge les acteurs du secteur médico-social pour partager des retours d’expériences concrets, des initiatives inspirantes et des outils opérationnels dédiés à la transformation de l’offre médico-sociale.",
-    "published": "2026-12-02T16:04:02+00:00",
+    "published": "2026-12-09T12:58:40+00:00",
     "first_seen": "2026-11-25T08:38:50.061274+00:00",
     "uid": "f67d868b4fbc710f77281ea6aa5cbf7985f60c501851f15e17799281120b77a5",
     "description_checked": true,
@@ -8911,629 +9607,5 @@
     "published": "2026-11-09T08:22:07+00:00",
     "first_seen": "2026-11-09T19:51:12.801157+00:00",
     "uid": "5bab78edea103d2c501d28777bf71533764e7dfc353c2c9d172f8de52ee8f28d"
-  },
-  "7ae32320584bbb05524dca2a55d92a1a4815dc7308b1bf1cd2d094831b639e97": {
-    "source": "Outre-Mer 360°",
-    "title": "Tourisme, innovation, investissements : Yannick Cadet, président du MEDEF de Polynésie française dessine les nouveaux moteurs de croissance du territoire",
-    "link": "https://outremers360.com/bassin-pacifique-appli/tourisme-innovation-investissements-yannick-cadet-president-du-medef-de-polynesie-francaise-dessine-les-nouveaux-moteurs-de-croissance-de-la-polynesie",
-    "description": "Après la première Rencontre des entrepreneurs de Polynésie (REP), organisée fin octobre à Papeete, Yannick Cadet, président du MEDEF Polynésie française, appelle à repenser le modèle économique du territoire pour retrouver une croissance durable. Dans un entretien...",
-    "published": "2026-11-09T07:50:50+00:00",
-    "first_seen": "2026-11-09T19:51:12.801157+00:00",
-    "uid": "7ae32320584bbb05524dca2a55d92a1a4815dc7308b1bf1cd2d094831b639e97"
-  },
-  "2c16bd39a8657e6c35b72e03a6096763142faeb15f794aa14e943b5cab04a2ca": {
-    "source": "ANAP - Actualités",
-    "title": "Appropriation des usages des services de coordination - Retour d'expériences TSN",
-    "link": "https://www.anap.fr/s/article/numerique-publication-2434",
-    "description": "Services numériques d'appui à la coordination, quels moyens mettre en œuvre pour que les professionnels se les approprient ? Cette publication donne des clefs pour mettre en œuvre des stratégies de conduite du changement, de mobilisation des acteurs et d'appropriation de nouveaux usages.",
-    "published": "2026-11-08T07:43:05+00:00",
-    "first_seen": "2026-11-09T06:35:15.952380+00:00",
-    "uid": "2c16bd39a8657e6c35b72e03a6096763142faeb15f794aa14e943b5cab04a2ca",
-    "description_checked": true,
-    "title_checked": true,
-    "title_enriched": true
-  },
-  "daab401444426a9105a8a60433faf6bb0db84fb49ceb2bd3935d03fe9736fafb": {
-    "source": "ADEME_Société et politiques publiques",
-    "title": "Evaluation des conservations carbone",
-    "link": "https://librairie.ademe.fr/societe-et-politiques-publiques/9577-evaluation-des-conservations-carbone.html",
-    "description": "Ce rapport présente les résultats de travaux scientifiques visant à évaluer l'impact des Conversations Carbone sur les changements de comportement des participants et préfigurer une méthodologie d'évaluation de dispositifs d'accompagnement, qui éclaire l'ensemble du processus de changement de comportement. Dans le cadre de ce projet, l’évaluation se concentre en priorité sur l’impact des conversations carbone sur des comportements ‘piliers’ considérés comme étant les plus impactants pour chacune des thématiques abordées lors des conversations carbone. Une méthodologie mixte est mise en oeuvre, combinant des outils quantitatifs (questionnaire) et qualitatifs (journaux de bord et entretiens). Afin de contextualiser les évolutions observées chez les participants, les résultats issus des questionnaires sont comparés à ceux d’un groupe de contrôle composé de personnes aux caractéristiques sociodémographiques proches, n’ayant pas participé aux conversations carbone. Cette évaluation montre que les Conversations Carbone constituent un dispositif pertinent pour accompagner des personnes déjà sensibilisées vers une consolidation et une structuration de leurs pratiques écologiques. Les résultats mettent en évidence des effets robustes sur plusieurs leviers clés du changement comportemental. L’évaluation met également en lumière plusieurs leviers d’amélioration susceptibles de renforcer encore l’impact du dispositif.",
-    "published": "2026-09-10T22:00:00+00:00",
-    "first_seen": "2026-11-09T06:35:04.799929+00:00",
-    "uid": "daab401444426a9105a8a60433faf6bb0db84fb49ceb2bd3935d03fe9736fafb"
-  },
-  "04dec4f8b8e06b0e68ea3aab06b28737e163717f815f45778dffae9db6e66e4e": {
-    "source": "ADEME_Société et politiques publiques",
-    "title": "Portfolio de retours d'expérience de sobriété des collectivités",
-    "link": "https://librairie.ademe.fr/societe-et-politiques-publiques/9518-portfolio-de-retours-d-experience-de-sobriete-des-collectivites.html",
-    "description": "Ce portfolio rassemble des fiches retour d'expérience d'initiatives de sobriété des collectivités territoriales françaises. Ces initiatives portent sur une diversité de thématiques : sobriété énergétique, foncière, matières, consommation, mobilité, alimentation, déchets, eau, numérique et tourisme. Ces initiatives de sobriété représentent une diversité de régions, types de territoires et types de collectivités françaises. Ce portfolio a vocation d'informer les collectivités de possibilités d'actions de sobriété avec une description des étapes de mise en place, des résultats, des avantages, des contraintes et des facteurs de reproductibilité.",
-    "published": "2026-09-07T22:00:00+00:00",
-    "first_seen": "2026-11-09T06:35:04.799929+00:00",
-    "uid": "04dec4f8b8e06b0e68ea3aab06b28737e163717f815f45778dffae9db6e66e4e"
-  },
-  "eeeac22a2bd3d5f88f4001a43143a70005cc47b08c9e10eaa4350311a181899c": {
-    "source": "ADEME_Société et politiques publiques",
-    "title": "Malaunay : un plan de sobriété énergétique co-construit",
-    "link": "https://librairie.ademe.fr/societe-et-politiques-publiques/9548-malaunay-un-plan-de-sobriete-energetique-co-construit.html",
-    "description": "Plusieurs années après le dispositif \"La Transition Prend ses Quartiers\", la commune de Malaunay a mise en place un plan de sobriété énergétique d'urgence et de long terme. Elle a également mis en place des actions sur les achats publics et le réemploi.",
-    "published": "2026-09-07T22:00:00+00:00",
-    "first_seen": "2026-11-09T06:35:04.799929+00:00",
-    "uid": "eeeac22a2bd3d5f88f4001a43143a70005cc47b08c9e10eaa4350311a181899c"
-  },
-  "a31ebbba02d959f70886407350fcc171551503dc9b023c32169c6e0238c17b9c": {
-    "source": "ADEME_Société et politiques publiques",
-    "title": "Outils pour l'Urbanisme Favorable à la santé : infographie",
-    "link": "https://librairie.ademe.fr/societe-et-politiques-publiques/9567-outils-pour-l-urbanisme-favorable-a-la-sante-infographie.html",
-    "description": "Ce sont 4 outils de sensibilisation et d’inspiration à l’UFS, accompagnés de leur mode d’emploi et de conseils pratiques pour leur utilisation. Il s’agit (1) d’un poster explicatif sur les déterminants de santé et les leviers d’action des collectivités, (2) d’un jeu de photolangage pour comprendre les enjeux de santé sous-jacent à des situations d’aménagement, (3) d’un kit de balade sensible pour expérimenter in situ l’impact du cadre de vie sur la santé, et (4) d’un jeu de plateau favorisant l’idéation de projets en croisant lieux, publics, actions et déterminants de santé. Ces outils ont été testés en partenariat avec des collectivités, une agence d’urbanisme et un CAUE sur 4 territoires présentant des problématiques écologiques et des enjeux de santé variés (Toulouse, Mont-près-Chambord, Marseille, La Rochelle).",
-    "published": "2026-09-07T22:00:00+00:00",
-    "first_seen": "2026-11-09T06:35:04.799929+00:00",
-    "uid": "a31ebbba02d959f70886407350fcc171551503dc9b023c32169c6e0238c17b9c"
-  },
-  "7ea38e59314049b66f051326042667cb9b852351395fdf39d8ccc402b4e00a50": {
-    "source": "ADEME_Société et politiques publiques",
-    "title": "Rénovation de fonction : infographie",
-    "link": "https://librairie.ademe.fr/societe-et-politiques-publiques/9568-renovation-de-fonction-infographie.html",
-    "description": "Un kit à destination des employeurs pour leur donner des éléments clés en main qui favorisent l'aide au financement de la rénovation des logements de leurs salariés, à travers un ticket de rénovation, dans le cadre de leur politique RSE. Coconstruit avec 12 employeurs, ce kit se compose d’un contrat type, d’une charte d’engagement, d’un guide méthodologique et de recommandations pour la mise en oeuvre.",
-    "published": "2026-09-07T22:00:00+00:00",
-    "first_seen": "2026-11-09T06:35:04.799929+00:00",
-    "uid": "7ea38e59314049b66f051326042667cb9b852351395fdf39d8ccc402b4e00a50"
-  },
-  "1ef2d5356b470197a33748e1d6ab16440e1434af4790df700a75812ca845586f": {
-    "source": "ADEME_Société et politiques publiques",
-    "title": "Communauté de Communes du Thouarsais : un état des lieux de la sobriété pour mobiliser élus et services",
-    "link": "https://librairie.ademe.fr/societe-et-politiques-publiques/9549-communaute-de-communes-du-thouarsais-un-etat-des-lieux-de-la-sobriete-pour-mobiliser-elus-et-services.html",
-    "description": "La communauté de communes du Thouarsais a réalisé un état des lieux de la sobriété au sein de la collectivité. Elle a mis en place un outil \"baromètre de la sobriété\" pour classer chaque politique publique en fonction de son degré de sobriété, ainsi qu'un plan de sobriété énergétique.",
-    "published": "2026-08-31T22:00:00+00:00",
-    "first_seen": "2026-11-09T06:35:04.799929+00:00",
-    "uid": "1ef2d5356b470197a33748e1d6ab16440e1434af4790df700a75812ca845586f"
-  },
-  "09bfc1617de0d44bc50c2e3db9304fdc07f4be9c00e0f3a738c12d5a3dbcd491": {
-    "source": "ADEME_Société et politiques publiques",
-    "title": "Grand Sud Tarn et Garonne : un engagement interne en voie de diffusion",
-    "link": "https://librairie.ademe.fr/societe-et-politiques-publiques/9540-grand-sud-tarn-et-garonne-un-engagement-interne-en-voie-de-diffusion.html",
-    "description": "En 2025, dans le cadre de la révision de son PCAET, la collectivité prend part à l’expérimentation TGSOB proposée par l’ADEME. Elle ambitionne d’intégrer des actions en faveur de la sobriété dans ce document de planification et de diffuser ainsi cette notion dans ses différentes politiques sectorielles. Au-delà de la thématique de l’énergie, du climat et de la mobilité, l’équipe projet souhaiterait ainsi, à l’avenir, élargir les domaines ciblés et intégrer la sobriété dans la conception des projets.",
-    "published": "2026-08-27T22:00:00+00:00",
-    "first_seen": "2026-11-09T06:35:04.799929+00:00",
-    "uid": "09bfc1617de0d44bc50c2e3db9304fdc07f4be9c00e0f3a738c12d5a3dbcd491"
-  },
-  "30f8a0de368f719c484f5e0744ca52e7eb8015514fe820ba43af0b09d9ac3449": {
-    "source": "ADEME_Société et politiques publiques",
-    "title": "Syndicat Mixte CYCLAD : après l'économie circulaire et le zéro déchet, la sobriété comme nouveau défi",
-    "link": "https://librairie.ademe.fr/societe-et-politiques-publiques/9541-syndicat-mixte-cyclad-apres-l-economie-circulaire-et-le-zero-dechet-la-sobriete-comme-nouveau-defi.html",
-    "description": "Après s’être mobilisé depuis 2014 sur la thématique du zéro déchet et de l’économie circulaire, le Syndicat mixte Cyclad fait de la sobriété sa nouvelle ambition. L’objectif affirmé avec cette dernière n’est plus de s’astreindre à la recherche de solutions pour consommer mieux, mais bien questionner les besoins pour réduire la consommation. Depuis 2023, les nombreuses actions menées en interne sur cette thématique sont regroupées dans un unique document.",
-    "published": "2026-08-27T22:00:00+00:00",
-    "first_seen": "2026-11-09T06:35:04.799929+00:00",
-    "uid": "30f8a0de368f719c484f5e0744ca52e7eb8015514fe820ba43af0b09d9ac3449"
-  },
-  "d7ec955d84840541a74056f0baf285fed60303f101f9afad602a94db40de9177": {
-    "source": "ADEME_Société et politiques publiques",
-    "title": "Granville Terre et Mer : une mobilisation transversale en interne aux retombées territoriales",
-    "link": "https://librairie.ademe.fr/societe-et-politiques-publiques/9542-granville-terre-et-mer-une-mobilisation-transversale-en-interne-aux-retombees-territoriales.html",
-    "description": "La notion de sobriété commence à être abordée par les agents de Granville Terre et Mer dès 2022 avec la contractualisation d’un COT (Contrat d’Objectif Territorial) présentant un volet sobriété. Par la suite, une formation sur le sujet a été dispensée à la chargée de mission Transition Ecologique ainsi qu’aux directeurs et élus. Un engagement interne donc, mais aussi territorial avec un PCAET intégrant pleinement le principe de sobriété dans les actions qu’il décline. Des animations grand public ont vu le jour tels que le défi habitant « Défi’toit » ainsi que des stands de sensibilisation lors d’évènements. Dans le souhait de consolider cette dynamique autour de la sobriété, de diffuser ce principe dans l’ensemble des politiques publiques et de sensibiliser les élus, Granville Terre et Mer choisit en 2025 d’intégrer l’expérimentation TGSOB proposée par l’ADEME. L’objectif est alors de travailler en priorité sur les leviers d’action internes concernant les achats, la mobilité et l’énergie.",
-    "published": "2026-08-27T22:00:00+00:00",
-    "first_seen": "2026-11-09T06:35:04.799929+00:00",
-    "uid": "d7ec955d84840541a74056f0baf285fed60303f101f9afad602a94db40de9177"
-  },
-  "0732a3f26aab7bed72bebf0d1aa6880ec59272eb8682bf3bffcdabf5b1deea50": {
-    "source": "ADEME_Société et politiques publiques",
-    "title": "Communauté de Communes des Sablons : encourager l'exemplarité de la collectivité",
-    "link": "https://librairie.ademe.fr/societe-et-politiques-publiques/9543-communaute-de-communes-des-sablons-encourager-l-exemplarite-de-la-collectivite.html",
-    "description": "La participation de la Communauté de Communes des Sablons à l’expérimentation TGSOB de l’ADEME marque une volonté de mieux appréhender le sujet de la sobriété au sein de la collectivité ainsi que les leviers actionnables par cette dernière. La sobriété concerne dans un premier temps les politiques sectorielles de la mobilité, de la voirie, du bâtiment, des achats publics, du réseau d’eau potable et de l’assainissement. Un fort pan « exemplarité » est également développé au travers d’une Feuille de Route à destination du fonctionnement interne de la collectivité. Pour établir des pistes d’action, un groupe de travail composé d’agents de la collectivités volontaires s’est constitué. Issus de différents services, ces 8 agents ont travaillé sur les enjeux liés à la sobriété dans leurs thématiques de travail respectives. Ils ont ensuite chacun proposé des actions à mener, qui ont pu par la suite être présentées lors d’une réunion rassemblant l’ensemble du personnel.",
-    "published": "2026-08-27T22:00:00+00:00",
-    "first_seen": "2026-11-09T06:35:04.799929+00:00",
-    "uid": "0732a3f26aab7bed72bebf0d1aa6880ec59272eb8682bf3bffcdabf5b1deea50"
-  },
-  "54f07020f011102bee59aae80d17a9e7698b4e8e34e6c625067f0d1d427c7219": {
-    "source": "ADEME_Société et politiques publiques",
-    "title": "Communauté de Communes Terroir de Caux : le souhait d'instaurer une dynamique collective",
-    "link": "https://librairie.ademe.fr/societe-et-politiques-publiques/9544-communaute-de-communes-terroir-de-caux-le-souhait-d-instaurer-une-dynamique-collective.html",
-    "description": "A Terroir de Caux, la sobriété s’inscrit dans de nombreux plans stratégiques : PCAET, PAT, Plan de mobilité simplifié, SDAGE… Son intégration dans ces documents traduit les préoccupations de la collectivité concernant les pressions pesant sur les ressources, en particulier sur l’eau. En 2025, leur engagement en faveur de la sobriété se renforce avec la réalisation dans leurs locaux de l’atelier « Virage Sobriété », permettant alors de sensibiliser les agents à cette thématique. Cette même année, la collectivité s’investit dans l’expérimentation TGSOB de l’ADEME dans le but de travailler plus largement et plus collectivement sur le sujet.",
-    "published": "2026-08-27T22:00:00+00:00",
-    "first_seen": "2026-11-09T06:35:04.799929+00:00",
-    "uid": "54f07020f011102bee59aae80d17a9e7698b4e8e34e6c625067f0d1d427c7219"
-  },
-  "d8539ffc63c29881a4b648cccdb5f763227398a7326806b1f2ccc122ab077f95": {
-    "source": "ADEME_Société et politiques publiques",
-    "title": "Communauté de Communes du Vallespir : favoriser l'appropriation du concept de sobriété par tous",
-    "link": "https://librairie.ademe.fr/societe-et-politiques-publiques/9545-communaute-de-communes-du-vallespir-favoriser-l-appropriation-du-concept-de-sobriete-par-tous.html",
-    "description": "Un Projet de Territoire identifiant les enjeux environnementaux comme majeurs, ainsi que des communes volontaires pour relever le défi de la sobriété ont motivé la collectivité à participer à l’expérimentation TGSOB de l’ADEME. Son objectif, en prenant part à cette expérimentation, est de faire de la sobriété un axe structurant de leur nouveau PCAET. Pour cela la collectivité mise sur l’appropriation par l’ensemble des services de cette notion, son incorporation dans chaque compétence ainsi que par l’accompagnement des communes dans cette démarche.",
-    "published": "2026-08-27T22:00:00+00:00",
-    "first_seen": "2026-11-09T06:35:04.799929+00:00",
-    "uid": "d8539ffc63c29881a4b648cccdb5f763227398a7326806b1f2ccc122ab077f95"
-  },
-  "578a30db9955d68263a213d5f9797b8feeb564def2054937620ff26be6d132da": {
-    "source": "ADEME_Société et politiques publiques",
-    "title": "Haute Corrèze Communauté : quand la sobriété devient un cadre",
-    "link": "https://librairie.ademe.fr/societe-et-politiques-publiques/9546-haute-correze-communaute-quand-la-sobriete-devient-un-cadre.html",
-    "description": "En 2025, l’opération « Choisir la sobriété » débute, une démarche transversale menée avec l’ensemble des directions de Haute Corrèze Communauté pour construire une culture commune à l’échelle de l’administration et du territoire. Cette même année, la collectivité participe à l’expérimentation TGSOB de l’ADEME dans le souhait de consolider sa démarche et la mobilisation interne comme externe. Son objectif à terme étant « d’embarquer l’ensemble de [leur] écosystème territorial dans une dynamique de sobriété choisie et partagée ».",
-    "published": "2026-08-27T22:00:00+00:00",
-    "first_seen": "2026-11-09T06:35:04.799929+00:00",
-    "uid": "578a30db9955d68263a213d5f9797b8feeb564def2054937620ff26be6d132da"
-  },
-  "582dd60061e71c365603ab9f56dab580108873fdbe621e0dd7fc8ffe8bd1de38": {
-    "source": "ADEME_Société et politiques publiques",
-    "title": "Communauté de Communes du Clunisois : faire de la sobriété sans le dire, par l'exemple et la pratique",
-    "link": "https://librairie.ademe.fr/societe-et-politiques-publiques/9547-communaute-de-communes-du-clunisois-faire-de-la-sobriete-sans-le-dire-par-l-exemple-et-la-pratique.html",
-    "description": "La Communauté de Communes du Clunisois a mis en place plusieurs actions de sobriété foncière puis énergétique. Après avoir réalisé un état des lieux de ses pratiques, la collectivité a décidé de former ses agents en interne et de proposer des animations à destination des habitants sur la sobriété.",
-    "published": "2026-08-27T22:00:00+00:00",
-    "first_seen": "2026-11-08T22:08:20.403362+00:00",
-    "uid": "582dd60061e71c365603ab9f56dab580108873fdbe621e0dd7fc8ffe8bd1de38"
-  },
-  "14cc4e86074557265893b80ec71a244949ed52c0795f3bdc2cfce5b939f1ea75": {
-    "source": "ADEME_Société et politiques publiques",
-    "title": "Sitcom Côte Sud des Landes : le défi sobriété heureuse",
-    "link": "https://librairie.ademe.fr/societe-et-politiques-publiques/9528-sitcom-cote-sud-des-landes-le-defi-sobriete-heureuse.html",
-    "description": "Afin d’engager une réflexion d’amont sur les modes de vie et de mobiliser l’ensemble des acteurs du territoire, le Sitcom Cote Sud des Landes a intégré un objectif de sensibilisation des habitants aux pratiques de sobriété par l’organisation d’un défi citoyen. En plus d’initier les habitants à la démarche de sobriété par l’expérimentation de nouvelles façons de vivre dans différents domaines (alimentation, mobilité, numérique…), le défi « Sobriété heureuse » met en avant le caractère convivial et désirable de la sobriété grâce à des rencontres ludiques et festives.",
-    "published": "2026-08-26T22:00:00+00:00",
-    "first_seen": "2026-11-08T22:08:20.403362+00:00",
-    "uid": "14cc4e86074557265893b80ec71a244949ed52c0795f3bdc2cfce5b939f1ea75"
-  },
-  "47c8489581e88dae6b0a8277107df5edaffc3f2f028a2a03f1fd9bd3e54779a2": {
-    "source": "ADEME_Société et politiques publiques",
-    "title": "Besançon : sobriété énergétique",
-    "link": "https://librairie.ademe.fr/societe-et-politiques-publiques/9529-besancon-sobriete-energetique.html",
-    "description": "Depuis les années 2007 et à plus forte raison depuis la crise énergétique de 2022, la Ville et la Communauté Urbaine de Besançon ont adopté des mesures de réduction de la consommation d’énergie par la sobriété énergétique notamment. Aujourd’hui, la Ville de Besançon a les 5 étoiles du label Air Climat Energie du programme TETE. Ce retour d'expérience présente les actions et les retours sur cette politique de sobriété.",
-    "published": "2026-08-26T22:00:00+00:00",
-    "first_seen": "2026-11-08T22:08:20.403362+00:00",
-    "uid": "47c8489581e88dae6b0a8277107df5edaffc3f2f028a2a03f1fd9bd3e54779a2"
-  },
-  "6037572a61911d5857c30278e46217cc8ddffc0f6393fb26328b26f860a51458": {
-    "source": "ADEME_Société et politiques publiques",
-    "title": "Région Grand Est : structuration d'une communauté numérique responsable",
-    "link": "https://librairie.ademe.fr/societe-et-politiques-publiques/9530-region-grand-est-structuration-d-une-communaute-numerique-responsable.html",
-    "description": "La Région Grand Est fait figure de territoire pilote du programme Alt Impact, co-porté par l’ADEME, le CNRS et l’INRIA pour aider les acteurs à maîtriser les impacts du numérique. Ce programme permet d’accompagner et de financer un poste de chargée de mission numérique responsable au sein de la Région pour trois ans (2025-2028). L'objectif est de lancer une dynamique régionale autour du numérique responsable afin de structurer une communauté d’acteurs et de promouvoir la thématique au niveau régional.",
-    "published": "2026-08-26T22:00:00+00:00",
-    "first_seen": "2026-11-08T22:08:20.403362+00:00",
-    "uid": "6037572a61911d5857c30278e46217cc8ddffc0f6393fb26328b26f860a51458"
-  },
-  "2f83d5c6d1ad09c492bae637ce7781de8ef324d8b13e7ef076087674851e46f2": {
-    "source": "ADEME_Société et politiques publiques",
-    "title": "La Rochelle : feuille de route sobriété numérique",
-    "link": "https://librairie.ademe.fr/societe-et-politiques-publiques/9531-la-rochelle-feuille-de-route-sobriete-numerique.html",
-    "description": "Pour atteindre la neutralité carbone en 2040 et respecter la loi REEN, l’agglomération de La Rochelle a lancé en 2024 une Stratégie numérique responsable au sein de laquelle la sobriété numérique constitue l’un des 6 axes. Ce retour d'expérience présente le contenu de la feuille de route sobriété numérique et le bilan des actions menées.",
-    "published": "2026-08-26T22:00:00+00:00",
-    "first_seen": "2026-11-08T22:08:20.403362+00:00",
-    "uid": "2f83d5c6d1ad09c492bae637ce7781de8ef324d8b13e7ef076087674851e46f2"
-  },
-  "de722b3344881a042a5f2e4ea2e93b8b810f7c65e3d87405fc2fa2034edba969": {
-    "source": "ADEME_Société et politiques publiques",
-    "title": "Noisy-le-Grand: création de deux forêts urbaines",
-    "link": "https://librairie.ademe.fr/societe-et-politiques-publiques/9532-noisy-le-grand-creation-de-deux-forets-urbaines.html",
-    "description": "Noisy-le-Grand est une commune de Seine-Saint-Denis de 72 978 habitants (Insee, 2023) située à l’est de Paris. Alors qu’elle comporte une forte densité urbaine et connaît une croissance démographique, la commune a décidé de créer des forêts urbaines pour valoriser des espaces de friche. Ce retour d'expérience décrit les modalités d'application et le bilan du projet.",
-    "published": "2026-08-26T22:00:00+00:00",
-    "first_seen": "2026-11-08T22:08:20.403362+00:00",
-    "uid": "de722b3344881a042a5f2e4ea2e93b8b810f7c65e3d87405fc2fa2034edba969"
-  },
-  "5189ad9d12ea867f36eb1d8f83f31d227429e0aeb27204c84d313739c10af8e5": {
-    "source": "ADEME_Société et politiques publiques",
-    "title": "Communauté de Communes Cœur de Savoie : la sobriété au cœur de la gestion patrimoniale",
-    "link": "https://librairie.ademe.fr/societe-et-politiques-publiques/9533-communaute-de-communes-coeur-de-savoie-la-sobriete-au-coeur-de-la-gestion-patrimoniale.html",
-    "description": "La Communauté de Communes Cœur de Savoie est engagée depuis plusieurs années dans la transition écologique, via notamment les démarches TEPOS (2015), TEPCV (2016), Territoire Engagé (2020) et la réalisation d’un Plan Climat en 2020. La collectivité mobilise de longue date le triptyque NégaWatt « Sobriété / Efficacité / Énergies renouvelables ».",
-    "published": "2026-08-26T22:00:00+00:00",
-    "first_seen": "2026-11-08T22:08:20.403362+00:00",
-    "uid": "5189ad9d12ea867f36eb1d8f83f31d227429e0aeb27204c84d313739c10af8e5"
-  },
-  "e76afaed54aa9626df477211ce7364b4299d20f7fef7eb4deb59f5caad3e3f14": {
-    "source": "ADEME_Société et politiques publiques",
-    "title": "Communauté d'Agglomération du Sicoval: du questionnement des achats en interne aux actions territoriales de sobriété",
-    "link": "https://librairie.ademe.fr/societe-et-politiques-publiques/9534-communaute-d-agglomeration-du-sicoval-du-questionnement-des-achats-en-interne-aux-actions-territoriales-de-sobriete.html",
-    "description": "La Communauté d’Agglomération du Sicoval, en Haute-Garonne, a formalisé ses ambitions de sobriété, principalement autour de la fonction achat, qui a abouti à la réalisation d’un SPASER volontaire, dans lequel la sobriété a toute sa place.",
-    "published": "2026-08-26T22:00:00+00:00",
-    "first_seen": "2026-11-08T22:08:20.403362+00:00",
-    "uid": "e76afaed54aa9626df477211ce7364b4299d20f7fef7eb4deb59f5caad3e3f14"
-  },
-  "f637623608c278c794130e6cec22dbd6643c5d800937725cdb4ab9fd73e0f1f5": {
-    "source": "ADEME_Société et politiques publiques",
-    "title": "Communauté d'Agglomération du Centre Littoral: les journées 4R",
-    "link": "https://librairie.ademe.fr/societe-et-politiques-publiques/9535-communaute-d-agglomeration-du-centre-littoral-les-journees-4r.html",
-    "description": "En 2023, la Communauté d'agglomération du Centre Littoral (CACL) a lancé l’organisation de journées événements à destination des habitants afin de favoriser le réemploi, la réutilisation, la réparation et le reconditionnement (les 4R). Ces journées, organisées par le Service Environnement-déchets de la CACL, permettent de favoriser une culture du réemploi et de la réparation, et ainsi de limiter la consommation de nouveaux produits.",
-    "published": "2026-08-26T22:00:00+00:00",
-    "first_seen": "2026-11-08T22:08:20.403362+00:00",
-    "uid": "f637623608c278c794130e6cec22dbd6643c5d800937725cdb4ab9fd73e0f1f5"
-  },
-  "5e7911f9e653b840d4d963b24270b0d83a177aab531953452eb3b7c332307f04": {
-    "source": "ADEME_Société et politiques publiques",
-    "title": "Bourges Plus : l'eau au cœur d'une stratégie sobriété",
-    "link": "https://librairie.ademe.fr/societe-et-politiques-publiques/9536-bourges-plus-l-eau-au-coeur-d-une-strategie-sobriete.html",
-    "description": "Consciente des enjeux environnementaux actuels, la communauté d’agglomération Bourges Plus s’engage depuis 2021 en faveur de la transition écologique au travers de nombreux documents structurants : Projet de Territoire, PCAET, COT, Plan pour l’eau, PLUi, PLH… Le 20 mars 2025, à l’occasion de la journée Mondiale de L’eau, Bourges Plus adoptait un plan pour l’eau après un processus de concertation d’acteurs multiples : habitants, agriculteurs, entrepreneurs, scientifiques et associations. Ce plan espère ainsi répondre aux enjeux de préservation de la ressource en eau, tant dans sa dimension quantitative que qualitative.",
-    "published": "2026-08-26T22:00:00+00:00",
-    "first_seen": "2026-11-08T22:08:20.403362+00:00",
-    "uid": "5e7911f9e653b840d4d963b24270b0d83a177aab531953452eb3b7c332307f04"
-  },
-  "76d26113822f30f6217bff07cb23e5d39a2f47cc053ed3ceb333aca5f4ac131a": {
-    "source": "ADEME_Société et politiques publiques",
-    "title": "Lorient Agglomération: la sobriété comme fil rouge du PCAET",
-    "link": "https://librairie.ademe.fr/societe-et-politiques-publiques/9537-lorient-agglomeration-la-sobriete-comme-fil-rouge-du-pcaet.html",
-    "description": "Lorient Agglomération a inscrit la sobriété foncière dans ses politiques depuis 2018 et a réalisé un état des lieux de la sobriété dans les politiques publiques afin d'inclure cette notion dans plusieurs documents structurants (DSI, PLH, SPASER, etc.). En 2022, un plan de résilience eau a été réalisé afin de doter la collectivité d’un outil qui fixe les orientations nécessaires à l’intégration des enjeux de l’eau dans toutes les politiques publiques.",
-    "published": "2026-08-26T22:00:00+00:00",
-    "first_seen": "2026-11-08T22:08:20.403362+00:00",
-    "uid": "76d26113822f30f6217bff07cb23e5d39a2f47cc053ed3ceb333aca5f4ac131a"
-  },
-  "91ce91ef95edbd6c799d83b3d3943ff49b2c2a51ba6f35c566425eef1cdf4b35": {
-    "source": "ADEME_Société et politiques publiques",
-    "title": "Fleury-les-Aubrais : (Re)questionner les projets pour réduire leur impact environnemental",
-    "link": "https://librairie.ademe.fr/societe-et-politiques-publiques/9538-fleury-les-aubrais-requestionner-les-projets-pour-reduire-leur-impact-environnemental.html",
-    "description": "Mobilisée sur la thématique de la transition écologique, la ville de Fleury-les-Aubrais adopte en 2022 un plan interne sobriété énergétique. En 2023, la Ville entame une démarche d’élaboration d’un Schéma d’Achats Durables, intégrant les différentes thématiques environnementales, en 2024, les agents reçoivent une sensibilisation aux achats durables. Loin de se limiter au volet interne, la sobriété est aussi présente dans les pages de la Feuille de Route Transition Ecologique, notamment au travers d’actions en faveur de la sobriété foncière. En participant, à partir de 2025, à l’expérimentation TGSOB proposée par l’ADEME, Fleury-les-Aubrais souhaite renforcer l’inscription de la sobriété dans sa Feuille de Route Transition Ecologique et l’inclure ainsi dans l’ensemble de ses politiques publiques.",
-    "published": "2026-08-26T22:00:00+00:00",
-    "first_seen": "2026-11-08T22:08:20.403362+00:00",
-    "uid": "91ce91ef95edbd6c799d83b3d3943ff49b2c2a51ba6f35c566425eef1cdf4b35"
-  },
-  "0364f72318dbf3822aaadae72d585913ed84ec671a958d9bd0df16f4819aecbb": {
-    "source": "ADEME_Société et politiques publiques",
-    "title": "SCOT Grand Douaisis : la sobriété comme structure du PCAET",
-    "link": "https://librairie.ademe.fr/societe-et-politiques-publiques/9539-scot-grand-douaisis-la-sobriete-comme-structure-du-pcaet.html",
-    "description": "A partir de 2018, le SCOT Grand Douaisis, a travaillé à élaborer son Plan Climat Air Energie Territorial (PCAET) de façon à intégrer pleinement la sobriété dans ses dimensions énergétique, matérielle, structurelle, d’usage, organisationnelle et collaborative. A l’issue de l’adoption du PCAET et afin de faciliter la mise en œuvre des actions contribuant à la sobriété, une feuille de route spécifique à la sobriété a été rédigée et accompagnée par la région Hauts-de-France puis par l’ADEME dans le cadre du projet démonstrateur de la conduite du changement et des sobriétés. Elle consiste notamment en l’élaboration de guides et d’outils pédagogiques à destination des communes et des acteurs du territoire (professionnels, acteurs relais, etc.).",
-    "published": "2026-08-26T22:00:00+00:00",
-    "first_seen": "2026-11-08T22:08:20.403362+00:00",
-    "uid": "0364f72318dbf3822aaadae72d585913ed84ec671a958d9bd0df16f4819aecbb"
-  },
-  "b49591d4a58dc3412a0b9c8f06849aee742fa989626964026bd910ddc4f1d4d3": {
-    "source": "ADEME_Société et politiques publiques",
-    "title": "Environmental assessment methodology based on Life Cycle Assessment (LCA)",
-    "link": "https://librairie.ademe.fr/societe-et-politiques-publiques/9511-environmental-assessment-methodology-based-on-life-cycle-assessment-lca.html",
-    "description": "This environmental assessment methodology sets out the steps to be followed when assessing the life cycle of a digital service",
-    "published": "2026-08-05T22:00:00+00:00",
-    "first_seen": "2026-11-08T17:57:07.880440+00:00",
-    "uid": "b49591d4a58dc3412a0b9c8f06849aee742fa989626964026bd910ddc4f1d4d3"
-  },
-  "dff730d61244b871d29d6ad74153f62f745d39dfa3fc315e9dafad1dd54d6967": {
-    "source": "ADEME_Société et politiques publiques",
-    "title": "Demain mon territoire",
-    "link": "https://librairie.ademe.fr/societe-et-politiques-publiques/9105-demain-mon-territoire-9791029725425.html",
-    "description": "L’urgence environnementale figure parmi les principales sources de préoccupation des Français. À leur échelle, tous œuvrent à faire mieux en matière de protection de l’environnement et préservation des ressources et de la biodiversité. Mais on le sait, sans action volontariste au plus près des territoires, le défi est plus compliqué à relever. Avec ce recueil « Demain mon territoire », l’ADEME et l’OFB souhaitent partager des clés pour que les élus puissent intégrer cette dimension environnementale lors des nouveaux mandats et proposer des actions concrètes pour leur territoire. Chacune des 23 fiches de ce recueil valorise des solutions mises en place dans des communes et intercommunalités de différentes tailles où elles ont donné des résultats. Elles montrent qu’il est possible d’envisager une ville plus sobre en carbone, avec des gains en matière de lien social, de qualité de vie et de dynamisme économique. Ce pari d’un avenir meilleur, nous pouvons tous le tenir. Plus encore, avec vous.",
-    "published": "2026-07-15T22:00:00+00:00",
-    "first_seen": "2026-11-08T17:57:07.880440+00:00",
-    "uid": "dff730d61244b871d29d6ad74153f62f745d39dfa3fc315e9dafad1dd54d6967"
-  },
-  "59c70cb3ad44ecfd15d4c7e5be796a73ce9fd060ccf7bbb45434b5a6f9e72601": {
-    "source": "ADEME_Société et politiques publiques",
-    "title": "Evaluation France 2030 - Innovations technologiques clés pour la décarbonation du secteur de l'énergie",
-    "link": "https://librairie.ademe.fr/societe-et-politiques-publiques/9483-evaluation-france-2030-innovations-technologiques-cles-pour-la-decarbonation-du-secteur-de-l-energie.html",
-    "description": "En 2021, le gouvernement français lançait le plan d’investissement France 2030, une initiative dotée de 54 milliards d’euros visant à soutenir les technologies innovantes pour renforcer la compétitivité industrielle et technologique du pays, tout en accélérant la transition écologique. Ces investissements visent à répondre aux grands défis de la France – souveraineté, relance industrielle et décarbonation - à travers le développement de technologies innovantes dans des secteurs clés comme l’énergie, la santé, les transports, le spatial et l’agriculture entre autres secteurs. France 2030 consacre un volet important à la décarbonation avec l’objectif d’y flécher 50 % de ses crédits, afin de répondre aux besoins massifs d’investissements nécessaires pour décarboner l’économie française. Ce plan constitue un des leviers stratégiques pour aligner la France avec ses objectifs climatiques nationaux (SNBC 3) et européens (Fit for 55). France 2030 applique également le principe du DNSH (Do No Significant Harm) selon lequel aucune dépense ne doit avoir d’impact négatif significatif sur l’environnement. Plus généralement, France 2030 s’inscrit dans un contexte européen marqué par une attention accrue à la compétitivité des entreprises européennes, dans la lignée des recommandations du rapport Draghi et de la boussole de compétitivité de la Commission européenne. Dans ce cadre, le Comité de surveillance des investissements d’avenir, le Secrétariat général pour l’investissement (SGPI) et l’ADEME ont mandaté le consortium Deloitte Finance et GAC Group pour réaliser une évaluation in itinere du soutien apporté par France 2030 à la production d’énergie décarbonée. Plus précisément, France 2030 étant principalement une politique de soutien à l’off re, il s’agit ici d’évaluer le soutien",
-    "published": "2026-07-08T22:00:00+00:00",
-    "first_seen": "2026-11-08T17:57:07.880440+00:00",
-    "uid": "59c70cb3ad44ecfd15d4c7e5be796a73ce9fd060ccf7bbb45434b5a6f9e72601"
-  },
-  "a04cc731a8fc492d1765f2e0ff571525d5b9e9f405c14bca91b0f3ad4f8c8668": {
-    "source": "ADEME_Société et politiques publiques",
-    "title": "Evaluation France 2030 - Evaluation quantitative des impacts des innovations vertes - étude de faisabilité",
-    "link": "https://librairie.ademe.fr/societe-et-politiques-publiques/9484-evaluation-france-2030-evaluation-quantitative-des-impacts-des-innovations-vertes-etude-de-faisabilite.html",
-    "description": "La présente étude de faisabilité s’inscrit dans le cadre des travaux d’évaluation du Plan France 2030 en faveur de la décarbonation et de la transition écologique. Elle vise à apprécier les conditions de réalisation d’évaluations quantitatives ex post des aides à l’innovation verte. À partir d’une revue de la littérature académique et institutionnelle, l’étude combine une analyse exploratoire des données disponibles sur les dispositifs des PIA et de France 2030 opérés par l’ADEME, des échanges avec la communauté académique et institutionnelle, ainsi que la réalisation d’un projet pilote visant à documenter les trajectoires d’innovation sur la durée, avec un focus sur les projets de démonstrateurs. Cette démarche éclaire la faisabilité méthodologique d’une quantification des impacts environnementaux des dispositifs de soutien à l’innovation, compte tenu de la longueur des chaînes de causalité et des délais de matérialisation des effets, tout en évaluant l’état, la qualité et les limites des données mobilisables. L’étude met en évidence une richesse des données administratives disponibles, en particulier sur les lauréats et non-lauréats, mais souligne des contraintes en matière d’hétérogénéité, d’historisation et d’appariement avec des sources externes, qui conditionnent la robustesse des analyses causales. Les résultats mettent aussi en évidence les limites des évaluations causales directes des impacts environnementaux finaux, tout en relevant la pertinence d’approches alternatives basées sur la comparaison entre lauréats et non-lauréats, l’analyse des trajectoires d’innovation et l’exploitation d’indicateurs tels que les brevets, sous réserve d’un renforcement de la qualité et de la structuration des données. L’étude propose, en conclusion, le lancement prioritaire de q",
-    "published": "2026-07-08T22:00:00+00:00",
-    "first_seen": "2026-11-08T17:57:07.880440+00:00",
-    "uid": "a04cc731a8fc492d1765f2e0ff571525d5b9e9f405c14bca91b0f3ad4f8c8668"
-  },
-  "5b43b36363b0cadf16bb236f0f0b5aa0d980201af31997d6ea5cdbec207eabdf": {
-    "source": "ADEME_Société et politiques publiques",
-    "title": "Evaluation France 2030 - Evaluation du ciblage du plan France 2030 en faveur de la décarbonation de l'économie",
-    "link": "https://librairie.ademe.fr/societe-et-politiques-publiques/9485-evaluation-france-2030-evaluation-du-ciblage-du-plan-france-2030-en-faveur-de-la-decarbonation-de-l-economie.html",
-    "description": "En 2021, le gouvernement français lançait le plan d’investissement France 2030, une initiative dotée de 54 milliards d’euros visant à soutenir les technologies innovantes pour renforcer la compétitivité industrielle et technologique du pays, tout en accélérant la transition écologique. Ces investissements visent à répondre aux grands défis de la France – souveraineté, relance industrielle et décarbonation - à travers le développement de technologies innovantes dans des secteurs clés comme l’énergie, la santé, les transports, le spatial et l’agriculture. France 2030 consacre un volet important à la décarbonation de l’économie avec l’objectif d’y allouer 50 % de ses crédits, afin de répondre aux besoins massifs d’investissements nécessaires à la décarbonation de l’économie française. France 2030 applique par ailleurs le principe du DNSH (Do No Significant Harm), selon lequel aucune dépense ne doit avoir d’impact négatif significatif sur les différents axes de la taxonomie européenne. Dans ce cadre, le Comité de surveillance des investissements d’avenir (CSIA), le Secrétariat général pour l’investissement (SGPI) et l’ADEME ont mandaté les bureaux Edater et Icare pour évaluer la contribution du soutien apporté par France 2030 à la décarbonation de l’économie. Une étude de faisabilité de cet exercice transverse a été lancée dans un premier temps, qui se concentre sur la question évaluative principale du ciblage de France 2030 et prépare un futur exercice transverse de caractérisation et quantification des impacts du plan en matière de décarbonation, en lien avec les exercices nationaux de budget vert et de planification écologique. Le présent rapport synthétise donc les premiers travaux de cadrage et d'analyse de faisabilité : 1 - Reconstitution de la logique d’intervention",
-    "published": "2026-07-08T22:00:00+00:00",
-    "first_seen": "2026-11-08T17:57:07.880440+00:00",
-    "uid": "5b43b36363b0cadf16bb236f0f0b5aa0d980201af31997d6ea5cdbec207eabdf"
-  },
-  "81fdd74d5a00ccb0bb6586f2b204f5f27d6e63f339f6a5615738914253a01d2f": {
-    "source": "ADEME_Société et politiques publiques",
-    "title": "Rapport de gestion et de performance 2025",
-    "link": "https://librairie.ademe.fr/societe-et-politiques-publiques/9312-rapport-de-gestion-et-de-performance-2025.html",
-    "description": "Le rapport de gestion et de performance présente l’exécution budgétaire de l’ADEME, en analysant l’évolution des recettes et des dépenses, en autorisations d’engagement (AE) et en crédits de paiement (CP). Il met en perspective le solde budgétaire et la trésorerie, au regard des performances de l’agence dans le cadre de son contrat d’objectif et de performance avec l’Etat. Le rapport analyse les dépenses selon plusieurs segments budgétaires, notamment : Le budget incitatif, destiné au financement des missions et activités techniques de l’agence, et ayant pour impact direct le développement, l’investissement et l’adoption de comportements plus vertueux, Le budget Fonds vert, fonds d’accélération de la transition écologique dans les territoires, Le budget des ressources externes, qui regroupe les financements issus de partenaires extérieurs, Le budget de moyens, destiné à couvrir les dépenses de fonctionnement de l’agence, Le budget annexe dédié à l’instance de supervision des filières à responsabilité élargie des producteurs - dites filières REP, Les projets financés pour compte de tiers, notamment dans le cadre du plan France 2030, le fonds décarbonation de l’industrie (FDI), le fonds Agriculture et Forêt (MASA), les Grands Projets Industriels de Décarbonation (GPID), et de Soutien à la production d'hydrogène électrolytique renouvelable ou bas-carbone (H2). Structuré en quatre parties, le rapport présente : Une synthèse des faits marquants, des recettes budgétaires, des interventions de l'ADEME, et des crédits de paiement. Les programmes mis en œuvre dans le cadre des interventions de l'ADEME. Les grands agrégats budgétaires et financiers, incluant le solde budgétaire, le solde de trésorerie, et le résultat patrimonial comptable. Les annexes, rassemblant un point sur le",
-    "published": "2026-07-05T22:00:00+00:00",
-    "first_seen": "2026-11-08T17:57:07.880440+00:00",
-    "uid": "81fdd74d5a00ccb0bb6586f2b204f5f27d6e63f339f6a5615738914253a01d2f"
-  },
-  "292620eb6118ded3b34027c689c6983c01f76186c7764673e54df3e6c067e122": {
-    "source": "ADEME_Changement climatique",
-    "title": "Réalisation d'un bilan des émissions de gaz à effet de serre dans le secteur nautique",
-    "link": "https://librairie.ademe.fr/changement-climatique/9630-realisation-d-un-bilan-des-emissions-de-gaz-a-effet-de-serre-dans-le-secteur-nautique-9791029727511.html",
-    "description": "Face à l’évolution des exigences réglementaires et à l’accélération des enjeux climatiques, les entreprises de la filière nautique sont amenées à mieux connaître et piloter leurs émissions de gaz à effet de serre. Réaliser un bilan d’émissions de gaz à effet de serre (BEGES-R) constitue une première étape pour comprendre les principaux postes d’émission, identifier les leviers d’action et préparer la transition vers un modèle plus résilient. Ce guide sectoriel a été conçu pour accompagner les professionnels de la filière, qu’ils réalisent leur premier BEGES-R ou souhaitent consolider une démarche déjà engagée. Il s’adresse plus particulièrement aux constructeurs de bateaux, équipementiers nautiques, loueurs maritimes et fluviaux ainsi qu’aux chantiers de maintenance, en proposant une approche adaptée aux spécificités de leurs activités et de leurs enjeux. Illustré par des exemples, des conseils méthodologiques et des points de vigilance, ce document constitue un référentiel commun destiné aux dirigeants, responsables QHSE, bureaux d’études, consultants et partenaires de la filière. Cette première édition a vocation à s’enrichir au fil des retours d’expérience, des évolutions réglementaires et des contributions des acteurs de la filière, afin d’accompagner durablement la montée en compétence collective sur les enjeux de décarbonation. Initié par la Fédération des Industries Nautiques, ce guide s’inscrit dans une démarche collective visant à accompagner la filière face aux enjeux du changement climatique. S’il fournit les recommandations nécessaires à la réalisation d’un BEGES-R, il a également pour vocation de développer une compréhension plus large des enjeux de transition, d’éclairer les choix stratégiques des entreprises et de favoriser l’émergence d’une culture commu",
-    "published": "2026-09-28T22:00:00+00:00",
-    "first_seen": "2026-11-08T17:57:04.753554+00:00",
-    "uid": "292620eb6118ded3b34027c689c6983c01f76186c7764673e54df3e6c067e122"
-  },
-  "0e022a484fc6215071fb8a780ae8c768fc87e8e32bd63795969ae1029e76f431": {
-    "source": "ADEME_Changement climatique",
-    "title": "Comment partir en vacances en prenant soin de la planète ?",
-    "link": "https://librairie.ademe.fr/consommer-autrement/9617-comment-partir-en-vacances-en-prenant-soin-de-la-planete-.html",
-    "description": "Transport, hébergement, shopping, restauration... l'industrie touristique représente 11 % des émissions de gaz à effet de serre de la France. Pour concilier nos envies d'ailleurs et la préservation de l'environnement, cette infographie explique les impacts d'un voyage, propose des idées pour des vacances plus écologiques et rappelle les bons reflexes à conserver sur place.",
-    "published": "2026-09-24T22:00:00+00:00",
-    "first_seen": "2026-11-08T17:57:04.753554+00:00",
-    "uid": "0e022a484fc6215071fb8a780ae8c768fc87e8e32bd63795969ae1029e76f431"
-  },
-  "7b7c42de8426d985deab7676484c25e9a4aea080311115e97aa082aa20b8a4af": {
-    "source": "ADEME_Changement climatique",
-    "title": "Acteurs de la gestion des déchets : S'adapter pour faire face au changement climatique",
-    "link": "https://librairie.ademe.fr/changement-climatique/9613-acteurs-de-la-gestion-des-dechets-s-adapter-pour-faire-face-au-changement-climatique-9791029726729.html",
-    "description": "Afin d’accompagner les acteurs de la gestion des déchets à construire leur stratégie d’adaptation au changement climatique, l’association RECORD a développé un guide méthodologique dédié, avec l’accompagnement méthodologique et le soutien financier de l’ADEME, le soutien opérationnel du Citepa et le soutien de la Direction générale des entreprises (DGE). Ce guide a également été construit en s’appuyant sur des retours d’expérience d’entreprises du secteur qui permettent d’enrichir les propos avec des retours terrains. Le premier chapitre rappelle les enjeux clés d’adaptation au changement climatique du secteur des déchets. Le second chapitre présente une méthode en 4 étapes pour déployer une démarche d’adaptation : définir le périmètre technique de sa démarche, identifier les risques climatiques, guider l’élaboration d’une stratégie et d’un plan d’actions, fournir des outils et informations pour évaluer la stratégie dans le temps. Enfin, un troisième chapitre réunit des exemples d’actions concrètes illustrant les différents aléas climatiques à travers des fiches explicatives.",
-    "published": "2026-09-21T22:00:00+00:00",
-    "first_seen": "2026-11-08T17:57:04.753554+00:00",
-    "uid": "7b7c42de8426d985deab7676484c25e9a4aea080311115e97aa082aa20b8a4af"
-  },
-  "d489f97fec939bc183801e9b9ec3650eca5a7f08b605b05408455ecab7ff982f": {
-    "source": "ADEME_Changement climatique",
-    "title": "Structurer l'adaptation territoriale en incertitude profonde : analyse méthodologique de la démarche TACCT",
-    "link": "https://librairie.ademe.fr/changement-climatique/9614-structurer-l-adaptation-territoriale-en-incertitude-profonde-analyse-methodologique-de-la-demarche-tacct.html",
-    "description": "Réalisé dans le cadre de la thèse ADEME Agir pour le climat en incertitude profonde , ce rapport porte sur la démarche TACCT (Trajectoires d’adaptation au changement climatique des territoires), conçue pour accompagner les collectivités territoriales dans l’élaboration de stratégies d’adaptation face au changement climatique. Il vise à expliciter les choix méthodologiques qui structurent cette démarche et à en mettre au jour l’architecture interne. À cette fin, TACCT est appréhendée comme une méthode d’aide à la décision appliquée à l’adaptation territoriale, puis mise en perspective avec le cadre du Decision Making under Deep Uncertainty (DMDU), qui regroupe des approches destinées à organiser la décision publique en situation d’incertitude profonde. L’analyse montre d’abord que TACCT peut être caractérisée comme une méthode d’aide à la décision en incertitude profonde, dont la réponse repose principalement sur une logique de robustesse dynamique fondée sur la construction de trajectoires d’action. Cette spécificité conduit enfin à mettre en évidence la fonction structurante de la notion d’impact dans TACCT : celle-ci contribue à cadrer la situation d’adaptation territoriale au changement climatique, puis à la décomposer en problèmes de décision circonscrits et organisés.",
-    "published": "2026-09-21T22:00:00+00:00",
-    "first_seen": "2026-11-08T17:57:04.753554+00:00",
-    "uid": "d489f97fec939bc183801e9b9ec3650eca5a7f08b605b05408455ecab7ff982f"
-  },
-  "b15a4006e1c0883f247379215a95d1f1836a919fe4dec11a0bf2662524bb477e": {
-    "source": "Outre-Mer 360°",
-    "title": "Douze jours de découverte et d’exploration de l’identité culinaire saint-martinoise à l’occasion du 6ème Festival de la Gastronomie de Saint-Martin",
-    "link": "https://outremers360.com/bassin-atlantique-appli/douze-jours-de-decouverte-et-dexploration-de-lidentite-culinaire-saint-martinoise-a-loccasion-du-6eme-festival-de-la-gastronomie-de-saint-martin",
-    "description": "Du 11 au 22 novembre 2026, Saint-Martin va célébrer sa richesse culinaire à l’occasion de la 6ème édition du Festival de la Gastronomie autour de l’ingrédient star, la noix de coco. Au programme de cette édition parrainée par le chef cuisinier guadeloupéen Jimmy...",
-    "published": "2026-11-08T12:36:03+00:00",
-    "first_seen": "2026-11-08T17:57:03.192659+00:00",
-    "uid": "b15a4006e1c0883f247379215a95d1f1836a919fe4dec11a0bf2662524bb477e"
-  },
-  "52e945dd1bab855025ad505cf822c136f5587ae029650de969adcb1b807837b3": {
-    "source": "Outre-Mer 360°",
-    "title": "Aérien : Un vol d'Air France vers Tahiti-Faa'a frôle la collision au départ de Los Angeles",
-    "link": "https://outremers360.com/bassin-pacifique-appli/aerien-un-vol-dair-france-vers-tahiti-faaa-frole-la-collision-au-depart-de-los-angeles",
-    "description": "Une potentielle collision a été évitée de justesse à l'aéroport international de Los Angeles (LAX) dans la nuit de vendredi à samedi, entre un vol d'Air France vers Papeete et un vol d'American Airlines vers Dallas. Les appareils se seraient retrouvés à seulement 400...",
-    "published": "2026-11-08T12:10:16+00:00",
-    "first_seen": "2026-11-08T17:57:03.192659+00:00",
-    "uid": "52e945dd1bab855025ad505cf822c136f5587ae029650de969adcb1b807837b3"
-  },
-  "1833625a71943a0defa25527814c78c2d2cf1a454b322d0a5b8e8960d1769dfb": {
-    "source": "Outre-Mer 360°",
-    "title": "« En toute intimité avec... France Zobda » : « Je suis en souffrance de voir tous ces jeunes qui sont accros aux réseaux sociaux »",
-    "link": "https://outremers360.com/bassin-atlantique-appli/en-toute-intimite-avec-france-zobda-je-suis-en-souffrance-de-voir-tous-ces-jeunes-qui-sont-accros-aux-reseaux-sociaux",
-    "description": "Outremers360 vous présente « En toute intimité », un rendez-vous au plus près des personnalités et de leur histoire. Pour ce nouvel épisode avec France Zobda, l'actrice et productrice martiniquaise, au micro de Sohée, nous parle de la beauté, du regard des hommes et de...",
-    "published": "2026-11-08T10:38:50+00:00",
-    "first_seen": "2026-11-08T17:57:03.192659+00:00",
-    "uid": "1833625a71943a0defa25527814c78c2d2cf1a454b322d0a5b8e8960d1769dfb"
-  },
-  "543d2024e953194a397ba214a9dc20fd3f2fc8421198e95b297c6c82f6b2813e": {
-    "source": "ADEME_Changement climatique",
-    "title": "Présentation des offres ADEME aux entreprises en Centre-Val de Loire",
-    "link": "https://librairie.ademe.fr/agriculture-alimentation-foret-bioeconomie/9609-presentation-des-offres-ademe-aux-entreprises-en-centre-val-de-loire.html",
-    "description": "Présentation des différentes offres ADEME à destination des entreprises",
-    "published": "2026-09-21T22:00:00+00:00",
-    "first_seen": "2026-11-08T10:25:49.492777+00:00",
-    "uid": "543d2024e953194a397ba214a9dc20fd3f2fc8421198e95b297c6c82f6b2813e"
-  },
-  "7221b82e198c0631200e4e5fd4b4733dfddf13c1a59f166e067a5d21a49920b7": {
-    "source": "ADEME_Changement climatique",
-    "title": "Présentation des offres ADEME à destination des collectivités en Centre-Val de Loire",
-    "link": "https://librairie.ademe.fr/agriculture-alimentation-foret-bioeconomie/9610-presentation-des-offres-ademe-a-destination-des-collectivites-en-centre-val-de-loire.html",
-    "description": "Présentation des offres ADEME dédiées aux collectivités",
-    "published": "2026-09-21T22:00:00+00:00",
-    "first_seen": "2026-11-08T10:25:49.492777+00:00",
-    "uid": "7221b82e198c0631200e4e5fd4b4733dfddf13c1a59f166e067a5d21a49920b7"
-  },
-  "12647f8015c8abff73dd5c84ea6c436507972f0ab3a318f411f10c0a2779d06e": {
-    "source": "ADEME_Changement climatique",
-    "title": "Journées Françaises de l'Evaluation 2025 : \"Evaluation et Transition(s)\"",
-    "link": "https://librairie.ademe.fr/societe-et-politiques-publiques/9500-journees-francaises-de-l-evaluation-2025-evaluation-et-transitions.html",
-    "description": "Organisées tous les deux ans par la Société Française de l’Évaluation (SFE), les Journées Françaises de l’Évaluation réunissent près de 400 participants issus des collectivités, de la recherche, des institutions publiques et du monde de l’évaluation. Cet événement national vise à renforcer la place de l’évaluation dans la décision publique, à valoriser son utilité et à favoriser le partage de pratiques entre acteurs. À travers des conférences, des échanges scientifiques, des témoignages, des visites de terrain et des interventions de personnalités reconnues, les JFE permettent d’explorer les grands enjeux contemporains des politiques publiques, notamment ceux liés aux transitions. Elles contribuent également à lever les freins au développement de l’évaluation, à mieux outiller les collectivités et à rapprocher les acteurs territoriaux et nationaux de la recherche. Les interventions font enfin l’objet d’une valorisation scientifique à travers la publication d’actes, afin de prolonger les réflexions et de laisser un héritage durable.",
-    "published": "2026-09-10T22:00:00+00:00",
-    "first_seen": "2026-11-08T10:25:49.492777+00:00",
-    "uid": "12647f8015c8abff73dd5c84ea6c436507972f0ab3a318f411f10c0a2779d06e"
-  },
-  "212f2203923d93d378dcb68e182b6a9c3119f370628bdaf4541ab65767659e32": {
-    "source": "ADEME_Changement climatique",
-    "title": "Les agriculteurs et le changement climatique",
-    "link": "https://librairie.ademe.fr/changement-climatique/9070-les-agriculteurs-et-le-changement-climatique.html",
-    "description": "Depuis 2000, l’ADEME conduit une enquête administrée chaque année auprès d'échantillons représentatifs de la population française permettant de dresser un tableau des représentations sociales du changement climatique et de leurs évolutions. L'enquête est également réalisée auprès d’un sur-échantillon cible. Cette année il a porté sur les agriculteurs qui avaient été interrogés en 2017. Les résultats montrent que les attitudes des agriculteurs interrogés dans cette enquête sont assez similaires à celles de la population générale. L’environnement apparait toutefois comme leur priorité numéro un par rapport à d’autres enjeux pour la France (alors qu’il s’agit de la 5ème préoccupation pour les Français). Ils sont par ailleurs plus nombreux à déjà subir les conséquences du changement climatique, en nette augmentation depuis 2017. Les conséquences du changement climatique affectent fortement leur activité et les contraint à de nouvelles stratégies d’adaptation. Ils affirment davantage que le public leur capacité de s’adapter à ses conséquences, bien que cet optimisme recule.",
-    "published": "2026-09-10T22:00:00+00:00",
-    "first_seen": "2026-11-08T10:25:49.492777+00:00",
-    "uid": "212f2203923d93d378dcb68e182b6a9c3119f370628bdaf4541ab65767659e32"
-  },
-  "26593cec9d450ad0e730941f7afc978776544f7b9b68d163e4eec49577f6741d": {
-    "source": "ADEME_Changement climatique",
-    "title": "Evaluation environnementale d'options de valorisation du CO2 de méthanisation",
-    "link": "https://librairie.ademe.fr/agriculture-alimentation-foret-bioeconomie/9561-evaluation-environnementale-d-options-de-valorisation-du-co2-de-methanisation.html",
-    "description": "Cette étude s’appuie sur l’Analyse de Cycle de Vie (ACV) pour évaluer la pertinence environnementale d’associer à des installations de méthanisation des procédés de capture et de valorisation du CO₂. Dans un contexte où la pratique émerge et certains acteurs commencent à structurer la filière, les impacts environnementaux (charges, bénéfices) associés à différentes options de valorisation de CO₂ de méthanisation sont quantifiés et comparés à des processus conventionnels. Trois types de filières sont évalués : utilisation brute (ex : gazéification de boisson, serres agricoles), transformation (ex : méthanation, production de méthanol) et séquestration (carbonatation des déchets béton, séquestration géologique). Les filières d’utilisation brute présentent des bénéfices climatiques faibles à modérés, avec peu de transferts d’impacts, et sont particulièrement pertinentes dans le cadre d’une valorisation locale limitant le transport du CO₂.Les filières de transformation et de séquestration offrent les meilleurs potentiels climatiques, mais peuvent générer des transferts d’impacts significatifs. Leurs performances dépendent fortement des choix technologiques, de la maturité des procédés, de la logistique, de la consommation d’énergie et des produits substitués, ce qui justifie une évaluation au cas par cas.",
-    "published": "2026-09-03T22:00:00+00:00",
-    "first_seen": "2026-11-08T10:25:49.492777+00:00",
-    "uid": "26593cec9d450ad0e730941f7afc978776544f7b9b68d163e4eec49577f6741d"
-  },
-  "15ed0796e95260835d4a70b0ecbeb2a9caa3828eda159a6ce7da4702e53d94a5": {
-    "source": "ADEME_Changement climatique",
-    "title": "Environmental assessment methodology based on Life Cycle Assessment (LCA)",
-    "link": "https://librairie.ademe.fr/societe-et-politiques-publiques/9511-environmental-assessment-methodology-based-on-life-cycle-assessment-lca.html",
-    "description": "This environmental assessment methodology sets out the steps to be followed when assessing the life cycle of a digital service",
-    "published": "2026-08-05T22:00:00+00:00",
-    "first_seen": "2026-11-08T10:25:49.492777+00:00",
-    "uid": "15ed0796e95260835d4a70b0ecbeb2a9caa3828eda159a6ce7da4702e53d94a5"
-  },
-  "d60bdd3d1c1d3080b24ad943c8508f5e0a345e6963411080f25d63e8ff9a50f2": {
-    "source": "ADEME_Changement climatique",
-    "title": "ClimAgri® : Un outil et une démarche sur l'agriculture et le climat pour les territoires",
-    "link": "https://librairie.ademe.fr/agriculture-alimentation-foret-bioeconomie/9490-climagriR-un-outil-et-une-demarche-sur-l-agriculture-et-le-climat-pour-les-territoires.html",
-    "description": "ClimAgri ® est à la fois un outil de diagnostic et une démarche d'animation des acteurs locaux sur les enjeux climatiques (en particulier émissions de gaz à effet de serre et stockage de carbone) du secteur agricole à l'échelle territoriale. Ce document présente la démarche ClimAgri dans ses différentes composantes (diagnostic, animation des acteurs). Il est à destination des territoires, en particulier les collectivités, dont les enjeux agricoles sont importants, et des experts utilisateurs de ClimAgri. Il permet de comprendre le périmètre de ClimAgri, ses objectifs, les différentes étapes de sa mise en oeuvre et sa complémentarité avec d'autres démarches à l'échelle territoriale.",
-    "published": "2026-07-15T22:00:00+00:00",
-    "first_seen": "2026-11-08T10:25:49.492777+00:00",
-    "uid": "d60bdd3d1c1d3080b24ad943c8508f5e0a345e6963411080f25d63e8ff9a50f2"
-  },
-  "baaf2c2c0b0a2864cd1fa4cb773974e34468f98b78ed84e8afb273b037a25bc9": {
-    "source": "ADEME_Changement climatique",
-    "title": "MisTigation : le miscanthus pour ses services écosystémiques à destination des collectivités locales",
-    "link": "https://librairie.ademe.fr/agriculture-alimentation-foret-bioeconomie/9488-mistigation-le-miscanthus-pour-ses-services-ecosystemiques-a-destination-des-collectivites-locales.html",
-    "description": "Le projet MisTigation a permis de caractériser le fonctionnement du miscanthus et guider la filière dans la recherche de débouchés permettant de résoudre des problèmes environnementaux identifiés sur le territoire. En prenant la région Hauts-de-France comme cas d’étude, il a permis d’identifier les services écosystémiques rendus par une culture de Miscanthus x giganteus et des zones préférentielles d’implantation y ont été cartographiées. Il a généré un guide pour aider les collectivités à fédérer des acteurs sur le territoire afin de valoriser le miscanthus en bioéconomie locale et en services écosystémiques. Des génotypes de Miscanthus sinensis absorbant beaucoup d’azote ont été mis en évidence, offrant des perspectives pour réguler la qualité de l’eau en zones vulnérables. Les simulations avec STICS et une expérience en écotron ont permis d’évaluer les impacts du climat futur. Pour mener à bien nos objectifs, des mises au point méthodologiques ont concerné l’évaluation du devenir de l’azote issu de la plante et le phénotypage des caractères complexes de gestion de l’azote par la plante.",
-    "published": "2026-07-09T22:00:00+00:00",
-    "first_seen": "2026-11-08T10:25:49.492777+00:00",
-    "uid": "baaf2c2c0b0a2864cd1fa4cb773974e34468f98b78ed84e8afb273b037a25bc9"
-  },
-  "e0eae4c98d77cad2ade00a3510558a131796d14345d9667589f02094c1c9522f": {
-    "source": "ADEME_Changement climatique",
-    "title": "Evaluation France 2030 - Evaluation du ciblage du plan France 2030 en faveur de la décarbonation de l'économie",
-    "link": "https://librairie.ademe.fr/societe-et-politiques-publiques/9485-evaluation-france-2030-evaluation-du-ciblage-du-plan-france-2030-en-faveur-de-la-decarbonation-de-l-economie.html",
-    "description": "En 2021, le gouvernement français lançait le plan d’investissement France 2030, une initiative dotée de 54 milliards d’euros visant à soutenir les technologies innovantes pour renforcer la compétitivité industrielle et technologique du pays, tout en accélérant la transition écologique. Ces investissements visent à répondre aux grands défis de la France – souveraineté, relance industrielle et décarbonation - à travers le développement de technologies innovantes dans des secteurs clés comme l’énergie, la santé, les transports, le spatial et l’agriculture. France 2030 consacre un volet important à la décarbonation de l’économie avec l’objectif d’y allouer 50 % de ses crédits, afin de répondre aux besoins massifs d’investissements nécessaires à la décarbonation de l’économie française. France 2030 applique par ailleurs le principe du DNSH (Do No Significant Harm), selon lequel aucune dépense ne doit avoir d’impact négatif significatif sur les différents axes de la taxonomie européenne. Dans ce cadre, le Comité de surveillance des investissements d’avenir (CSIA), le Secrétariat général pour l’investissement (SGPI) et l’ADEME ont mandaté les bureaux Edater et Icare pour évaluer la contribution du soutien apporté par France 2030 à la décarbonation de l’économie. Une étude de faisabilité de cet exercice transverse a été lancée dans un premier temps, qui se concentre sur la question évaluative principale du ciblage de France 2030 et prépare un futur exercice transverse de caractérisation et quantification des impacts du plan en matière de décarbonation, en lien avec les exercices nationaux de budget vert et de planification écologique. Le présent rapport synthétise donc les premiers travaux de cadrage et d'analyse de faisabilité : 1 - Reconstitution de la logique d’intervention",
-    "published": "2026-07-08T22:00:00+00:00",
-    "first_seen": "2026-11-08T10:25:49.492777+00:00",
-    "uid": "e0eae4c98d77cad2ade00a3510558a131796d14345d9667589f02094c1c9522f"
-  },
-  "371c03124318ea62b0df72b54a04aa21364e20d7406f1379067787b7a909c506": {
-    "source": "ADEME_Changement climatique",
-    "title": "Evaluation France 2030 - Evaluation quantitative des impacts des innovations vertes - étude de faisabilité",
-    "link": "https://librairie.ademe.fr/societe-et-politiques-publiques/9484-evaluation-france-2030-evaluation-quantitative-des-impacts-des-innovations-vertes-etude-de-faisabilite.html",
-    "description": "La présente étude de faisabilité s’inscrit dans le cadre des travaux d’évaluation du Plan France 2030 en faveur de la décarbonation et de la transition écologique. Elle vise à apprécier les conditions de réalisation d’évaluations quantitatives ex post des aides à l’innovation verte. À partir d’une revue de la littérature académique et institutionnelle, l’étude combine une analyse exploratoire des données disponibles sur les dispositifs des PIA et de France 2030 opérés par l’ADEME, des échanges avec la communauté académique et institutionnelle, ainsi que la réalisation d’un projet pilote visant à documenter les trajectoires d’innovation sur la durée, avec un focus sur les projets de démonstrateurs. Cette démarche éclaire la faisabilité méthodologique d’une quantification des impacts environnementaux des dispositifs de soutien à l’innovation, compte tenu de la longueur des chaînes de causalité et des délais de matérialisation des effets, tout en évaluant l’état, la qualité et les limites des données mobilisables. L’étude met en évidence une richesse des données administratives disponibles, en particulier sur les lauréats et non-lauréats, mais souligne des contraintes en matière d’hétérogénéité, d’historisation et d’appariement avec des sources externes, qui conditionnent la robustesse des analyses causales. Les résultats mettent aussi en évidence les limites des évaluations causales directes des impacts environnementaux finaux, tout en relevant la pertinence d’approches alternatives basées sur la comparaison entre lauréats et non-lauréats, l’analyse des trajectoires d’innovation et l’exploitation d’indicateurs tels que les brevets, sous réserve d’un renforcement de la qualité et de la structuration des données. L’étude propose, en conclusion, le lancement prioritaire de q",
-    "published": "2026-07-08T22:00:00+00:00",
-    "first_seen": "2026-11-08T10:25:49.492777+00:00",
-    "uid": "371c03124318ea62b0df72b54a04aa21364e20d7406f1379067787b7a909c506"
-  },
-  "a93ced309e22dca095471d3233559fa0fdf8a8e8e573fd0e1f769fbba016af2c": {
-    "source": "ADEME_Changement climatique",
-    "title": "Evaluation France 2030 - Innovations technologiques clés pour la décarbonation du secteur de l'énergie",
-    "link": "https://librairie.ademe.fr/societe-et-politiques-publiques/9483-evaluation-france-2030-innovations-technologiques-cles-pour-la-decarbonation-du-secteur-de-l-energie.html",
-    "description": "En 2021, le gouvernement français lançait le plan d’investissement France 2030, une initiative dotée de 54 milliards d’euros visant à soutenir les technologies innovantes pour renforcer la compétitivité industrielle et technologique du pays, tout en accélérant la transition écologique. Ces investissements visent à répondre aux grands défis de la France – souveraineté, relance industrielle et décarbonation - à travers le développement de technologies innovantes dans des secteurs clés comme l’énergie, la santé, les transports, le spatial et l’agriculture entre autres secteurs. France 2030 consacre un volet important à la décarbonation avec l’objectif d’y flécher 50 % de ses crédits, afin de répondre aux besoins massifs d’investissements nécessaires pour décarboner l’économie française. Ce plan constitue un des leviers stratégiques pour aligner la France avec ses objectifs climatiques nationaux (SNBC 3) et européens (Fit for 55). France 2030 applique également le principe du DNSH (Do No Significant Harm) selon lequel aucune dépense ne doit avoir d’impact négatif significatif sur l’environnement. Plus généralement, France 2030 s’inscrit dans un contexte européen marqué par une attention accrue à la compétitivité des entreprises européennes, dans la lignée des recommandations du rapport Draghi et de la boussole de compétitivité de la Commission européenne. Dans ce cadre, le Comité de surveillance des investissements d’avenir, le Secrétariat général pour l’investissement (SGPI) et l’ADEME ont mandaté le consortium Deloitte Finance et GAC Group pour réaliser une évaluation in itinere du soutien apporté par France 2030 à la production d’énergie décarbonée. Plus précisément, France 2030 étant principalement une politique de soutien à l’off re, il s’agit ici d’évaluer le soutien",
-    "published": "2026-07-08T22:00:00+00:00",
-    "first_seen": "2026-11-08T10:25:49.492777+00:00",
-    "uid": "a93ced309e22dca095471d3233559fa0fdf8a8e8e573fd0e1f769fbba016af2c"
-  },
-  "3842e4c32ca9e8a5cf17b37e22c63c2df07b2b8f7b643c19e8fa31e996fcc554": {
-    "source": "ADEME_Changement climatique",
-    "title": "Recommandations pour la réalisation d'un bilan des émissions de gaz à effet de serre dans les travaux publics",
-    "link": "https://librairie.ademe.fr/changement-climatique/9476-recommandations-pour-la-realisation-d-un-bilan-des-emissions-de-gaz-a-effet-de-serre-dans-les-travaux-publics-9791029727306.html",
-    "description": "Ce guide sectoriel a pour vocation d’accompagner les entreprises de travaux publics dans la réalisation de leur Bilan des Émissions de Gaz à Effet de Serre (BEGES), conformément à la méthodologie de l’ADEME et aux exigences réglementaires en vigueur. Élaboré par la Fédération Nationale des Travaux Publics (FNTP) en partenariat avec l’ADEME, il propose une méthode de calcul des différents postes d’émission prenant en compte les spécificités des métiers des travaux publics. Il apporte des recommandations pratiques pour identifier les postes d’émission, collecter les données d’activité, choisir les facteurs d’émission appropriés, évaluer les incertitudes et construire un plan de transition. Ce guide couvre l’ensemble des émissions directes (catégorie 1), des émissions indirectes liées à l’énergie (catégorie 2) ainsi que des émissions indirectes significatives (catégories 3 à 6), dont la prise en compte est devenue obligatoire dans le cadre du BEGES réglementaire. Conçu comme un document de référence pour la profession, il a pour objectif d’harmoniser les pratiques, de renforcer la robustesse et la qualité des bilans des émissions de gaz à effet de serre et de fournir aux entreprises une méthode fiable, accessible et opérationnelle pour construire et piloter leur stratégie de décarbonation. Cette édition a vocation à évoluer afin d’intégrer les futures évolutions méthodologiques, réglementaires et les retours d’expérience des entreprises de travaux publics.",
-    "published": "2026-07-05T22:00:00+00:00",
-    "first_seen": "2026-11-08T10:25:49.492777+00:00",
-    "uid": "3842e4c32ca9e8a5cf17b37e22c63c2df07b2b8f7b643c19e8fa31e996fcc554"
-  },
-  "af4897e58fef091b4a2d873b11ae5b735185210a6cb3541f8f5e871751f453a9": {
-    "source": "ADEME_Changement climatique",
-    "title": "Scénarisation et modélisation de mesures de sobriété et de post-croissance avec le modèle MatMat",
-    "link": "https://librairie.ademe.fr/changement-climatique/9475-scenarisation-et-modelisation-de-mesures-de-sobriete-et-de-post-croissance-avec-le-modele-matmat.html",
-    "description": "La sobriété s’impose aujourd’hui comme un levier incontournable pour atteindre les objectifs climatiques et environnementaux. Du côté du consommateur, elle renvoie à une modération des usages et des consommations afin de limiter les pressions exercées par la production sur l’environnement. La sobriété constitue également une composante clef d’une transition plus large vers un modèle économique de « post-croissance », cherchant à réinscrire l’économie dans des contraintes environnementales, tout en poursuivant des objectifs de plein-emploi, de qualité de vie, de justice sociale et de réduction des inégalités, indépendamment de la croissance économique. Si la littérature académique propose des évaluations environnementales de mesures de sobriété – notamment à partir de modèles entrées-sorties avec extensions environnementales (EE-MRIO) – celles-ci se concentrent en général sur trois secteurs : alimentation, bâtiments, transports. De même, les caractéristiques du changement structurel d’une économie de post-croissance et les transformations sectorielles nécessaires pour répondre aux besoins individuels et au bien-être restent encore largement à explorer. Le présent projet vise à répondre à deux questions centrales : Quels sont les impacts environnementaux et socio-économiques d’une sobriété étendue à l’ensemble des secteurs d’activité ? Quelles transformations structurelles et économiques (transferts de consommation, de la production et de l’emploi, notamment de l’industrie vers les services) sont associées à une économie de post-croissance ? Nous proposons d’abord une clarification conceptuelle de la sobriété « étendue », envisagée à la fois du point de vue des comportements individuels, des modes de production et de la satisfaction des besoins. Ce travail permet d’établi",
-    "published": "2026-07-05T22:00:00+00:00",
-    "first_seen": "2026-11-08T10:25:49.492777+00:00",
-    "uid": "af4897e58fef091b4a2d873b11ae5b735185210a6cb3541f8f5e871751f453a9"
-  },
-  "0d8549319dd77f357d3fce4e4906ca32f759c60dfa600d87b36e2dd99da9f255": {
-    "source": "ADEME_Changement climatique",
-    "title": "ADEME Magazine n°181 juillet 2026",
-    "link": "https://librairie.ademe.fr/changement-climatique/9473-ademe-magazine-n181-juillet-2026.html",
-    "description": "Les épisodes de canicule nous l’ont encore rappelé. Aujourd’hui, le changement climatique est l'un des plus grands défis de notre époque. Pourtant, alors que le consensus scientifique n’a jamais été aussi fort sur la réalité du changement climatique et ses causes, les fake news et les discours de désinformation continuent de circuler massivement, notamment sur les réseaux sociaux et certaines plateformes médiatiques. La désinformation ne se contente pas de semer le doute : elle ralentit les décisions politiques, freine les changements de comportements et compromet les actions nécessaires face à l'urgence climatique. À travers ce magazine, notre objectif est de décrypter les mécanismes de la désinformation climatique, de distinguer les faits des idées reçues et de donner aux lecteurs des clés pour s'informer de manière plus éclairée. Décryptages, témoignages, exemples, le magazine donne la parole à celles et ceux qui luttent contre la désinformation climatique. Journalistes et scientifiques : en première ligne face à la désinformation climatique Alors que la désinformation climatique gagne du terrain, nous sommes partis à la rencontre de journalistes et de scientifiques qui tentent, chacun à leur manière, de rétablir les faits. Audrey Garric du Monde, Christophe Cassou du CNRS, Célia Gautier d’Expertises Climat… entre travail de terrain, vérification des sources et bataille contre les récits trompeurs, ils nous racontent les coulisses d’une information climatique sous pression. À découvrir également dans le magazine : Les mécanismes de la désinformation expliqués Elle n’a rien de nouveau. Elle servait déjà dans l’Antiquité à manipuler l’opinion. Le problème, aujourd’hui, c’est que les fake news se propagent plus vite. Et, quand elles s’attaquent au climat, elles menacent",
-    "published": "2026-07-02T22:00:00+00:00",
-    "first_seen": "2026-11-08T10:25:49.492777+00:00",
-    "uid": "0d8549319dd77f357d3fce4e4906ca32f759c60dfa600d87b36e2dd99da9f255"
-  },
-  "8e423ef4c0540a8570fadb713e9ad141de4e77a5c02deea08215c090e611358f": {
-    "source": "ADEME_Changement climatique",
-    "title": "ACT Biodiversité : méthodologie",
-    "link": "https://librairie.ademe.fr/changement-climatique/9451-act-biodiversite-methodologie.html",
-    "description": "Chaque année, les écosystèmes fournissent des services dont la valeur est estimée à plus de 41 000 milliards d’euros (environ la moitié du PIB mondial) (WEF, 2020) alors même que le nombre total de mammifères sauvages, mesurés en biomasse, a diminué de 82 % par rapport aux données historiques (IPBES, 2019). Prévue dans la Stratégie Nationale Biodiversité adoptée en 2023, l’ADEME et l’OFB ont publié en juin 2026 ACT Biodiversité : une méthodologie d’évaluation de l’efficacité de la stratégie des entreprises en faveur de la biodiversité pour enrayer le déclin de celle-ci. Voici le lien vers les annexes méthodologiques : https://actinitiative.org/fr/act-biodiversity/",
-    "published": "2026-06-23T22:00:00+00:00",
-    "first_seen": "2026-11-08T10:25:49.492777+00:00",
-    "uid": "8e423ef4c0540a8570fadb713e9ad141de4e77a5c02deea08215c090e611358f"
-  },
-  "659d804b7560f774fc6c42068690332d340eb4b749c72fe452ea15c6374b5a44": {
-    "source": "ADEME_Changement climatique",
-    "title": "Animation d'une démarche ClimAgri®",
-    "link": "https://librairie.ademe.fr/agriculture-alimentation-foret-bioeconomie/9449-animation-d-une-demarche-climagriR.html",
-    "description": "ClimAgri ® est à la fois un outil de diagnostic et une démarche d'animation auprès des acteurs sur les enjeux climatiques (en particulier émissions de gaz à effet de serre et stockage de carbone) du secteur agricole, à l'échelle territoriale. Ce guide d'accompagnement à la démarche propose des clés aux experts ClimAgri® pour réaliser une démarche ClimAgri®, sur la base du diagnostic jusqu'au passage à l'action, en passant par l'indispensable mobilisation des acteurs.",
-    "published": "2026-06-22T22:00:00+00:00",
-    "first_seen": "2026-11-08T10:25:49.492777+00:00",
-    "uid": "659d804b7560f774fc6c42068690332d340eb4b749c72fe452ea15c6374b5a44"
-  },
-  "7566db8f2f1b9f9821e36e267677e29e3f753ee21cf72dd94526a30b83c37d95": {
-    "source": "ADEME_Changement climatique",
-    "title": "Cartographie participative des refuges climatiques : infographie",
-    "link": "https://librairie.ademe.fr/changement-climatique/9442-cartographie-participative-des-refuges-climatiques-infographie.html",
-    "description": "Ce commun lauréat à l'appel à communs est une cartographie numérique participative, pour que les collectivités et les citoyens puissent identifier, qualifier et rendre visibles les espaces refuges climatiques en ville.",
-    "published": "2026-06-21T22:00:00+00:00",
-    "first_seen": "2026-11-08T10:25:49.492777+00:00",
-    "uid": "7566db8f2f1b9f9821e36e267677e29e3f753ee21cf72dd94526a30b83c37d95"
-  },
-  "57de8dfa5fa1978412b397cfc76b965156128d7b9ebec676eb183dcd0b43eb1c": {
-    "source": "ADEME_Changement climatique",
-    "title": "Référentiel par catégorie de produit (RCP) des applicatifs numériques",
-    "link": "https://librairie.ademe.fr/economie-circulaire-et-dechets/9434-referentiel-par-categorie-de-produit-rcp-des-applicatifs-numeriques.html",
-    "description": "Ce référentiel méthodologique pour l’évaluation environnemental fournit la méthode à respecter pour réaliser l’analyse du cycle de vie d’un applicatif numérique.",
-    "published": "2026-06-21T22:00:00+00:00",
-    "first_seen": "2026-11-08T10:25:49.492777+00:00",
-    "uid": "57de8dfa5fa1978412b397cfc76b965156128d7b9ebec676eb183dcd0b43eb1c"
-  },
-  "33014a19e19d95857277ad9a761eefbc30780c5af371d7369fb6a47bc91a4d23": {
-    "source": "ADEME_Changement climatique",
-    "title": "La Forge d'Adaptations : infographie",
-    "link": "https://librairie.ademe.fr/changement-climatique/9429-la-forge-d-adaptations-infographie.html",
-    "description": "Du sud au nord, produire et documenter des prototypes de solutions face aux effets du changement climatique. Les nombreux fablabs à travers le monde, en tant que lieux de conception et de fabrication, développent des prototypes pour répondre aux défis locaux soulevés par le changement climatique. Ces prototypes sont souvent méconnus des populations, car ils ne sont pas documentés d’une façon permettant un transfert aisé des connaissances.",
-    "published": "2026-06-21T22:00:00+00:00",
-    "first_seen": "2026-11-08T10:25:49.492777+00:00",
-    "uid": "33014a19e19d95857277ad9a761eefbc30780c5af371d7369fb6a47bc91a4d23"
-  },
-  "5c6aeb2c83aa0306dd9b56670696e159665cbedc072ec0bc378d19d3351548ef": {
-    "source": "Outre-Mer 360°",
-    "title": "Nouvelle-Calédonie : Au Médipôle, une vingtaine de patients opérés du cœur lors d’une mission de chirurgie cardiaque",
-    "link": "https://outremers360.com/bassin-pacifique-appli/nouvelle-caledonie-au-medipole-une-vingtaine-de-patients-operes-du-coeur-lors-dune-mission-de-chirurgie-cardiaque",
-    "description": "Le centre hospitalier a fait venir une équipe de spécialistes des hôpitaux de Paris, dans le cadre d’une mission de deux semaines, pour réaliser aux côtés des soignants du Médipôle des interventions cardiaques habituellement pas pratiquées sur le territoire. Une prise...",
-    "published": "2026-11-08T09:12:57+00:00",
-    "first_seen": "2026-11-08T10:25:48.507489+00:00",
-    "uid": "5c6aeb2c83aa0306dd9b56670696e159665cbedc072ec0bc378d19d3351548ef"
-  },
-  "4e7fee634c23c6795ef8d7bb2ac5880384fe821b9c8bb79a5d91f4459a2558f3": {
-    "source": "Outre-Mer 360°",
-    "title": "Narcotrafic : deux intercepteurs ultra-rapides renforcent la flotte des douanes aux Antilles-Guyane",
-    "link": "https://outremers360.com/bassin-atlantique-appli/narcotrafic-deux-intercepteurs-ultra-rapides-renforcent-la-flotte-des-douanes-aux-antilles-guyane",
-    "description": "Les douanes Antilles-Guyane renforcent leurs moyens de lutte contre le narcotrafic avec deux bateaux intercepteurs ultrarapides commandés l’an dernier et réceptionnés ces jours-ci chez nous. Selon le journal spécialisé Le Marin, ces embarcations très puissantes peuvent...",
-    "published": "2026-11-08T08:52:24+00:00",
-    "first_seen": "2026-11-08T10:25:48.507489+00:00",
-    "uid": "4e7fee634c23c6795ef8d7bb2ac5880384fe821b9c8bb79a5d91f4459a2558f3"
-  },
-  "6265b6398dd65847ee950d4bd5b7a56f37457f1e3d3336511461860778cc7864": {
-    "source": "Outre-Mer 360°",
-    "title": "Tennis : néo-retraité, Gaël Monfils rebondit déjà comme capitaine des Bleus en Coupe Davis",
-    "link": "https://outremers360.com/bassin-atlantique-appli/tennis-neo-retraite-gael-monfils-rebondit-deja-comme-capitaine-des-bleus-en-coupe-davis",
-    "description": "Gaël Monfils n'aura pas longtemps traîné son statut de néo-retraité : l'ex numéro 6 mondial a été nommé samedi capitaine de l'équipe de France de Coupe Davis, quatre jours seulement après l'hommage rendu au showman français en marge du Masters 1000 de Paris.L'annonce,...",
-    "published": "2026-11-08T08:29:47+00:00",
-    "first_seen": "2026-11-08T10:25:48.507489+00:00",
-    "uid": "6265b6398dd65847ee950d4bd5b7a56f37457f1e3d3336511461860778cc7864"
-  },
-  "cddbf8214e5ff1d4a24fd516b31cd37e335b237d6b73e564dddc632c12d7e0e8": {
-    "source": "Outre-Mer 360°",
-    "title": "Histoires et cultures d’Océanie. En Polynésie française, quand un lever d'étoiles devient un jour férié, par Alexandre Juster",
-    "link": "https://outremers360.com/bassin-pacifique-appli/histoires-et-cultures-doceanie-en-polynesie-francaise-quand-un-lever-detoiles-devient-un-jour-ferie-par-alexandre-juster",
-    "description": "À Pape'ete, le 20 novembre prochain, à l'heure où le soleil disparaitra derrière l'île de Mo'orea, un petit groupe d'étoiles se lèvera à l'est. Six ou sept points de lumière serrés comme les pépins d'un fruit de la passion que les Grecs ont dénommés « les Pléiades...",
-    "published": "2026-11-08T07:48:28+00:00",
-    "first_seen": "2026-11-08T10:25:48.507489+00:00",
-    "uid": "cddbf8214e5ff1d4a24fd516b31cd37e335b237d6b73e564dddc632c12d7e0e8"
-  },
-  "b98630348c6e99b4d09779e2dfcbff871e2bce7842293e992a5e634a58ffb016": {
-    "source": "Outre-Mer 360°",
-    "title": "Route du Rhum : Tom Laperche triomphe et signe un record à Pointe-à-Pitre",
-    "link": "https://outremers360.com/bassin-atlantique-appli/route-du-rhum-tom-laperche-triomphe-et-signe-un-record-a-pointe-a-pitre",
-    "description": "Magistral depuis le coup de canon à Saint-Malo, Tom Laperche (SVR Lazartigue) a remporté samedi soir en Guadeloupe la prestigieuse Route du Rhum, dès sa première participation et en un temps record.Le skipper de 29 ans a passé la ligne à Pointe-à-Pitre à 22h31 locales,...",
-    "published": "2026-11-08T07:12:58+00:00",
-    "first_seen": "2026-11-08T10:25:48.507489+00:00",
-    "uid": "b98630348c6e99b4d09779e2dfcbff871e2bce7842293e992a5e634a58ffb016"
-  },
-  "2b4daf2d8e6fbe6e1909db7481e524f3230fc5de1fe3584dab966dc432b6f554": {
-    "source": "ADEME_Changement climatique",
-    "title": "TerriSTORY : infographie",
-    "link": "https://librairie.ademe.fr/changement-climatique/9431-terristory-infographie.html",
-    "description": "Aider le pilotage de la transition écologique des territoires via une plateforme partenariale. Remédier à la dispersion des données du territoire et des outils de pilotage nécessaires aux collectivités pour organiser leur transition écologique",
-    "published": "2026-06-21T22:00:00+00:00",
-    "first_seen": "2026-11-08T00:38:53.558286+00:00",
-    "uid": "2b4daf2d8e6fbe6e1909db7481e524f3230fc5de1fe3584dab966dc432b6f554"
-  },
-  "98894ff6dbe41589984f33243958ce60d18c8899cf4165c980919379e0bd00e4": {
-    "source": "ADEME_Changement climatique",
-    "title": "Méthodologie d'évaluation environnementale basée sur l'Analyse du Cycle de Vie (ACV) pour un service numérique",
-    "link": "https://librairie.ademe.fr/societe-et-politiques-publiques/9418-methodologie-d-evaluation-environnementale-basee-sur-l-analyse-du-cycle-de-vie-acv-pour-un-service-numerique.html",
-    "description": "Ce référentiel méthodologique pour l’évaluation environnemental fournit la méthode à respecter pour réaliser l’analyse du cycle de vie d’un service numérique.",
-    "published": "2026-06-15T22:00:00+00:00",
-    "first_seen": "2026-11-08T00:38:53.558286+00:00",
-    "uid": "98894ff6dbe41589984f33243958ce60d18c8899cf4165c980919379e0bd00e4"
-  },
-  "55495383c566180026c9cf1d49c8a983df13aa1caf6ceb2499104806530c459d": {
-    "source": "ADEME_Changement climatique",
-    "title": "Déterminants du besoin de climatisation des logements",
-    "link": "https://librairie.ademe.fr/batiment/9413-determinants-du-besoin-de-climatisation-des-logements.html",
-    "description": "Cette étude vise à fiabiliser les ratios de besoins et de consommations de climatisation des logements intégrés au modèle MICO de l’ADEME, à partir de simulations thermiques dynamiques. Deux cas types (maison individuelle et logement collectif), testés dans plusieurs zones climatiques, mettent en évidence la forte sensibilité des besoins à la température de consigne, aux protections solaires, à la ventilation naturelle nocturne et à la durée de la période de climatisation. Les résultats montrent également des écarts importants selon la typologie, l’étage et le climat, et fournissent des ordres de grandeur utiles aux modélisateurs et acteurs du secteur résidentiel",
-    "published": "2026-06-11T22:00:00+00:00",
-    "first_seen": "2026-11-08T00:38:53.558286+00:00",
-    "uid": "55495383c566180026c9cf1d49c8a983df13aa1caf6ceb2499104806530c459d"
-  },
-  "da98837c84c542dc186f194435d9fd9ee7b7028da6ff95bc38956079ed3a7765": {
-    "source": "ADEME_Changement climatique",
-    "title": "Synthèse multimédia du colloque TEES 2023",
-    "link": "https://librairie.ademe.fr/recherche-et-innovation/9410-synthese-multimedia-du-colloque-tees-2023-9791029726378.html",
-    "description": "Les transitions écologiques, économiques et sociales transforment profondément les territoires, les modes de vie et les politiques publiques. Pour mieux comprendre ces dynamiques, l’ADEME a réuni chercheurs en sciences humaines et sociales, collectivités, acteurs socio-économiques et professionnels lors du colloque TEES 2023. Au travers de sessions thématiques et d’ateliers, cet événement a exploré les nouvelles approches de la valeur, les enjeux d’échelle des transitions, l’évolution des modèles économiques, les coopérations logistiques, la reterritorialisation de l’alimentation, le rôle des innovations sociales ou encore les transformations du travail. Les projets présentés - menés dans des territoires variés, apportent des éclairages concrets sur les pratiques locales, les freins rencontrés, les leviers d’action et les effets des transitions sur l’organisation des acteurs. Cette synthèse rassemble les principaux enseignements du colloque : apports scientifiques, retours d’expérience, analyses croisées et perspectives de recherche. Elle contribue à renforcer la compréhension collective des transitions et fournit des repères utiles pour orienter l’action publique et accompagner les acteurs dans la transformation de leurs territoires.",
-    "published": "2026-06-10T22:00:00+00:00",
-    "first_seen": "2026-11-08T00:38:53.558286+00:00",
-    "uid": "da98837c84c542dc186f194435d9fd9ee7b7028da6ff95bc38956079ed3a7765"
   }
 }

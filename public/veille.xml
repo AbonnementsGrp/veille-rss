@@ -8,7 +8,294 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>fr</language>
-    <lastBuildDate>Wed, 09 Dec 2026 11:04:49 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 17:13:05 +0000</lastBuildDate>
+    <item>
+      <title>Expérience patient et usager : 4 piliers pour en faire un levier de performance</title>
+      <link>https://www.anap.fr/s/article/experience-patient-et-usager-4-piliers-pour-en-faire-un-levier-de-performance</link>
+      <description>Ce guide introductif vous apporte une définition de l’expérience patient et usager. Il présente ensuite 4 grandes actions à prendre en compte dans une démarche d’expérience patient pour transformer votre organisation et améliorer la prise en charge.</description>
+      <guid isPermaLink="false">75f485ba1ecc5c2d7eabb4428cdc240d69adeaeb0f5ca7f808f044a60e88ed1c</guid>
+      <pubDate>Wed, 09 Dec 2026 17:13:05 +0000</pubDate>
+    </item>
+    <item>
+      <title>Évaluer les actions de pharmacie clinique</title>
+      <link>https://www.anap.fr/s/article/evaluer-les-actions-de-pharmacie-clinique</link>
+      <description>La pharmacie clinique optimise la prise en charge thérapeutique, à chaque étape du parcours de soins. Cet outil d’autodiagnostic permet d'en évaluer les actions pour sécuriser les prescriptions, la pertinence et l'efficience du recours aux produits de santé.</description>
+      <guid isPermaLink="false">40b07bb1d386a75e3f3b7aa212620330219364ceee2b455e9741380ea7100ff4</guid>
+      <pubDate>Wed, 09 Dec 2026 17:12:35 +0000</pubDate>
+    </item>
+    <item>
+      <title>Traitement automatique du langage naturel : partout dans nos vies, demain dans vos établissements</title>
+      <link>https://www.anap.fr/s/article/traitement-automatique-du-langage-naturel</link>
+      <description>Le 8 décembre 2022, l'Anap a organisé une webconférence sur la thématique du Traitement Automatique du Langage Naturel (TAL) plus couramment appelé le NLP pour Natural Language Processing. Consultez la synthèse de cette webconférence.</description>
+      <guid isPermaLink="false">fb781a99272c8927f7d67d0fff049b1760a388bd63881561c8884c4a568c6482</guid>
+      <pubDate>Wed, 09 Dec 2026 17:11:22 +0000</pubDate>
+    </item>
+    <item>
+      <title>Calcul de l'obligation annuelle de travail</title>
+      <link>https://www.anap.fr/s/article/calcul-obligation-annuelle-de-travail-oat</link>
+      <description>Cet outil, mis à jour dans le cadre de l'annualisation du temps de travail prévue par le Ségur de la Santé, permet de calculer l'obligation annuelle de travail des salariés au sein de votre structure et de prendre en compte le calendrier de l'année concernée (jours fériés, années bissextiles,...).</description>
+      <guid isPermaLink="false">e08e1a3b3a0c70413e2bc095390d856873f801208356db8fd73342900fcbc2b2</guid>
+      <pubDate>Wed, 09 Dec 2026 17:10:20 +0000</pubDate>
+    </item>
+    <item>
+      <title>Recours à l’HAD depuis les établissements médico-sociaux</title>
+      <link>https://www.anap.fr/s/article/Recours-%C3%A0-l-HAD-depuis-les-%C3%A9tablissements-m%C3%A9dico-sociaux</link>
+      <description>Cette fiche pratique permet aux médecins généralistes, médecins coordonnateurs et équipes des établissements médico-sociaux d’évaluer rapidement l’éligibilité des patients pour une prise en charge en HAD.</description>
+      <guid isPermaLink="false">6f77f5d83b2d3d9285934180398545a4fe53bb18820137ce36e053227586ffdb</guid>
+      <pubDate>Wed, 09 Dec 2026 17:08:43 +0000</pubDate>
+    </item>
+    <item>
+      <title>Managers : évaluez vos pratiques pour les améliorer</title>
+      <link>https://www.anap.fr/s/article/ressourceshumaines-publication-2860</link>
+      <description>Évaluez en 15 minutes votre pratique managériale et identifiez vos axes de progrès. Cet autodiagnostic en ligne, structuré en 9 chapitres, vous permettra de faire le point et vous donne des clés et conseils pour aller plus loin, conforter vos pratiques, les faire évoluer.</description>
+      <guid isPermaLink="false">3619e94c07a531033b489d82774608eda5abfbbd174733f71227b7d0b5c76784</guid>
+      <pubDate>Wed, 09 Dec 2026 17:04:18 +0000</pubDate>
+    </item>
+    <item>
+      <title>Évaluer le circuit des Médicaments de thérapie innovante (MTI)</title>
+      <link>https://www.anap.fr/s/article/evaluer-le-circuit-des-medicaments-de-therapie-Innovante-mti</link>
+      <description>Les Médicaments de Thérapie Innovante (MTI) représentent une nouvelle catégorie de médicaments qui révolutionnent la prise en charge de nombreuses pathologies. Cet outil d'autodiagnostic permet d'évaluer et de sécuriser le circuit hospitalier innovant et complexe des MTI.</description>
+      <guid isPermaLink="false">240aa6ce0769aa8332f072185d115ff041f004e69c33bdf1e82bacb924e0d079</guid>
+      <pubDate>Wed, 09 Dec 2026 17:01:46 +0000</pubDate>
+    </item>
+    <item>
+      <title>Transformation de l'offre médico-sociale : dynamiques partenariales</title>
+      <link>https://www.anap.fr/s/article/transformation-offre-medico-sociale-dynamiques-partenariales</link>
+      <description>Un retour d'expérience sur les coopérations à l'échelle du territoire. Découvrez le témoignage de l'UNAPEI 17 (La Rochelle) et leur collaboration avec un centre social. Quels bénéfices pour les enfants accompagnés et les professionnels du médico-social et du droit commun ?</description>
+      <guid isPermaLink="false">6dec2f302a5d46b585437e0e4248be7be7bbdfe45cff274f6c9440bc206e41f3</guid>
+      <pubDate>Wed, 09 Dec 2026 16:59:47 +0000</pubDate>
+    </item>
+    <item>
+      <title>Transformation de l'offre médico-sociale : coordonner les parcours</title>
+      <link>https://www.anap.fr/s/article/transformation-offre-medico-sociale-coordonner-les-parcours</link>
+      <description>Un retour d'expérience pour illustrer les nouvelles fonctions de coordination au service du parcours des personnes en situation de handicap. Découvrez le témoignage du Dispositif de l'ADEI 17 (Jonzac).</description>
+      <guid isPermaLink="false">2c4d66fe4d26e19a80e5b971d32069ef0f44584b0ab41558454949a2d83bc049</guid>
+      <pubDate>Wed, 09 Dec 2026 16:59:12 +0000</pubDate>
+    </item>
+    <item>
+      <title>L'abonnement des charges : mode d'emploi</title>
+      <link>https://www.anap.fr/s/article/abonnement-des-charges-mode-d-emploi</link>
+      <description>Préparez votre budget et suivez votre EPRD rapidement et facilement avec l'abonnement des charges. Cette publication vous donne les clés pour adopter cette technique et simplifier votre clôture annuelle.</description>
+      <guid isPermaLink="false">2652afeddd127d66b5f4797c44c4723f0eed987f5047348ecfda6801e67e4c9e</guid>
+      <pubDate>Wed, 09 Dec 2026 16:58:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>Transformation de l'offre médico-sociale : concepts et enjeux</title>
+      <link>https://www.anap.fr/s/article/transformation-offre-medico-sociale-concepts-et-enjeux</link>
+      <description>Un retour d'expérience sur les enjeux de la transformation de l'offre dans le champ du handicap. Découvrez le témoignage de l'Association Marguerite Sinclair (Mulhouse) vers une démarche d'apprentissage collectif.</description>
+      <guid isPermaLink="false">9d71c0c5d9164e881c95ebb74b6ae857de19000cae7888ba8ab9c95f053eb528</guid>
+      <pubDate>Wed, 09 Dec 2026 16:57:50 +0000</pubDate>
+    </item>
+    <item>
+      <title>Guide des indicateurs en imagerie</title>
+      <link>https://www.anap.fr/s/article/guide-des-indicateurs-en-imagerie</link>
+      <description>Cet outil liste les indicateurs fréquemment suivis pour un service d'imagerie et décrit leur mode de calcul.</description>
+      <guid isPermaLink="false">94c5fd465e5e630ce3762f6b00a9b03f14e81e143548317752184c29eb959dd3</guid>
+      <pubDate>Wed, 09 Dec 2026 16:55:53 +0000</pubDate>
+    </item>
+    <item>
+      <title>Dons et mécénat : se lancer pour valoriser et financer ses projets</title>
+      <link>https://www.anap.fr/s/article/dons-et-mecenat-se-lancer-pour-valoriser-et-financer-ses-projets</link>
+      <description>Vous souhaitez vous lancer dans la collecte de dons et le mécénat ? Ce guide vous accompagne dans votre réflexion pour initier une démarche. Synthétique, pratique et illustré, il permet de vous lancer et de pérenniser vos actions.</description>
+      <guid isPermaLink="false">ae4747c53a6e3aa74b3a477121150a72dd1979d7c9b08ed744e4cd069639f665</guid>
+      <pubDate>Wed, 09 Dec 2026 16:55:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Exemple de cahier de liaison Urgences-Equipe de l'Unité Mobile Gériatrique</title>
+      <link>https://www.anap.fr/s/article/urgences-publication-2353</link>
+      <description>Exemple de cahier de liaison Urgences-Équipe de l'Unité Mobile Gériatrique - présenté à l'occasion du Cercle Urgences organisé par l'Anap en 2018</description>
+      <guid isPermaLink="false">51b1e93e3bcd7130f7624dfd324b639a930bc40dab4027b8a860a42d2e11390a</guid>
+      <pubDate>Wed, 09 Dec 2026 16:54:25 +0000</pubDate>
+    </item>
+    <item>
+      <title>Coopérations territoriales : formes juridiques</title>
+      <link>https://www.anap.fr/s/article/cooperation-publication-1706</link>
+      <description>Le guide des coopérations territoriales, co-édité par l'Anap et la DGOS, a pour objectif d'aider les établissements de santé et médico-sociaux et les Agences régionales de santé (ARS) dans le choix et la mise en œuvre de coopérations pour recomposer l'offre de soin au service d'une meilleure réponse aux besoins de ...</description>
+      <guid isPermaLink="false">1c914f5a96fb06c118a0d4001a6ff658ce0b60f8d38595287f47563e923c6816</guid>
+      <pubDate>Wed, 09 Dec 2026 16:52:45 +0000</pubDate>
+    </item>
+    <item>
+      <title>Webconférence Finances - Trésorerie : Libérer du cash sans attendre l’équilibre</title>
+      <link>https://www.anap.fr/s/article/webconference-finances-tresorerie-liberer-du-cash-sans-attendre-l-equilibre</link>
+      <description>Facturation, recouvrement, stocks, dettes : la webconférence Anap le 27 janvier à 13h pour libérer le cash de votre bilan. Inscrivez-vous !</description>
+      <guid isPermaLink="false">ead535b539e9b2f60744854d49cbe9baf6e1695a759778fcf7e1ef07928e7c00</guid>
+      <pubDate>Wed, 09 Dec 2026 16:48:41 +0000</pubDate>
+    </item>
+    <item>
+      <title>« Je me sacrifie pour acheter de l'eau» : en Guadeloupe, la galère des robinets à sec</title>
+      <link>https://outremers360.com/bassin-atlantique-appli/je-me-sacrifie-pour-acheter-de-leau-en-guadeloupe-la-galere-des-robinets-a-sec</link>
+      <description>«On n'a jamais d'eau dans les robinets», lâche Marie-Fabienne Ajas, habitante des Abymes, en Guadeloupe. Privée d'eau depuis plus d'un an, cette fonctionnaire de 52 ans incarne le quotidien des 40% d'usagers soumis aux coupures tournantes en 2026.L'archipel ne manque pourtant...</description>
+      <guid isPermaLink="false">18bfbcb7ed63501fe48441a62691ff26424a300208e16b25463a319b060a7eac</guid>
+      <pubDate>Wed, 09 Dec 2026 16:43:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Mettre en œuvre une démarche RSE : pourquoi et comment</title>
+      <link>https://www.anap.fr/s/article/rse-publication-2859</link>
+      <description>Cette production 100 % numérique vous donne les clés d'une démarche RSE réussie dans une logique d'amélioration continue, étape par étape. Vous pourrez comprendre le contexte réglementaire qui impacte le secteur de la santé en matière environnementale et appréhender les enjeux d'une démarche RSE</description>
+      <guid isPermaLink="false">d8fdc2a708b2e2381be1a6991690d06dc96b709023dd4a4e11b314318a8d49b7</guid>
+      <pubDate>Wed, 09 Dec 2026 16:30:41 +0000</pubDate>
+    </item>
+    <item>
+      <title>Kit d'outils pour le responsable SI en structure médico-sociale - Dimension 2 : Adéquation fonctionnelle</title>
+      <link>https://www.anap.fr/s/article/numerique-publication-2838</link>
+      <description>"Pratiques de management SI" est la dimension 1 du "kit d'outils pour le responsable SI en structure médico-sociale". Vous souhaitez améliorer votre niveau de gestion SI ? Avec ce kit, vérifiez que l'ensemble de vos pratiques encadrant vos activités SI offre un niveau de performance optimal en permanence.</description>
+      <guid isPermaLink="false">881ae9636c2fd3ec99773059b7c99e4768e62a5e32dfe4c919b30c4199d87440</guid>
+      <pubDate>Wed, 09 Dec 2026 16:29:54 +0000</pubDate>
+    </item>
+    <item>
+      <title>Définir le niveau de gestion SI d'un organisme gestionnaire médico-social</title>
+      <link>https://www.anap.fr/s/article/numerique-publication-2836</link>
+      <description>Responsable ou directeur du système d'information exerçant dans le secteur médico-social, cet autodiagnostic vous permet d'évaluer le niveau de gestion SI de votre OG : management, adéquation fonctionnelle et de l'infrastructure, qualité de service, sécurité, éthique, performance.</description>
+      <guid isPermaLink="false">429d5f0cc585cdb0d6f66d41b908d1b624ee02e84d4cf82677e2bfb9bdf89819</guid>
+      <pubDate>Wed, 09 Dec 2026 16:28:14 +0000</pubDate>
+    </item>
+    <item>
+      <title>Boîte à outils pour informatiser la programmation des ressources et l'agenda du patient (domaine D4 du programme HOP'EN)</title>
+      <link>https://www.anap.fr/s/article/numerique-publication-2776</link>
+      <description>Cette boîte à outils s'adresse aux chefs de projets HOP'EN qui souhaitent s'engager dans une trajectoire pour atteindre les cibles d'usage du domaine 4 « Programmer les ressources et partager l'agenda du patient ».</description>
+      <guid isPermaLink="false">0e0d3cfd172df79f08739d4e81a69cf79b51ea3d9077fc060a2785189f0859f3</guid>
+      <pubDate>Wed, 09 Dec 2026 16:27:34 +0000</pubDate>
+    </item>
+    <item>
+      <title>Boîte à outils pour l'intégration des résultats d'examens (domaine D1 du programme HOP'EN)</title>
+      <link>https://www.anap.fr/s/article/numerique-publication-2774</link>
+      <description>Cette boîte à outils s'adresse aux chefs de projets HOP'EN qui souhaitent s'engager dans une trajectoire pour atteindre les cibles d'usage du domaine 1 « Partager les résultats d'imagerie, biologie et anatomopathologie ».</description>
+      <guid isPermaLink="false">754b10fb99479228b750afcebf65fc8c33bfb82554f8f4da1410888af0601b3f</guid>
+      <pubDate>Wed, 09 Dec 2026 16:27:02 +0000</pubDate>
+    </item>
+    <item>
+      <title>Un cycle de webinaires pour réinventer l'offre médico-sociale</title>
+      <link>https://www.anap.fr/s/article/pilotage-publication-2761</link>
+      <description>3 webinaires d'une heure chacun pour comprendre les enjeux et les impacts de la transformation du secteur du handicap et mettre en place une plateforme de services coordonnés.</description>
+      <guid isPermaLink="false">d5f6440fc267afd50c76cc62cb12c9c6f65a7388ec97d7220f9be856e06c7652</guid>
+      <pubDate>Wed, 09 Dec 2026 16:25:09 +0000</pubDate>
+    </item>
+    <item>
+      <title>Maîtriser le risque de corruption dans le cycle de l'achat public : guide de l'AFA</title>
+      <link>https://www.anap.fr/s/article/achats-publication-2753</link>
+      <description>La Direction des achats de l'État et l'Agence française anticorruption publient un guide pratique pour prévenir, détecter et agir face aux risques de corruption, de favoritisme, de prise illégale d'intérêts ou de détournement de fonds publics.</description>
+      <guid isPermaLink="false">85192f50b5e4571d37504f3877f1a1ead29e943ffab2083e001afe7e4e2d4c35</guid>
+      <pubDate>Wed, 09 Dec 2026 16:23:18 +0000</pubDate>
+    </item>
+    <item>
+      <title>Pharmacie : fiches pratiques</title>
+      <link>https://www.anap.fr/s/article/pharma-bio-ste-publication-2708</link>
+      <description>L'Anap a mené des travaux en 2019 avec un groupe utilisateurs dans le domaine de la pharmacie afin d'identifier les besoins des professionnels, consolider, stabiliser, structurer et tester des solutions. Sous forme de kits pédagogiques, ces fiches pratiques prennent en comptent les besoins terrain.</description>
+      <guid isPermaLink="false">b862c7f85e99b6a482d03d65e289061856fccbd890e9a2f89f3fb59a2864c6e9</guid>
+      <pubDate>Wed, 09 Dec 2026 16:22:28 +0000</pubDate>
+    </item>
+    <item>
+      <title>Pharma bio ste publication 2707</title>
+      <link>https://www.anap.fr/s/article/pharma-bio-ste-publication-2707</link>
+      <description>Source : ANAP - Actualités</description>
+      <guid isPermaLink="false">6be513c246bcdbb3ed10c852d4f9e54dfefec663ef6fcdf6c2258294a8a79701</guid>
+      <pubDate>Wed, 09 Dec 2026 16:21:05 +0000</pubDate>
+    </item>
+    <item>
+      <title>Parcours publication 2652</title>
+      <link>https://www.anap.fr/s/article/parcours-publication-2652</link>
+      <description>Source : ANAP - Actualités</description>
+      <guid isPermaLink="false">e1cef7047fdc646849c103b77a4d8c1f73e05e4cee11cab49b6c2b498c4caf8f</guid>
+      <pubDate>Wed, 09 Dec 2026 16:20:07 +0000</pubDate>
+    </item>
+    <item>
+      <title>Pilotage publication 2633</title>
+      <link>https://www.anap.fr/s/article/pilotage-publication-2633</link>
+      <description>Source : ANAP - Actualités</description>
+      <guid isPermaLink="false">990dac2820a0337cae204f9fa06119417e905319ad6de4416f4922ef47447a65</guid>
+      <pubDate>Wed, 09 Dec 2026 16:18:56 +0000</pubDate>
+    </item>
+    <item>
+      <title>Pilotage publication 2632</title>
+      <link>https://www.anap.fr/s/article/pilotage-publication-2632</link>
+      <description>Source : ANAP - Actualités</description>
+      <guid isPermaLink="false">61bee1c25d178e4430525aa71bf98e30a2921aa6d27aa114ad2362d173c4307a</guid>
+      <pubDate>Wed, 09 Dec 2026 16:18:18 +0000</pubDate>
+    </item>
+    <item>
+      <title>Urgences publication 2370</title>
+      <link>https://www.anap.fr/s/article/urgences-publication-2370</link>
+      <description>Source : ANAP - Actualités</description>
+      <guid isPermaLink="false">3c8ea1b4ae0d4d266b0d9be23fd32650b476d15659744cc6972a835a6a1e0109</guid>
+      <pubDate>Wed, 09 Dec 2026 16:17:40 +0000</pubDate>
+    </item>
+    <item>
+      <title>Pharma bio ste publication 2321</title>
+      <link>https://www.anap.fr/s/article/pharma-bio-ste-publication-2321</link>
+      <description>Source : ANAP - Actualités</description>
+      <guid isPermaLink="false">029572367de0f6f461cf9d5ada243ff8fb6f6c0abef880dbabfce54ad9f7896d</guid>
+      <pubDate>Wed, 09 Dec 2026 16:16:54 +0000</pubDate>
+    </item>
+    <item>
+      <title>Afr publication 2307</title>
+      <link>https://www.anap.fr/s/article/afr-publication-2307</link>
+      <description>Source : ANAP - Actualités</description>
+      <guid isPermaLink="false">c7d0b32a3704f65fd635e12c09e2c28b0b710fe1bd1925560d38f6c65538b981</guid>
+      <pubDate>Wed, 09 Dec 2026 16:13:03 +0000</pubDate>
+    </item>
+    <item>
+      <title>Ressourceshumaines publication 2137</title>
+      <link>https://www.anap.fr/s/article/ressourceshumaines-publication-2137</link>
+      <description>Source : ANAP - Actualités</description>
+      <guid isPermaLink="false">7014128e168d7ee534458b58d3871258d54d4b4cb7a09e2fb4a63a285b717e9b</guid>
+      <pubDate>Wed, 09 Dec 2026 16:11:50 +0000</pubDate>
+    </item>
+    <item>
+      <title>EU Kids Act : le Sénat veut déplacer la responsabilité vers les plateformes</title>
+      <link>https://www.banquedesterritoires.fr/eu-kids-act-le-senat-veut-deplacer-la-responsabilite-vers-les-plateformes</link>
+      <description>La commission des affaires européennes du Sénat a adopté une proposition de résolution sur l'EU Kids Act, le règlement européen sur la protection des mineurs en ligne proposé le 17 septembre 2026. Les sénateurs le soutiennent, mais veulent dépasser la seule question de l'âge d'accès aux réseaux sociaux. Leur priorité : contraindre les plateformes à concevoir des services sûrs, plutôt que de faire peser l'effort sur les enfants et les familles.</description>
+      <guid isPermaLink="false">a694cf7c1ed4cc8a5f4615d48a2c2fa19836da0a0aa2066821aa7c1e6dd804e8</guid>
+      <pubDate>Wed, 09 Dec 2026 15:08:06 +0000</pubDate>
+    </item>
+    <item>
+      <title>Forfait communal et d'externat : le gouvernement botte de nouveau en touche</title>
+      <link>https://www.banquedesterritoires.fr/forfait-communal-et-dexternat-le-gouvernement-botte-de-nouveau-en-touche</link>
+      <description>Alors que l'Enseignement catholique réclame depuis plus d'un an 900 millions d'euros aux collectivités territoriales au titre des forfaits communal et d'externat, le Sénat a rejeté deux amendements visant à mieux connaître les bases de calcul de ces contributions. Le gouvernement renvoie les établissements à la sagesse des préfets.</description>
+      <guid isPermaLink="false">dca33ab762d96e98121ca12b9cf69e9cec47b948461a95473a73742c6e2578c4</guid>
+      <pubDate>Wed, 09 Dec 2026 14:59:31 +0000</pubDate>
+    </item>
+    <item>
+      <title>Un chercheur polynésien étudie l'histoire des essais nucléaires à travers les récits et narrations autochtones mā’ohi</title>
+      <link>https://outremers360.com/bassin-pacifique-appli/un-chercheur-polynesien-etudie-lhistoire-des-essais-nucleaires-a-travers-les-recits-et-narrations-autochtones-maohi</link>
+      <description>Ancien professeur des écoles devenu doctorant à l'université de Hambourg, Tamatoa Tepuhiarii consacre sa thèse aux récits autochtones mā’ohi sur le nucléaire. Chants, poèmes, témoignages : il défend la reconnaissance de l'oralité et du vécu des populations comme une...</description>
+      <guid isPermaLink="false">5f729e66324397a4cdc2199b35b6341501572cca24f94e380deb920353296f34</guid>
+      <pubDate>Wed, 09 Dec 2026 14:45:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>La Réunion : L'hôpital de Cilaos, premier établissement de l'île à décrocher le label France Santé</title>
+      <link>https://outremers360.com/bassin-indien-appli/la-reunion-lhopital-de-cilaos-premier-etablissement-de-lile-a-decrocher-le-label-france-sante</link>
+      <description>L'hôpital de Cilaos est devenu lundi 7 décembre 2026 le premier établissement hospitalier de La Réunion labellisé « France Santé », en présence de Jean-Jacques Coiplet, directeur général de l'Agence régionale de santé (ARS) La Réunion. L'ARS a assorti la...</description>
+      <guid isPermaLink="false">cdb492ff16a025e67191c9671de4e680a23bc737f579a637673e1f57c5285593</guid>
+      <pubDate>Wed, 09 Dec 2026 14:27:39 +0000</pubDate>
+    </item>
+    <item>
+      <title>Polynésie : Le radar de surveillance spatiale Rehua, de l'entreprise Look Up, entre en service</title>
+      <link>https://outremers360.com/bassin-pacifique-appli/polynesie-le-radar-de-surveillance-spatiale-rehua-de-lentreprise-look-up-entre-en-service</link>
+      <description>Look Up, entreprise française spécialisée dans la surveillance et la sécurité spatiales, a annoncé depuis la Spacepower Conference d’Orlando la mise en service de son deuxième radar de surveillance spatiale, à Tahiti, en Polynésie française. Baptisé Rehua (SORASYS...</description>
+      <guid isPermaLink="false">f11186686d205e03afab176d1598c35007bc813cc17f435d922cb29aeac4c287</guid>
+      <pubDate>Wed, 09 Dec 2026 13:05:45 +0000</pubDate>
+    </item>
+    <item>
+      <title>Journée nationale de la transfo - Handicap : des intentions à l'action !</title>
+      <link>https://www.anap.fr/s/article/journee-nationale-de-la-transformation-du-handicap</link>
+      <description>La Journée nationale de la TRANSFO réunira le 4 février 2027 à Montrouge les acteurs du secteur médico-social pour partager des retours d’expériences concrets, des initiatives inspirantes et des outils opérationnels dédiés à la transformation de l’offre médico-sociale.</description>
+      <guid isPermaLink="false">f67d868b4fbc710f77281ea6aa5cbf7985f60c501851f15e17799281120b77a5</guid>
+      <pubDate>Wed, 09 Dec 2026 12:58:40 +0000</pubDate>
+    </item>
+    <item>
+      <title>Energies : Albioma devient officiellement titulaire de cinq permis exclusifs de recherches (PER) de géothermie en Martinique</title>
+      <link>https://outremers360.com/bassin-atlantique-appli/energies-albioma-devient-officiellement-titulaire-de-cinq-permis-exclusifs-de-recherches-per-de-geothermie-en-martinique</link>
+      <description>Le producteur français d'énergies renouvelables Albioma, très présent en Outre-mer, a annoncé obtenir officiellement la titularisation de cinq permis exclusifs de recherches (PER) de géothermie en Martinique.L’octroi des permis « Pointe Sud-Ouest » et « Cœur...</description>
+      <guid isPermaLink="false">66a2a9330a1c406c347004a5208e37ed875949c80b80e83b92a16fff5554db65</guid>
+      <pubDate>Wed, 09 Dec 2026 12:05:05 +0000</pubDate>
+    </item>
+    <item>
+      <title>TND : ce que 10 ans de recherche nous apprennent sur l'accompagnement</title>
+      <link>https://www.cnsa.fr/actualites/tnd-ce-que-10-ans-de-recherche-nous-apprennent-sur-laccompagnement</link>
+      <description>La CNSA publie, en partenariat avec l’Institut pour la recherche en santé publique (IReSP), un livret présentant les synthèses des projets de recherche qu’elle a soutenus entre 2017 et 2025 sur les troubles du neurodéveloppement (TND). Destiné principalement aux représentants des personnes concernées, aux professionnels, aux décideurs publics et aux chercheurs, il rassemble les principaux résultats de ces travaux et fait émerger plusieurs pistes pour les recherches futures.</description>
+      <guid isPermaLink="false">1744854c397c255289f311ed2dde919cb78db6868440166e2e7fecd4f19b66fc</guid>
+      <pubDate>Wed, 09 Dec 2026 11:21:38 +0000</pubDate>
+    </item>
     <item>
       <title>INFO Outremers 360. Laurent Lenoble, conseiller Outre-mer de Matignon devrait être nommé préfet de Guyane</title>
       <link>https://outremers360.com/bassin-atlantique-appli/info-outremers-360-laurent-lenoble-conseiller-outre-mer-de-matignon-devrait-etre-nomme-prefet-de-guyane</link>
@@ -45,6 +332,20 @@
       <pubDate>Wed, 09 Dec 2026 09:23:04 +0000</pubDate>
     </item>
     <item>
+      <title>Accueil petite enfance : une forte hétérogénéité de l'offre entre les grandes villes et d'un quartier à l'autre</title>
+      <link>https://www.banquedesterritoires.fr/accueil-petite-enfance-une-forte-heterogeneite-de-loffre-entre-les-grandes-villes-et-dun-quartier</link>
+      <description>Contrairement à une idée reçue, les grandes villes ne sont pas les mieux loties en matière de modes de garde des enfants de moins de trois ans, si l'on considère uniquement la densité de l'offre. L'Insee publie des données qui mettent en évidence des potentiels d'accueil très différents d'une grande ville à l'autre et d'un quartier à l'autre. L'implantation de l'offre dépend également du prix de l'immobilier : davantage de crèches dans les quartiers les plus chers, davantage d'assistantes maternelles dans les quartiers les plus abordables.</description>
+      <guid isPermaLink="false">cf72a2a3196fb30723be07378630cdbb25fdf87255979f55317900cf93404602</guid>
+      <pubDate>Wed, 09 Dec 2026 08:31:44 +0000</pubDate>
+    </item>
+    <item>
+      <title>« Attention, on marche sur des œufs ! » : la protection des nids porte ses fruits</title>
+      <link>https://ofb.gouv.fr/actualites/attention-on-marche-sur-des-oeufs-la-protection-des-nids-porte-ses-fruits</link>
+      <description>« Attention, on marche sur des œufs ! » : la protection des nids porte ses fruits Depuis 2020, la campagne « Attention, on marche sur des œufs ! » mobilise de nombreux partenaires et acteurs de terrain pour protéger les nids des oiseaux et des tortues marines qui pondent sur nos plages. Après sept éditions, les résultats sont plus qu’encourageants. Partager la plage avec la faune sauvage Du printemps à l’été, les gravelots, sternes et tortues marines pondent sur les plages, à quelques pas des promeneurs. Ces nids sont extrêmement vulnérables. Les oiseaux pondent directement sur le sable ou les galets et leurs œufs se confondent avec le décor. Ce camouflage les protège des prédateurs, mais pas des chiens ou du piétinement des promeneurs. Les tortues, elles, enfouissent leurs œufs dans le sable, où rien ne les signale. Pour protéger ces espèces sensibles, la campagne « Attention, on marche sur des œufs ! » a vu le jour en mai 2020, à la suite du déconfinement, et est reconduite chaque année au printemps. Sur le terrain, les équipes repèrent et suivent les nids, les protègent si nécessaire et sensibilisent les usagers de la plage en allant à leur rencontre. En Hexagone, 19 espèces d'oiseaux et 1 espèce de tortue marine sont concernées. En Outre-mer, ce sont 14 espèces d'oiseaux et 4 de tortues marines. Les gestes demandés aux usagers sont simples : rester sur les sentiers balisés, éviter le haut de plage, les dunes et la laisse de mer ou tenir son chien en laisse. Des effets mesurables Depuis la mise en place de la campagne « Attention, on marche sur des œufs ! », les bilans annuels indiquent que les mesures de protection et de sensibilisation font la différence. Dans le Parc naturel marin de l'estuaire de la Gironde et de la mer des Pertuis, les comptages de juillet sont</description>
+      <guid isPermaLink="false">30d077108d42bd11fa88cfa5e7dce1cab53f311ff83e9ccfd48b742e8c34c4f1</guid>
+      <pubDate>Wed, 09 Dec 2026 08:14:55 +0000</pubDate>
+    </item>
+    <item>
       <title>Écosystèmes des TAAF : entre états critiques et très bons états, l’IFRECOR préconise notamment de renouveler les stratégies de gestion des aires marines protégées à court terme</title>
       <link>https://outremers360.com/bassin-indien-appli/ecosystemes-des-taaf-entre-etats-critiques-et-tres-bons-etats-lifrecor-preconise-notamment-de-renouveler-les-strategies-de-gestion-des-aires-marines-protegees-a-court-terme</link>
       <description>L’Initiative française pour les récifs coralliens (IFRECOR) vient de publier son bilan 2026 de l’état de santé des récifs coralliens, herbiers et mangroves des Outre-mer (voir lien en bas de page). Un chapitre est spécifiquement consacré aux îles Éparses, soit les...</description>
@@ -57,6 +358,13 @@
       <description>Le Congrès a adopté à l’unanimité, le mercredi 9 décembre, une loi du pays allégeant les formalités imposées aux entreprises. Un premier jalon dans la stratégie de relance économique défendue par le gouvernement. Un sujet de notre partenaire Les Nouvelles...</description>
       <guid isPermaLink="false">a3fc5322ea30893479c123a998201999c389ff6e4479fa07edb4f2cab88a95fa</guid>
       <pubDate>Wed, 09 Dec 2026 07:41:14 +0000</pubDate>
+    </item>
+    <item>
+      <title>Vers l'autonomie énergétique de Tahiti à l'horizon 2039</title>
+      <link>https://librairie.ademe.fr/energies/9831-vers-l-autonomie-energetique-de-tahiti-a-l-horizon-2039.html</link>
+      <description>Cette étude analyse six scénarios permettant d’atteindre un mix électrique très fortement renouvelable à Tahiti à l’horizon 2039. Elle permet ainsi d’évaluer les enjeux d’un développement massif des énergies renouvelables électriques sur l’équilibre offre-demande et la stabilité du réseau, particulièrement important dans un contexte insulaire non interconnecté. Le rapport complet décrit les grands axes méthodologiques, les hypothèses structurantes des scénarios prospectifs, les résultats des optimisations-simulations ainsi que leurs analyses économiques. Le détail de l’ensemble des hypothèses, méthodes de calcul et résultats de simulation figure dans la partie annexe. Une synthèse de l’étude est également disponible. Les hypothèses et les résultats présentés dans cette étude n’engagent que la responsabilité de l’ADEME et de la Polynésie française, commanditaire et co-financeur de l’étude. Les résultats dépendent de nombreuses hypothèses prospectives, et sont donc intrinsèquement dotés d’un certain niveau d’incertitude. Ces travaux n’ont pas vocation à être prescriptifs mais visent à éclairer les acteurs des implications techniques et économiques de différents scénarios contrastés de prospective énergétique et à alimenter les futurs travaux de planification énergétique menés à Tahiti.</description>
+      <guid isPermaLink="false">229e27b6222ace1aafdb508f6596e5da73c630e44d9afab1689d03adad2640ce</guid>
+      <pubDate>Tue, 08 Dec 2026 23:00:00 +0000</pubDate>
     </item>
     <item>
       <title>Restitutions du Cercle Organisation du séjour hospitalier 2018</title>
@@ -290,41 +598,6 @@
       <pubDate>Tue, 08 Dec 2026 10:14:47 +0000</pubDate>
     </item>
     <item>
-      <title>Pharma bio ste publication 2862</title>
-      <link>https://www.anap.fr/s/article/pharma-bio-ste-publication-2862</link>
-      <description>Source : ANAP - Actualités</description>
-      <guid isPermaLink="false">aa5d0af8e2deeec98565537b0677c377d5044f05774de06cb43a972edcafe2f1</guid>
-      <pubDate>Tue, 08 Dec 2026 10:13:12 +0000</pubDate>
-    </item>
-    <item>
-      <title>Pharma bio ste publication 2861</title>
-      <link>https://www.anap.fr/s/article/pharma-bio-ste-publication-2861</link>
-      <description>Source : ANAP - Actualités</description>
-      <guid isPermaLink="false">6d32245597fad3be59b231a7b98353c2ca6f1957ecb6cbe2a08fff13d70f6fe7</guid>
-      <pubDate>Tue, 08 Dec 2026 10:12:36 +0000</pubDate>
-    </item>
-    <item>
-      <title>Pilotage publication 2850</title>
-      <link>https://www.anap.fr/s/article/pilotage-publication-2850</link>
-      <description>Source : ANAP - Actualités</description>
-      <guid isPermaLink="false">ff9e287ba2783d1c7a2e44980b9738ab1c38a04d5612e29105b2772d1efb67cc</guid>
-      <pubDate>Tue, 08 Dec 2026 10:11:49 +0000</pubDate>
-    </item>
-    <item>
-      <title>Parcours publication 2844</title>
-      <link>https://www.anap.fr/s/article/parcours-publication-2844</link>
-      <description>Source : ANAP - Actualités</description>
-      <guid isPermaLink="false">f7f5c9f0a17f0ac2d93bd033a1c188288ba4179f5d2dc6d17f38632cbcc08bf4</guid>
-      <pubDate>Tue, 08 Dec 2026 10:11:15 +0000</pubDate>
-    </item>
-    <item>
-      <title>Parcours publication 2831</title>
-      <link>https://www.anap.fr/s/article/parcours-publication-2831</link>
-      <description>Source : ANAP - Actualités</description>
-      <guid isPermaLink="false">454865ec9a1993c4d6c29ececacf7051b1900641f3218d2c719655fd53ad97fe</guid>
-      <pubDate>Tue, 08 Dec 2026 10:09:46 +0000</pubDate>
-    </item>
-    <item>
       <title>INTERVIEW. Lutte contre les narcotrafics, protection de l’océan, inégalités sociales : le haut-commissaire Alexandre Rochatte revient sur les grands défis auxquels la Polynésie française est confrontée</title>
       <link>https://outremers360.com/bassin-pacifique-appli/interview-lutte-contre-les-narcotrafics-protection-de-locean-inegalites-sociales-le-haut-commissaire-alexandre-rochatte-revient-sur-les-grands-defis-auxquels-la-polynesie-francaise-est-confrontee</link>
       <description>Quelques jours après d’importantes saisies de stupéfiants à Tahiti et dans les eaux internationales du Pacifique, Alexandre Rochatte, haut-commissaire de la République en Polynésie française depuis plus d’un an, réaffirme sa détermination à lutter contre le...</description>
@@ -332,144 +605,11 @@
       <pubDate>Tue, 08 Dec 2026 10:07:25 +0000</pubDate>
     </item>
     <item>
-      <title>Gestion des lits publication 2830</title>
-      <link>https://www.anap.fr/s/article/gestion-des-lits-publication-2830</link>
-      <description>Source : ANAP - Actualités</description>
-      <guid isPermaLink="false">64fdeeac1a23089e7e58f1487a739da9733430ba35c56fd83ae100a71b3755bb</guid>
-      <pubDate>Tue, 08 Dec 2026 09:54:21 +0000</pubDate>
-    </item>
-    <item>
-      <title>Rse publication 2826</title>
-      <link>https://www.anap.fr/s/article/rse-publication-2826</link>
-      <description>Source : ANAP - Actualités</description>
-      <guid isPermaLink="false">b409a0fa5f795acb0fb9891f5bbee27f456efc35d93c5e3b1a7668552e5abb1d</guid>
-      <pubDate>Tue, 08 Dec 2026 09:48:42 +0000</pubDate>
-    </item>
-    <item>
-      <title>Rse publication 2825</title>
-      <link>https://www.anap.fr/s/article/rse-publication-2825</link>
-      <description>Source : ANAP - Actualités</description>
-      <guid isPermaLink="false">0e7099d2d9f3ea1310331d3c8c5ecc693ac31ee3b58c16402a91800eff3e067f</guid>
-      <pubDate>Tue, 08 Dec 2026 09:48:04 +0000</pubDate>
-    </item>
-    <item>
-      <title>Rse publication 2823</title>
-      <link>https://www.anap.fr/s/article/rse-publication-2823</link>
-      <description>Source : ANAP - Actualités</description>
-      <guid isPermaLink="false">737ee93bbe8a27a05c4972ca5614545c347a4a16eb389719bcd8b5571ec11241</guid>
-      <pubDate>Tue, 08 Dec 2026 09:46:45 +0000</pubDate>
-    </item>
-    <item>
-      <title>Rse publication 2822</title>
-      <link>https://www.anap.fr/s/article/rse-publication-2822</link>
-      <description>Source : ANAP - Actualités</description>
-      <guid isPermaLink="false">65c76a3cf93957ad76a07a3c31653db24c71217535c1655da1fb5069166e8898</guid>
-      <pubDate>Tue, 08 Dec 2026 09:45:51 +0000</pubDate>
-    </item>
-    <item>
-      <title>Pilotage publication 2804</title>
-      <link>https://www.anap.fr/s/article/pilotage-publication-2804</link>
-      <description>Source : ANAP - Actualités</description>
-      <guid isPermaLink="false">acbe1efbf5580fcbb596a44134af4d4a02d9a5ae11e5491ca3eb97fde65a8f40</guid>
-      <pubDate>Tue, 08 Dec 2026 09:45:22 +0000</pubDate>
-    </item>
-    <item>
-      <title>Numerique publication 2796</title>
-      <link>https://www.anap.fr/s/article/numerique-publication-2796</link>
-      <description>Source : ANAP - Actualités</description>
-      <guid isPermaLink="false">e9bc4afe016be5199f6b0f8e6d1ce11e46b3fe199efd463f3d6d4bce4aca8873</guid>
-      <pubDate>Tue, 08 Dec 2026 09:44:47 +0000</pubDate>
-    </item>
-    <item>
-      <title>Pilotage publication 2781</title>
-      <link>https://www.anap.fr/s/article/pilotage-publication-2781</link>
-      <description>Source : ANAP - Actualités</description>
-      <guid isPermaLink="false">51b6c5349851cb3b476338ab08a3cab896350532aefa8acfda53b0816e060b7a</guid>
-      <pubDate>Tue, 08 Dec 2026 09:44:11 +0000</pubDate>
-    </item>
-    <item>
-      <title>Parcours publication 2765</title>
-      <link>https://www.anap.fr/s/article/parcours-publication-2765</link>
-      <description>Source : ANAP - Actualités</description>
-      <guid isPermaLink="false">dd7e05b3360fee05cce68354a5db228a02a19e2b50935eda582662dc1e1c8d02</guid>
-      <pubDate>Tue, 08 Dec 2026 09:43:16 +0000</pubDate>
-    </item>
-    <item>
-      <title>Pilotage publication 2750</title>
-      <link>https://www.anap.fr/s/article/pilotage-publication-2750</link>
-      <description>Source : ANAP - Actualités</description>
-      <guid isPermaLink="false">4f3a5b5826aa53c9714d322267347603b7b8fcb0ad2b70538e97d2e3a334f5a9</guid>
-      <pubDate>Tue, 08 Dec 2026 09:42:53 +0000</pubDate>
-    </item>
-    <item>
-      <title>Temps publication 2748</title>
-      <link>https://www.anap.fr/s/article/temps-publication-2748</link>
-      <description>Source : ANAP - Actualités</description>
-      <guid isPermaLink="false">c51576025ebebebd20783ff0596b79df521043f37ed8aaa54d7197cd4c3d10ae</guid>
-      <pubDate>Tue, 08 Dec 2026 09:42:12 +0000</pubDate>
-    </item>
-    <item>
-      <title>Ressourceshumaines publication 2745</title>
-      <link>https://www.anap.fr/s/article/ressourceshumaines-publication-2745</link>
-      <description>Source : ANAP - Actualités</description>
-      <guid isPermaLink="false">cbaa3f0355fb25d457ffd551376c3e9ea085f7a49b20eebb5677fd96e2901948</guid>
-      <pubDate>Tue, 08 Dec 2026 09:41:37 +0000</pubDate>
-    </item>
-    <item>
-      <title>Pharma bio ste publication 2689</title>
-      <link>https://www.anap.fr/s/article/pharma-bio-ste-publication-2689</link>
-      <description>Source : ANAP - Actualités</description>
-      <guid isPermaLink="false">efaa1e28a586e485ff9fc76e2c0c9953c5587fa735043d26ee4be5f73a7ce78e</guid>
-      <pubDate>Tue, 08 Dec 2026 09:40:44 +0000</pubDate>
-    </item>
-    <item>
       <title>Polynésie : L’Aranoa met le cap sur les Australes avec plusieurs tonnes de fret</title>
       <link>https://outremers360.com/bassin-pacifique-appli/polynesie-laranoa-met-le-cap-sur-les-australes-avec-plusieurs-tonnes-de-fret</link>
       <description>Premier voyage pour le cargo-mixte Aranoa qui a quitté le quai d'honneur de Papeete ce lundi, direction les îles Australes, les cales remplis de marchandises et d’équipement pour les fêtes. Sur le quai, les opérations de chargement battaient leur plein lundi après-midi....</description>
       <guid isPermaLink="false">69ae6ce2f43e06812a5101a12b71ca0b00644802c950790ee87e9a37bb2a3fe8</guid>
       <pubDate>Tue, 08 Dec 2026 09:40:37 +0000</pubDate>
-    </item>
-    <item>
-      <title>Pharma bio ste publication 2688</title>
-      <link>https://www.anap.fr/s/article/pharma-bio-ste-publication-2688</link>
-      <description>Source : ANAP - Actualités</description>
-      <guid isPermaLink="false">ef0868cd973d2db97e5bd58b3e20f790fb5b658da1c3a606d0c0dae075c85ce0</guid>
-      <pubDate>Tue, 08 Dec 2026 09:39:51 +0000</pubDate>
-    </item>
-    <item>
-      <title>Pharma bio ste publication 2686</title>
-      <link>https://www.anap.fr/s/article/pharma-bio-ste-publication-2686</link>
-      <description>Source : ANAP - Actualités</description>
-      <guid isPermaLink="false">dedbca79cf177b70ced4f2edd68a1fb5a13ad92c29693c8d31b87e09b48f553d</guid>
-      <pubDate>Tue, 08 Dec 2026 09:38:58 +0000</pubDate>
-    </item>
-    <item>
-      <title>Pharma bio ste publication 2668</title>
-      <link>https://www.anap.fr/s/article/pharma-bio-ste-publication-2668</link>
-      <description>Source : ANAP - Actualités</description>
-      <guid isPermaLink="false">0098ddc73f969619de7c314078a364197bcd16ad0593f4831fac8ecc56c7f818</guid>
-      <pubDate>Tue, 08 Dec 2026 09:38:28 +0000</pubDate>
-    </item>
-    <item>
-      <title>Pharma bio ste publication 2664</title>
-      <link>https://www.anap.fr/s/article/pharma-bio-ste-publication-2664</link>
-      <description>Source : ANAP - Actualités</description>
-      <guid isPermaLink="false">05f7a619d154beb3a157f540bc60ac5f3faac99d1f49c3da8a4a64b10462d7a5</guid>
-      <pubDate>Tue, 08 Dec 2026 09:37:59 +0000</pubDate>
-    </item>
-    <item>
-      <title>Pharma bio ste publication 2656</title>
-      <link>https://www.anap.fr/s/article/pharma-bio-ste-publication-2656</link>
-      <description>Source : ANAP - Actualités</description>
-      <guid isPermaLink="false">72c406fa95a82ab2196176f34ab05cc49b00db8995e68afa242ee790a473032e</guid>
-      <pubDate>Tue, 08 Dec 2026 09:30:07 +0000</pubDate>
-    </item>
-    <item>
-      <title>Pharma bio ste publication 2650</title>
-      <link>https://www.anap.fr/s/article/pharma-bio-ste-publication-2650</link>
-      <description>Source : ANAP - Actualités</description>
-      <guid isPermaLink="false">9d593b888563e9a155cb09f588e7a7914ba422998ebc0c0669541af5d2f711ba</guid>
-      <pubDate>Tue, 08 Dec 2026 09:28:56 +0000</pubDate>
     </item>
     <item>
       <title>Caractériser les cours d’eau en têtes de bassin versant pour améliorer leur préservation et leur restauration</title>
@@ -556,6 +696,13 @@
       <pubDate>Mon, 07 Dec 2026 13:11:12 +0000</pubDate>
     </item>
     <item>
+      <title>Pouponnières : un décret fixe les normes des locaux accueillant les tout-petits de l'ASE</title>
+      <link>https://www.enfancejeunesseinfos.fr/pouponnieres-un-decret-fixe-les-normes-des-locaux-accueillant-les-tout-petits-de-lase/</link>
+      <description>Un décret publié au Journal officiel le 5 décembre oblige les pouponnières de l'aide sociale à l'enfance (ASE) à revoir leurs locaux. Ses exigences vont bien au-delà de l'aménagement des chambres.</description>
+      <guid isPermaLink="false">dd5b1310f4ba30223e2e5f8db94e3f3ddd4e7a36a34ac1bb1c7d44a5fa7979a3</guid>
+      <pubDate>Mon, 07 Dec 2026 13:06:39 +0000</pubDate>
+    </item>
+    <item>
       <title>Utilisation des fonds AGFPN rapport annuel 2025</title>
       <link>https://www.adn-tourisme.fr/utilisation-des-fonds-agfpn-rapport-annuel-2025/</link>
       <description>Conformément aux dispositions de l’article L. 2135-16 du Code du travail, les organisations syndicales de salariés et les organisations professionnelles d’employeurs bénéficiant de financements du Fonds paritaire national pour le dialogue social sont tenues d’établir et de rendre public un rapport annuel détaillant l’utilisation des crédits perçus.</description>
@@ -575,6 +722,13 @@
       <description>Philippe Diallo a tenu ce dimanche 6 novembre à Belfast son premier discours de candidat à la présidence de la Fifa devant les dirigeants de fédérations européennes, promettant un « vrai changement» et chargeant, sans le nommer, son adversaire, le sortant Gianni...</description>
       <guid isPermaLink="false">631ce6f8201fd4db306bebdb4e55ab257bc9fbe1c4a4062ce73f46668f98b06b</guid>
       <pubDate>Mon, 07 Dec 2026 11:02:34 +0000</pubDate>
+    </item>
+    <item>
+      <title>Assistants familiaux : le Conseil d'État précise quand suspendre l'agrément « en cas d'urgence »</title>
+      <link>https://www.enfancejeunesseinfos.fr/assistants-familiaux-le-conseil-detat-precise-quand-suspendre-lagrement-en-cas-durgence/</link>
+      <description>Soupçons de maltraitance, signalements… Avant de suspendre l'agrément d'un assistant familial, l'administration doit-elle vérifier elle-même les faits ? Le Conseil d'État vient de répondre, en précisant les obligations des départements.</description>
+      <guid isPermaLink="false">7f4d0e9285a0c9dbdb41ce626f0b1288226b072b0b1caa633167aae916659e8e</guid>
+      <pubDate>Mon, 07 Dec 2026 10:30:30 +0000</pubDate>
     </item>
     <item>
       <title>Communautés professionnelles territoriales de santé : changer de modèle pour en améliorer l’impact</title>
@@ -787,20 +941,6 @@
       <pubDate>Fri, 04 Dec 2026 16:23:36 +0000</pubDate>
     </item>
     <item>
-      <title>Objectif 80 % de chirurgie ambulatoire : les clés pour accélérer</title>
-      <link>https://www.anap.fr/s/article/ressources-production-chirurgie-ambulatoire</link>
-      <description>Pour aider les professionnels des établissements de santé à augmenter leur taux de chirurgie ambulatoire, la Société Française d'Anesthésie-Réanimation (SFAR), l'Association Française de Chirurgie Ambulatoire (AFCA) et l'Agence nationale de la performance sanitaire et médico-sociale (Anap) ont mis en place un guide et des outils pratique.</description>
-      <guid isPermaLink="false">6cbf9c149a0a60e28f01d50f4900d8792acb3f04459c8ce5c2c190ca64f0cc5f</guid>
-      <pubDate>Fri, 04 Dec 2026 16:17:51 +0000</pubDate>
-    </item>
-    <item>
-      <title>CPOM-PH : une trame recentrée sur la transformation de l'offre</title>
-      <link>https://www.anap.fr/s/article/cpom-ph</link>
-      <description>L'Anap met à disposition une nouvelle trame de CPOM (contrat pluriannuel d'objectifs et de moyens) pour le secteur des personnes handicapées de tout âge. Elle simplifie et harmonise la contractualisation entre autorités et organismes gestionnaires, et recentre le contrat sur la transformation de l'offre.</description>
-      <guid isPermaLink="false">01b988205bda8769ef3d2e4bb753f6f092e8260072b71055e4d6f19ce8dc6caa</guid>
-      <pubDate>Fri, 04 Dec 2026 13:28:15 +0000</pubDate>
-    </item>
-    <item>
       <title>Jiu-jitsu : La combattante guyanaise Aurélie Le Vern reprend sa ceinture à l'UFC BJJ et la ramène en Guyane</title>
       <link>https://outremers360.com/bassin-atlantique-appli/jiu-jitsu-la-combattante-guyanaise-aurelie-le-vern-reprend-sa-ceinture-a-lufc-bjj-et-la-ramene-en-guyane</link>
       <description>La combattante du club Six Blades de Rémire-Montjoly est redevenue championne du monde des poids plume de l'UFC BJJ. Dans la nuit de jeudi à vendredi, à Las Vegas, elle a battu la Canadienne Brianna Ste-Marie. Détails avec notre partenaire Radio Télé Péyi Guyane.Aurélie...</description>
@@ -906,34 +1046,6 @@
       <pubDate>Thu, 03 Dec 2026 14:36:26 +0000</pubDate>
     </item>
     <item>
-      <title>Blocs chirurgicaux : 3 jours pour gagner du temps opératoire</title>
-      <link>https://www.anap.fr/s/article/blocs-chirurgicaux-3-jours-pour-gagner-du-temps-operatoire</link>
-      <description>Une opportunité unique d’améliorer l’organisation et la performance de vos blocs. Bénéficiez d’un accompagnement par des experts et repartez avec des leviers opérationnels pour optimiser votre activité et fidéliser vos équipes.</description>
-      <guid isPermaLink="false">21dcf84394b7c950cbd009572ed422d1b84c010dc539aa0670e1604b60a7f451</guid>
-      <pubDate>Thu, 03 Dec 2026 14:34:18 +0000</pubDate>
-    </item>
-    <item>
-      <title>Le RDV des SAD : vous accompagner dans la mise en œuvre de la réforme</title>
-      <link>https://www.anap.fr/s/article/le-rdv-des-sad-vous-accompagner-dans-la-mise-en-oeuvre-de-la-reforme</link>
-      <description>Vous êtes concernés par la réforme des services autonomie à domicile (SAD) ? Inscrivez-vous pour découvrir des retours d’expériences inspirants et échanger entre pairs.</description>
-      <guid isPermaLink="false">15c46409025b5d50edf87c5eb7cd0c8ee0f1d98210195a45888cd22ed0857bab</guid>
-      <pubDate>Thu, 03 Dec 2026 13:36:30 +0000</pubDate>
-    </item>
-    <item>
-      <title>Achats hospitaliers et médico-sociaux : l'Anap lance la « Centrale des Centrales »</title>
-      <link>https://www.anap.fr/s/article/achats-hospitaliers-et-medico-sociaux-l-anap-lance-la-centrale-des--centrales</link>
-      <description>Vous cherchez une centrale d'achat pour votre établissement ? L'Anap lance « La Centrale des Centrales », un portail qui rassemble les offres de 20 centrales d'achat publiques et privées, nationales et régionales. Vous pouvez désormais comparer les offres, repérer les solutions proches de chez vous et choisir en toute connaissance de cause. Deux fiches pratiques vous aident aussi à construire votre stratégie de mutualisation.</description>
-      <guid isPermaLink="false">ef530f2f263a53ae161dc4e03403ea7bfca44e7edb9f0b0c4e13fb56d88dd8a7</guid>
-      <pubDate>Thu, 03 Dec 2026 13:03:17 +0000</pubDate>
-    </item>
-    <item>
-      <title>La Centrale des Centrales : 20 centrales d’achats réunies dans un portail unique</title>
-      <link>https://www.anap.fr/s/article/centrale-des-centrales-achats</link>
-      <description>Mutualiser ses achats, c’est de l’argent gagné. Pour la première fois, La Centrale des Centrales réunit au même endroit les offres de 20 centrales d’achats nationales et régionales. Deux fiches pratiques l’accompagnent pour passer du repérage des offres à une véritable stratégie de mutualisation.</description>
-      <guid isPermaLink="false">9d7285b6c2d15d27be26a7a64056968c2ae08e9e7cfca4b0201ba4119ee17a33</guid>
-      <pubDate>Thu, 03 Dec 2026 13:02:02 +0000</pubDate>
-    </item>
-    <item>
       <title>Signature du contrat d’objectifs et de moyens 2027-2029 de l’AFD : un nouveau cap pour la banque publique d’investissement solidaire et stratégique de la France</title>
       <link>https://outremers360.com/bassin-atlantique-appli/signature-du-contrat-dobjectifs-et-de-moyens-2027-2029-de-lafd-un-nouveau-cap-pour-la-banque-publique-dinvestissement-solidaire-et-strategique-de-la-france</link>
       <description>Jean-Noël Barrot, ministre de l’Europe et des Affaires étrangères, Naïma Moutchou, ministre des Outre-mer, et Christophe Lecourtier, directeur général du groupe Agence française de développement (AFD), ont signé ce mardi 1er décembre, au Quai d’Orsay, le nouveau...</description>
@@ -955,60 +1067,11 @@
       <pubDate>Thu, 03 Dec 2026 11:05:59 +0000</pubDate>
     </item>
     <item>
-      <title>Notes sur le prix des travaux pour les établissements pour personnes en situation de handicap</title>
-      <link>https://www.anap.fr/s/article/Note-prix-travaux-etablissements-handicap</link>
-      <description>Découvrez la deuxième note de conjoncture économique dédiée aux projets immobiliers d’établissements prenant en charge des personnes en situation de handicap.</description>
-      <guid isPermaLink="false">46d88eeffecb43686453482942decaa0b1d5e1f02a17b8489a9f0375de2b9a67</guid>
-      <pubDate>Thu, 03 Dec 2026 10:54:22 +0000</pubDate>
-    </item>
-    <item>
-      <title>Polynésie : Le gouvernement local accorde 1 milliard de Fcfp de défiscalisation pour un hôtel 4 étoiles à Raiatea</title>
-      <link>https://outremers360.com/bassin-pacifique-appli/polynesie-le-gouvernement-local-accorde-1-milliard-de-fcfp-de-defiscalisation-pour-un-hotel-4-etoiles-a-raiatea</link>
-      <description>Un resort « éco-responsable » de 60 clés -55 chambre sur trois niveaux et 5 villas individuelles-, doté d’un spa, d’un restaurant et d’un centre immersive dédié à la biologie marine, doit s’installer en bord de lagon, à l’entrée Ouest de Uturoa,...</description>
-      <guid isPermaLink="false">78e10b19cc70363444c1aedcfdea9555e20ffe21a7117652b110b0632cacf612</guid>
-      <pubDate>Thu, 03 Dec 2026 10:40:20 +0000</pubDate>
-    </item>
-    <item>
-      <title>L’écrivain haïtien Louis Philippe Dalembert, auteur d’expression française et créole internationalement reconnu, élu juré du Prix Goncourt</title>
-      <link>https://outremers360.com/bassin-atlantique-appli/lecrivain-haitien-louis-philippe-dalembert-auteur-dexpression-francaise-et-creole-internationalement-reconnu-elu-jure-du-prix-goncourt</link>
-      <description>L’Académie Goncourt vient d’élire, à l’unanimité, l’écrivain haïtien Louis-Philippe Dalembert membre du Prix Goncourt. Poète, essayiste, romancier, nouvelliste et journaliste, auteur francophone internationalement reconnu, le lauréat du Prix Goncourt de la poésie...</description>
-      <guid isPermaLink="false">cc5fbba68373f5cf0f5646629bca7b3151b465b9f2a27a447a0ab050fc66b71c</guid>
-      <pubDate>Thu, 03 Dec 2026 10:21:37 +0000</pubDate>
-    </item>
-    <item>
-      <title>Cyberattaque au CHU de Guadeloupe : la chimiothérapie de nouveau suspendue</title>
-      <link>https://outremers360.com/bassin-atlantique-appli/cyberattaque-au-chu-de-guadeloupe-la-chimiotherapie-de-nouveau-suspendue</link>
-      <description>La chirurgie reprend progressivement et les consultations sont maintenues. La chimiothérapie a toutefois été interrompue de nouveau et la radiothérapie reste suspendue. Un sujet de notre partenaire RCI Guadeloupe. Le CHU de la Guadeloupe et l’Agence régionale de...</description>
-      <guid isPermaLink="false">fcf22d2e14ec048689d5ea5e42dbf92c9c8b2c040d7b6b991b94054a8cae5803</guid>
-      <pubDate>Thu, 03 Dec 2026 10:16:55 +0000</pubDate>
-    </item>
-    <item>
-      <title>À Mayotte, policiers et gendarmes mobilisés pour « insécuriser les délinquants »</title>
-      <link>https://outremers360.com/bassin-indien-appli/a-mayotte-policiers-et-gendarmes-mobilises-pour-insecuriser-les-delinquants</link>
-      <description>Deux grenades lacrymogènes retentissent dans les hauteurs de Tsoundzou 1, à Mayotte. Alors que plusieurs affrontements entre bandes rivales ont récemment eu lieu dans ce village de Mamoudzou, 115 policiers et gendarmes sont en pleine opération de lutte contre la délinquance...</description>
-      <guid isPermaLink="false">2c722d15442c4a9623e896aaba2acb8ac2b9c360633b5f1ebf0aff4e09c1facb</guid>
-      <pubDate>Thu, 03 Dec 2026 09:25:33 +0000</pubDate>
-    </item>
-    <item>
-      <title>Pensées Prospectives #11 - La lumière du jour</title>
-      <link>https://www.anap.fr/s/article/pensees-prospectives-11-la-lumiere-du-jour</link>
-      <description>Dédiés aux différents volets de la performance, pour accompagner la transformation des établissements sanitaires et médico-sociales.</description>
-      <guid isPermaLink="false">7a2098083406569d7231b80f627ab740e34bb1d03631f8dd019fc3b9989ce89f</guid>
-      <pubDate>Thu, 03 Dec 2026 09:22:19 +0000</pubDate>
-    </item>
-    <item>
       <title>Free parties : la pénalisation d’un mouvement culturel</title>
       <link>https://www.observatoire-culture.net/free-parties-penalisation-mouvement-culturel/</link>
       <description>Malgré leur reconnaissance officielle comme pratique culturelle, les free parties font l’objet d’un cadre législatif strict et répressif. La loi RIPOST adoptée en 2026 alourdit notamment les sanctions contre les organisateur·ice·s et les participant·e·s. Une pénalisation qui fragilise tout un mouvement culturel porteur d’un modèle d’autogestion, de transmission et d’émancipation, situé hors des normes marchandes et institutionnelles.</description>
       <guid isPermaLink="false">55f4b2444d9b5e88d357d4d607c50034dc91165efbfe350c97fa0abeddcbc000</guid>
       <pubDate>Thu, 03 Dec 2026 09:21:34 +0000</pubDate>
-    </item>
-    <item>
-      <title>Présidentielle 2027 : En Guadeloupe, Jordan Bardella fait campagne sur l'eau, la vie chère et l'insécurité</title>
-      <link>https://outremers360.com/bassin-atlantique-appli/presidentielle-2027-en-guadeloupe-jordan-bardella-fait-campagne-sur-leau-la-vie-chere-et-linsecurite</link>
-      <description>Le président du Rassemblement national, Jordan Bardella, a défendu mercredi soir la candidature de Marine Le Pen lors d'un déplacement en Guadeloupe, après la Martinique, en promettant des mesures sur l'eau ou encore la vie chère dans le département ultramarin. Aux...</description>
-      <guid isPermaLink="false">4a8a4ecd2d612466f0a3c7d44115e6b6deeb899e8d11cabedb4291730a1f8233</guid>
-      <pubDate>Thu, 03 Dec 2026 08:51:32 +0000</pubDate>
     </item>
     <item>
       <title>Piscines publiques : économiser l'eau et l'énergie - Guide pratique pour réduire les consommations et maîtriser les coûts</title>
@@ -1023,20 +1086,6 @@
       <description>Le bois, première énergie renouvelable en France, allie avantages économiques (coût réduit, emplois locaux) et écologiques (réduction des énergies fossiles), mais son exploitation et sa combustion soulèvent des défis majeurs : préservation des forêts fragilisées par le climat et réduction des particules fines. Cette note synthétique, rédigée par l'ADEME et Atmo Auvergne-Rhône-Alpes, apporte un éclairage partagé sur les conditions nécessaires pour développer le bois énergie de manière cohérente avec les enjeux de gestion durable des forêts, de décarbonation et d'amélioration de la qualité de l'air. Elle révèle des solutions concrètes pour agir : accélérer le remplacement des appareils anciens, privilégier les chaufferies collectives équipées de filtres, et adopter des bonnes pratiques (bois sec, allumage par le haut), tout en optimisant la gestion forestière pour garantir une ressource durable. Une lecture essentielle pour les décideurs publics et les acteurs locaux, qui montre comment concilier transition énergétique, santé publique et souveraineté.</description>
       <guid isPermaLink="false">774c6bd9f369cc5621a8b5a2c053c985157f1013be5a26896373fcd032eb946d</guid>
       <pubDate>Wed, 02 Dec 2026 23:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Réaliser un diagnostic QVT</title>
-      <link>https://www.anap.fr/s/article/rse-publication-2135</link>
-      <description>Cette fiche a été réalisée à l'occasion du Cercle Solutions Durable du 19 septembre 2017 à partir des échanges sur le thème de la Qualité de vie au travail. L'objectif est d'évaluer le niveau de QVT pour identifier les axes prioritaires d'amélioration.</description>
-      <guid isPermaLink="false">b5e9490eebfb009c13850fc60e8ffe3250cea5dc9abb1d999237a9d7075abe39</guid>
-      <pubDate>Wed, 02 Dec 2026 17:03:09 +0000</pubDate>
-    </item>
-    <item>
-      <title>Autodiagnostic des consultations externes</title>
-      <link>https://www.anap.fr/s/article/consultation-secretariat-publication-2070</link>
-      <description>Cet autodiagnostic permet de réaliser un diagnostic qualitatif de votre organisation et du fonctionnement de votre service. Vous pourrez identifier vos points forts et vos axes d'amélioration, vous situer par rapport aux bonnes pratiques organisationnelles et passer à l'action.</description>
-      <guid isPermaLink="false">9557b5a4c56040e6b4e5b3b48c847938cd47a9a97d4427555a9bbfdaf887cbcb</guid>
-      <pubDate>Wed, 02 Dec 2026 16:57:32 +0000</pubDate>
     </item>
     <item>
       <title>Contrôle de GIE Imagerie médicale de l'IHU de Strasbourg</title>
@@ -1851,10 +1900,10 @@
       <pubDate>Thu, 12 Nov 2026 08:58:49 +0000</pubDate>
     </item>
     <item>
-      <title>LA STRATÉGIE ÉNERGÉTIQUE DES BIG TECH ÉTATS-UNIENNES</title>
+      <title>La stratégie énergétique des BIG TECH états-uniennes</title>
       <link>https://librairie.ademe.fr/societe-et-politiques-publiques/9763-la-strategie-energetique-des-big-tech-etats-uniennes.html</link>
       <description>La révolution de l’IA est en train de modifier profondément les équilibres entre numérique et énergie. Longtemps considérées comme de simples consommatrices d’électricité, les grandes entreprises technologiques états-uniennes (Google, Microsoft, Amazon, Meta, xAI ou encore OpenAI) font désormais face à une contrainte stratégique nouvelle : garantir l’accès à des volumes croissants d’électricité pour soutenir le développement de leurs infrastructures numériques et de leurs capacités d’IA. Au-delà de la seule question de l'approvisionnement électrique des centres de données, ce rapport s'interroge sur la transformation du rôle des grandes entreprises technologiques au sein des systèmes énergétiques. L’un des enseignements majeurs de cette étude est que l’influence des Big Tech dépasse désormais le seul marché de la production énergétique. Elles occupent une place croissante dans la maîtrise des smarts grids et de la flexibilité : prévision et réduction de la demande, optimisation des réseaux, gestion de ressources énergétiques distribuées, plateformes énergétiques et outils de planification. Ces entreprises se positionnent également de manière croissante sur les marchés de l’électricité, pour ajuster leur approvisionnement énergétique, mieux intégrer leurs centres de données au réseau électrique, et potentiellement à terme dégager des revenus de cette activité</description>
-      <guid isPermaLink="false">e0d6d39020a9733b3b4c4d0bdbb864076795b207adab3469035b1484a81ab4a8</guid>
+      <guid isPermaLink="false">ab15453d643ace0ad96b1ce35b0cd5e53d6c0b4ab44218fb6a0e6996ca444dbe</guid>
       <pubDate>Wed, 11 Nov 2026 23:00:00 +0000</pubDate>
     </item>
     <item>
