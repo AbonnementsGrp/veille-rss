@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-10T03:08:12.164779+00:00",
+  "generated_at": "2026-12-10T18:19:26.993179+00:00",
   "sites_total": 17,
-  "sites_ok": 16,
-  "sites_error": 1,
+  "sites_ok": 17,
+  "sites_error": 0,
   "sites_warning": 1,
-  "new_items": 69,
-  "merged_items": 539,
+  "new_items": 68,
+  "merged_items": 545,
   "themes": [
     "ANTIGUA",
     "Club RCB",
@@ -95,7 +95,7 @@
       "render": false,
       "status": "ok",
       "method": "flux officiel",
-      "items": 15,
+      "items": 16,
       "feed": "office-fran-ais-de-la-biodiversit.xml",
       "source_feed": "https://ofb.gouv.fr/rss.xml",
       "warnings": []
@@ -109,7 +109,7 @@
       "render": false,
       "status": "ok",
       "method": "flux détecté",
-      "items": 11,
+      "items": 12,
       "feed": "observatoire-culture.xml",
       "source_feed": "https://www.observatoire-culture.net/feed/",
       "warnings": []
@@ -137,7 +137,7 @@
       "render": false,
       "status": "ok",
       "method": "flux officiel",
-      "items": 35,
+      "items": 37,
       "feed": "localtis-jeunesse-education-formation.xml",
       "source_feed": "https://www.banquedesterritoires.fr/flux/jeunesse-education-et-formation/localtis.xml",
       "warnings": []
@@ -151,7 +151,7 @@
       "render": false,
       "status": "ok",
       "method": "flux détecté",
-      "items": 26,
+      "items": 27,
       "feed": "pros-petite-enfance.xml",
       "source_feed": "https://www.lesprosdelapetiteenfance.fr/actualites/feed/",
       "warnings": []
@@ -195,7 +195,7 @@
       "render": true,
       "status": "ok",
       "method": "plan de site",
-      "items": 60,
+      "items": 59,
       "feed": "anap.xml",
       "source_feed": "",
       "warnings": []
@@ -221,11 +221,10 @@
       "url": "https://igas.gouv.fr/actualites",
       "feed_categories": [],
       "render": false,
-      "status": "error",
-      "method": "historique conservé",
-      "items": 43,
+      "status": "ok",
+      "method": "flux officiel",
+      "items": 44,
       "feed": "igas.xml",
-      "error": "503 Server Error: Service Unavailable for url: https://igas.gouv.fr/actualites",
       "source_feed": "https://igas.gouv.fr/rss.xml",
       "warnings": []
     },
@@ -242,7 +241,7 @@
       "feed": "localtis-publics-fragiles.xml",
       "source_feed": "https://www.banquedesterritoires.fr/flux/publics-fragiles/localtis.xml",
       "warnings": [
-        "rien de neuf depuis 979 jours (seuil : 60)"
+        "rien de neuf depuis 980 jours (seuil : 60)"
       ]
     },
     {

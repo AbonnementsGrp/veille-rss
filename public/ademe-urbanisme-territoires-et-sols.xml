@@ -8,7 +8,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>fr</language>
-    <lastBuildDate>Sun, 06 Dec 2026 23:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 23:00:00 +0000</lastBuildDate>
+    <item>
+      <title>TRANSfert sol-plante des polluants et estimation de l'exposition des Populations en Agriculture Urbaine</title>
+      <link>https://librairie.ademe.fr/urbanisme-territoires-et-sols/9838-transfert-sol-plante-des-polluants-et-estimation-de-l-exposition-des-populations-en-agriculture-urbaine.html</link>
+      <description>Le projet TRANSPAU s’inscrit dans le développement de l’agriculture urbaine sur des sols potentiellement contaminés, soulevant des enjeux sanitaires liés au transfert des polluants vers les plantes et à l’exposition des populations. Il vise à améliorer l’évaluation des risques en caractérisant les transferts sol-plante des ETM et des HAP, en intégrant la bioaccessibilité orale et les principales voies d’exposition (ingestion de particules de sol et de légumes). L’étude de dix sites franciliens met en évidence une contamination généralisée des sols, avec des dépassements fréquents des valeurs de référence. Les végétaux présentent peu de dépassements réglementaires pour Pb et Cd, mais des niveaux élevés pour certains éléments. Les transferts varient selon les cultures et les propriétés des sols. L’EQRS montre des risques acceptables pour cinq des sites pour les adultes et 4 des sites pour les enfants et inacceptables pour cinq des sites pour les adultes et 6 des sites pour les enfants. Les risques sont principalement liés au plomb et au chrome, les enfants étant les plus exposés. L’intégration de la bioaccessibilité en lien avec l’ingestion de sol améliore l’estimation des risques. Les résultats soulignent la nécessité d’adapter les pratiques pour limiter les risques, d’intégrer la bioaccessibilité des ETM mesurée dans les sols dans les évaluations et d’actualiser les référentiels pour sécuriser l’agriculture urbaine.</description>
+      <guid isPermaLink="false">752ca0ca9e271496ab6f10356fef484eef194d0887449d6e9214501559defd86</guid>
+      <pubDate>Wed, 09 Dec 2026 23:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Le Programme Territoire Engagé Transition Écologique</title>
       <link>https://librairie.ademe.fr/air/9822-le-programme-territoire-engage-transition-ecologique.html</link>
@@ -52,17 +59,17 @@
       <pubDate>Mon, 16 Nov 2026 23:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Sols : Comprendre et Agir</title>
-      <link>https://librairie.ademe.fr/urbanisme-territoires-et-sols/9764-sols-comprendre-et-agir.html</link>
-      <description>Infographie sur les sols qui répond aux 3 questions suivantes : Que constate t-on ? Pourquoi agir ? Comment agir ?</description>
-      <guid isPermaLink="false">68e3212775a3996ddd261bda3fbc3bf7d2b62c0193376e127b99b364dc92ad5d</guid>
-      <pubDate>Wed, 11 Nov 2026 23:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Le ZAN, exutoire d'une crise structurelle de l'aménagement ?</title>
       <link>https://librairie.ademe.fr/urbanisme-territoires-et-sols/9762-le-zan-exutoire-d-une-crise-structurelle-de-l-amenagement-.html</link>
       <description>Ce projet de recherche vise à analyser l’intégration de l’objectif « Zéro Artificialisation Nette » (ZAN) dans les politiques de planification et d’urbanisme des territoires ruraux « ordinaires » et touristiques. À partir d’une analyse pluridisciplinaire (droit, urbanisme, sociologie politique et économie), ce projet offre l’opportunité d’étudier les conditions concrètes de mise en œuvre de cette nouvelle trajectoire de lutte contre la consommation d’espaces naturels, agricoles et forestiers, les tensions qu’elle suscite et les transformations qu’elle produit dans les pratiques locales de planification. Alors que le ZAN suscite de fortes controverses, cette recherche cherche à dépasser les lectures opposant simplement contrainte nationale et libre administration territoriale, en analysant concrètement la manière dont les acteurs territoriaux s’approprient, négocient et traduisent cette nouvelle exigence écologique dans leurs pratiques.</description>
       <guid isPermaLink="false">18b2c1197228697a0780f92ce9e5ac8c3d68c4e232a5882f50104d166c20d18d</guid>
+      <pubDate>Wed, 11 Nov 2026 23:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Sols : Comprendre et Agir</title>
+      <link>https://librairie.ademe.fr/urbanisme-territoires-et-sols/9764-sols-comprendre-et-agir.html</link>
+      <description>Infographie sur les sols qui répond aux 3 questions suivantes : Que constate t-on ? Pourquoi agir ? Comment agir ?</description>
+      <guid isPermaLink="false">68e3212775a3996ddd261bda3fbc3bf7d2b62c0193376e127b99b364dc92ad5d</guid>
       <pubDate>Wed, 11 Nov 2026 23:00:00 +0000</pubDate>
     </item>
     <item>
@@ -276,17 +283,17 @@
       <pubDate>Sun, 21 Jun 2026 22:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>Avis de l'ADEME : Agir pour rafraîchir durablement nos villes et villages</title>
-      <link>https://librairie.ademe.fr/urbanisme-territoires-et-sols/9422-avis-de-l-ademe-agir-pour-rafraichir-durablement-nos-villes-et-villages.html</link>
-      <description>L’intensification des conséquences du changement climatique, et en particulier celles liées à la surchauffe urbaine, impose une mutation structurelle et profonde de nos modèles d'aménagement. Le rafraîchissement urbain, au-delà du confort, s’inscrit dans la nécessité de préserver la santé des populations et d’anticiper les actions d’atténuation et d’adaptation au changement climatique pour les années à venir. L’avis de l’ADEME se décline en six messages clés pour guider l’action publique, prévenir les investissements inadaptés et faire évoluer durablement les stratégies d’adaptation pour préserver nos cadres de vie.</description>
-      <guid isPermaLink="false">b2bcfcb43081c1af1e52a7ab6e7d56df6d9b0ec6dc655e3bc53f2e29b204c638</guid>
-      <pubDate>Wed, 17 Jun 2026 22:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>QUAntification des incertitudes et Sensibilité des modèles de Prédiction d'Epuisement des Zones sources</title>
       <link>https://librairie.ademe.fr/urbanisme-territoires-et-sols/9424-quantification-des-incertitudes-et-sensibilite-des-modeles-de-prediction-d-epuisement-des-zones-sources.html</link>
       <description>Dans le domaine des Sites et Sols Pollués (SSP), dans le cadre de Plans de gestion (PG) et de Plans de conception des travaux (PCT), les modèles numériques de prédiction de l’évolution des zones sources de pollution situées dans les matrices de sols sont utiles pour disposer d’éléments techniques pour le choix et le dimensionnement des solutions de gestion (estimation de l’efficacité, durées et coûts de traitement nécessaires pour alimenter le bilan coûts/avantages, …). La modélisation numérique est un outil puissant, capable de tenir compte de l’hétérogénéité des milieux (par exemple une nappe d’eau souterraine influencée par de multiples pompages, drains ou parois étanches) et de la complexité des processus quand les méthodes empiriques ou analytiques sont limitées. A ce jour, les modèles numériques ne sont pas toujours utilisés dans les études commerciales pour plusieurs raisons : temps de réalisation et complexité de mise en oeuvre importants, incertitudes sur les résultats insuffisamment maîtrisées, déficit de caractérisation des paramètres. Dans ce contexte, le projet QUASPER vise à faciliter et à sécuriser la réalisation des études de modélisation du devenir des sources de pollution. Pour cela, plusieurs axes de travail ont été adoptés : l’amélioration de la compréhension des paramètres clés qui pilotent l’évolution des zones sources de pollution ; l’identification des situations dans lesquelles une simplification de la modélisation est possible et ; la quantification systématique des incertitudes sur les résultats de modélisation.</description>
       <guid isPermaLink="false">b517f0d17a08f495f780a5961e5cb842b445570b56a342f67777ac5834b56cf5</guid>
+      <pubDate>Wed, 17 Jun 2026 22:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Avis de l'ADEME : Agir pour rafraîchir durablement nos villes et villages</title>
+      <link>https://librairie.ademe.fr/urbanisme-territoires-et-sols/9422-avis-de-l-ademe-agir-pour-rafraichir-durablement-nos-villes-et-villages.html</link>
+      <description>L’intensification des conséquences du changement climatique, et en particulier celles liées à la surchauffe urbaine, impose une mutation structurelle et profonde de nos modèles d'aménagement. Le rafraîchissement urbain, au-delà du confort, s’inscrit dans la nécessité de préserver la santé des populations et d’anticiper les actions d’atténuation et d’adaptation au changement climatique pour les années à venir. L’avis de l’ADEME se décline en six messages clés pour guider l’action publique, prévenir les investissements inadaptés et faire évoluer durablement les stratégies d’adaptation pour préserver nos cadres de vie.</description>
+      <guid isPermaLink="false">b2bcfcb43081c1af1e52a7ab6e7d56df6d9b0ec6dc655e3bc53f2e29b204c638</guid>
       <pubDate>Wed, 17 Jun 2026 22:00:00 +0000</pubDate>
     </item>
     <item>
@@ -395,10 +402,10 @@
       <pubDate>Sun, 22 Mar 2026 23:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>SAFE RGA - Solutions innovantes d'Adaptation du bâti exposé à la sécheresse Face à l'Expansion du phénomène de RGA</title>
-      <link>https://librairie.ademe.fr/urbanisme-territoires-et-sols/9164-safe-rga-solutions-innovantes-d-adaptation-du-bati-expose-a-la-secheresse-face-a-l-expansion-du-phenomene-de-rga.html</link>
-      <description>Le projet vise à développer de nouvelles solutions innovantes pour l’adaptation des maisons exposées au RGA face au sécheresses de plus en plus intenses, longues et récurrentes sous l’effet du changement climatique.</description>
-      <guid isPermaLink="false">c5cb24f6c167460ce14f2cb8662ed21cd8da77b1fe2b7fcfef98c4310c5ff682</guid>
+      <title>REMED RGA - Développement d'outil d'aide à la décision pour choisir les meilleures solutions de prévention/remédiation du RGA</title>
+      <link>https://librairie.ademe.fr/urbanisme-territoires-et-sols/9163-remed-rga-developpement-d-outil-d-aide-a-la-decision-pour-choisir-les-meilleures-solutions-de-prevention-remediation-du-rga.html</link>
+      <description>Le projet a pour objectif de réduire les dégradations sur les constructions avec des structures/fondations vieillissantes et une multiplication/intensification des sollicitations liées aux variations hydriques du sol support.</description>
+      <guid isPermaLink="false">50cb2944efaa57fa8b58d41eaa558b5b1fc8b48aeb66edeecdfebd7b71fa9c9a</guid>
       <pubDate>Thu, 19 Mar 2026 23:00:00 +0000</pubDate>
     </item>
     <item>
@@ -420,13 +427,6 @@
       <link>https://librairie.ademe.fr/urbanisme-territoires-et-sols/9160-initiative-secheresse-creer-un-laboratoire-afin-de-mesurer-l-efficacite-de-solutions-prevention-remediation-des-sinistres-rga.html</link>
       <description>Le projet vise à tester et mesurer l’efficacité in situ de l’ensemble des solutions de prévention et remédiation des sinistres RGA à destination des particuliers, à en définir les conditions optimales de mise en œuvre ainsi que la capacité d’industrialisation.</description>
       <guid isPermaLink="false">462fd2934ea5338b6ad1c3387cebc04d609c84f22c20655b39ad922330f5eae8</guid>
-      <pubDate>Thu, 19 Mar 2026 23:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>IRGAK - Développement d'une solution reposant sur l'inhibition du RGA par fixation d'ions potassium</title>
-      <link>https://librairie.ademe.fr/urbanisme-territoires-et-sols/9161-irgak-developpement-d-une-solution-reposant-sur-l-inhibition-du-rga-par-fixation-d-ions-potassium.html</link>
-      <description>L’objectif du projet est le développement d’une solution de traitement de sol à base d’eau et sulfate de potassium dissous, une source de potassium disponible, peu coûteuse, utilisée comme fertilisant en agriculture biologique.</description>
-      <guid isPermaLink="false">3fd2cb1c8b0ea051b468aff568403c675b57c43e047292e42ae956b8f8a7f209</guid>
       <pubDate>Thu, 19 Mar 2026 23:00:00 +0000</pubDate>
     </item>
   </channel>
