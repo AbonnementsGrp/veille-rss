@@ -8,7 +8,21 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>fr</language>
-    <lastBuildDate>Wed, 09 Dec 2026 17:13:05 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 15:30:14 +0000</lastBuildDate>
+    <item>
+      <title>Webconférence Finances - Trésorerie : Libérer du cash sans attendre l’équilibre</title>
+      <link>https://www.anap.fr/s/article/webconference-finances-tresorerie-liberer-du-cash-sans-attendre-l-equilibre</link>
+      <description>Facturation, recouvrement, stocks, dettes : la webconférence Anap le 27 janvier à 13h pour libérer le cash de votre bilan. Inscrivez-vous !</description>
+      <guid isPermaLink="false">ead535b539e9b2f60744854d49cbe9baf6e1695a759778fcf7e1ef07928e7c00</guid>
+      <pubDate>Thu, 10 Dec 2026 15:30:14 +0000</pubDate>
+    </item>
+    <item>
+      <title>Admission-Facturation-Recouvrement : des leviers pour sécuriser les recettes hospitalières</title>
+      <link>https://www.anap.fr/s/article/fiches-pratiques-afr</link>
+      <description>Fiabiliser les admissions, accélérer la facturation, améliorer le recouvrement : la performance de la chaîne Admission-Facturation-Recouvrement (AFR) conditionne directement la trésorerie des établissements de santé. Pour les aider à chaque étape, l'Anap propose des fiches pratiques courtes et opérationnelles. Chacune présente les prérequis, les actions à mettre en place et les indicateurs à suivre.</description>
+      <guid isPermaLink="false">863382c99e289609068a3fe8c5e3b0acc4a9608f161c69726a342fd4541e1603</guid>
+      <pubDate>Thu, 10 Dec 2026 11:13:38 +0000</pubDate>
+    </item>
     <item>
       <title>Expérience patient et usager : 4 piliers pour en faire un levier de performance</title>
       <link>https://www.anap.fr/s/article/experience-patient-et-usager-4-piliers-pour-en-faire-un-levier-de-performance</link>
@@ -113,13 +127,6 @@
       <description>Le guide des coopérations territoriales, co-édité par l'Anap et la DGOS, a pour objectif d'aider les établissements de santé et médico-sociaux et les Agences régionales de santé (ARS) dans le choix et la mise en œuvre de coopérations pour recomposer l'offre de soin au service d'une meilleure réponse aux besoins de ...</description>
       <guid isPermaLink="false">1c914f5a96fb06c118a0d4001a6ff658ce0b60f8d38595287f47563e923c6816</guid>
       <pubDate>Wed, 09 Dec 2026 16:52:45 +0000</pubDate>
-    </item>
-    <item>
-      <title>Webconférence Finances - Trésorerie : Libérer du cash sans attendre l’équilibre</title>
-      <link>https://www.anap.fr/s/article/webconference-finances-tresorerie-liberer-du-cash-sans-attendre-l-equilibre</link>
-      <description>Facturation, recouvrement, stocks, dettes : la webconférence Anap le 27 janvier à 13h pour libérer le cash de votre bilan. Inscrivez-vous !</description>
-      <guid isPermaLink="false">ead535b539e9b2f60744854d49cbe9baf6e1695a759778fcf7e1ef07928e7c00</guid>
-      <pubDate>Wed, 09 Dec 2026 16:48:41 +0000</pubDate>
     </item>
     <item>
       <title>Mettre en œuvre une démarche RSE : pourquoi et comment</title>
@@ -414,13 +421,6 @@
       <description>Le CHU de Tours a partagé la démarche de sa commission sur les sorties difficiles.</description>
       <guid isPermaLink="false">de426a59a94d548461dcf258faa5365f36f1c0ddf3dcdbc55643c0309d94f510</guid>
       <pubDate>Tue, 08 Dec 2026 10:15:21 +0000</pubDate>
-    </item>
-    <item>
-      <title>Architecture et urbanisation du SIH : kit d'outils</title>
-      <link>https://www.anap.fr/s/article/numerique-publication-280</link>
-      <description>Cette étude, élaborée par le GMSIH, propose une démarche d'urbanisation aux établissements de santé pour faciliter les prises de décision et les choix, notamment, de solutions informatiques. En complément, elle aide à définir un schéma directeur, ses priorités et son ordonnancement.</description>
-      <guid isPermaLink="false">442af49d2f2a0b6c3e0a5f5139c9d1a82cbeac67f2bb577f3897c60f034d4372</guid>
-      <pubDate>Tue, 08 Dec 2026 10:14:47 +0000</pubDate>
     </item>
   </channel>
 </rss>
