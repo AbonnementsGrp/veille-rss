@@ -8,7 +8,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>fr</language>
-    <lastBuildDate>Thu, 10 Dec 2026 14:37:13 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 12:16:42 +0000</lastBuildDate>
+    <item>
+      <title>Régions de France réintègre France compétences</title>
+      <link>https://www.banquedesterritoires.fr/regions-de-france-reintegre-france-competences</link>
+      <description>Régions de France regagne le conseil d’administration de France compétences après avoir obtenu de l’instance l’engagement de débattre du financement à long terme de l’alternance.</description>
+      <guid isPermaLink="false">04d8221ed479a647c1effd0e0349e41d12bc426591f8a220a137133f8731bd19</guid>
+      <pubDate>Fri, 11 Dec 2026 12:16:42 +0000</pubDate>
+    </item>
     <item>
       <title>Protection des enfants : validé par l'Assemblée, le projet de loi proche de la ligne d'arrivée</title>
       <link>https://www.banquedesterritoires.fr/protection-des-enfants-valide-par-lassemblee-le-projet-de-loi-proche-de-la-ligne-darrivee</link>
@@ -246,20 +253,6 @@
       <description>Selon un rapport de l'IGÉSR, les classes multiniveaux représentent déjà près de la moitié des classes en France et devraient devenir majoritaires avec la baisse démographique. L'inspection invite le ministère de l'Éducation nationale et les collectivités à penser cette forme scolaire encore institutionnellement invisible.</description>
       <guid isPermaLink="false">e9ae2296531d42172501b5c48aaa5612cb51d844b5d5fd5c6c106b0532b088f6</guid>
       <pubDate>Thu, 12 Nov 2026 12:36:50 +0000</pubDate>
-    </item>
-    <item>
-      <title>Quand l'origine sociale et géographique pèse sur la scolarité</title>
-      <link>https://www.banquedesterritoires.fr/quand-lorigine-sociale-et-geographique-pese-sur-la-scolarite</link>
-      <description>Les dernières statistiques de la Depp mettent en avant les facteurs socio-économiques et géographiques des résultats scolaires et de l'orientation des élèves... et démontrent que résultats et orientation ne vont pas toujours de pair.</description>
-      <guid isPermaLink="false">a3f8d29ccec474cec0f8d249acf4db4c6b197484846773cd6dbe28e999e616b4</guid>
-      <pubDate>Tue, 10 Nov 2026 14:49:46 +0000</pubDate>
-    </item>
-    <item>
-      <title>Le Conseil de la famille du HCFEA préconise d'ouvrir le RSA aux 18-25 ans ayant "rompu avec le foyer parental"</title>
-      <link>https://www.banquedesterritoires.fr/le-conseil-de-la-famille-du-hcfea-preconise-douvrir-le-rsa-aux-18-25-ans-ayant-rompu-avec-le-foyer</link>
-      <description>Dans un rapport soulignant les limites du système socio-fiscal français par rapport à la diversité de situations que connaissent les jeunes adultes d'aujourd'hui, le Conseil de la famille du HCFEA formule des propositions pour ouvrir davantage le bénéfice de certaines aides aux jeunes qui en auraient le plus besoin.</description>
-      <guid isPermaLink="false">c56fab39cd7e024b0873a00f7a5774ba4650655ae7348e7c50cae982539e48ac</guid>
-      <pubDate>Tue, 10 Nov 2026 14:35:11 +0000</pubDate>
     </item>
   </channel>
 </rss>

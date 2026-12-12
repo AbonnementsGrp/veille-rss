@@ -8,7 +8,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>fr</language>
-    <lastBuildDate>Thu, 10 Dec 2026 11:33:21 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 11:43:28 +0000</lastBuildDate>
+    <item>
+      <title>Crise de la PMI : un an après les engagements du gouvernement, les professionnels réclament des actes</title>
+      <link>https://www.lesprosdelapetiteenfance.fr/crise-de-la-pmi-un-an-apres-les-engagements-du-gouvernement-les-professionnels-reclament-des-actes/</link>
+      <description>Dans une lettre ouverte adressée le 10 décembre à Stéphanie Rist, ministre de la Santé et des Familles, la plateforme « Assurer l’avenir de la PMI » dénonce l’absence de concrétisation des engagements pris il y a un an.</description>
+      <guid isPermaLink="false">9a70aa2296eb775827632634f88a7281da7b7cc5250dc80721e4046302ddc57e</guid>
+      <pubDate>Fri, 11 Dec 2026 11:43:28 +0000</pubDate>
+    </item>
     <item>
       <title>Titre IEPE : le Conseil d’État rejette le recours du SNPPE</title>
       <link>https://www.lesprosdelapetiteenfance.fr/titre-iepe-le-conseil-detat-rejette-le-recours-du-snppe/</link>
@@ -190,13 +197,6 @@
       <description>Les députées Laure Miller et Nicole Dubré-Chirat ont été nommées rapporteures d’une mission d’information sur l’accompagnement à la parentalité, menée dans le cadre de la délégation aux droits des enfants de l’Assemblée nationale.</description>
       <guid isPermaLink="false">a710a4d8d55a2e1dcc0c0f15c873cc8ac7ff67c3916cc6e943b5e0a0c3d48536</guid>
       <pubDate>Thu, 12 Nov 2026 09:48:10 +0000</pubDate>
-    </item>
-    <item>
-      <title>Assistantes maternelles : ce qui change avec la réforme du cumul emploi-retraite</title>
-      <link>https://www.lesprosdelapetiteenfance.fr/assistantes-maternelles-ce-qui-change-avec-la-reforme-du-cumul-emploi-retraite/</link>
-      <description>La loi de financement de la Sécurité sociale pour 2026 a réformé et durci les règles du cumul emploi-retraite. Mais bonne nouvelle, le texte prévoit une dérogation pour les assistantes maternelles, assistantes familiales et gardes d’enfant à domicile. Ces professionnelles pourront donc garder des revenus d’activité sans aucune réduction de pension de retraite.</description>
-      <guid isPermaLink="false">f5fcef865beae787f916955ef0b38ab62c84813ab28d38e038471f16b999ea2e</guid>
-      <pubDate>Tue, 10 Nov 2026 11:09:05 +0000</pubDate>
     </item>
   </channel>
 </rss>
