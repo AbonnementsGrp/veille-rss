@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-12T18:18:25.717941+00:00",
+  "generated_at": "2026-12-13T09:08:01.370710+00:00",
   "sites_total": 17,
   "sites_ok": 17,
   "sites_error": 0,
   "sites_warning": 1,
-  "new_items": 15,
-  "merged_items": 539,
+  "new_items": 4,
+  "merged_items": 537,
   "themes": [
     "ANTIGUA",
     "Club RCB",
@@ -137,7 +137,7 @@
       "render": false,
       "status": "ok",
       "method": "flux officiel",
-      "items": 33,
+      "items": 31,
       "feed": "localtis-jeunesse-education-formation.xml",
       "source_feed": "https://www.banquedesterritoires.fr/flux/jeunesse-education-et-formation/localtis.xml",
       "warnings": []
