@@ -8,7 +8,28 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>fr</language>
-    <lastBuildDate>Fri, 11 Dec 2026 11:43:28 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 16:08:33 +0000</lastBuildDate>
+    <item>
+      <title>Congé de naissance : fin de la compensation financière pour les crèches PSU au 31 décembre</title>
+      <link>https://www.lesprosdelapetiteenfance.fr/conge-de-naissance-fin-de-la-compensation-financiere-pour-les-creches-psu-au-31-decembre/</link>
+      <description>Cette mesure d’accompagnement, mise en place par la CNAF pour le second semestre 2026, doit prendre fin le 31 décembre.</description>
+      <guid isPermaLink="false">0c0f8d18f5a5137521e046a72bfb5d81cbcb17cdb5cc7e23e1e8ea03fb399a3a</guid>
+      <pubDate>Mon, 14 Dec 2026 16:08:33 +0000</pubDate>
+    </item>
+    <item>
+      <title>Sommeil des bébés : des écarts entre recommandations et pratiques parentales</title>
+      <link>https://www.lesprosdelapetiteenfance.fr/sommeil-des-bebes-des-ecarts-entre-recommandations-et-pratiques-parentales/</link>
+      <description>Une étude américaine de l'University of Rochester Medical Center, menée sur 181 075 mères d'enfants nés à terme (programme PRAMS, 2016-2021) a comparé les pratiques de couchage des familles aux recommandations de prévention de la mort inattendue du nourrisson (MIN). Voici les points essentiels.</description>
+      <guid isPermaLink="false">00bc8738458dc3dd0c1717c5b0c35654b749864cde68b221cbd979a299c44aa4</guid>
+      <pubDate>Mon, 14 Dec 2026 11:56:04 +0000</pubDate>
+    </item>
+    <item>
+      <title>Enfants oubliés en crèche : le SNPPE réclame un plan national pour améliorer les conditions d’accueil</title>
+      <link>https://www.lesprosdelapetiteenfance.fr/enfants-oublies-en-creche-le-snppe-reclame-un-plan-national-pour-ameliorer-les-conditions-daccueil/</link>
+      <description>Jeudi 11 décembre, un bébé de sept mois a été retrouvé seul dans une microcrèche du 13ᵉ arrondissement de Paris.</description>
+      <guid isPermaLink="false">ea24ff2c2ab6517a78b6c92e9c69bd87dc1e1b68a62004f62aaedd47e8bb0f78</guid>
+      <pubDate>Mon, 14 Dec 2026 10:12:55 +0000</pubDate>
+    </item>
     <item>
       <title>Crise de la PMI : un an après les engagements du gouvernement, les professionnels réclament des actes</title>
       <link>https://www.lesprosdelapetiteenfance.fr/crise-de-la-pmi-un-an-apres-les-engagements-du-gouvernement-les-professionnels-reclament-des-actes/</link>
@@ -169,13 +190,6 @@
       <description>Préserver la petite enfance et renforcer le soutien des employeurs aux salariés parents : ces deux attentes fortes ressortent du deuxième baromètre Ifop pour la Fondation Grandir intitulé« Le rapport des Français à la natalité », dont les résultats ont été dévoilés le 16 novembre.</description>
       <guid isPermaLink="false">1245fee6a06654eb8dfd3d9bca74b545948d3fc4ed69015f563070980ba35319</guid>
       <pubDate>Tue, 17 Nov 2026 10:19:43 +0000</pubDate>
-    </item>
-    <item>
-      <title>Nomination de Nathalie Roret, Défenseure des enfants</title>
-      <link>https://www.lesprosdelapetiteenfance.fr/nomination-de-nathalie-roret-defenseure-des-enfants/</link>
-      <description>Sur proposition du Défenseur des droits, l'avocate Nathalie Roret a été nommée par décret du Premier ministre, Défenseure des enfants.</description>
-      <guid isPermaLink="false">52edf577bd695640c8944e7e2ba5a32eafb7b0951d3dce17bd839b3866656832</guid>
-      <pubDate>Sun, 15 Nov 2026 16:40:25 +0000</pubDate>
     </item>
   </channel>
 </rss>
