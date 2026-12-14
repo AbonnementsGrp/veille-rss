@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-13T09:08:01.370710+00:00",
+  "generated_at": "2026-12-14T00:57:12.305239+00:00",
   "sites_total": 17,
   "sites_ok": 17,
   "sites_error": 0,
   "sites_warning": 1,
-  "new_items": 4,
-  "merged_items": 537,
+  "new_items": 7,
+  "merged_items": 538,
   "themes": [
     "ANTIGUA",
     "Club RCB",
@@ -241,7 +241,7 @@
       "feed": "localtis-publics-fragiles.xml",
       "source_feed": "https://www.banquedesterritoires.fr/flux/publics-fragiles/localtis.xml",
       "warnings": [
-        "rien de neuf depuis 982 jours (seuil : 60)"
+        "rien de neuf depuis 983 jours (seuil : 60)"
       ]
     },
     {

@@ -8,7 +8,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>fr</language>
-    <lastBuildDate>Wed, 09 Dec 2026 23:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 23:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Chaufferie bois dans un établissement scolaire</title>
+      <link>https://librairie.ademe.fr/energies/9844-chaufferie-bois-dans-un-etablissement-scolaire.html</link>
+      <description>L’OGEC (Organisme de Gestion de l’Enseignement Catholique) de Riaillé est une association Loi 1901 à but non lucratif qui gère deux établissements privés sous contrat d’association : l’école Notre-Dame et le collège Saint-Augustin de Riaillé (44). Le projet porte sur le remplacement de la chaudière fioul de l’école par une chaudière à pellets.</description>
+      <guid isPermaLink="false">71c1244b3f62e25625bf968061dec6d2a12404d26802650766b9987762554e67</guid>
+      <pubDate>Sat, 12 Dec 2026 23:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>CARTOCHIRO : Cartographies d'enjeux et de sensibilités des Chiroptères pour la planification des énergies renouvelables</title>
       <link>https://librairie.ademe.fr/energies/9832-cartochiro-cartographies-d-enjeux-et-de-sensibilites-des-chiropteres-pour-la-planification-des-energies-renouvelables.html</link>
@@ -89,7 +96,7 @@
     <item>
       <title>Chaufferie bois pour des bâtiments communaux dans la Sarthe</title>
       <link>https://librairie.ademe.fr/energies/9806-chaufferie-bois-pour-des-batiments-communaux-dans-la-sarthe.html</link>
-      <description>En 2019, la commune de Pruillé l'Eguillé, accompagnée par la Conseillère en Énergie Partagée (CEP) du Pôle d'Équilibre Territorial Rural (PETR) Vallée du Loir, réfléchit au changement du système de chauffage du groupe scolaire et de la mairie. À l'origine de cette réflexion : une panne de la pompe à chaleur air/eau de l'école qui a conduit à remettre en service d'anciennes chaudières au fioul. La commune décide alors d'étudier le recours aux énergies renouvelables pour chauffer l'ensemble de ces bâtiments.</description>
+      <description>En 2019, la commune de Pruillé l'Éguillé, accompagnée par la Conseillère en Énergie Partagée (CEP) du Pôle d'Équilibre Territorial Rural (PETR) Vallée du Loir, réfléchit au changement du système de chauffage du groupe scolaire et de la mairie. À l'origine de cette réflexion : une panne de la pompe à chaleur air/eau de l'école qui a conduit à remettre en service d'anciennes chaudières au fioul. La commune décide alors d'étudier le recours aux énergies renouvelables pour chauffer l'ensemble de ces bâtiments.</description>
       <guid isPermaLink="false">ba4ef6c7e7b9e21ff10b6a9b975ab160c23d785741c2dd5097bcce330489acdf</guid>
       <pubDate>Mon, 30 Nov 2026 23:00:00 +0000</pubDate>
     </item>
@@ -421,13 +428,6 @@
       <description>L’ADEME, en appui à la DGEC, réalise l’analyse des offres reçues à la première période du dispositif de soutien à la production d’hydrogène renouvelable ou bas carbone par électrolyse de l’eau. Le présent rapport détaille l’analyse des offres reçues, et la proposition de sélection des trois meilleures offres.</description>
       <guid isPermaLink="false">d15ff9aa289d541982805239fc106afb68b2e008f7ae238e34e22a0703f38d45</guid>
       <pubDate>Sun, 26 Jul 2026 22:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Demain mon territoire</title>
-      <link>https://librairie.ademe.fr/societe-et-politiques-publiques/9105-demain-mon-territoire-9791029725425.html</link>
-      <description>L’urgence environnementale figure parmi les principales sources de préoccupation des Français. À leur échelle, tous œuvrent à faire mieux en matière de protection de l’environnement et préservation des ressources et de la biodiversité. Mais on le sait, sans action volontariste au plus près des territoires, le défi est plus compliqué à relever. Avec ce recueil « Demain mon territoire », l’ADEME et l’OFB souhaitent partager des clés pour que les élus puissent intégrer cette dimension environnementale lors des nouveaux mandats et proposer des actions concrètes pour leur territoire. Chacune des 23 fiches de ce recueil valorise des solutions mises en place dans des communes et intercommunalités de différentes tailles où elles ont donné des résultats. Elles montrent qu’il est possible d’envisager une ville plus sobre en carbone, avec des gains en matière de lien social, de qualité de vie et de dynamisme économique. Ce pari d’un avenir meilleur, nous pouvons tous le tenir. Plus encore, avec vous.</description>
-      <guid isPermaLink="false">d86f2d8b151893fb4df313a688d16b4a499520363600ab3a33776f4a1b8580df</guid>
-      <pubDate>Wed, 15 Jul 2026 22:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
