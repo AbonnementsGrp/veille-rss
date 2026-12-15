@@ -1,4 +1,838 @@
 {
+  "bec824546a79827cdbc2013a681f311a010d14ab36b3949f6b57bfd223272f58": {
+    "source": "ADN Tourisme",
+    "title": "François Gaillard nommé Directeur Général d’ADN Tourisme",
+    "link": "https://www.adn-tourisme.fr/francois-gaillard-nomme-directeur-general-dadn-tourisme/",
+    "description": "",
+    "published": "2026-12-15T09:39:15+00:00",
+    "first_seen": "2026-12-15T15:28:47.977609+00:00",
+    "uid": "bec824546a79827cdbc2013a681f311a010d14ab36b3949f6b57bfd223272f58"
+  },
+  "eb04479b8f65359d4212b6f4c6c2839845184e6488b4ed149eed13266a0cb7b0": {
+    "source": "ADN Tourisme",
+    "title": "Les visages d’ADN Tourisme : Mathieu Bruc",
+    "link": "https://www.adn-tourisme.fr/les-visages-adn-tourisme-mathieu-bruc/",
+    "description": "",
+    "published": "2026-11-16T10:33:40+00:00",
+    "first_seen": "2026-12-15T15:28:47.977609+00:00",
+    "uid": "eb04479b8f65359d4212b6f4c6c2839845184e6488b4ed149eed13266a0cb7b0"
+  },
+  "85ec0c2290fcd0657b53148b94b37940fc0158e4e02628fddbdb8be1f9a43c3c": {
+    "source": "IGAS",
+    "title": "Prix de thèse de l’Igas 2026 : trois chercheuses primées pour leurs travaux sur le travail réel dans les politiques sociales",
+    "link": "https://igas.gouv.fr/prix-de-these-de-ligas-2026-trois-chercheuses-primees-pour-leurs-travaux-sur-le-travail-reel-dans-les-politiques-sociales",
+    "description": "",
+    "published": "2026-12-15T14:15:13+00:00",
+    "first_seen": "2026-12-15T15:28:44.463618+00:00",
+    "uid": "85ec0c2290fcd0657b53148b94b37940fc0158e4e02628fddbdb8be1f9a43c3c"
+  },
+  "697957078f2229acfea6f5720edb364326b81a892a24e90fffe4ae31e1b01086": {
+    "source": "IGAS",
+    "title": "L'intelligence artificielle dans les territoires : Panorama des cas d'usage",
+    "link": "https://igas.gouv.fr/lintelligence-artificielle-dans-les-territoires-panorama-des-cas-dusage",
+    "description": "",
+    "published": "2026-12-15T13:52:56+00:00",
+    "first_seen": "2026-12-15T15:28:44.463618+00:00",
+    "uid": "697957078f2229acfea6f5720edb364326b81a892a24e90fffe4ae31e1b01086"
+  },
+  "60d3e366b0bdff4c43a903a97f0009da9742b4e6ff68728fce93c1ff9927ca99": {
+    "source": "ANAP - Actualités",
+    "title": "Réforme des SAD : SAAD, SSIAD, SPASAD, ce qui change",
+    "link": "https://www.anap.fr/s/article/reforme-services-autonomie-a-domicile",
+    "description": "SAAD, SSIAD et SPASAD deviennent des services autonomie à domicile (SAD). Cahier des charges, échéances et outils pour vous mettre en conformité.",
+    "published": "2026-12-14T17:12:13+00:00",
+    "first_seen": "2026-12-15T15:27:15.097104+00:00",
+    "uid": "60d3e366b0bdff4c43a903a97f0009da9742b4e6ff68728fce93c1ff9927ca99",
+    "description_checked": true,
+    "title_checked": true,
+    "title_enriched": true
+  },
+  "84bb742bd44212190711ef52940bf2e00868593215402cb54f850e97e27fba3d": {
+    "source": "ANAP - Actualités",
+    "title": "La semaine en 4 jours en établissements de santé et médico-sociaux",
+    "link": "https://www.anap.fr/s/article/la-semaine-en-4-jours-en-etablissements-de-sante-et-medico-sociaux",
+    "description": "Face aux défis de la profession, la \"semaine en 4 jours\" se dessine comme une solution innovante pour améliorer le bien-être des professionnels de santé. L’Anap met à disposition un document qui explore les enjeux de cette nouvelle organisation, mettant en avant ses bénéfices pour les équipes non-médicales et techniques.",
+    "published": "2026-12-14T14:43:39+00:00",
+    "first_seen": "2026-12-15T15:27:15.097104+00:00",
+    "uid": "84bb742bd44212190711ef52940bf2e00868593215402cb54f850e97e27fba3d",
+    "description_checked": true,
+    "title_checked": true,
+    "title_enriched": true
+  },
+  "97d0f9340192537d941910967c0e61c837cdf53d6c89980f8245875be059512a": {
+    "source": "ANAP - Actualités",
+    "title": "Le domicile du futur commence aujourd’hui",
+    "link": "https://www.anap.fr/s/article/le-domicile-du-futur-commence-aujourdhui",
+    "description": "L’Anap et le Think Tank Matières Grises présentent un rapport sur la question qui dominera le débat public dans les 20 prochaines années : comment permettre à tous les Français de bien vieillir « chez soi » ?",
+    "published": "2026-12-14T14:36:40+00:00",
+    "first_seen": "2026-12-15T15:27:15.097104+00:00",
+    "uid": "97d0f9340192537d941910967c0e61c837cdf53d6c89980f8245875be059512a",
+    "description_checked": true,
+    "title_checked": true,
+    "title_enriched": true
+  },
+  "f1d3ac7902766b761893fce0aa34e30d489667c7533251787766f25ca14f5186": {
+    "source": "ANAP - Actualités",
+    "title": "Migrer vers le Cloud",
+    "link": "https://www.anap.fr/s/article/migrer-vers-le-cloud",
+    "description": "Migrer vers le cloud n'a jamais été aussi simple ! L'Anap met à disposition un guide et une boîte à outils pour comprendre les avantages d'une migration et comment la réussir.",
+    "published": "2026-12-14T14:35:24+00:00",
+    "first_seen": "2026-12-15T15:27:15.097104+00:00",
+    "uid": "f1d3ac7902766b761893fce0aa34e30d489667c7533251787766f25ca14f5186",
+    "description_checked": true,
+    "title_checked": true,
+    "title_enriched": true
+  },
+  "4635f81c4de9cb90d6b54a7d2833e731db05a2a5ee28bbe2bd34ccd32efd6c28": {
+    "source": "ANAP - Actualités",
+    "title": "Mon empreinte carbone",
+    "link": "https://www.anap.fr/s/article/mon-empreinte-carbone",
+    "description": "Mon Empreinte Carbone est un outil de datavisualisation qui permet d'estimer les émissions de CO² du secteur public de la santé à trois échelles différentes : nationale, régionale, structure juridique (FINESS) des établissements sanitaires et médico-sociaux.",
+    "published": "2026-12-14T14:34:42+00:00",
+    "first_seen": "2026-12-15T15:27:15.097104+00:00",
+    "uid": "4635f81c4de9cb90d6b54a7d2833e731db05a2a5ee28bbe2bd34ccd32efd6c28",
+    "description_checked": true,
+    "title_checked": true,
+    "title_enriched": true
+  },
+  "b73204ec1e56b2fc4ea93d10eee09ffbd2cf8d153ba30d0efaeecc062d35f821": {
+    "source": "ANAP - Actualités",
+    "title": "Outil d'accompagnement à la mise en place d'un plan d'actions de sobriété et performance énergétique",
+    "link": "https://www.anap.fr/s/article/outil-accompagnement-mise-en-place-plan-actions-sobriete-performance-energetique",
+    "description": "Cet outil, initialement créé par la MAPES, vous aide à construire un plan d'actions pour engager une démarche de sobriété et d'efficacité énergétique au sein de votre établissement sanitaire ou médico-social. Il liste des actions déployées par les conseillers en Transition Energétique et Ecologique en Santé (CTEES).",
+    "published": "2026-12-14T14:34:06+00:00",
+    "first_seen": "2026-12-15T15:27:15.097104+00:00",
+    "uid": "b73204ec1e56b2fc4ea93d10eee09ffbd2cf8d153ba30d0efaeecc062d35f821",
+    "description_checked": true,
+    "title_checked": true,
+    "title_enriched": true
+  },
+  "854d98e1a9e13d7239ce760dc180c9d732e932d2cf61fe7003800ba81eb08591": {
+    "source": "ANAP - Actualités",
+    "title": "Autodiagnostics Psychiatrie et santé mentale : CMP",
+    "link": "https://www.anap.fr/s/article/autodiagnostic-psychiatrie-sante-mentale-cmp",
+    "description": "2 autodiagnostics pour réaliser un premier état des lieux, identifier les points forts et axes d'amélioration de l'organisation d'un CMP, selon les publics accueillis : psychiatrie de l'enfant et de l'adolescent, et psychiatrie de l'adulte. Avec, en plus, un outil de synthèse pour une vision consolidée de plusieurs CMP.",
+    "published": "2026-12-14T14:33:29+00:00",
+    "first_seen": "2026-12-15T15:27:15.097104+00:00",
+    "uid": "854d98e1a9e13d7239ce760dc180c9d732e932d2cf61fe7003800ba81eb08591",
+    "description_checked": true,
+    "title_checked": true,
+    "title_enriched": true
+  },
+  "f0fda1fccc064e671aecdee0c41ac7c8e84121744d7ce94b0deb4529dca5b14c": {
+    "source": "ANAP - Actualités",
+    "title": "Kit Transports durables",
+    "link": "https://www.anap.fr/s/article/kit-transports-durables",
+    "description": "Des solutions pour réduire l’impact des émissions de gaz à effet de serre des transports existent et doivent être déployées : véhicules électriques et à faibles émissions, covoiturage patient, transport partagé, carburants alternatifs et écoconduite. Pour vous lancer, consultez les ressources de notre kit.",
+    "published": "2026-12-14T14:32:51+00:00",
+    "first_seen": "2026-12-15T15:27:15.097104+00:00",
+    "uid": "f0fda1fccc064e671aecdee0c41ac7c8e84121744d7ce94b0deb4529dca5b14c",
+    "description_checked": true,
+    "title_checked": true,
+    "title_enriched": true
+  },
+  "adf32d22c2bb46ec61da91adf4cd8c24687dea5bdbaad43a33e3ed162b49ccaf": {
+    "source": "ANAP - Actualités",
+    "title": "Déployer un plateau d’imagerie médicale de premier recours sobre et optimisé",
+    "link": "https://www.anap.fr/s/article/deployer-plateau-imagerie-medicale-premier-recours-sobre-et-optimise",
+    "description": "Panorama d'équipements médicaux et de solutions digitales adaptés aux établissements de santé. Pour chacune des modalités de l’imagerie diagnostique sont donnés les avantages-produits, leurs prix, les hôpitaux déjà équipés, etc.",
+    "published": "2026-12-14T14:32:23+00:00",
+    "first_seen": "2026-12-15T15:27:15.097104+00:00",
+    "uid": "adf32d22c2bb46ec61da91adf4cd8c24687dea5bdbaad43a33e3ed162b49ccaf",
+    "description_checked": true,
+    "title_checked": true,
+    "title_enriched": true
+  },
+  "9281a6e9907af11e906c705ec898812579ee25aefbc07899e244b18bf09e7f8c": {
+    "source": "ANAP - Actualités",
+    "title": "Elaborer et mettre en œuvre un plan de sobriété en établissement de santé ou médico-social",
+    "link": "https://www.anap.fr/s/article/elaborer-mettre-en-oeuvre-plan-sobriete-etablissement-sante-medico-social",
+    "description": "Elaborez un plan de sobriété grâce à cette fiche conçue avec des experts ayant eux mêmes participé à l’élaboration du plan de sobriété de leur établissement. 10 mesures phares vous permettront de renforcer la résilience de votre établissement face aux dérèglements climatiques et à la raréfaction des ressources.",
+    "published": "2026-12-14T14:31:45+00:00",
+    "first_seen": "2026-12-15T15:27:15.097104+00:00",
+    "uid": "9281a6e9907af11e906c705ec898812579ee25aefbc07899e244b18bf09e7f8c",
+    "description_checked": true,
+    "title_checked": true,
+    "title_enriched": true
+  },
+  "ad83122f151a4aab55f450dd39d0199726e4d6f1b1601ce7450c92d04f5a4ad4": {
+    "source": "ANAP - Actualités",
+    "title": "Outiller la logistique hospitalière",
+    "link": "https://www.anap.fr/s/article/outiller-la-logistique-hospitaliere",
+    "description": "Ce kit vous propose 3 outils simples pour évaluer et piloter votre fonction logistique. Sans avoir recours à des logiciels de gestion de stocks performants, vous pourrez optimiser la gestion de vos ressources, paramétrer des solutions de calculs de réapprovisionnements automatiques et sécuriser vos stocks.",
+    "published": "2026-12-14T14:31:12+00:00",
+    "first_seen": "2026-12-15T15:27:15.097104+00:00",
+    "uid": "ad83122f151a4aab55f450dd39d0199726e4d6f1b1601ce7450c92d04f5a4ad4",
+    "description_checked": true,
+    "title_checked": true,
+    "title_enriched": true
+  },
+  "237446f0b32aad824b7f70f3df6b510d0e6fbebe6e774e1227b4dfbbd528e81a": {
+    "source": "ANAP - Actualités",
+    "title": "Partage de données de santé : pourquoi le RGPD n’est pas une contrainte ?",
+    "link": "https://www.anap.fr/s/article/partage-de-donnees-de-sante-rgpd-pas-une-contrainte",
+    "description": "Comment assurer votre conformité au RGPD ? Quelles sont les obligations à respecter vis-à-vis des usagers ? De quelle manière partager les données entre professionnels, que ce soit au sein d'un même établissement ou entre différents établissements ? Cette FAQ répond à toutes vos questions.",
+    "published": "2026-12-14T14:30:36+00:00",
+    "first_seen": "2026-12-15T15:27:15.097104+00:00",
+    "uid": "237446f0b32aad824b7f70f3df6b510d0e6fbebe6e774e1227b4dfbbd528e81a",
+    "description_checked": true,
+    "title_checked": true,
+    "title_enriched": true
+  },
+  "342230b9b58a43d1af74f7bb5b4b45ec159389462b27fd2a9a880a6e96697f99": {
+    "source": "ANAP - Actualités",
+    "title": "Notes de conjoncture économique sur le prix des travaux des établissements sanitaires et médico-sociaux",
+    "link": "https://www.anap.fr/s/article/note-conjoncture-economique-prix-travaux-etablissements-sanitaires-medico-sociaux",
+    "description": "Ces notes de conjoncture trimestrielles décryptent l'évolution des coûts des travaux sur le terrain et les tendances à venir. Elles ont été réalisées à partir de l’outil OSCIMES® qui permet de partager les coûts de différents projets immobiliers en santé et d’une analyse économique.",
+    "published": "2026-12-14T14:29:41+00:00",
+    "first_seen": "2026-12-15T15:27:15.097104+00:00",
+    "uid": "342230b9b58a43d1af74f7bb5b4b45ec159389462b27fd2a9a880a6e96697f99",
+    "description_checked": true,
+    "title_checked": true,
+    "title_enriched": true
+  },
+  "77dda2d59e428d7cbb11c11b60fe43e5642d35c84f9a4ce490421528b5f10fed": {
+    "source": "ANAP - Actualités",
+    "title": "Boîte à outils Innovation collaborative",
+    "link": "https://www.anap.fr/s/article/boite-a-outil-innovation-collaborative",
+    "description": "La boîte à outils \"innovation collaborative\" propose des outils pratiques pour mobiliser les démarches de design et d'innovation au service de vos projets. Conçue pour être utilisée tout au long d’une démarche collaborative, vous y trouverez une méthodologie, des conseils et des canevas prêts à l’emploi.",
+    "published": "2026-12-14T14:26:59+00:00",
+    "first_seen": "2026-12-15T15:27:15.097104+00:00",
+    "uid": "77dda2d59e428d7cbb11c11b60fe43e5642d35c84f9a4ce490421528b5f10fed",
+    "description_checked": true,
+    "title_checked": true,
+    "title_enriched": true
+  },
+  "6e2ed951b389d2543266d0c4be2ac84ac3861bf2d43f69805e834f6247e961f0": {
+    "source": "ANAP - Actualités",
+    "title": "Éco-concevoir des soins au CH Princesse Grace",
+    "link": "https://www.anap.fr/s/article/ademe-webinaire-ecoconception-des-soins-ch-monaco",
+    "description": "L’éco-conception appliquée au soin. Quelle est la démarche, ses objectifs ? Ce webinaire de l'ADEME partage le témoignage de la docteure Laure Bonnet, anesthésiste - réanimatrice au Centre Hospitalier Princesse Grace (CHPG) à Monaco.",
+    "published": "2026-12-14T14:26:12+00:00",
+    "first_seen": "2026-12-15T15:27:15.097104+00:00",
+    "uid": "6e2ed951b389d2543266d0c4be2ac84ac3861bf2d43f69805e834f6247e961f0",
+    "description_checked": true,
+    "title_checked": true,
+    "title_enriched": true
+  },
+  "7d2bd283761d83a93200088e09a3e9f3f1ccf853b27212d56c37d07c79b31adf": {
+    "source": "ANAP - Actualités",
+    "title": "Outil de visualisation de données pour les hôpitaux de proximité",
+    "link": "https://www.anap.fr/s/article/outil-visualisation-donnees-hopitaux-proximite",
+    "description": "Cet outil de datavisualisation vous aidera à piloter et déployer des projets territoriaux. Il permet notamment de visualiser l’activité (médecine, SMR, urgence), les flux et caractéristiques des patients sur le territoire, l’organisation de la ville, des urgences, les indicateurs géopopulationnels.",
+    "published": "2026-12-14T14:25:27+00:00",
+    "first_seen": "2026-12-15T15:27:15.097104+00:00",
+    "uid": "7d2bd283761d83a93200088e09a3e9f3f1ccf853b27212d56c37d07c79b31adf",
+    "description_checked": true,
+    "title_checked": true,
+    "title_enriched": true
+  },
+  "cb1767b5dfa405d1ab06c0a4f40e5d8757704212d277ff3e98d8853512ec5fc1": {
+    "source": "ANAP - Actualités",
+    "title": "Gestion de projet : découvrez nos outils",
+    "link": "https://www.anap.fr/s/article/gestion-de-projet-decouvrez-nos-outils",
+    "description": "Cette production 100 % numérique présente le déroulement d'un projet de A à Z, de sa phase de conception à sa phase finale. Vous y trouverez les 4 étapes clés associées à des méthodes et des outils opérationnels pour vous guider. Pour compléter, un outil d’autodiagnostic vous permet d’analyser vos pratiques.",
+    "published": "2026-12-14T14:23:48+00:00",
+    "first_seen": "2026-12-15T15:27:15.097104+00:00",
+    "uid": "cb1767b5dfa405d1ab06c0a4f40e5d8757704212d277ff3e98d8853512ec5fc1",
+    "description_checked": true,
+    "title_checked": true,
+    "title_enriched": true
+  },
+  "670df1fccf41c42915403b3d011a4b988bb537690b65efc81dec9351640dc263": {
+    "source": "ANAP - Actualités",
+    "title": "Autodiagnostic Automatisation de la PDA",
+    "link": "https://www.anap.fr/s/article/autodiagnostic-automatisation-pda",
+    "description": "Cet autodiagnostic, coconstruit avec le CUAP, permet d’objectiver votre activité de préparation des doses à administrer (PDA) automatisée. Il contient un volet stratégique et un volet processus, au choix, selon votre type d’automate.",
+    "published": "2026-12-14T14:18:26+00:00",
+    "first_seen": "2026-12-15T15:27:15.097104+00:00",
+    "uid": "670df1fccf41c42915403b3d011a4b988bb537690b65efc81dec9351640dc263",
+    "description_checked": true,
+    "title_checked": true,
+    "title_enriched": true
+  },
+  "ab99c6fdb8808f5bed555ff1ec32c9dd7a340f3f888157cef5dff1d73b8422e1": {
+    "source": "ANAP - Actualités",
+    "title": "Feed-back 360",
+    "link": "https://www.anap.fr/s/article/feed-back-360",
+    "description": "Un kit outil pour les managers qui souhaitent s’améliorer et obtenir un retour constructif de leur équipe sur leur management.",
+    "published": "2026-12-14T14:15:15+00:00",
+    "first_seen": "2026-12-15T15:27:15.097104+00:00",
+    "uid": "ab99c6fdb8808f5bed555ff1ec32c9dd7a340f3f888157cef5dff1d73b8422e1",
+    "description_checked": true,
+    "title_checked": true,
+    "title_enriched": true
+  },
+  "3f5b16e11fefce0c78e64c3bea23e670eaee1164d13abad0e5f2834912ac85c5": {
+    "source": "ANAP - Actualités",
+    "title": "Bénéficier de la TVA à taux réduit pour les projets immobiliers en Ehpad",
+    "link": "https://www.anap.fr/s/article/beneficier-de-la-tva-a-taux-reduit-pour-les-projets-immobiliers-en-ehpad",
+    "description": "La CNSA et l’Anap mettent à disposition des gestionnaires d’Ehpad une fiche sur l’application de TVA à 5,5% en cas de livraison à soi-même de locaux. Vous y trouverez les étapes et conditions pour en bénéficier, les références juridiques, des modèles de conventions et contacts utiles.",
+    "published": "2026-12-14T14:14:31+00:00",
+    "first_seen": "2026-12-15T15:27:15.097104+00:00",
+    "uid": "3f5b16e11fefce0c78e64c3bea23e670eaee1164d13abad0e5f2834912ac85c5",
+    "description_checked": true,
+    "title_checked": true,
+    "title_enriched": true
+  },
+  "492f935d238bddd33bab6f69dfeb7c0dc3ab6cc4b4e3e8be401a9e2657977dbb": {
+    "source": "ANAP - Actualités",
+    "title": "Votre Cockpit DATA MCO",
+    "link": "https://www.anap.fr/s/article/votre-cockpit-data-mco",
+    "description": "Transformez vos données PMSI en insights actionnables. L'application MCO (Médecine, Chirurgie, Obstétrique) de Votre Cockpit DATA centralise plus de 15 indicateurs essentiels pour analyser votre activité de court séjour en temps réel, sans extraction ni retraitement manuel.",
+    "published": "2026-12-14T10:56:43+00:00",
+    "first_seen": "2026-12-15T15:27:15.097104+00:00",
+    "uid": "492f935d238bddd33bab6f69dfeb7c0dc3ab6cc4b4e3e8be401a9e2657977dbb",
+    "description_checked": true,
+    "title_checked": true,
+    "title_enriched": true
+  },
+  "6704206b066073f391733b6d7b228f244c2eca7306a3d76934a1779945684975": {
+    "source": "ANAP - Actualités",
+    "title": "Votre Cockpit Data Finances",
+    "link": "https://www.anap.fr/s/article/votre-cockpit-data-finances",
+    "description": "Retrouvez vos données de bilan et de trésorerie structurées en un seul espace. L'application dédiée aux finances de Votre Cockpit DATA regroupe les 9 indicateurs de l'instruction performance et 31 indicateurs complémentaires pour un pilotage financier approfondi et l'identification de leviers d'optimisation concrets.",
+    "published": "2026-12-14T10:56:02+00:00",
+    "first_seen": "2026-12-15T15:27:15.097104+00:00",
+    "uid": "6704206b066073f391733b6d7b228f244c2eca7306a3d76934a1779945684975",
+    "description_checked": true,
+    "title_checked": true,
+    "title_enriched": true
+  },
+  "9eb9e521cd73bf6af3f17a86cd20bb4fef34c32464d9f1c1486010eef2406e5c": {
+    "source": "ANAP - Actualités",
+    "title": "Had developpez votre activite et optimisez vos partenariats",
+    "link": "https://www.anap.fr/s/article/had-developpez-votre-activite-et-optimisez-vos-partenariats",
+    "description": "",
+    "published": "2026-12-14T10:55:11+00:00",
+    "first_seen": "2026-12-15T15:27:15.097104+00:00",
+    "uid": "9eb9e521cd73bf6af3f17a86cd20bb4fef34c32464d9f1c1486010eef2406e5c"
+  },
+  "d40595be7fb1d8b4a7611105f897fab5e490b255f5093727516431d3520f20e6": {
+    "source": "ANAP - Actualités",
+    "title": "Psychiatrie renforcez votre activite avec des indicateurs adaptes a vos enjeux",
+    "link": "https://www.anap.fr/s/article/psychiatrie-renforcez-votre-activite-avec-des-indicateurs-adaptes-a-vos-enjeux",
+    "description": "",
+    "published": "2026-12-14T10:53:04+00:00",
+    "first_seen": "2026-12-15T15:27:15.097104+00:00",
+    "uid": "d40595be7fb1d8b4a7611105f897fab5e490b255f5093727516431d3520f20e6"
+  },
+  "ca01c89b3526c4022c848e85113802001873d9c1bca57e9738d35c7af6688f0b": {
+    "source": "ANAP - Actualités",
+    "title": "Etablissements habilites aide sociale tout savoir sur le tarif differencie",
+    "link": "https://www.anap.fr/s/article/etablissements-habilites-aide-sociale-tout-savoir-sur-le-tarif-differencie",
+    "description": "",
+    "published": "2026-12-14T10:31:49+00:00",
+    "first_seen": "2026-12-15T15:27:15.097104+00:00",
+    "uid": "ca01c89b3526c4022c848e85113802001873d9c1bca57e9738d35c7af6688f0b"
+  },
+  "9cc4a6ef84c698dc71b5c9d9e450edf21a4b6331d76e5468a6277f73e9ad164f": {
+    "source": "Les Pros de la Petite Enfance",
+    "title": "Des membres du HCFEA alertent sur le risque de voir disparaître l’institution",
+    "link": "https://www.lesprosdelapetiteenfance.fr/des-membres-du-hcfea-alertent-sur-le-risque-de-voir-disparaitre-linstitution/",
+    "description": "Des membres du Conseil de l’enfance et de l’adolescence du HCFEA ont adressé ce 14 décembre 2026 un courrier au Premier ministre Sébastien Lecornu pour demander le maintien du Haut Conseil de la famille, de l’enfance et de l’âge au moment où des instances, agences et autorités indépendantes sont menacées de disparition par un mouvement global de rationalisation de l’État, au nom de la simplification et de la réduction des dépenses.",
+    "published": "2026-12-15T11:46:08+00:00",
+    "first_seen": "2026-12-15T15:27:09.499942+00:00",
+    "uid": "9cc4a6ef84c698dc71b5c9d9e450edf21a4b6331d76e5468a6277f73e9ad164f",
+    "description_checked": true
+  },
+  "741447f95aab49be3a9199cc67ec1bc6da1193973e6f9c308bcbf81984b0a42f": {
+    "source": "Office français de la biodiversité",
+    "title": "19 propositions en faveur des prairies naturelles",
+    "link": "https://ofb.gouv.fr/actualites/19-propositions-en-faveur-des-prairies-naturelles",
+    "description": "France entière",
+    "published": "2026-10-21T00:00:00+00:00",
+    "first_seen": "2026-12-15T15:26:59.240842+00:00",
+    "uid": "741447f95aab49be3a9199cc67ec1bc6da1193973e6f9c308bcbf81984b0a42f"
+  },
+  "b73d972ba870b92621c94ef3e5eeb0c3f0bedc9c3af297cb7886db014b05a907": {
+    "source": "Office français de la biodiversité",
+    "title": "Un parasite géant venu d'Amérique du Nord détecté pour la première fois en France",
+    "link": "https://ofb.gouv.fr/actualites/un-parasite-geant-venu-amerique-du-nord-detecte-pour-la-premiere-fois-en-france",
+    "description": "France entière, Centre-Val de Loire",
+    "published": "2026-10-16T00:00:00+00:00",
+    "first_seen": "2026-12-15T15:26:59.240842+00:00",
+    "uid": "b73d972ba870b92621c94ef3e5eeb0c3f0bedc9c3af297cb7886db014b05a907"
+  },
+  "4330ecc57e8e0592e3a2304093a8dd8cad9ae2e766ebbbd1f88b27fe7276e852": {
+    "source": "Office français de la biodiversité",
+    "title": "Sécheresse 2026 : la nature sous pression, l’OFB mobilisé",
+    "link": "https://ofb.gouv.fr/actualites/secheresse-2026-la-nature-sous-pression-ofb-mobilise",
+    "description": "France entière",
+    "published": "2026-10-13T00:00:00+00:00",
+    "first_seen": "2026-12-15T15:26:59.240842+00:00",
+    "uid": "4330ecc57e8e0592e3a2304093a8dd8cad9ae2e766ebbbd1f88b27fe7276e852"
+  },
+  "5d857ca274b88b4b3e603bc0e2a265201dff0f19c9a233207432a9ebf064c4c8": {
+    "source": "Office français de la biodiversité",
+    "title": "Un incident de sécurité identifié sur l’application Permis de chasser",
+    "link": "https://ofb.gouv.fr/actualites/un-incident-de-securite-identifie-sur-application-permis-de-chasser",
+    "description": "France entière",
+    "published": "2026-10-12T00:00:00+00:00",
+    "first_seen": "2026-12-15T15:26:59.240842+00:00",
+    "uid": "5d857ca274b88b4b3e603bc0e2a265201dff0f19c9a233207432a9ebf064c4c8"
+  },
+  "3b4cbc8822ddab3c0389c681c4e4684d4a4c65306395c127476c6cebffb3a480": {
+    "source": "Office français de la biodiversité",
+    "title": "Mission Dinara : à la découverte de la biodiversité des zones humides des montagnes des Balkans",
+    "link": "https://ofb.gouv.fr/actualites/mission-dinara-a-la-decouverte-de-la-biodiversite-des-zones-humides-des-montagnes-des",
+    "description": "Europe",
+    "published": "2026-10-02T00:00:00+00:00",
+    "first_seen": "2026-12-15T15:26:59.240842+00:00",
+    "uid": "3b4cbc8822ddab3c0389c681c4e4684d4a4c65306395c127476c6cebffb3a480"
+  },
+  "5f48eb9e2bfcdac3b6cd8a20b2314d52e18ca559784a3fa8b19a05af33d51313": {
+    "source": "Office français de la biodiversité",
+    "title": "Réserve naturelle nationale de Jujols : 40 ans au service de la protection de la biodiversité",
+    "link": "https://ofb.gouv.fr/actualites/reserve-naturelle-nationale-de-jujols-40-ans-au-service-de-la-protection-de-la",
+    "description": "Occitanie, France entière",
+    "published": "2026-10-23T00:00:00+00:00",
+    "first_seen": "2026-12-15T15:26:59.240842+00:00",
+    "uid": "5f48eb9e2bfcdac3b6cd8a20b2314d52e18ca559784a3fa8b19a05af33d51313"
+  },
+  "8ef64a2c4caac73a35c6732dd532b6677542aabd0eebf2ed157308d6f69d7e86": {
+    "source": "Office français de la biodiversité",
+    "title": "Les élus antillais s’engagent pour la biodiversité",
+    "link": "https://ofb.gouv.fr/actualites/les-elus-antillais-engagent-pour-la-biodiversite",
+    "description": "Antilles",
+    "published": "2026-08-26T00:00:00+00:00",
+    "first_seen": "2026-12-15T15:26:59.240842+00:00",
+    "uid": "8ef64a2c4caac73a35c6732dd532b6677542aabd0eebf2ed157308d6f69d7e86"
+  },
+  "3b4717da765d152a19b58383f45a80b2b4fd6bdb5cb836674573b48aeac99dbf": {
+    "source": "Office français de la biodiversité",
+    "title": "Les phoques de la mer d'Opale sous protection",
+    "link": "https://ofb.gouv.fr/actualites/les-phoques-de-la-mer-opale-sous-protection",
+    "description": "Hauts-de-France, Normandie",
+    "published": "2026-04-08T00:00:00+00:00",
+    "first_seen": "2026-12-15T15:26:59.240842+00:00",
+    "uid": "3b4717da765d152a19b58383f45a80b2b4fd6bdb5cb836674573b48aeac99dbf"
+  },
+  "625f882a5248d2b99a3ad6e203e76db95594371e367ef64f94c127cab767a5a8": {
+    "source": "Office français de la biodiversité",
+    "title": "Les agriculteurs martiniquais face à l'impact des vertébrés exotiques",
+    "link": "https://ofb.gouv.fr/actualites/les-agriculteurs-martiniquais-face-a-impact-des-vertebres-exotiques",
+    "description": "Antilles, Martinique",
+    "published": "2026-03-27T00:00:00+00:00",
+    "first_seen": "2026-12-15T15:26:59.240842+00:00",
+    "uid": "625f882a5248d2b99a3ad6e203e76db95594371e367ef64f94c127cab767a5a8"
+  },
+  "fd0e8058fdf3b13a904f00716751ff2938716b15ae8581ced67cce7b7b696adf": {
+    "source": "Office français de la biodiversité",
+    "title": "Un réseau régional pour protéger une espèce en danger critique d’extinction",
+    "link": "https://ofb.gouv.fr/actualites/un-reseau-regional-pour-proteger-une-espece-en-danger-critique-extinction",
+    "description": "Centre-Val de Loire",
+    "published": "2026-03-02T00:00:00+00:00",
+    "first_seen": "2026-12-15T15:26:59.240842+00:00",
+    "uid": "fd0e8058fdf3b13a904f00716751ff2938716b15ae8581ced67cce7b7b696adf"
+  },
+  "4d170679bfc0a86eea1c481b07d61ce4d8cca9acd158d0dc53712c4a9da0cb26": {
+    "source": "Office français de la biodiversité",
+    "title": "L’OFB et les Terres australes et antarctiques françaises signent une convention pour protéger la biodiversité",
+    "link": "https://ofb.gouv.fr/actualites/ofb-et-les-terres-australes-et-antarctiques-francaises-signent-une-convention-pour",
+    "description": "Océan Indien",
+    "published": "2026-02-17T00:00:00+00:00",
+    "first_seen": "2026-12-15T15:26:59.240842+00:00",
+    "uid": "4d170679bfc0a86eea1c481b07d61ce4d8cca9acd158d0dc53712c4a9da0cb26"
+  },
+  "f76d51fdef4a66e93c117b8e10838190f03a0afe52eeb3524fabb3e895740f8f": {
+    "source": "Office français de la biodiversité",
+    "title": "Une charte départementale pour faciliter et apaiser les contrôles agricoles dans le Nord",
+    "link": "https://ofb.gouv.fr/actualites/une-charte-departementale-pour-faciliter-et-apaiser-les-controles-agricoles-dans-le-nord",
+    "description": "Hauts-de-France",
+    "published": "2025-12-18T00:00:00+00:00",
+    "first_seen": "2026-12-15T15:26:59.240842+00:00",
+    "uid": "f76d51fdef4a66e93c117b8e10838190f03a0afe52eeb3524fabb3e895740f8f"
+  },
+  "88b796b4882552a1371aec78073b446c878872ddbf8479c1a649742ae5d20cc9": {
+    "source": "Office français de la biodiversité",
+    "title": "Un premier bilan des ABC bretons pour mieux accompagner l’action des territoires",
+    "link": "https://ofb.gouv.fr/actualites/un-premier-bilan-des-abc-bretons-pour-mieux-accompagner-action-des-territoires",
+    "description": "Bretagne",
+    "published": "2025-12-01T00:00:00+00:00",
+    "first_seen": "2026-12-15T15:26:59.240842+00:00",
+    "uid": "88b796b4882552a1371aec78073b446c878872ddbf8479c1a649742ae5d20cc9"
+  },
+  "96aa435134fa5207103261600bb5d0019be5ae1683031bc13009baa1932e64ab": {
+    "source": "Office français de la biodiversité",
+    "title": "Préservation des habitats naturels sur Mayotte : des équipes mobilisées contre les incendies",
+    "link": "https://ofb.gouv.fr/actualites/preservation-des-habitats-naturels-sur-mayotte-des-equipes-mobilisees-contre-les",
+    "description": "Océan Indien, Mayotte",
+    "published": "2025-11-27T00:00:00+00:00",
+    "first_seen": "2026-12-15T15:26:59.240842+00:00",
+    "uid": "96aa435134fa5207103261600bb5d0019be5ae1683031bc13009baa1932e64ab"
+  },
+  "58530dd2efbcc618ca95b0388a079c928dd5a2cf4c6964521e78ffa07979dbe6": {
+    "source": "Office français de la biodiversité",
+    "title": "L'Écho des Tanières - Octobre-novembre 2026",
+    "link": "https://ofb.gouv.fr/doc/echo-des-tanieres-octobre-novembre-2026",
+    "description": "D’octobre à novembre 2026, 258 indices indirects d’ours ont été collectés, sur 3 départements des Pyrénées françaises : entre les communes de Borce",
+    "published": "2026-12-15T00:00:00+00:00",
+    "first_seen": "2026-12-15T15:26:59.240842+00:00",
+    "uid": "58530dd2efbcc618ca95b0388a079c928dd5a2cf4c6964521e78ffa07979dbe6",
+    "description_checked": true
+  },
+  "93c4dc8b8eb925b4d1e537cc008c51af20781d586ebcee935820c6fe385bfde0": {
+    "source": "Office français de la biodiversité",
+    "title": "Enrichir nos vies à travers nos relations aux autres vivants - Le rôle des politiques publiques et des actions collectives",
+    "link": "https://ofb.gouv.fr/doc/enrichir-nos-vies-a-travers-nos-relations-aux-autres-vivants-le-role-des-politiques-publiques",
+    "description": "Les participants ont travaillé à identifier des leviers concrets pour faire évoluer les pratiques, les cadres de décision et les représentations",
+    "published": "2026-11-30T00:00:00+00:00",
+    "first_seen": "2026-12-15T15:26:59.240842+00:00",
+    "uid": "93c4dc8b8eb925b4d1e537cc008c51af20781d586ebcee935820c6fe385bfde0",
+    "description_checked": true
+  },
+  "c3104ba6f6af0427f73531b9b864f0da5d175f7fd9eb8db78053c07b90eae631": {
+    "source": "Office français de la biodiversité",
+    "title": "[Mooc] Bienvenue dans le monde des pollinisateurs !",
+    "link": "https://ofb.gouv.fr/evenements/mooc-bienvenue-dans-le-monde-des-pollinisateurs",
+    "description": "France entière",
+    "published": "2026-05-19T00:00:00+00:00",
+    "first_seen": "2026-12-15T15:26:59.240842+00:00",
+    "uid": "c3104ba6f6af0427f73531b9b864f0da5d175f7fd9eb8db78053c07b90eae631"
+  },
+  "358115a9c3631203437b6049f84ceb48577c59af94f73bfcab82110be22a960c": {
+    "source": "Office français de la biodiversité",
+    "title": "Mooc Identifier et dénombrer les oiseaux d’eau d’Afrique du Nord et du Sahel",
+    "link": "https://ofb.gouv.fr/evenements/mooc-identifier-et-denombrer-les-oiseaux-eau-afrique-du-nord-et-du-sahel",
+    "description": "Monde, France entière",
+    "published": "2026-09-15T00:00:00+00:00",
+    "first_seen": "2026-12-15T15:26:59.240842+00:00",
+    "uid": "358115a9c3631203437b6049f84ceb48577c59af94f73bfcab82110be22a960c"
+  },
+  "8e15627d0bc72ac7222902cfb2bd561d3e79fc56b67d6229cf675e3c9508b464": {
+    "source": "Office français de la biodiversité",
+    "title": "MOOC « S'adapter au changement climatique avec les Solutions fondées sur la Nature »",
+    "link": "https://ofb.gouv.fr/evenements/mooc-adapter-au-changement-climatique-avec-les-solutions-fondees-sur-la-nature-sfn",
+    "description": "France entière",
+    "published": "2026-09-16T00:00:00+00:00",
+    "first_seen": "2026-12-15T15:26:59.240842+00:00",
+    "uid": "8e15627d0bc72ac7222902cfb2bd561d3e79fc56b67d6229cf675e3c9508b464"
+  },
+  "66e097755cfc8820dec9c6de1c93a056958aed93547557bfa35b719e10ec5b82": {
+    "source": "Office français de la biodiversité",
+    "title": "Webinaire de questions/réponses autour du programme « Entreprises engagées pour la nature »",
+    "link": "https://ofb.gouv.fr/evenements/webinaire-de-questionsreponses-autour-du-programme-entreprises-engagees-pour-la-nature",
+    "description": "France entière",
+    "published": "2026-12-29T00:00:00+00:00",
+    "first_seen": "2026-12-15T15:26:59.240842+00:00",
+    "uid": "66e097755cfc8820dec9c6de1c93a056958aed93547557bfa35b719e10ec5b82"
+  },
+  "fb2ef7dbe81d6dd6f35aae0ffd66fa9f26a6a060a06e1ea8ea6c95f2722706bb": {
+    "source": "Office français de la biodiversité",
+    "title": "Salon de l'Algue",
+    "link": "https://ofb.gouv.fr/evenements/salon-de-algue",
+    "description": "Bretagne",
+    "published": "2027-01-08T00:00:00+00:00",
+    "first_seen": "2026-12-15T15:26:59.240842+00:00",
+    "uid": "fb2ef7dbe81d6dd6f35aae0ffd66fa9f26a6a060a06e1ea8ea6c95f2722706bb"
+  },
+  "1404bc3defb219bd7848fd665fa8cd29f0b8987be9ce5cf95d444e37ddac8858": {
+    "source": "Office français de la biodiversité",
+    "title": "Carrefour des gestions locales de l'eau",
+    "link": "https://ofb.gouv.fr/evenements/carrefour-des-gestions-locales-de-eau",
+    "description": "Bretagne",
+    "published": "2027-01-27T00:00:00+00:00",
+    "first_seen": "2026-12-15T15:26:59.240842+00:00",
+    "uid": "1404bc3defb219bd7848fd665fa8cd29f0b8987be9ce5cf95d444e37ddac8858"
+  },
+  "b787e18d28768dc6332c3d99c0d52c37958bafc64e63434fa45a28491beca152": {
+    "source": "ADEME_Société et politiques publiques",
+    "title": "Piscines publiques : économiser l'eau et l'énergie",
+    "link": "https://librairie.ademe.fr/batiment/9820-piscines-publiques-economiser-l-eau-et-l-energie.html",
+    "description": "Ce guide est un outil opérationnel et pragmatique indispensable pour accompagner les maîtres d’ouvrage, élus, gestionnaires et exploitants dans la transition énergétique et environnementale des piscines publiques françaises. Il a vocation à renforcer la place de cet équipement essentiel dans les territoires au regard des services qu’il rend aux citoyens: lieu refuge de rafraîchissement, lieu sportif, convivial, lieu de lutte contre les noyades... Face à un parc particulièrement vieillissant, reposant sur des équipements qui consomment quatre à cinq fois plus d’énergie qu’un bâtiment public standard, à surface de plancher équivalente, l’optimisation énergétique de ces structures est devenue une priorité budgétaire et écologique majeure pour les collectivités. Par ailleurs, face à la raréfaction de la ressource en eau, une adaptation de ces équipements, constituant souvent le premier poste de consommation d’eau des communes, sera indispensable. À cette réalité financière s’ajoute une forte contrainte réglementaire : le Dispositif Éco-énergie tertiaire impose des réductions drastiques des consommations d’énergie de 40 % d’ici 2030 et de 60 % à l’horizon 2050 pour tous les bâtiments de plus de 1 000 m2. Beaucoup de piscines sont donc concernées. Pour répondre à ces défis, cet ouvrage propose une approche concrète au travers d’un panel de solutions techniques et organisationnelles dont le choix sera à prioriser en fonction des spécificités locales et des typologies de piscines concernées. Il présente aussi les différents montages juridiques et financiers permettant d’en assurer la gestion. Enfin, ces propos sont illustrés par des retours d’expérience concrets sur tout le territoire métropolitain.",
+    "published": "2026-12-02T23:00:00+00:00",
+    "first_seen": "2026-12-15T15:26:57.094616+00:00",
+    "uid": "b787e18d28768dc6332c3d99c0d52c37958bafc64e63434fa45a28491beca152"
+  },
+  "06085779f416ad259865cfd4558412f4403c8c2e3b1dd358326b2797d9609ea5": {
+    "source": "ADEME_Société et politiques publiques",
+    "title": "Entreprise robuste",
+    "link": "https://librairie.ademe.fr/batiment/9770-entreprise-robuste.html",
+    "description": "Le bâtiment est le premier consommateur d'énergie de France et l'un des plus gros émetteurs de gaz à effet de serre. Rénover le parc, l'adapter au climat, lutter contre la précarité énergétique sont des questions majeures, pour ce secteur qui constitue un gisement majeur d’emploi et de richesses. Pour répondre à ces enjeux, la Direction Régionale Pays de la Loire de l’ADEME et le service Bâtiment de l’ADEME ont fait le pari d’accompagner la FFB Pays de la Loire dans une opération collective appelée « Entreprise robuste ». La notion de « robustesse » est définie ici comme la capacité d'une entreprise à comprendre de quoi elle dépend, à anticiper les chocs plutôt qu'à les subir, et à transformer son modèle d'affaires avant que le contexte ne l'y oblige. Pendant 6 mois, 12 entreprises pionnières, de tailles et de métiers différents, ont exploré les enjeux écologiques et leurs conséquences sur leur activité, cartographié leur chaîne de valeur et leurs dépendances, interrogé leur modèle d'affaires, entre autres à la lumière de l'économie de la fonctionnalité et de la coopération, pour élaborer une feuille de route des actions à mettre en œuvre.",
+    "published": "2026-11-15T23:00:00+00:00",
+    "first_seen": "2026-12-15T15:26:57.094616+00:00",
+    "uid": "06085779f416ad259865cfd4558412f4403c8c2e3b1dd358326b2797d9609ea5"
+  },
+  "d3306762fffb5178221df1a4aba0d7f4450a17490e310d5adb612f595966af9f": {
+    "source": "ADEME_Société et politiques publiques",
+    "title": "Indice environnemental vidéo",
+    "link": "https://librairie.ademe.fr/industrie-et-production-durable/9772-indice-environnemental-video.html",
+    "description": "La notice détaille pour l’ensemble des critères pris en compte dans le calcul de l’indice d’écoconception pour les services audiovisuels concernés par l’art. 26 de la loi de réduction de l’empreinte environnementale du numérique (REEN), appelé « indice environnemental vidéo ». Pour chaque critère, la notice inclut une description des objectifs, les moyens à mettre en œuvre pour y répondre, les différents niveaux de validation du critère, ainsi que les moyens de contrôle permettant de valider ces niveaux. La notice est accompagné d’un tableur permettant le calcul de la note de l’indice.",
+    "published": "2026-11-15T23:00:00+00:00",
+    "first_seen": "2026-12-15T15:26:57.094616+00:00",
+    "uid": "d3306762fffb5178221df1a4aba0d7f4450a17490e310d5adb612f595966af9f"
+  },
+  "c287abbe7896b7924ae80a2294b6429717e051c2358b31308c01aa532d50daba": {
+    "source": "ADEME_Société et politiques publiques",
+    "title": "Guide sobriété et collectivités : méthodes, exemples et outils",
+    "link": "https://librairie.ademe.fr/societe-et-politiques-publiques/9527-guide-sobriete-et-collectivites-methodes-exemples-et-outils-9791029727894.html",
+    "description": "Qu’est-ce que la sobriété ? En quoi est-elle indispensable ? Comment réaliser un état des lieux de la sobriété dans les politiques publiques de la collectivité ? Comment élaborer des actions de sobriété ? Quelle est la place de la mise en récit ? Ce guide méthodologique, résultant du travail mené par l’ADEME, des collectivités pionnières et d’autres acteurs, présente une méthode, des outils et des retours d’expériences pour aider à mettre en place des actions de sobriété dans les collectivités. Ce guide s’adresse prioritairement aux agents des collectivités. Toutefois, tout acteur public ou privé peut trouver dans ce guide des éléments utiles pour engager une démarche de sobriété.",
+    "published": "2026-09-28T22:00:00+00:00",
+    "first_seen": "2026-12-15T15:26:57.094616+00:00",
+    "uid": "c287abbe7896b7924ae80a2294b6429717e051c2358b31308c01aa532d50daba"
+  },
+  "3181b5e5778a257730c50af197634b6c385f08ed01d5e0b594afe1e099ffedb7": {
+    "source": "ADEME_Energie",
+    "title": "Géothermie sur sondes dans un hébergement touristique",
+    "link": "https://librairie.ademe.fr/energies/9849-geothermie-sur-sondes-dans-un-hebergement-touristique.html",
+    "description": "Dans le cadre de la rénovation et de la construction du « Domaine des 4 Plumes », un projet de géothermie sur sondes a été mené avec une double ambition : réduction de l’empreinte environnementale et baisse de la facture énergétique. Ce système a été dimensionné pour la production de chaleur, d’eau chaude sanitaire et de refroidissement.",
+    "published": "2026-12-14T23:00:00+00:00",
+    "first_seen": "2026-12-15T15:26:56.480349+00:00",
+    "uid": "3181b5e5778a257730c50af197634b6c385f08ed01d5e0b594afe1e099ffedb7"
+  },
+  "97d88e483e45d0dca328c2b2910074c5a774605ba106273f794b0c0a6a3fa70d": {
+    "source": "ADEME_Energie",
+    "title": "L'autoconsommation individuelle et collective dans l'habitat aux Antilles",
+    "link": "https://librairie.ademe.fr/energies/9784-l-autoconsommation-individuelle-et-collective-dans-l-habitat-aux-antilles-9791029727924.html",
+    "description": "Ce document est un guide pratique de l’ADEME consacré à l’autoconsommation photovoltaïque individuelle et collective dans les logements aux Antilles. Il a pour objectif de sensibiliser et d'accompagner les particuliers et les acteurs de l'habitat dans le développement de l'énergie solaire. Il présente le fonctionnement de l'autoconsommation, les différents types d'installations, les étapes pour concrétiser un projet, le choix d'un installateur et les modalités d'accompagnement.",
+    "published": "2026-12-13T23:00:00+00:00",
+    "first_seen": "2026-12-15T15:26:56.480349+00:00",
+    "uid": "97d88e483e45d0dca328c2b2910074c5a774605ba106273f794b0c0a6a3fa70d"
+  },
+  "d0799df0ea052f0ca21aeed7adfdd07702fd147ca085b62ad97e9866449eabb3": {
+    "source": "ADEME_Energie",
+    "title": "DIALOGUE FRANCO-DOMINICAIN 2025-2026 : Un regard croisé sur les enjeux de la transition énergétique",
+    "link": "https://librairie.ademe.fr/energies/9846-dialogue-franco-dominicain-2025-2026-un-regard-croise-sur-les-enjeux-de-la-transition-energetique.html",
+    "description": "Un partenariat entre l’AFD, l’ADEME et le ministère de l’Énergie et des Mines de la République dominicaine (MEM) afin de favoriser le partage d’expertises sur la transition énergétique en milieu insulaire. Financé par le Fonds d’expertise technique et d’échanges d’expériences (FEXTE), le projet porte notamment sur l’intégration des énergies renouvelables, les énergies marines renouvelables et les énergies propres. Suivi par le Vice-ministère dominicain de l’Innovation et de la Transition énergétique.",
+    "published": "2026-12-13T23:00:00+00:00",
+    "first_seen": "2026-12-15T15:26:56.480349+00:00",
+    "uid": "d0799df0ea052f0ca21aeed7adfdd07702fd147ca085b62ad97e9866449eabb3"
+  },
+  "7cf0941b1394f0a70e0b84f45caf38e668723716bf739f4d45bc065f920a07fb": {
+    "source": "ADEME_Energie",
+    "title": "Piscines publiques : économiser l'eau et l'énergie",
+    "link": "https://librairie.ademe.fr/batiment/9820-piscines-publiques-economiser-l-eau-et-l-energie.html",
+    "description": "Ce guide est un outil opérationnel et pragmatique indispensable pour accompagner les maîtres d’ouvrage, élus, gestionnaires et exploitants dans la transition énergétique et environnementale des piscines publiques françaises. Il a vocation à renforcer la place de cet équipement essentiel dans les territoires au regard des services qu’il rend aux citoyens: lieu refuge de rafraîchissement, lieu sportif, convivial, lieu de lutte contre les noyades... Face à un parc particulièrement vieillissant, reposant sur des équipements qui consomment quatre à cinq fois plus d’énergie qu’un bâtiment public standard, à surface de plancher équivalente, l’optimisation énergétique de ces structures est devenue une priorité budgétaire et écologique majeure pour les collectivités. Par ailleurs, face à la raréfaction de la ressource en eau, une adaptation de ces équipements, constituant souvent le premier poste de consommation d’eau des communes, sera indispensable. À cette réalité financière s’ajoute une forte contrainte réglementaire : le Dispositif Éco-énergie tertiaire impose des réductions drastiques des consommations d’énergie de 40 % d’ici 2030 et de 60 % à l’horizon 2050 pour tous les bâtiments de plus de 1 000 m2. Beaucoup de piscines sont donc concernées. Pour répondre à ces défis, cet ouvrage propose une approche concrète au travers d’un panel de solutions techniques et organisationnelles dont le choix sera à prioriser en fonction des spécificités locales et des typologies de piscines concernées. Il présente aussi les différents montages juridiques et financiers permettant d’en assurer la gestion. Enfin, ces propos sont illustrés par des retours d’expérience concrets sur tout le territoire métropolitain.",
+    "published": "2026-12-02T23:00:00+00:00",
+    "first_seen": "2026-12-15T15:26:56.480349+00:00",
+    "uid": "7cf0941b1394f0a70e0b84f45caf38e668723716bf739f4d45bc065f920a07fb"
+  },
+  "2784b762875555e0c08ddcd8136dbd2f1a77ab207463743023095811f53fcc6e": {
+    "source": "ADEME_Energie",
+    "title": "Foyer de vie, ADPEP du Gers, Le Houga (32)",
+    "link": "https://librairie.ademe.fr/energies/9769-foyer-de-vie-adpep-du-gers-le-houga-32.html",
+    "description": "Les PEP (Pupilles de l’Enseignement Public) regroupent 99 associations de proximité fédérées au sein d’une fédération générale, qui œuvrent pour une société inclusive fondée sur les valeurs de laïcité, de solidarité, d’égalité et de citoyenneté. Au Houga, dans le Gers, l’ADPEP 32 a réalisé un projet intégrant la géothermie sur champ de sondes pour assurer le chauffage et le rafraîchissement de deux bâtiments accueillant des personnes en situation de handicap et des activités d’administration et de formation. Cette installation contribue à améliorer le confort des occupants et à illustrer le potentiel des énergies renouvelables sur le territoire, avec une vocation exemplaire pour les autres bâtiments de l’association. Le projet repose sur cinq sondes géothermiques de 150 mètres de profondeur, couplées à deux pompes à chaleur d’une puissance totale de 82 kW en chauffage. La surface chauffée et rafraîchie par géothermie est de 936 m². Cette fiche présente les caractéristiques techniques et financières de ce projet ainsi qu'un témoignage sur la génèse de ce dernier.",
+    "published": "2026-11-15T23:00:00+00:00",
+    "first_seen": "2026-12-15T15:26:56.480349+00:00",
+    "uid": "2784b762875555e0c08ddcd8136dbd2f1a77ab207463743023095811f53fcc6e"
+  },
+  "a6f5cb6a2cfad560f4afceb8a49f151af5c12322cadae8d53fd30df1521ec377": {
+    "source": "ADEME_Energie",
+    "title": "Bilan carbone du mix électrique de Guyane",
+    "link": "https://librairie.ademe.fr/energies/9771-bilan-carbone-du-mix-electrique-de-guyane.html",
+    "description": "Cette étude porte sur le bilan carbone du mix électrique du littoral guyanais afin d’actualiser et publier le facteur d’émission du mix électrique. Elle permet aux entreprises, collectivités, administrations et producteurs de disposer de ce facteur d’émission pour évaluer leurs émissions de gaz à effet de serre et orienter leurs choix technicoéconomiques à court ou moyen terme. La première partie de l’étude présente la comptabilité carbone utilisée dans le cadre de cette étude. Elle présente notamment les deux approches retenues à savoir l’approche inventaire et l’approche empreinte, qui possèdent des périmètres et objectifs propres. La deuxième partie présente le périmètre des sources de gaz à effet de serre considéré et les méthodes d’estimation et de projection employées par type de centrales de production d’électricité : énergies fossiles, biomasse solide, biomasse liquide, biogaz (valorisation énergétique des déchets), hydrauliques, solaire photovoltaïque, et stockage par batteries. La troisième partie présente les résultats obtenus pour l’approche inventaire puis empreinte pour les années passées et une projection à 2033 grâce aux objectifs fixés par la programmation pluriannuelle de l’énergie (PPE). En approche empreinte, sont présentées des décompositions du facteur d’émission selon une part fixe/variable, par moyen de production et par composante ou étape du cycle de vie, selon différentes temporalités (année, saison, mois, journée, heure). La conclusion permet de rappeler les différences et la complémentarité des approches inventaire et empreinte, les messages à retenir ainsi que les points d’améliorations. envisagés pour donner suite à ce travail.",
+    "published": "2026-11-15T23:00:00+00:00",
+    "first_seen": "2026-12-15T15:26:56.480349+00:00",
+    "uid": "a6f5cb6a2cfad560f4afceb8a49f151af5c12322cadae8d53fd30df1521ec377"
+  },
+  "fe3c6739526d3cedd309d42cd3437750a271a2b2aae6e0f29ca20d840c1fadf3": {
+    "source": "ADEME_Energie",
+    "title": "Indice environnemental vidéo",
+    "link": "https://librairie.ademe.fr/industrie-et-production-durable/9772-indice-environnemental-video.html",
+    "description": "La notice détaille pour l’ensemble des critères pris en compte dans le calcul de l’indice d’écoconception pour les services audiovisuels concernés par l’art. 26 de la loi de réduction de l’empreinte environnementale du numérique (REEN), appelé « indice environnemental vidéo ». Pour chaque critère, la notice inclut une description des objectifs, les moyens à mettre en œuvre pour y répondre, les différents niveaux de validation du critère, ainsi que les moyens de contrôle permettant de valider ces niveaux. La notice est accompagné d’un tableur permettant le calcul de la note de l’indice.",
+    "published": "2026-11-15T23:00:00+00:00",
+    "first_seen": "2026-12-15T15:26:56.480349+00:00",
+    "uid": "fe3c6739526d3cedd309d42cd3437750a271a2b2aae6e0f29ca20d840c1fadf3"
+  },
+  "f4cdbd456da1e93f7a02aa796cf9ccc75a65db541b55c70165effd163fbb7184": {
+    "source": "ADEME_Energie",
+    "title": "Chaufferie géothermique sur sondes. Ecole Marcel Pagnol. Commune de Pamiers (09)",
+    "link": "https://librairie.ademe.fr/energies/9658-chaufferie-geothermique-sur-sondes-ecole-marcel-pagnol-commune-de-pamiers-09.html",
+    "description": "Situé sur un îlot entouré par des canaux de l’Ariège, le projet « île aux enfants », porté par la commune de Pamiers, a transformé une ancienne friche commerciale en un jardin d’enfant et une école maternelle de 1 737 m2 . Le projet associe nature et urbanité, avec une attention portée à la performance énergétique et au choix de matériaux à impact réduit. Le bois et les isolants en fibres naturelles ont ainsi été privilégiés. Pour assurer le confort en été comme en hiver, un système géothermique a également été installé. Un champ de forages verticaux permet d’échanger de la chaleur avec le sous-sol afin de chauffer ou de refroidir le bâtiment. Ce système permet ainsi de réduire fortement la consommation électrique. Cette fiche présente le projet, ses caractéristiques techniques, des données de consommation et le témoignage de la directrice du programme ANRU de la collectivité.",
+    "published": "2026-10-06T22:00:00+00:00",
+    "first_seen": "2026-12-15T15:26:56.480349+00:00",
+    "uid": "f4cdbd456da1e93f7a02aa796cf9ccc75a65db541b55c70165effd163fbb7184"
+  },
+  "0264f1680b7ad19af343fdd8796af2cae019cb2e7898c5e046ff93ff57507870": {
+    "source": "ADEME_Changement climatique",
+    "title": "Piscines publiques : économiser l'eau et l'énergie",
+    "link": "https://librairie.ademe.fr/batiment/9820-piscines-publiques-economiser-l-eau-et-l-energie.html",
+    "description": "Ce guide est un outil opérationnel et pragmatique indispensable pour accompagner les maîtres d’ouvrage, élus, gestionnaires et exploitants dans la transition énergétique et environnementale des piscines publiques françaises. Il a vocation à renforcer la place de cet équipement essentiel dans les territoires au regard des services qu’il rend aux citoyens: lieu refuge de rafraîchissement, lieu sportif, convivial, lieu de lutte contre les noyades... Face à un parc particulièrement vieillissant, reposant sur des équipements qui consomment quatre à cinq fois plus d’énergie qu’un bâtiment public standard, à surface de plancher équivalente, l’optimisation énergétique de ces structures est devenue une priorité budgétaire et écologique majeure pour les collectivités. Par ailleurs, face à la raréfaction de la ressource en eau, une adaptation de ces équipements, constituant souvent le premier poste de consommation d’eau des communes, sera indispensable. À cette réalité financière s’ajoute une forte contrainte réglementaire : le Dispositif Éco-énergie tertiaire impose des réductions drastiques des consommations d’énergie de 40 % d’ici 2030 et de 60 % à l’horizon 2050 pour tous les bâtiments de plus de 1 000 m2. Beaucoup de piscines sont donc concernées. Pour répondre à ces défis, cet ouvrage propose une approche concrète au travers d’un panel de solutions techniques et organisationnelles dont le choix sera à prioriser en fonction des spécificités locales et des typologies de piscines concernées. Il présente aussi les différents montages juridiques et financiers permettant d’en assurer la gestion. Enfin, ces propos sont illustrés par des retours d’expérience concrets sur tout le territoire métropolitain.",
+    "published": "2026-12-02T23:00:00+00:00",
+    "first_seen": "2026-12-15T15:26:54.690084+00:00",
+    "uid": "0264f1680b7ad19af343fdd8796af2cae019cb2e7898c5e046ff93ff57507870"
+  },
+  "b871142c59095ee3e050a9ed68eb4538789ddee599ad103558bfbb994840072e": {
+    "source": "ADEME_Changement climatique",
+    "title": "Entreprise robuste",
+    "link": "https://librairie.ademe.fr/batiment/9770-entreprise-robuste.html",
+    "description": "Le bâtiment est le premier consommateur d'énergie de France et l'un des plus gros émetteurs de gaz à effet de serre. Rénover le parc, l'adapter au climat, lutter contre la précarité énergétique sont des questions majeures, pour ce secteur qui constitue un gisement majeur d’emploi et de richesses. Pour répondre à ces enjeux, la Direction Régionale Pays de la Loire de l’ADEME et le service Bâtiment de l’ADEME ont fait le pari d’accompagner la FFB Pays de la Loire dans une opération collective appelée « Entreprise robuste ». La notion de « robustesse » est définie ici comme la capacité d'une entreprise à comprendre de quoi elle dépend, à anticiper les chocs plutôt qu'à les subir, et à transformer son modèle d'affaires avant que le contexte ne l'y oblige. Pendant 6 mois, 12 entreprises pionnières, de tailles et de métiers différents, ont exploré les enjeux écologiques et leurs conséquences sur leur activité, cartographié leur chaîne de valeur et leurs dépendances, interrogé leur modèle d'affaires, entre autres à la lumière de l'économie de la fonctionnalité et de la coopération, pour élaborer une feuille de route des actions à mettre en œuvre.",
+    "published": "2026-11-15T23:00:00+00:00",
+    "first_seen": "2026-12-15T15:26:54.690084+00:00",
+    "uid": "b871142c59095ee3e050a9ed68eb4538789ddee599ad103558bfbb994840072e"
+  },
+  "43f258806abb53d3c89f1341d81462e6421ec362513254173bbe395875f572bd": {
+    "source": "ADEME_Changement climatique",
+    "title": "Indice environnemental vidéo",
+    "link": "https://librairie.ademe.fr/industrie-et-production-durable/9772-indice-environnemental-video.html",
+    "description": "La notice détaille pour l’ensemble des critères pris en compte dans le calcul de l’indice d’écoconception pour les services audiovisuels concernés par l’art. 26 de la loi de réduction de l’empreinte environnementale du numérique (REEN), appelé « indice environnemental vidéo ». Pour chaque critère, la notice inclut une description des objectifs, les moyens à mettre en œuvre pour y répondre, les différents niveaux de validation du critère, ainsi que les moyens de contrôle permettant de valider ces niveaux. La notice est accompagné d’un tableur permettant le calcul de la note de l’indice.",
+    "published": "2026-11-15T23:00:00+00:00",
+    "first_seen": "2026-12-15T15:26:54.690084+00:00",
+    "uid": "43f258806abb53d3c89f1341d81462e6421ec362513254173bbe395875f572bd"
+  },
+  "62da08eb0456bebe6ef32bdc070d9d4473ba9f9522389651af0b6e229dc70f72": {
+    "source": "Outre-Mer 360°",
+    "title": "Mayotte : les naissances portent la croissance démographique, selon l'Insee",
+    "link": "https://outremers360.com/bassin-indien-appli/mayotte-les-naissances-portent-la-croissance-demographique-selon-linsee",
+    "description": "La population de Mayotte augmente de 2,8% par an depuis 2017, sept fois plus que dans l'Hexagone, sous l'effet du solde naturel, selon les résultats détaillés du recensement de 2026 présentés mardi à Mamoudzou par l'Insee.L'archipel compte 323.200 habitants selon ce...",
+    "published": "2026-12-15T14:27:34+00:00",
+    "first_seen": "2026-12-15T15:26:53.516082+00:00",
+    "uid": "62da08eb0456bebe6ef32bdc070d9d4473ba9f9522389651af0b6e229dc70f72"
+  },
+  "b264738a0499f5ec67131c1f027ba35c68fe9aebf42ea33749110f73df6fbfde": {
+    "source": "Outre-Mer 360°",
+    "title": "Journée nationale de la Résilience 2026 : quatorze lauréats ultramarins primés à Paris",
+    "link": "https://outremers360.com/bassin-atlantique-appli/journee-nationale-de-la-resilience-2026-quatorze-laureats-ultramarins-primes-a-paris",
+    "description": "Lors de la cérémonie nationale de remise des Trophées de la Journée nationale de la Résilience (JNR) 2026, organisée ce mardi 15 décembre à Paris par les ministères de l'Intérieur, de la Transition écologique et des Outre-mer, quatorze lauréats ultramarins ont été...",
+    "published": "2026-12-15T13:41:24+00:00",
+    "first_seen": "2026-12-15T15:26:53.516082+00:00",
+    "uid": "b264738a0499f5ec67131c1f027ba35c68fe9aebf42ea33749110f73df6fbfde"
+  },
+  "318a5be41dfc46a964a01b86e2d72b94800e0d9dca3d9b5a7ec9236ca7ff600f": {
+    "source": "Outre-Mer 360°",
+    "title": "Toitures arrachées, arbres déracinés : Le cyclone Yani balaye Pukapuka aux Îles Cook sans faire de victimes",
+    "link": "https://outremers360.com/bassin-pacifique-appli/toitures-arrachees-arbres-deracines-le-cyclone-yani-balaye-pukapuka-aux-iles-cook-sans-faire-de-victimes",
+    "description": "Le cyclone Yani est passé à quelques dizaines de kilomètres de l'atoll de Pukapuka aux Îles Cook du nord, entre mardi et mercredi, avec des vents de 130 km/h à 190 km/h en rafales. Sur place, les autorités et médias néo-zélandais rapportent de nombreux dégâts...",
+    "published": "2026-12-15T12:15:46+00:00",
+    "first_seen": "2026-12-15T15:26:53.516082+00:00",
+    "uid": "318a5be41dfc46a964a01b86e2d72b94800e0d9dca3d9b5a7ec9236ca7ff600f"
+  },
+  "7b949002274ad48dadf87651fb8258fd6bb58cd8b21328d0009feee9f2020753": {
+    "source": "Outre-Mer 360°",
+    "title": "Présidentielle 2027 : Serge Hoareau, maire de Petite-Île à La Réunion, annonce son soutien à David Lisnard",
+    "link": "https://outremers360.com/bassin-indien-appli/presidentielle-2027-serge-hoareau-maire-de-petite-ile-a-la-reunion-annonce-son-soutien-a-david-lisnard",
+    "description": "Le maire de Petite-Île et président de l'association des maires de La Réunion a annoncé son soutien à la candidature de David Lisnard. Il s'agit du premier soutien réunionnais pour le candidat Nouvelle Énergie.Quelques jours après le soutien du député calédonien...",
+    "published": "2026-12-15T11:47:57+00:00",
+    "first_seen": "2026-12-15T15:26:53.516082+00:00",
+    "uid": "7b949002274ad48dadf87651fb8258fd6bb58cd8b21328d0009feee9f2020753"
+  },
+  "087e48ccd176466c7f02bc118ab546c7259e0335aa9414b8d2a8401e3c3e5064": {
+    "source": "Outre-Mer 360°",
+    "title": "Aérien : Air Tahiti Nui inaugure son Papeete-Sydney et relance son pari australien",
+    "link": "https://outremers360.com/bassin-pacifique-appli/aerien-air-tahiti-nui-inaugure-son-papeete-sydney-et-relance-son-pari-australien",
+    "description": "Dix-sept ans après sa fermeture, Air Tahiti Nui a relancé ce lundi, en grande pompe, sa liaison directe vers Sydney. Son directeur général Lionel Guérin, se félicite de vols « complets jusqu’à mi-janvier », et vise une rentabilité « en un an »...",
+    "published": "2026-12-15T11:23:36+00:00",
+    "first_seen": "2026-12-15T15:26:53.516082+00:00",
+    "uid": "087e48ccd176466c7f02bc118ab546c7259e0335aa9414b8d2a8401e3c3e5064"
+  },
+  "0a2c9f6310b3e15fd9ff87940c9b525fe20471940c2512fb619e2f906bc495a0": {
+    "source": "Outre-Mer 360°",
+    "title": "La Réunion : Remise des diplômes aux jeunes Réunionnais formés via le Tremplin pour l'Emploi RSMA GBH",
+    "link": "https://outremers360.com/bassin-indien-appli/la-reunion-remise-des-diplomes-aux-jeunes-reunionnais-formes-via-le-tremplin-pour-lemploi-rsma-gbh",
+    "description": "Les jeunes du programme Tremplin pour l'emploi, mis en place à La Réunion par le groupe GBH avec le Régiment du Service militaire adapté (RSMA), ont reçu leur diplôme lundi 14 décembre 2026 lors d'une cérémonie organisée au RSMA. Selon le communiqué du groupe, 16...",
+    "published": "2026-12-15T10:40:01+00:00",
+    "first_seen": "2026-12-15T15:26:53.516082+00:00",
+    "uid": "0a2c9f6310b3e15fd9ff87940c9b525fe20471940c2512fb619e2f906bc495a0"
+  },
+  "b19b9dfe577c0ef2f60dd7eb344a145a7a468a31454e18168b937117a245c947": {
+    "source": "Outre-Mer 360°",
+    "title": "Le sénateur de Mayotte Saïd Omar Oili alerte sur la crise de l’eau",
+    "link": "https://outremers360.com/bassin-indien-appli/le-senateur-de-mayotte-said-omar-oili-alerte-sur-la-crise-de-leau",
+    "description": "Le sénateur Saïd Omar Oili tire une nouvelle fois la sonnette d’alarme sur la crise de l’eau à Mayotte. Reçu la semaine dernière au ministère de la Transition écologique, il a alerté le gouvernement sur les difficultés financières de la SMAE, les retards du chantier...",
+    "published": "2026-12-15T09:38:08+00:00",
+    "first_seen": "2026-12-15T15:26:53.516082+00:00",
+    "uid": "b19b9dfe577c0ef2f60dd7eb344a145a7a468a31454e18168b937117a245c947"
+  },
+  "1ed6d9ab7389ab61036ccc7b680f15dc0480095fb4b0fd3206e642041134d2f6": {
+    "source": "Outre-Mer 360°",
+    "title": "Guadeloupe : deux gendarmes seront jugés pour homicide involontaire après un contrôle routier",
+    "link": "https://outremers360.com/bassin-atlantique-appli/guadeloupe-deux-gendarmes-seront-juges-pour-homicide-involontaire-apres-un-controle-routier",
+    "description": "Deux gendarmes seront jugés courant 2027 en Guadeloupe pour homicide involontaire à la suite du décès de Claude Jean-Pierre après un contrôle routier en 2020, une affaire qui a connu un grand retentissement dans l'archipel, a-t-on appris lundi auprès du parquet de...",
+    "published": "2026-12-15T09:30:29+00:00",
+    "first_seen": "2026-12-15T15:26:53.516082+00:00",
+    "uid": "1ed6d9ab7389ab61036ccc7b680f15dc0480095fb4b0fd3206e642041134d2f6"
+  },
+  "4f66e524503d40b3b07d57a9387d5117aa56572829423fe245086b5fa1be1f08": {
+    "source": "Outre-Mer 360°",
+    "title": "Deux ans après le passage du cyclone Chido, Mayotte entre devoir de mémoire et reconstruction",
+    "link": "https://outremers360.com/bassin-indien-appli/deux-ans-apres-le-passage-du-cyclone-chido-mayotte-entre-devoir-de-memoire-et-reconstruction",
+    "description": "Deux ans jour pour jour après le passage dévastateur du cyclone Chido, une cérémonie de commémoration était organisée lundi matin, place de la République, à Mamoudzou. Au-delà de l’hommage rendu aux victimes, les autorités ont rappelé la nécessité de poursuivre la...",
+    "published": "2026-12-15T09:27:48+00:00",
+    "first_seen": "2026-12-15T15:26:53.516082+00:00",
+    "uid": "4f66e524503d40b3b07d57a9387d5117aa56572829423fe245086b5fa1be1f08"
+  },
+  "df635730d8c5bee0d10b0fbddf45963a58e9e3a23f3188b063370fb710070858": {
+    "source": "Outre-Mer 360°",
+    "title": "Judo : Après l'échec des Mondiaux, la Guyanaise Lucie Décosse remplacée à la tête de l'Équipe de France féminine",
+    "link": "https://outremers360.com/bassin-atlantique-appli/judo-apres-lechec-des-mondiaux-la-guyanaise-lucie-decosse-remplacee-a-la-tete-de-lequipe-de-france-feminine",
+    "description": "La Fédération française de judo (FFJDA) a remis à plat l'encadrement des Bleus après le raté des Mondiaux en octobre, en annonçant lundi le remplacement de Lucie Décosse et Daniel Fernandes par Frédérique Jossinet et Alexandre Borderieux.Jossinet, responsable pour...",
+    "published": "2026-12-15T09:15:20+00:00",
+    "first_seen": "2026-12-15T15:26:53.516082+00:00",
+    "uid": "df635730d8c5bee0d10b0fbddf45963a58e9e3a23f3188b063370fb710070858"
+  },
+  "4fc220f153d4dfbe0d846621c323ccab28fcfaa0dc0259fc32cda5a7da278790": {
+    "source": "Outre-Mer 360°",
+    "title": "Martinique : Jean-Philippe Nilor et Marcellin Nadeau réélus à la tête de Péyi-A",
+    "link": "https://outremers360.com/bassin-atlantique-appli/martinique-jean-philippe-nilor-et-marcellin-nadeau-reelus-a-la-tete-de-peyi-a",
+    "description": "Réunis en congrès ce week-end, les militants de Péyi-A ont reconduit leurs coprésidents et fixé leurs priorités : souveraineté, rassemblement et prévention de la violence. Détails avec notre partenaire RCI Martinique.Jean-Philippe Nilor et Marcellin Nadeau ont été...",
+    "published": "2026-12-15T09:11:39+00:00",
+    "first_seen": "2026-12-15T15:26:53.516082+00:00",
+    "uid": "4fc220f153d4dfbe0d846621c323ccab28fcfaa0dc0259fc32cda5a7da278790"
+  },
+  "664624c5173b38e0cf668c9ff7016fcae6a9b452f7d73c2324606f7d548ad516": {
+    "source": "Outre-Mer 360°",
+    "title": "Les pompiers guyanais habilités pour les secours internationaux",
+    "link": "https://outremers360.com/bassin-atlantique-appli/les-pompiers-guyanais-habilites-pour-les-secours-internationaux",
+    "description": "Le Service départemental d'incendie et de secours de Guyane a reçu, jeudi 10 décembre, la certification INSARAG, un dispositif international placé sous l'égide des Nations unies. Elle reconnaît sa capacité à intervenir dans des opérations de recherche et de sauvetage à...",
+    "published": "2026-12-15T09:01:04+00:00",
+    "first_seen": "2026-12-15T15:26:53.516082+00:00",
+    "uid": "664624c5173b38e0cf668c9ff7016fcae6a9b452f7d73c2324606f7d548ad516"
+  },
+  "d1857c7c05cfdbb59ef3250dbcbbd2592fa0a233521314a79da99c03f2f0a5e6": {
+    "source": "Outre-Mer 360°",
+    "title": "Christian Karembeu et Antoine Kombouaré invitent des légendes du football en Nouvelle-Calédonie",
+    "link": "https://outremers360.com/bassin-pacifique-appli/christian-karembeu-et-antoine-kombouare-invitent-des-legendes-du-football-en-nouvelle-caledonie",
+    "description": "Robert Pires, Sonny Anderson et Dominique Rocheteau sont les trois premiers grands noms du football attendus en Nouvelle-Calédonie en juin 2027. Christian Karembeu et Antoine Kombouaré ont présenté, ce lundi 14 décembre, le Show des Légendes, dont le point...",
+    "published": "2026-12-15T08:46:45+00:00",
+    "first_seen": "2026-12-15T15:26:53.516082+00:00",
+    "uid": "d1857c7c05cfdbb59ef3250dbcbbd2592fa0a233521314a79da99c03f2f0a5e6"
+  },
+  "446a59ad7aa5545bd2a9077792fbb67c85a53ec1ddfdecca0c61e538fa22b021": {
+    "source": "Outre-Mer 360°",
+    "title": "Cofondateur de l'OMDOM, Guillaume Gallet de Saint-Aurin (Sintorin) souhaite un meilleur encadrement de l'aide fiscale à l'investissement outre-mer",
+    "link": "https://outremers360.com/bassin-atlantique-appli/cofondateur-de-lomdom-guillaume-gallet-de-saint-aurin-sintorin-souhaite-un-meilleur-encadrement-de-laide-fiscale-a-linvestissement-outre-mer",
+    "description": "Alors que le projet de loi de finances pour 2027 soulève la question de la pérennité des aides fiscales à l'investissement dans les Outre-mer, les professionnels du secteur s'organisent pour mieux encadrer le dispositif. Ils ont créé l'Organisation des monteurs en...",
+    "published": "2026-12-15T08:39:52+00:00",
+    "first_seen": "2026-12-15T15:26:53.516082+00:00",
+    "uid": "446a59ad7aa5545bd2a9077792fbb67c85a53ec1ddfdecca0c61e538fa22b021"
+  },
+  "642c1e79c548f49964101ce3ecde5f82c16bbeade0909a9e46d59fc28c3ff720": {
+    "source": "Outre-Mer 360°",
+    "title": "Le projet de loi contre le racisme et l'antisémitisme arrive au Sénat",
+    "link": "https://outremers360.com/bassin-atlantique-appli/le-projet-de-loi-contre-le-racisme-et-lantisemitisme-arrive-au-senat",
+    "description": "Le Sénat examine à partir de ce mardi un projet de loi pour lutter contre le racisme et l'antisémitisme, thèmes récurrents à l'approche de la présidentielle alors que le pays fait face à une recrudescence des actes de haine.Ce « projet de loi de cohésion...",
+    "published": "2026-12-15T08:27:18+00:00",
+    "first_seen": "2026-12-15T15:26:53.516082+00:00",
+    "uid": "642c1e79c548f49964101ce3ecde5f82c16bbeade0909a9e46d59fc28c3ff720"
+  },
+  "7c7731ed39778424ff7c3d58269a14ce05799bcca131f958e82f2d983a2bad8e": {
+    "source": "Outre-Mer 360°",
+    "title": "\"Je perds un ami\" dit Emmanuel Macron après le décès de Raoni, dont il promet de \"poursuivre\" le \"combat\"",
+    "link": "https://outremers360.com/bassin-atlantique-appli/je-perds-un-ami-dit-emmanuel-macron-apres-le-deces-de-raoni-dont-il-promet-de-poursuivre-le-combat",
+    "description": "Emmanuel Macron a rendu hommage lundi au chef indigène Raoni, mort à 94 ans, saluant un \" grand défenseur de l'Amazonie \" dont il promet de \" poursuivre \" le \" combat pour les peuples autochtones et la planète \".\" Je perds un ami \", a écrit le chef de l’État sur X,...",
+    "published": "2026-12-15T08:10:58+00:00",
+    "first_seen": "2026-12-15T15:26:53.516082+00:00",
+    "uid": "7c7731ed39778424ff7c3d58269a14ce05799bcca131f958e82f2d983a2bad8e"
+  },
+  "7afacaf170ed738e906be7a6b8307727e59895830f78f8537401e267147ef076": {
+    "source": "Outre-Mer 360°",
+    "title": "La Réunion : Un séisme de magnitude 3,0 sur l'échelle de Richter enregistré ce mardi matin",
+    "link": "https://outremers360.com/bassin-indien-appli/la-reunion-un-seisme-de-magnitude-3-0-sur-lechelle-de-richter-enregistre-ce-mardi-matin",
+    "description": "Ce mardi 15 décembre à 1h10 un séisme a été ressenti par des habitants. Comme le précise l'Observatoire Volcanologique du Piton de la Fournaise, un travail est en cours pour affiner les calculs de localisation de cet événement. Détails avec notre partenaire...",
+    "published": "2026-12-15T08:10:26+00:00",
+    "first_seen": "2026-12-15T15:26:53.516082+00:00",
+    "uid": "7afacaf170ed738e906be7a6b8307727e59895830f78f8537401e267147ef076"
+  },
+  "3be74c35bf215459a8645ff03b335960a503c02f837e1b050babfd7ee40d6719": {
+    "source": "Outre-Mer 360°",
+    "title": "Présidentielle 2027 : A La Réunion, Marine Le Pen en approche du monde économique et à distance de ses opposants",
+    "link": "https://outremers360.com/bassin-indien-appli/presidentielle-2027-a-la-reunion-le-pen-en-approche-du-monde-economique-et-a-distance-de-ses-opposants",
+    "description": "Arrivée lundi à La Réunion, après une première étape à Mayotte, Marine Le Pen y a reçu un accueil plus contrasté, entre militants enthousiastes et opposants tenus à distance, avant de recevoir à son hôtel des représentants locaux du monde économique intrigués par...",
+    "published": "2026-12-14T17:46:40+00:00",
+    "first_seen": "2026-12-15T15:26:53.516082+00:00",
+    "uid": "3be74c35bf215459a8645ff03b335960a503c02f837e1b050babfd7ee40d6719"
+  },
   "5ba205012becb4c6d9ab3a0e587d5cd9a28c20ba7d801448233e1fe469e9a7ae": {
     "source": "IGAS",
     "title": "Mieux accompagner les personnes précaires vieillissantes : état des lieux et propositions",
@@ -313,8 +1147,8 @@
     "source": "Office français de la biodiversité",
     "title": "Estimation de la population de loups gris pour l’hiver 2025-2026",
     "link": "https://ofb.gouv.fr/actualites/estimation-de-la-population-de-loups-gris-pour-hiver-2025-2026",
-    "description": "Estimation de la population de loups gris pour l’hiver 2025-2026 Depuis 1994, le suivi annuel du loup gris sur le territoire français est assuré par le réseau multipartenarial Loup-Lynx, piloté par l’Office français de la biodiversité (OFB). L’effectif moyen pour l'hiver 2025-2026 est estimé entre 1221 et 1516 avec une moyenne de 1 360 individus, soit une hausse d’environ 25 % par rapport à l’hiver dernier. Pourquoi un suivi du loup ? Le suivi de la population de loups constitue un pilier du plan national d’actions sur le loup et les activités d’élevage. Il permet d'obtenir des informations scientifiques fiables et robustes concernant la démographie de la population, la répartition ainsi que leurs évolutions. Ces éléments permettent d’évaluer l’état de conservation de l’espèce. Règlementairement, l’estimation annuelle permet aux autorités de fixer le nombre de loups qui peuvent être prélevés en accompagnement de la protection des troupeaux. Quelle méthode de suivi ? Comme pour tous les animaux sauvages, il est impossible de comptabiliser les loups de façon exhaustive. Le loup est discret, se déplace beaucoup et vit la nuit. Le suivi démographique de la population de loups repose donc sur une estimation, calculée à partir d’une méthode développée avec le CNRS et validée par l’ensemble des parties prenantes du Groupe national loup (État, associations, espaces protégés, acteurs cynégétiques et agricoles). Concrètement, des indices biologiques (excréments, poils, urines, sang et dépouilles de loup mort) sont collectés sur le territoire français. Pour assurer un échantillonnage correct en fonction de l’aire de répartition, la collecte se fait sur des « mailles », carrés de 10 km sur 10 km. Ces échantillons sont ensuite analysés en laboratoire spécialisé pour recueillir l’ADN",
-    "published": "2026-12-12T10:50:35+00:00",
+    "description": "Police de l'environnement, connaissances et expertise, mobilisation des acteurs et des citoyens, gestion des aires protégées, appui aux politiques publiques... Découvrez toutes les actualités de l'Office français de la biodiversité !",
+    "published": "2026-12-12T00:00:00+00:00",
     "first_seen": "2026-12-12T18:18:06.923675+00:00",
     "uid": "2d91896f93a3dbae90ce350e765c789b5755f243b9d44107eae689e401520053"
   },
@@ -2175,7 +3009,7 @@
     "title": "Pharmacie : fiches pratiques",
     "link": "https://www.anap.fr/s/article/pharma-bio-ste-publication-2708",
     "description": "L'Anap a mené des travaux en 2019 avec un groupe utilisateurs dans le domaine de la pharmacie afin d'identifier les besoins des professionnels, consolider, stabiliser, structurer et tester des solutions. Sous forme de kits pédagogiques, ces fiches pratiques prennent en comptent les besoins terrain.",
-    "published": "2026-12-09T16:22:28+00:00",
+    "published": "2026-12-14T08:55:39+00:00",
     "first_seen": "2026-12-10T03:06:27.978222+00:00",
     "uid": "b862c7f85e99b6a482d03d65e289061856fccbd890e9a2f89f3fb59a2864c6e9",
     "description_checked": true,
@@ -2187,7 +3021,7 @@
     "title": "Stérilisation : fiches pratiques",
     "link": "https://www.anap.fr/s/article/pharma-bio-ste-publication-2707",
     "description": "L'Anap a mené des travaux en 2019 avec un groupe utilisateurs dans le domaine de la stérilisation afin d'identifier les besoins des professionnels, consolider, stabiliser, structurer et tester des solutions. Sous forme de kits pédagogiques, ces fiches pratiques dédiées à la stérilisation prennent en comptent les bes...",
-    "published": "2026-12-09T16:21:05+00:00",
+    "published": "2026-12-14T08:55:05+00:00",
     "first_seen": "2026-12-10T03:06:27.978222+00:00",
     "uid": "6be513c246bcdbb3ed10c852d4f9e54dfefec663ef6fcdf6c2258294a8a79701",
     "description_checked": true,
@@ -2327,8 +3161,8 @@
     "source": "Office français de la biodiversité",
     "title": "« Attention, on marche sur des œufs ! » : la protection des nids porte ses fruits",
     "link": "https://ofb.gouv.fr/actualites/attention-on-marche-sur-des-oeufs-la-protection-des-nids-porte-ses-fruits",
-    "description": "« Attention, on marche sur des œufs ! » : la protection des nids porte ses fruits Depuis 2020, la campagne « Attention, on marche sur des œufs ! » mobilise de nombreux partenaires et acteurs de terrain pour protéger les nids des oiseaux et des tortues marines qui pondent sur nos plages. Après sept éditions, les résultats sont plus qu’encourageants. Partager la plage avec la faune sauvage Du printemps à l’été, les gravelots, sternes et tortues marines pondent sur les plages, à quelques pas des promeneurs. Ces nids sont extrêmement vulnérables. Les oiseaux pondent directement sur le sable ou les galets et leurs œufs se confondent avec le décor. Ce camouflage les protège des prédateurs, mais pas des chiens ou du piétinement des promeneurs. Les tortues, elles, enfouissent leurs œufs dans le sable, où rien ne les signale. Pour protéger ces espèces sensibles, la campagne « Attention, on marche sur des œufs ! » a vu le jour en mai 2020, à la suite du déconfinement, et est reconduite chaque année au printemps. Sur le terrain, les équipes repèrent et suivent les nids, les protègent si nécessaire et sensibilisent les usagers de la plage en allant à leur rencontre. En Hexagone, 19 espèces d'oiseaux et 1 espèce de tortue marine sont concernées. En Outre-mer, ce sont 14 espèces d'oiseaux et 4 de tortues marines. Les gestes demandés aux usagers sont simples : rester sur les sentiers balisés, éviter le haut de plage, les dunes et la laisse de mer ou tenir son chien en laisse. Des effets mesurables Depuis la mise en place de la campagne « Attention, on marche sur des œufs ! », les bilans annuels indiquent que les mesures de protection et de sensibilisation font la différence. Dans le Parc naturel marin de l'estuaire de la Gironde et de la mer des Pertuis, les comptages de juillet sont",
-    "published": "2026-12-09T08:14:55+00:00",
+    "description": "France entière",
+    "published": "2026-12-09T00:00:00+00:00",
     "first_seen": "2026-12-10T03:06:14.219809+00:00",
     "uid": "30d077108d42bd11fa88cfa5e7dce1cab53f311ff83e9ccfd48b742e8c34c4f1"
   },
@@ -3404,8 +4238,8 @@
     "source": "Office français de la biodiversité",
     "title": "800m² de filet abandonné retirés de la Méditerranée",
     "link": "https://ofb.gouv.fr/actualites/800m2-de-filet-abandonne-retires-de-la-mediterranee",
-    "description": "800m² de filet abandonné retirés de la Méditerranée Les 2-3 novembre et le 3 décembre 2026, deux opérations exceptionnelles étaient organisées par l’OFB, le Parc marin de la Côte Bleue et les pêcheurs professionnels de la Prud’homie de Martigues pour retirer un filet de pêche fantôme qui menaçait la faune et flore au large de Martigues. Découverte et expertises En juillet 2021, lors de suivis scientifiques et de prospections sous-marines, les plongeurs du Parc marin de la Côte bleue ont découvert un filet perdu d’environ 800 m² à 35 mètres de profondeur. Ce filet n’a pas été signalé et pourrait provenir d’une pêche illégale dans la réserve marine du Cap Couronne à Martigues. Deux expertises scientifiques menées en 2025 et 2026, ont conclu que le retrait était très fortement conseillé. En effet, ce filet recouvre du coralligène, habitat marin sensible de Méditerranée, et obstrue de nombreuses cavités rocheuses où se reproduisent notamment les mérous bruns. Ce filet présente également un risque élevé de captures accidentelles d’espèces vulnérables et protégées, caractéristique de la « pêche fantôme ». Au vu de sa taille, le Parc marin n’avait pas les moyens humains et nautiques suffisants pour le retirer seul. L’OFB a donc été sollicité pour inscrire ce filet parmi les retraits prioritaires de la campagne RECUPMED 3 qui vise à prospecter, évaluer l’impact, retirer et valoriser des engins de pêche perdus à l’échelle de la Méditerranée française. Phase préparatoire et extraction Du 14 au 16 octobre 2026, une phase d'étude a permis de préparer le terrain, de prospecter, de baliser la zone sous-marine de travail, ainsi que de modéliser numériquement le filet. Cette modélisation 3D permettra, par la suite, d’évaluer l’effet de la levée des pressions sur les habitats et les esp",
-    "published": "2026-12-07T11:40:38+00:00",
+    "description": "Provence-Alpes-Côte d'Azur",
+    "published": "2026-12-07T00:00:00+00:00",
     "first_seen": "2026-12-07T22:55:01.418955+00:00",
     "uid": "e4938354b4c51ae5fc841cefc838899ce121a8bdf3393d6021ee8c9413accdc2"
   },
@@ -3747,7 +4581,7 @@
     "title": "Objectif 80 % de chirurgie ambulatoire : les clés pour accélérer",
     "link": "https://www.anap.fr/s/article/ressources-production-chirurgie-ambulatoire",
     "description": "Pour aider les professionnels des établissements de santé à augmenter leur taux de chirurgie ambulatoire, la Société Française d'Anesthésie-Réanimation (SFAR), l'Association Française de Chirurgie Ambulatoire (AFCA) et l'Agence nationale de la performance sanitaire et médico-sociale (Anap) ont mis en place un guide et des outils pratique.",
-    "published": "2026-12-04T16:17:51+00:00",
+    "published": "2026-12-14T14:36:07+00:00",
     "first_seen": "2026-12-05T07:51:08.092868+00:00",
     "uid": "6cbf9c149a0a60e28f01d50f4900d8792acb3f04459c8ce5c2c190ca64f0cc5f",
     "description_checked": true,
@@ -6027,7 +6861,7 @@
     "title": "Simulateur du coût final d’une opération immobilière",
     "link": "https://www.anap.fr/s/article/simulateur-du-cout-final-d-une-operation-immobiliere",
     "description": "Cet outil de simulation financière simple et interactif permet de structurer et sécuriser un projet d’investissement immobilier. A destination des maitres d'ouvrage, il permet d'estimer rapidement le coût final d'une opération immobilière et de mesurer l’impact économique de la durée des travaux et de l'inflation.",
-    "published": "2026-11-27T14:13:51+00:00",
+    "published": "2026-12-14T14:17:13+00:00",
     "first_seen": "2026-11-28T07:52:46.661541+00:00",
     "uid": "cb72c897c9502dff2ddbf6e3276f0502856542215f2e9f83ca8296b2bab42ddd",
     "description_checked": true,
@@ -6063,7 +6897,7 @@
     "title": "Boîte à outils pour mesurer et analyser le service rendu des Dispositifs d’Appui à la Coordination (DAC)",
     "link": "https://www.anap.fr/s/article/boite-a-outils-mesurer-analyser-service-rendu-dispositifs-appui-coordination-dac",
     "description": "Cette boîte à outils vous donne les clés pour mesurer et analyser le service rendu d’un DAC. Vous aurez une vision d’ensemble de la démarche à adopter et des données à recueillir afin de mesurer les bénéfices pour les personnes et leurs aidants, les professionnels, les territoires et vous lancer.",
-    "published": "2026-11-27T14:08:36+00:00",
+    "published": "2026-12-14T14:24:25+00:00",
     "first_seen": "2026-11-28T07:52:46.661541+00:00",
     "uid": "2472498a88ad0841fb9544a16e46c0ffa2a14f2d419ad7b87f4d9189f4c01808",
     "description_checked": true,
@@ -6087,7 +6921,7 @@
     "title": "10 points essentiels pour maîtriser les coûts de votre projet",
     "link": "https://www.anap.fr/s/article/10-points-essentiels-pour-maitriser-les-couts-de-votre-projet",
     "description": "Cet outil fournit des conseils simples et pratiques pour gérer un projet immobilier et en maîtriser les coûts. 10 points clés, accompagnés d'outils de référence, rappellent les fondamentaux à suivre à chaque étape du projet.",
-    "published": "2026-11-27T14:04:18+00:00",
+    "published": "2026-12-14T14:29:06+00:00",
     "first_seen": "2026-11-28T07:52:46.661541+00:00",
     "uid": "b45cc141796ee50bfccc49617025fbad02898e32ad2be0035a48beda43f5c2bc",
     "description_checked": true,
@@ -6171,7 +7005,7 @@
     "title": "Transition écologique à l’hôpital : 17 actions rentables",
     "link": "https://www.anap.fr/s/article/transition-ecologique-hopital-17-actions-rentables",
     "description": "Économies estimées, investissements, retour sur investissement : 17 actions chiffrées pour concilier transition écologique et équilibre budgétaire.",
-    "published": "2026-11-12T13:14:52+00:00",
+    "published": "2026-12-14T16:56:01+00:00",
     "first_seen": "2026-11-28T07:52:46.661541+00:00",
     "uid": "6d43a285d5fbf47f61fe006644a5a2f89915ac9109065daad4cfe2607d3bd965",
     "description_checked": true,
@@ -6219,8 +7053,8 @@
     "source": "Office français de la biodiversité",
     "title": "L’OFB et le Tchad signent une convention pour protéger la biodiversité",
     "link": "https://ofb.gouv.fr/actualites/ofb-et-le-tchad-signent-une-convention-pour-proteger-la-biodiversite",
-    "description": "L’OFB et le Tchad signent une convention pour protéger la biodiversité Le 17 octobre 2026, l'Office français de la biodiversité (OFB) et le ministère de l'Environnement du Tchad ont signé une convention-cadre sur les aires protégées et la protection de la faune sauvage, en marge de la COP 17. Conclu pour cinq ans, cet accord ouvre une première étape dans la coopération entre les deux institutions. L’OFB à la COP 17 La 17 e Conférence des Parties à la Convention sur la diversité biologique s’est tenue à Erevan, en Arménie, du 19 au 31 octobre 2026. Quatre ans après l’adoption du Cadre mondial de Kunming-Montréal, cette nouvelle COP devait mesurer les progrès accomplis. L’OFB y était représenté par Olivier Thibault, directeur général ainsi qu’Anne le Strat, directrice générale déléguée chargée de l’accompagnement des politiques publiques et des acteurs, aux côtés de la délégation française. La présence de l'OFB à la COP17 a été marquée par de nombreux échanges avec ses partenaires internationaux. Une coopération qui touche de nombreux domaines La signature de cette convention illustre la volonté de renforcer les liens entre institutions pour mieux protéger la biodiversité. Cet accord pose les bases d'une collaboration entre les deux institutions, à la fois sur le plan technique et scientifique ainsi que sur le terrain. Elle concerne la préservation de la biodiversité, la protection de la faune sauvage et la lutte contre le braconnage et le trafic d'espèces sauvages. Les deux parties travailleront ensemble sur plusieurs sujets, parmi lesquels : la lutte contre le braconnage et les trafics illégaux ; la formation et le renforcement des compétences ; la coopération scientifique et technique ; la police de l'environnement ; l'application de la convention CITES, qui encadre le",
-    "published": "2026-11-25T14:05:41+00:00",
+    "description": "Monde",
+    "published": "2026-11-25T00:00:00+00:00",
     "first_seen": "2026-11-27T23:28:48.778145+00:00",
     "uid": "357b7fc43a3ca87873dfb5a286531e366e486c145fbba95496711ca70a045e46"
   },
@@ -6432,7 +7266,7 @@
     "title": "Sobriété numérique : éteindre, réparer, recycler… et économiser",
     "link": "https://www.anap.fr/s/article/guide-numerique-responsable",
     "description": "Le numérique représente 4,4 % de l’empreinte carbone de la France. Dans un CHU moyen, l’informatique interne pèse à elle seule 5 % du bilan carbone. Ce guide propose des actions simples, souvent peu coûteuses, pour réduire cet impact, de l’achat des équipements jusqu’à leur fin de vie.",
-    "published": "2026-11-27T14:53:32+00:00",
+    "published": "2026-12-14T16:56:47+00:00",
     "first_seen": "2026-11-27T01:45:52.649921+00:00",
     "uid": "0fb0511f22e13feb6644cff9db679e54ed6eea6a7dbd8a9f540bc7766b011b64",
     "description_checked": true,
@@ -6902,7 +7736,7 @@
     "title": "Votre Cockpit Data Blocs",
     "link": "https://www.anap.fr/s/article/votre-cockpit-data-blocs",
     "description": "Dédiés aux différents volets de la performance, pour accompagner la transformation des établissements sanitaires et médico-sociales.",
-    "published": "2026-11-26T10:05:20+00:00",
+    "published": "2026-12-14T11:01:21+00:00",
     "first_seen": "2026-11-26T03:37:06.600269+00:00",
     "uid": "40ef6d86effb247af8b2c3a54fb9e3933916c928ef159d5906bcabb383fd34dc",
     "description_checked": true,
@@ -7647,8 +8481,8 @@
     "source": "Office français de la biodiversité",
     "title": "Situation des écoulements des petits cours d'eau",
     "link": "https://ofb.gouv.fr/actualites/situation-des-ecoulements-des-petits-cours-eau",
-    "description": "Situation des écoulements des petits cours d'eau Chaque mois, l'Office français de la biodiversité publie la carte des écoulements des petits cours d'eau établie grâce au réseau ONDE. Fin octobre, 880 cours d'eau sont touchés par des ruptures d'écoulement ou des assecs. Une dégradation élevée mais en amélioration par rapport au mois précédent Face à l’ampleur de la situation observée fin septembre et aux conditions hydroclimatiques inhabituelles pour un mois d’octobre, l’OFB a procédé à la mise en place d’une campagne exceptionnelle du 21 au 30 octobre. La prolongation du dispositif vise notamment à documenter techniquement cet épisode, à acquérir de la donnée nécessaire aux gestionnaires de la ressource et à l’appréciation des effets sur les milieux aquatiques. L’acquisition de ces données complémentaires fin octobre met en évidence : Des ruptures d’écoulement ou des assecs sur 880 cours d’eau de tête de bassin versant. Une amélioration des modalités d’écoulement par rapport au pic de fin septembre : la proportion de cours d’eau en rupture d’écoulement ou en assec est désormais de 28 %, contre 49,6 % le mois précédent. Un niveau de dégradation qui reste élevé : le nombre de stations encore touchées fin octobre dépasse celui de fin août 2018 (765) et reste quasi identique à celui relevé fin septembre 2023 (878 sites). Cela souligne l’importance des difficultés encore constatées sur de nombreux cours d’eau, malgré l'avancement de la saison automnale. Les secteurs les plus concernés par des ruptures d’écoulement ou des assecs sont situées principalement le long d’un axe allant de la Charente-Maritime à la région Grand Est. D’autres sont identifiés dans le sud de la Bretagne et le sud-ouest de l’Occitanie. Les départements les plus touchés fin octobre sont la Côte-d'Or, le",
-    "published": "2026-11-09T11:09:01+00:00",
+    "description": "France entière",
+    "published": "2026-11-09T00:00:00+00:00",
     "first_seen": "2026-11-24T13:46:50.716993+00:00",
     "uid": "33c33bb6a1ccd07dbae41719ec1be55ed4ab65e7160d8f74d5bb30f884b2b696"
   },
@@ -8620,8 +9454,8 @@
     "source": "Office français de la biodiversité",
     "title": "L’OFB signe une convention de partenariat avec l’Académie militaire de Saint-Cyr Coëtquidan",
     "link": "https://ofb.gouv.fr/actualites/ofb-signe-une-convention-de-partenariat-avec-academie-militaire-de-saint-cyr-coetquidan",
-    "description": "L’OFB signe une convention de partenariat avec l’Académie militaire de Saint-Cyr Coëtquidan Mardi 8 septembre 2026, l’Office français de la biodiversité, la Ligue pour la protection des oiseaux, le Groupe mammalogique breton et l’Académie militaire de Saint-Cyr Coëtquidan ont signé une convention de partenariat écologique pour poursuivre, actualiser et compléter le suivi de plusieurs espèces emblématiques du site. Avec ses 5 300 hectares, le camp militaire de Coëtquidan compte parmi les plus vastes espaces naturels de Bretagne. La richesse et la qualité de ses milieux en font un site d’une grande importance pour de nombreuses espèces, dont certaines sont protégées. Depuis plusieurs années, un travail collégial est mené autour des enjeux de protection de la biodiversité sur le camp. La convention de partenariat signée entre l’Office français de la biodiversité, la Ligue pour la protection des oiseaux, le Groupe mammalogique breton et l’Académie militaire de Saint-Cyr Coëtquidan vient consolider les actions déjà engagées. Une convention au service de la biodiversité Cette collaboration s’articule autour de quatre axes de suivis : Le suivi de l’Azuré des mouillères L’Azuré des mouillères se trouve principalement dans les landes humides et tourbières. Espèce protégée, classée en danger critique sur la liste rouge régionale des espèces menacées, elle n’est présente que sur quatre sites en Bretagne. Depuis 2004, un comptage des plants de Gentiane pneumonanthe et des œufs d’Azuré des mouillères pondus sur des plants de gentiane est effectué chaque année sur le site de Coëtquidan. Cette espèce bénéficie également d’un Plan régional d’action jusqu’en 2034, piloté par le GRETIA en lien avec la DREAL. Le suivi des oiseaux La majeure partie des espèces d’oiseaux suivis sur le site",
-    "published": "2026-11-18T07:48:46+00:00",
+    "description": "Bretagne",
+    "published": "2026-11-18T00:00:00+00:00",
     "first_seen": "2026-11-19T20:40:00.144202+00:00",
     "uid": "271d382855a7b13b24e96c6e2efbe483a7bb271ed5afe5743f7be69a20925d1b"
   },
@@ -8832,786 +9666,5 @@
     "published": "2026-11-19T07:55:38+00:00",
     "first_seen": "2026-11-19T11:43:04.400190+00:00",
     "uid": "4c64fe1dab858d3995423c7455d297d1370c256e27300ab14a05b4b739b6dd04"
-  },
-  "900b1d3b2fa19ce5304a05ef952de82f450fa6b5c4b2124b12112f758b38fceb": {
-    "source": "Outre-Mer 360°",
-    "title": "Route du Rhum - Destination Guadeloupe 2026 : Kéni Piperol ramène Drépavoile en Guadeloupe, «ma plus grande fierté aujourd'hui»",
-    "link": "https://outremers360.com/bassin-atlantique-appli/route-du-rhum-2026-keni-piperol-ramene-drepa-voile-en-guadeloupe-ma-plus-grande-fierte-aujourdhui",
-    "description": "Le skipper guadeloupéen Kéni Piperol, engagé dans la catégorie des Class40 à bord de Drépavoile a franchi la ligne d'arrivée de la Route du Rhum 2026 à Pointe-à-Pitre ce mercredi 18 novembre à l'aube. Reçu sur le ponton par une foule venue nombreuse, il a exprimé sa...",
-    "published": "2026-11-18T14:41:00+00:00",
-    "first_seen": "2026-11-19T11:43:04.400190+00:00",
-    "uid": "900b1d3b2fa19ce5304a05ef952de82f450fa6b5c4b2124b12112f758b38fceb"
-  },
-  "f742972cae095604f3e1314677b8f812a2a652a96c6c20dab5ed7a1985963c15": {
-    "source": "Localtis - Publics fragiles",
-    "title": "Prise en charge par l'Etat des AESH sur le temps méridien : adoption à l'unanimité de la proposition de loi en commission mais...",
-    "link": "https://www.banquedesterritoires.fr/prise-en-charge-par-letat-des-aesh-sur-le-temps-meridien-adoption-lunanimite-de-la-proposition-de",
-    "description": "La commission des affaires culturelles et de l'éducation de l'Assemblée nationale a adopté, le 3 avril 2024, à l'unanimité, la proposition de loi, déjà adoptée par le Sénat, \"visant la prise en charge par l’État de l'accompagnement humain des élèves en situation de handicap sur le temps méridien\". Une difficulté juridique cependant est apparue concernant les rémunérations des AESH, qui pourraient encore baisser après réforme.",
-    "published": "2024-04-04T10:10:21+00:00",
-    "first_seen": "2026-11-19T02:35:50.719512+00:00",
-    "uid": "f742972cae095604f3e1314677b8f812a2a652a96c6c20dab5ed7a1985963c15"
-  },
-  "8acdb646e6fba872333b7c973ed6078ec7e6c34147512bdaca76689c1160ad1a": {
-    "source": "Localtis - Publics fragiles",
-    "title": "56% des enfants de moins de 3 ans sont gardés à titre principal par leurs parents, souvent faute d'autre choix",
-    "link": "https://www.banquedesterritoires.fr/56-des-enfants-de-moins-de-3-ans-sont-gardes-titre-principal-par-leurs-parents-souvent-faute-dautre",
-    "description": "La Direction de la recherche, des études, de l’évaluation et des statistiques (Drees) a publié le 14 février 2024 des statistiques sur les modes de garde et d'accueil ainsi que sur la scolarisation des enfants âgés de moins de 6 ans, en France métropolitaine, en 2021. Il en ressort que 56%…",
-    "published": "2024-02-19T09:22:43+00:00",
-    "first_seen": "2026-11-19T02:35:50.719512+00:00",
-    "uid": "8acdb646e6fba872333b7c973ed6078ec7e6c34147512bdaca76689c1160ad1a"
-  },
-  "8ff0f393d17a645cd71c77fa69e969793fd0f42d6f28c824e14321cc789e5ce3": {
-    "source": "Localtis - Publics fragiles",
-    "title": "Démarrage de MaPrimeAdapt’ au 1er janvier 2024",
-    "link": "https://www.banquedesterritoires.fr/demarrage-de-maprimeadapt-au-1er-janvier-2024",
-    "description": "Accessible aux personnes handicapées et dépendantes et aux personnes âgées de 70 ans et plus, sous conditions de ressources, le dispositif MaPrimeAdapt’ prévoit l’attribution d’une aide et un accompagnement pour adapter le logement à la perte d’autonomie.",
-    "published": "2024-01-12T14:52:24+00:00",
-    "first_seen": "2026-11-19T02:35:50.719512+00:00",
-    "uid": "8ff0f393d17a645cd71c77fa69e969793fd0f42d6f28c824e14321cc789e5ce3"
-  },
-  "064b92693cf511ecf65ea4edb09698f22fa98d31e33aa9f3284f297b384ddc3b": {
-    "source": "Localtis - Publics fragiles",
-    "title": "Une circulaire précise l'utilisation du Fonds territorial d'accessibilité",
-    "link": "https://www.banquedesterritoires.fr/une-circulaire-precise-lutilisation-du-fonds-territorial-daccessibilite",
-    "description": "Le Fonds territorial d’accessibilité (FTA) et les \"ambassadeurs de l’accessibilité\" vont être déployés en \"synergie\" pour obtenir une \"amélioration substantielle\" de l'accueil des personnes handicapées dans les \"établissements du quotidien\". Une circulaire gouvernementale précise les modalités de mise en oeuvre de ces deux dispositifs.",
-    "published": "2023-11-29T10:57:31+00:00",
-    "first_seen": "2026-11-19T02:35:50.719512+00:00",
-    "uid": "064b92693cf511ecf65ea4edb09698f22fa98d31e33aa9f3284f297b384ddc3b"
-  },
-  "6ff27873d9a205174f78be17419ff4663aa153d1ad707677fe09fcfd2daf415f": {
-    "source": "Localtis - Publics fragiles",
-    "title": "La Dinum et le FIPHP veulent améliorer l'accessibilité des systèmes d'information publics",
-    "link": "https://www.banquedesterritoires.fr/la-dinum-et-le-fiphp-veulent-ameliorer-laccessibilite-des-systemes-dinformation-publics",
-    "description": "La Direction interministérielle du numérique (Dinum) et le Fonds pour l'insertion des personnes handicapées dans la fonction publique (FIPHFP) ont signé le 21 novembre 2023 une convention centrée sur l'accessibilité numérique. Dotée d'un budget de 20 millions d’euros sur 4 ans, cette initiative…",
-    "published": "2023-11-23T14:14:58+00:00",
-    "first_seen": "2026-11-19T02:35:50.719512+00:00",
-    "uid": "6ff27873d9a205174f78be17419ff4663aa153d1ad707677fe09fcfd2daf415f"
-  },
-  "8f1c20abec49134fa91abd427a16f2744f07df81129d0444304203ba486770b9": {
-    "source": "Localtis - Publics fragiles",
-    "title": "L'école inclusive peut mieux faire, selon un rapport parlementaire",
-    "link": "https://www.banquedesterritoires.fr/lecole-inclusive-peut-mieux-faire-selon-un-rapport-parlementaire",
-    "description": "Un rapport parlementaire dresse un bilan positif en termes quantitatifs de l'école inclusive, mais beaucoup plus mitigé en termes qualitatifs. Il invite à sortir de la logique centrée sur le seul accompagnement humain, dont les limites sont par ailleurs soulignées.",
-    "published": "2023-11-21T14:28:08+00:00",
-    "first_seen": "2026-11-19T02:35:50.719512+00:00",
-    "uid": "8f1c20abec49134fa91abd427a16f2744f07df81129d0444304203ba486770b9"
-  },
-  "159939fc7dc61299858f441af263c6cab695a4081b044105dbf814f0bf52cf75": {
-    "source": "Localtis - Publics fragiles",
-    "title": "École inclusive : prévus dans le PLF 2024, les pôles d'appui à la scolarité suscitent déjà des inquiétudes",
-    "link": "https://www.banquedesterritoires.fr/ecole-inclusive-prevus-dans-le-plf-2024-les-poles-dappui-la-scolarite-suscitent-deja-des",
-    "description": "Le projet de loi de finances pour 2024 prévoit la création de pôles d'appui à la scolarité pour accompagner la scolarisation des enfants handicapés. Parmi leurs futures missions : donner une réponse de premier niveau aux besoins des enfants. Un rôle qui, selon de nombreuses associations, entraîne une confusion avec l'intervention des maisons départementales des personnes handicapées.",
-    "published": "2023-11-13T14:13:16+00:00",
-    "first_seen": "2026-11-19T02:35:50.719512+00:00",
-    "uid": "159939fc7dc61299858f441af263c6cab695a4081b044105dbf814f0bf52cf75"
-  },
-  "f33303c0289d0c45308552422e184d7d8c08579bddb2ca8b57480e5179ff2855": {
-    "source": "SNRC",
-    "title": "[Infographie]- Découvrez en images les résultats du sondage IPSOS pour le SNRC !",
-    "link": "https://www.snrc.fr/le-snrc/actualites-snrc/infographie-decouvrez-en-images-les-resultats-du-sondage-ipsos-pour-le-snrc/",
-    "description": "",
-    "published": "2026-02-17T09:00:02+00:00",
-    "first_seen": "2026-11-19T02:35:45.490337+00:00",
-    "uid": "f33303c0289d0c45308552422e184d7d8c08579bddb2ca8b57480e5179ff2855",
-    "description_checked": true
-  },
-  "383ec3dbd028345b8a473eb489328c2f7c94e408c038dc31f7e889e491490fff": {
-    "source": "Localtis - Jeunesse, éducation et formation",
-    "title": "Transports scolaires : les temps de trajet défavorisent souvent les élèves des territoires ruraux",
-    "link": "https://www.banquedesterritoires.fr/transports-scolaires-les-temps-de-trajet-defavorisent-souvent-les-eleves-des-territoires-ruraux",
-    "description": "Les élèves habitant des territoires ruraux passent plus de temps que les autres dans leurs trajets quotidiens vers l'école, tout comme les plus âgés par rapport aux plus jeunes. Une situation qui pèse, in fine, sur l'orientation.",
-    "published": "2026-11-18T13:05:31+00:00",
-    "first_seen": "2026-11-19T02:35:37.634844+00:00",
-    "uid": "383ec3dbd028345b8a473eb489328c2f7c94e408c038dc31f7e889e491490fff"
-  },
-  "2aeeac19698889a2db44a707c63f9753dd80b681c89b8c7fcf447425c1f7753b": {
-    "source": "SNRC",
-    "title": "« Elle vous a manqué ? À eux aussi » Les entreprises de la restauration collective rappellent, en cette rentrée, l’impact positif de la cantine pour la société",
-    "link": "https://www.snrc.fr/le-snrc/actualites-snrc/elle-vous-a-manque-a-eux-aussi-les-entreprises-de-la-restauration-collective-rappellent-en-cette-rentree-limpact-positif-de-la-cantine-pour-la-societe/",
-    "description": "Le modèle de la cantine tel qu’il existe en France est une exception avec des impacts bénéfiques que l’on oublie trop souvent : elle nourrit chaque jour des millions de personnes avec un niveau d’exigence remarquable sur le plan alimentaire, nutritionnel et sanitaire et ce, à un prix accessible à tous. Nos 28 000 …",
-    "published": "2025-08-27T11:00:58+00:00",
-    "first_seen": "2026-11-18T20:34:44.536931+00:00",
-    "uid": "2aeeac19698889a2db44a707c63f9753dd80b681c89b8c7fcf447425c1f7753b"
-  },
-  "ea432eed85231048c111a9843461d3fa7a233e61b932767b6cd0a11211570a5e": {
-    "source": "SNRC",
-    "title": "Le Manifeste des Entreprises de la Restauration Collective",
-    "link": "https://www.snrc.fr/le-snrc/actualites-snrc/le-manifeste-des-entreprises-de-la-restauration-collective/",
-    "description": "",
-    "published": "2025-02-13T16:31:00+00:00",
-    "first_seen": "2026-11-18T20:34:44.536931+00:00",
-    "uid": "ea432eed85231048c111a9843461d3fa7a233e61b932767b6cd0a11211570a5e",
-    "description_checked": true
-  },
-  "9705076fcaa6c09c99ba821f4f87e83aedd0116601e960a6f871e6523a981a41": {
-    "source": "SNRC",
-    "title": "Isabelle Aprile élue pour trois ans à la tête du Syndicat National de la Restauration Collective (SNRC) pour promouvoir un modèle culturel et social au service des Français",
-    "link": "https://www.snrc.fr/le-snrc/actualites-snrc/isabelle-aprile-directrice-des-affaires-publiques-de-sodexo-france-elue-premiere-presidente-du-syndicat-national-de-la-restauration-collective-copy/",
-    "description": "Isabelle Aprile élue pour trois ans à la tête du Syndicat National de la Restauration Collective (SNRC) pour promouvoir un modèle culturel et social au service des Français Lors de sa dernière Assemblée Générale, le syndicat représentatif des entreprises de restauration collective a élu Isabelle Aprile (Directrice de l’innovation sociétale et des affaires publiques de …",
-    "published": "2024-06-18T05:26:26+00:00",
-    "first_seen": "2026-11-18T20:34:44.536931+00:00",
-    "uid": "9705076fcaa6c09c99ba821f4f87e83aedd0116601e960a6f871e6523a981a41"
-  },
-  "acd7c8509adb8a00448a40cbd3aa55e2c6467f62a3ac741aea24f1893bf0c4c0": {
-    "source": "Les Pros de la Petite Enfance",
-    "title": "EGAlim : un suivi des achats allégé pour les crèches de moins de 30 berceaux",
-    "link": "https://www.lesprosdelapetiteenfance.fr/egalim-un-suivi-des-achats-allege-pour-certaines-creches/",
-    "description": "La plateforme publique Ma cantine lance une expérimentation pour simplifier le suivi des achats et la télédéclaration des petites structures de restauration collective, dont certaines crèches. L’objectif : permettre de réduire une charge administrative difficile à absorber pour les équipes.",
-    "published": "2026-11-18T12:56:00+00:00",
-    "first_seen": "2026-11-18T20:34:38.582241+00:00",
-    "uid": "acd7c8509adb8a00448a40cbd3aa55e2c6467f62a3ac741aea24f1893bf0c4c0",
-    "description_checked": true
-  },
-  "2e30f85600168915e8707c23972c0578b26a1a4378191eaa33a966c50babe48f": {
-    "source": "ADEME_Société et politiques publiques",
-    "title": "ReNouveau Paysan : infographie",
-    "link": "https://librairie.ademe.fr/societe-et-politiques-publiques/9781-renouveau-paysan-infographie.html",
-    "description": "Réhabiliter les fermes en logements sociaux paysans. Une boîte à outils collaborative pour expérimenter la création de logements sociaux paysans, selon différents scénarios adaptés aux contextes locaux, en privilégiant lorsque cela est possible la réhabilitation de fermes traditionnelles pour loger les agriculteurs à proximité des terres exploitées. Ce commun comprend un référentiel partagé entre les acteurs (bailleurs sociaux, agriculteurs, collectivités), fondé sur un socle de principes, de critères et de pratiques pour concevoir ensemble les projets. Il comprend également des scénarios de mise en oeuvre, des retours d’expérience et des repères méthodologiques. Un projet pilote en Gironde permet de tester cette approche pour identifier les bonnes pratiques et principaux défis en vue d’enrichir la boîte à outils.",
-    "published": "2026-11-17T23:00:00+00:00",
-    "first_seen": "2026-11-18T20:34:26.618177+00:00",
-    "uid": "2e30f85600168915e8707c23972c0578b26a1a4378191eaa33a966c50babe48f"
-  },
-  "fa8750a070520794ff66a20f59fc6cb88a04568e74f6ee7f45f2d7c2dee6cf4d": {
-    "source": "Outre-Mer 360°",
-    "title": "Martinique : des renforts à l'hôpital pour rouvrir des urgences la nuit",
-    "link": "https://outremers360.com/bassin-atlantique-appli/martinique-des-renforts-a-lhopital-pour-rouvrir-des-urgences-la-nuit",
-    "description": "Dix-sept internes supplémentaires ont rejoint le CHU de la Martinique pour renforcer les effectifs médicaux et rouvrir la nuit les urgences dans le nord de l'île, a annoncé mercredi à l'Assemblée nationale la ministre de la Santé.Interpellée lors des questions au...",
-    "published": "2026-11-18T16:18:04+00:00",
-    "first_seen": "2026-11-18T20:34:21.581043+00:00",
-    "uid": "fa8750a070520794ff66a20f59fc6cb88a04568e74f6ee7f45f2d7c2dee6cf4d"
-  },
-  "b39e314610374cfad31ae96e6370f3cd7ca497019865bc6dbfffc99016764216": {
-    "source": "Outre-Mer 360°",
-    "title": "À Montpellier, la gestion des crises et les enjeux de la jeunesse ultramarine au cœur de la troisième journée du congrès de l’ACCD'OM",
-    "link": "https://outremers360.com/bassin-atlantique-appli/a-montpellier-la-gestion-des-crises-et-les-enjeux-de-la-jeunesse-ultramarine-au-coeur-de-la-troisieme-journee-du-congres-de-laccdom",
-    "description": "La troisième journée du 34ème Congrès des élus des Outre-mer de l’ACCD’OM s’est tenue ce mercredi 18 novembre à Montpellier. Au programme : la gestion des crises dans les collectivités ultramarines, la santé mentale des jeunes et les difficultés rencontrées par...",
-    "published": "2026-11-18T15:36:25+00:00",
-    "first_seen": "2026-11-18T20:34:21.581043+00:00",
-    "uid": "b39e314610374cfad31ae96e6370f3cd7ca497019865bc6dbfffc99016764216"
-  },
-  "1c01332adee57f4ab5596c0473122ae3ca9db16b4be8d8951f1573e3dd10768b": {
-    "source": "Outre-Mer 360°",
-    "title": "Unicef France «suspend la mission d'ambassadeur» de Teddy Riner, candidat à la présidentielle",
-    "link": "https://outremers360.com/bassin-atlantique-appli/unicef-france-suspend-la-mission-dambassadeur-de-teddy-riner-candidat-a-la-presidentielle",
-    "description": "L'Unicef France a annoncé mardi «suspendre la mission d'ambassadeur» du judoka Teddy Riner à la suite de sa candidature à l'élection présidentielle, évoquant ses «principes d'indépendance et de neutralité politique».«Teddy Riner accompagne l'Unicef France depuis de...",
-    "published": "2026-11-18T15:09:08+00:00",
-    "first_seen": "2026-11-18T20:34:21.581043+00:00",
-    "uid": "1c01332adee57f4ab5596c0473122ae3ca9db16b4be8d8951f1573e3dd10768b"
-  },
-  "af3e059675a1d3eea21a48da10403b07329d73ef4d171e02e70dd60ddb76cd24": {
-    "source": "Outre-Mer 360°",
-    "title": "Route du Rhum 2026 : Kéni Piperol ramène Drépavoile en Guadeloupe, «ma plus grande fierté aujourd'hui»",
-    "link": "https://outremers360.com/bassin-atlantique-appli/route-du-rhum-2026-keni-piperol-ramene-drepa-voile-en-guadeloupe-ma-plus-grande-fierte-aujourdhui",
-    "description": "Le skipper guadeloupéen Kéni Piperol, engagé dans la catégorie des Class40 à bord de Drépavoile a franchi la ligne d'arrivée de la Route du Rhum 2026 à Pointe-à-Pitre ce mercredi 18 novembre à l'aube. Reçu sur le ponton par une foule venue nombreuse, il a exprimé sa...",
-    "published": "2026-11-18T14:41:00+00:00",
-    "first_seen": "2026-11-18T20:34:21.581043+00:00",
-    "uid": "af3e059675a1d3eea21a48da10403b07329d73ef4d171e02e70dd60ddb76cd24"
-  },
-  "c8efae45ef8556266012d0700c9718218d84591d3eb1fa324324942d7bab8993": {
-    "source": "Outre-Mer 360°",
-    "title": "Le salon FORMÉO, organisé par la Collectivité Territoriale de Martinique, accueille dix délégations de la Caraïbe et d'Amérique latine",
-    "link": "https://outremers360.com/bassin-atlantique-appli/le-salon-formeo-organise-par-la-collectivite-territoriale-de-martinique-accueille-dix-delegations-de-la-caraibe-et-damerique-latine",
-    "description": "La septième édition du Salon de la formation, des métiers et de l'orientation (FORMÉO) se tiendra du mardi 24 au vendredi 27 novembre 2026 à l'Institut martiniquais du sport (IMS), au Lamentin. Organisé par la Collectivité territoriale de Martinique (CTM) et l'Académie de...",
-    "published": "2026-11-18T11:56:17+00:00",
-    "first_seen": "2026-11-18T20:34:21.581043+00:00",
-    "uid": "c8efae45ef8556266012d0700c9718218d84591d3eb1fa324324942d7bab8993"
-  },
-  "a0e511fba1de9faccadfd982e71d1f62546474d5b5294a4d86fd730ed5d3a63d": {
-    "source": "Localtis - Publics fragiles",
-    "title": "Accessibilité web : l'Arcom pourra imposer des sanctions allant jusqu'à 50.000 euros",
-    "link": "https://www.banquedesterritoires.fr/accessibilite-web-larcom-pourra-imposer-des-sanctions-allant-jusqua-50000-euros",
-    "description": "Deux ordonnances viennent d'être publiées au Journal officiel concernant l'accessibilité des sites web et des services téléphoniques. Le contrôle des obligations d'accessibilité des administrations est désormais confié à l'Arcom qui pourra imposer des sanctions allant jusqu'à 50.000 euros. De son côté, l'État a renforcé les obligations des administrations invitées à respecter un \"système de design\".",
-    "published": "2023-09-08T12:04:57+00:00",
-    "first_seen": "2026-11-18T11:45:57.574167+00:00",
-    "uid": "a0e511fba1de9faccadfd982e71d1f62546474d5b5294a4d86fd730ed5d3a63d"
-  },
-  "d8c2444d8c51c9918b1144b1132122cbdeb55465002d88ed728ccfbbe9ed49f4": {
-    "source": "Localtis - Publics fragiles",
-    "title": "Rentrée scolaire : la Défenseure des droits alerte sur 5 situations",
-    "link": "https://www.banquedesterritoires.fr/rentree-scolaire-la-defenseure-des-droits-alerte-sur-5-situations",
-    "description": "La Défenseure des droits Claire Hédon s'est inquiétée dans un communiqué publié jeudi 31 août 2023 des entraves au droit à l'éducation des enfants en France, se disant \"particulièrement vigilante\" à cinq situations. Elle mentionne d'abord la situation des lycéens qui seront sans lycée…",
-    "published": "2023-09-01T11:38:36+00:00",
-    "first_seen": "2026-11-18T11:45:57.574167+00:00",
-    "uid": "d8c2444d8c51c9918b1144b1132122cbdeb55465002d88ed728ccfbbe9ed49f4"
-  },
-  "eb55bc7a60ffc755d579ee8ac13c3bc7a3f6741638a8b1868093a5bc0bf4c14a": {
-    "source": "Localtis - Publics fragiles",
-    "title": "Une PPL pour mettre à la charge de l'État l'intervention des AESH sur la pause méridienne",
-    "link": "https://www.banquedesterritoires.fr/une-ppl-pour-mettre-la-charge-de-letat-lintervention-des-aesh-sur-la-pause-meridienne",
-    "description": "Une proposition parlementaire de loi (PPL) récemment déposée par quatre-vingt-quatre membres de la majorité sénatoriale pourrait changer la donne en matière de recours aux accompagnants d'élèves en situation de handicap (AESH). Cette PPL vise en effet à faire peser sur l'État la charge financière…",
-    "published": "2023-08-31T06:45:23+00:00",
-    "first_seen": "2026-11-18T11:45:57.574167+00:00",
-    "uid": "eb55bc7a60ffc755d579ee8ac13c3bc7a3f6741638a8b1868093a5bc0bf4c14a"
-  },
-  "bca38b9db8ce30dff3451082b9124684bf35e8f32f25d2defcb9e46889bcb4b9": {
-    "source": "Localtis - Publics fragiles",
-    "title": "Handicap : le Comité national de suivi de l'école inclusive tire un bilan positif de l'année scolaire",
-    "link": "https://www.banquedesterritoires.fr/handicap-le-comite-national-de-suivi-de-lecole-inclusive-tire-un-bilan-positif-de-lannee-scolaire",
-    "description": "Le Comité national de suivi de l'école inclusive (CNSEI), réuni le 29 juin 2023 au ministère de l'Éducation nationale, a dressé un bilan positif de l'année scolaire 2022-2023 qui s'achève. Alors que le nombre d'élèves en situation de handicap scolarisés en milieu ordinaire, en augmentation…",
-    "published": "2023-06-30T10:57:53+00:00",
-    "first_seen": "2026-11-18T11:45:57.574167+00:00",
-    "uid": "bca38b9db8ce30dff3451082b9124684bf35e8f32f25d2defcb9e46889bcb4b9"
-  },
-  "a155eb5f27976915ef8151cab942f9175d5aa0bff4809fd2d263e7c5e273fb76": {
-    "source": "IGAS",
-    "title": "Enjeux et perspectives d’un deuxième Plan France médecine génomique",
-    "link": "https://igas.gouv.fr/enjeux-et-perspectives-dun-deuxieme-plan-france-medecine-genomique",
-    "description": "L’Inspection générale des affaires sociales (IGAS) et l’Inspection générale de l’éducation, du sport et de la recherche (IGÉSR) publient un rapport conjoint consacré à l’évaluation du Plan France Médecine Génomique 2025 (PFMG2025) et aux perspectives d’un futur plan national. Réalisés à la demande des ministres chargés de la santé et de la recherche, ces travaux s’appuient sur plus de 80 auditions, l’analyse des résultats du plan et une réflexion prospective conduite par des personnalités qualif",
-    "published": "2026-10-01T11:35:26+00:00",
-    "first_seen": "2026-11-18T11:45:56.659734+00:00",
-    "uid": "a155eb5f27976915ef8151cab942f9175d5aa0bff4809fd2d263e7c5e273fb76",
-    "description_checked": true
-  },
-  "460f0d49c84607426e239e1cee980a448aabf8b316ec8ec23ed2cfb414a52909": {
-    "source": "SNRC",
-    "title": "Semaine de la dénutrition : les entreprises de restauration collective mobilisées sur le terrain",
-    "link": "https://www.snrc.fr/le-snrc/actualites-snrc/semaine-de-la-denutrition-les-entreprises-de-restauration-collective-mobilisees-sur-le-terrain/",
-    "description": "À l’occasion de la Semaine nationale de la dénutrition, du 16 au 22 novembre, les entreprises de restauration collective se mobilisent pour faire du repas un levier de prévention santé par l’alimentation. Dans les hôpitaux, les cliniques et les Ehpad, elles multiplient les initiatives pour prévenir la dénutrition, préserver le plaisir de manger et accompagner …",
-    "published": "2026-11-18T11:15:47+00:00",
-    "first_seen": "2026-11-18T11:45:53.263605+00:00",
-    "uid": "460f0d49c84607426e239e1cee980a448aabf8b316ec8ec23ed2cfb414a52909"
-  },
-  "0ddacf20d163617590457d2760ed5112ec27a565c56356e39dce62858af9202c": {
-    "source": "ADEME_Urbanisme, territoires et sols",
-    "title": "DES COMMUNES QUI AGISSENT : 12 projets inspirants pour la transition écologique en Guyane",
-    "link": "https://librairie.ademe.fr/economie-circulaire-et-dechets/9776-des-communes-qui-agissent-12-projets-inspirants-pour-la-transition-ecologique-en-guyane-9791029727382.html",
-    "description": "Face aux défis climatiques, énergétiques, environnementaux et sociaux, les communes ont un rôle essentiel à jouer dans la transition écologique. À travers ce livret, l’ADEME et l’OFB souhaitent accompagner les élus dans leurs nouveaux mandats en leur proposant des exemples concrets de projets pour intégrer la transition écologique dans leurs politiques publiques. Ces 12 fiches valorisent des retours d’expérience portés par des communes guyanaises. Elles mettent en lumière des solutions déjà mises en oeuvre sur le territoire, leurs bénéfices ainsi que les ressources disponibles pour accompagner de nouvelles initiatives. Son ambition : inspirer les élus avec des projets adaptés aux réalités de la Guyane et leur donner envie de passer à l’action.",
-    "published": "2026-11-16T23:00:00+00:00",
-    "first_seen": "2026-11-18T11:45:39.949925+00:00",
-    "uid": "0ddacf20d163617590457d2760ed5112ec27a565c56356e39dce62858af9202c"
-  },
-  "f4ed4cf5937eced0e305760b55c4d99813c6ef102e23b49ee16eb25814658e7c": {
-    "source": "ADEME_Société et politiques publiques",
-    "title": "Atelier défis de la construction : infographie",
-    "link": "https://librairie.ademe.fr/societe-et-politiques-publiques/9779-atelier-defis-de-la-construction-infographie.html",
-    "description": "Comprendre les impacts environnementaux d’un projet de construction ou de rénovation. Un jeu sérieux collaboratif dans lequel les participants conçoivent un projet de bâtiment et prennent successivement des décisions : (1) terrain, maîtrise d’oeuvre et densité ; (2) programme, logements ou bureaux ; (3) matériaux et modes constructifs ; (4) lots techniques, énergie, eau et biodiversité. Chaque étape invite à comparer les impacts et à débattre des arbitrages. Le jeu se réalise en 2 h environ, en présentiel ou en ligne.",
-    "published": "2026-11-17T23:00:00+00:00",
-    "first_seen": "2026-11-18T11:45:39.537498+00:00",
-    "uid": "f4ed4cf5937eced0e305760b55c4d99813c6ef102e23b49ee16eb25814658e7c"
-  },
-  "b221dda5b1ec0ad13738f81cb46b2ce98d0b13ebca497244158f6a1e4cf00490": {
-    "source": "ADEME_Société et politiques publiques",
-    "title": "HABIT&R : infographie",
-    "link": "https://librairie.ademe.fr/societe-et-politiques-publiques/9780-habitr-infographie.html",
-    "description": "Une plateforme à destination des acteurs de l’habitat participatifs, structurée en 5 espaces : (1) un centre de ressource (ex. modèle de montage juridique, REX de vie en collectif…) ; (2) un observatoire des travaux de recherche sur l’habitat participatif ; (3) une cartographie des projets d’habitat participatif en France triés selon différents critères (état d’avancement, type d’architecture, etc.); (4) des parcours pédagogiques (ex. module « rejoindre un habitat participatif) ; et (5) une rubrique de petites annonces (ex. recherche de nouveaux habitants).",
-    "published": "2026-11-17T23:00:00+00:00",
-    "first_seen": "2026-11-18T11:45:39.537498+00:00",
-    "uid": "b221dda5b1ec0ad13738f81cb46b2ce98d0b13ebca497244158f6a1e4cf00490"
-  },
-  "12b765c5d4727200f7a2a009e9499fc00ff06fc668c04450273c8ae84598b01f": {
-    "source": "ADEME_Société et politiques publiques",
-    "title": "DES COMMUNES QUI AGISSENT : 12 projets inspirants pour la transition écologique en Guyane",
-    "link": "https://librairie.ademe.fr/economie-circulaire-et-dechets/9776-des-communes-qui-agissent-12-projets-inspirants-pour-la-transition-ecologique-en-guyane-9791029727382.html",
-    "description": "Face aux défis climatiques, énergétiques, environnementaux et sociaux, les communes ont un rôle essentiel à jouer dans la transition écologique. À travers ce livret, l’ADEME et l’OFB souhaitent accompagner les élus dans leurs nouveaux mandats en leur proposant des exemples concrets de projets pour intégrer la transition écologique dans leurs politiques publiques. Ces 12 fiches valorisent des retours d’expérience portés par des communes guyanaises. Elles mettent en lumière des solutions déjà mises en oeuvre sur le territoire, leurs bénéfices ainsi que les ressources disponibles pour accompagner de nouvelles initiatives. Son ambition : inspirer les élus avec des projets adaptés aux réalités de la Guyane et leur donner envie de passer à l’action.",
-    "published": "2026-11-16T23:00:00+00:00",
-    "first_seen": "2026-11-18T11:45:39.537498+00:00",
-    "uid": "12b765c5d4727200f7a2a009e9499fc00ff06fc668c04450273c8ae84598b01f"
-  },
-  "29ec1f1f0c4012e893753dea7ce6f5abdf7d5cd06248ca07f2849e034d290d6b": {
-    "source": "ADEME_Société et politiques publiques",
-    "title": "Accompagner au changement de comportement - Comprendre et Agir",
-    "link": "https://librairie.ademe.fr/societe-et-politiques-publiques/9675-accompagner-au-changement-de-comportement-comprendre-et-agir.html",
-    "description": "Infographie sur l'accompagnement au changement de comportement qui répond aux 3 questions suivantes : Que constate t-on ? Pourquoi agir ? Comment agir ?",
-    "published": "2026-10-07T22:00:00+00:00",
-    "first_seen": "2026-11-18T11:45:39.537498+00:00",
-    "uid": "29ec1f1f0c4012e893753dea7ce6f5abdf7d5cd06248ca07f2849e034d290d6b"
-  },
-  "765476f725e4636ef2af30ac5847bf60b493144472572530fc03b2120c805458": {
-    "source": "ADEME_Energie",
-    "title": "DES COMMUNES QUI AGISSENT : 12 projets inspirants pour la transition écologique en Guyane",
-    "link": "https://librairie.ademe.fr/economie-circulaire-et-dechets/9776-des-communes-qui-agissent-12-projets-inspirants-pour-la-transition-ecologique-en-guyane-9791029727382.html",
-    "description": "Face aux défis climatiques, énergétiques, environnementaux et sociaux, les communes ont un rôle essentiel à jouer dans la transition écologique. À travers ce livret, l’ADEME et l’OFB souhaitent accompagner les élus dans leurs nouveaux mandats en leur proposant des exemples concrets de projets pour intégrer la transition écologique dans leurs politiques publiques. Ces 12 fiches valorisent des retours d’expérience portés par des communes guyanaises. Elles mettent en lumière des solutions déjà mises en oeuvre sur le territoire, leurs bénéfices ainsi que les ressources disponibles pour accompagner de nouvelles initiatives. Son ambition : inspirer les élus avec des projets adaptés aux réalités de la Guyane et leur donner envie de passer à l’action.",
-    "published": "2026-11-16T23:00:00+00:00",
-    "first_seen": "2026-11-18T11:45:38.684536+00:00",
-    "uid": "765476f725e4636ef2af30ac5847bf60b493144472572530fc03b2120c805458"
-  },
-  "0eaa0a6e5432d3376627a683ecab9fc2a1d26bce13e337a6eacfcffe8ddf947c": {
-    "source": "ADEME_Changement climatique",
-    "title": "Concevoir et mettre en oeuvre le rafraîchissement urbain de votre territoire avec la Mission Adaptation",
-    "link": "https://librairie.ademe.fr/changement-climatique/9778-concevoir-et-mettre-en-oeuvre-le-rafraichissement-urbain-de-votre-territoire-avec-la-mission-adaptation.html",
-    "description": "Face à l’intensification des vagues de chaleur, la Mission Adaptation – pilotée par le ministère de la Transition écologique et coordonnée par l’ADEME et le Cerema – propose aux collectivités un parcours guidé pour agir contre la surchauffe urbaine et mettre en place des projets de rafraîchissement urbain durables et pérennes, de l’échelle du territoire à celle du bâtiment. Ce parcours \"Concevoir et mettre en œuvre le rafraîchissement urbain de votre territoire avec la Mission Adaptation” présente l'articulation des outils des opérateurs publics (ADEME, Cerema, Météo-France, Agences de l’eau, CSTB, OFB, ANCT, Banque des Territoires et ANAP) sous la forme d’une plaquette opérationnelle. Structuré en 4 étapes clés, ce parcours facilite la mise en œuvre de solutions durables : Étape 1 : Diagnostiquer la surchauffe urbaine et cibler les vulnérabilités du territoire Étape 2 : Planifier et définir une stratégie d’adaptation Étape 3 : Choisir ses solutions au moment de concevoir son projet Étape 4 : Passer à l’action Ce parcours vise à faciliter la prise en main de ces outils simples et gratuits, pour ainsi accélérer le passage à l’action avec la mise en œuvre de projets de rafraîchissement urbain durables et efficaces.",
-    "published": "2026-11-17T23:00:00+00:00",
-    "first_seen": "2026-11-18T11:45:36.828409+00:00",
-    "uid": "0eaa0a6e5432d3376627a683ecab9fc2a1d26bce13e337a6eacfcffe8ddf947c"
-  },
-  "30734a3afdeb9db8aac0003e548451be8a5886336358fdcf02f479cede6fe7d5": {
-    "source": "ADEME_Changement climatique",
-    "title": "DES COMMUNES QUI AGISSENT : 12 projets inspirants pour la transition écologique en Guyane",
-    "link": "https://librairie.ademe.fr/economie-circulaire-et-dechets/9776-des-communes-qui-agissent-12-projets-inspirants-pour-la-transition-ecologique-en-guyane-9791029727382.html",
-    "description": "Face aux défis climatiques, énergétiques, environnementaux et sociaux, les communes ont un rôle essentiel à jouer dans la transition écologique. À travers ce livret, l’ADEME et l’OFB souhaitent accompagner les élus dans leurs nouveaux mandats en leur proposant des exemples concrets de projets pour intégrer la transition écologique dans leurs politiques publiques. Ces 12 fiches valorisent des retours d’expérience portés par des communes guyanaises. Elles mettent en lumière des solutions déjà mises en oeuvre sur le territoire, leurs bénéfices ainsi que les ressources disponibles pour accompagner de nouvelles initiatives. Son ambition : inspirer les élus avec des projets adaptés aux réalités de la Guyane et leur donner envie de passer à l’action.",
-    "published": "2026-11-16T23:00:00+00:00",
-    "first_seen": "2026-11-18T11:45:36.828409+00:00",
-    "uid": "30734a3afdeb9db8aac0003e548451be8a5886336358fdcf02f479cede6fe7d5"
-  },
-  "b690beb2387c00deae5a5ea61b6ad9fb1e0ffb23c9c4ef98e1b8123eb8888206": {
-    "source": "Outre-Mer 360°",
-    "title": "Francophonie : la Nouvelle-Calédonie plaide pour devenir membre permanent de l'OIF",
-    "link": "https://outremers360.com/bassin-pacifique-appli/francophonie-la-nouvelle-caledonie-plaide-pour-devenir-membre-permanent-de-loif",
-    "description": "Le président du gouvernement de la Nouvelle-Calédonie, Milakulo Tukumuli, a demandé que le territoire passe du statut de membre associé à celui de membre permanent de l'Organisation internationale de la Francophonie (OIF), lors du XXe Sommet de l'organisation, réuni à...",
-    "published": "2026-11-18T11:28:12+00:00",
-    "first_seen": "2026-11-18T11:45:35.176388+00:00",
-    "uid": "b690beb2387c00deae5a5ea61b6ad9fb1e0ffb23c9c4ef98e1b8123eb8888206"
-  },
-  "b749a676a0c2c88bfc98eb7bd3853d33dc3b4758a2c69680eff8c7ac6478d54f": {
-    "source": "Outre-Mer 360°",
-    "title": "Le tube « Sé Miimii », de la jeune artiste guadeloupéenne Miimii KDS, certifié single d'or",
-    "link": "https://outremers360.com/bassin-atlantique-appli/le-tube-se-miimii-de-la-jeune-artiste-guadeloupeenne-miimii-kds-certifie-single-dor",
-    "description": "Nouvelle étape dans l’ascension de Miimii KDS. Le titre « Sé Miimii », interprété par la jeune Guadeloupéenne avec DJ Skycee, est désormais certifié single d’or avec 15 millions d’équivalents streams. Un nouveau cap pour le morceau qui l’a révélée au grand...",
-    "published": "2026-11-18T09:42:37+00:00",
-    "first_seen": "2026-11-18T11:45:35.176388+00:00",
-    "uid": "b749a676a0c2c88bfc98eb7bd3853d33dc3b4758a2c69680eff8c7ac6478d54f"
-  },
-  "6406c2db913f7336fd14bfc59ae87657fa3fa77834286533ae6f6340d9c6f0fd": {
-    "source": "Outre-Mer 360°",
-    "title": "Une caravelle d’auteurs venus d’horizons divers en escale dans l’archipel guadeloupéen à l’occasion du « Festival écritures des Amériques » 2026",
-    "link": "https://outremers360.com/bassin-atlantique-appli/une-caravelle-dauteurs-venus-dhorizons-divers-en-escale-dans-larchipel-guadeloupeen-a-loccasion-du-festival-ecritures-des-ameriques-2026",
-    "description": "Du 22 au 28 novembre 2026, le « Festival écritures des Amériques » va écrire une nouvelle page de son histoire dans divers lieux de l’archipel guadeloupéen. Dans le sillage de la Route du Rhum, cette édition offre en escale dans différents lieux de...",
-    "published": "2026-11-18T09:28:10+00:00",
-    "first_seen": "2026-11-18T11:45:35.176388+00:00",
-    "uid": "6406c2db913f7336fd14bfc59ae87657fa3fa77834286533ae6f6340d9c6f0fd"
-  },
-  "a324eba241ad822213684466b127da27e1846cacce2f85a8adef23c22ec94d78": {
-    "source": "Outre-Mer 360°",
-    "title": "Présidentielle 2027 : En Polynésie, le parti du président Brotherson interpelle les candidats sur l'avenir du territoire",
-    "link": "https://outremers360.com/bassin-pacifique-appli/presidentielle-2027-en-polynesie-le-parti-du-president-brotherson-interpelle-les-candidats-sur-lavenir-du-territoire",
-    "description": "À cinq mois de l’élection présidentielle de 2027, le parti présidé par Moetai Brotherson a adressé un questionnaire à douze personnalités politiques qui se sont déclarées en course pour l’Élysée. Au total, 42 questions leur sont soumises afin de connaître leurs...",
-    "published": "2026-11-18T08:58:45+00:00",
-    "first_seen": "2026-11-18T11:45:35.176388+00:00",
-    "uid": "a324eba241ad822213684466b127da27e1846cacce2f85a8adef23c22ec94d78"
-  },
-  "3abecce0e3e97b94ddf5f44b9e52ae3bb65b0f58e628c22db4ff452d41f4db8a": {
-    "source": "Outre-Mer 360°",
-    "title": "Qualitropic lance un AMI pour faire émerger des solutions sur l’eau et la transition écologique en Outre-mer",
-    "link": "https://outremers360.com/bassin-atlantique-appli/qualitropic-lance-un-ami-pour-faire-emerger-des-solutions-sur-leau-et-la-transition-ecologique-en-outre-mer",
-    "description": "Qualitropic, pôle de compétitivité réunionnais, annonce le lancement de « Source d’innovation : L’Eau, point de départ des innovations de demain »,un appel à manifestation d’intérêt (AMI) destiné à soutenir l’émergence et le développement de solutions...",
-    "published": "2026-11-18T08:38:53+00:00",
-    "first_seen": "2026-11-18T11:45:35.176388+00:00",
-    "uid": "3abecce0e3e97b94ddf5f44b9e52ae3bb65b0f58e628c22db4ff452d41f4db8a"
-  },
-  "06fea60aec2b4867232117ede09283ef7736477dc5d607aeef015bfeb8dddf87": {
-    "source": "Outre-Mer 360°",
-    "title": "Violences faites aux femmes et discriminations : la ministre de l’Égalité entre les femmes et les hommes Aurore Bergé annonce le déploiement du Pack Nouveau Départ en Guadeloupe et en Martinique",
-    "link": "https://outremers360.com/bassin-atlantique-appli/violences-faites-aux-femmes-et-discriminations-la-ministre-de-legalite-entre-les-femmes-et-les-hommes-aurore-berge-annonce-le-deploiement-du-pack-nouveau-depart-en-guadeloupe-et-en-martinique",
-    "description": "À l’approche du 25 novembre, Journée internationale de lutte contre les violences faites aux femmes, la ministre de l’Égalité entre les Femmes et les Hommes et de la Lutte contre les discriminations devait se rendre cette semaine en Guadeloupe et en Martinique du 17 au 20...",
-    "published": "2026-11-18T08:31:57+00:00",
-    "first_seen": "2026-11-18T11:45:35.176388+00:00",
-    "uid": "06fea60aec2b4867232117ede09283ef7736477dc5d607aeef015bfeb8dddf87"
-  },
-  "9ef40c166a2d7ca5295a16dc438d22a0404a2e907b226682e1d77a1eb316678d": {
-    "source": "Outre-Mer 360°",
-    "title": "Présidentielle 2027 : Le député de Guadeloupe Olivier Serva accorde son parrainage à Teddy Riner",
-    "link": "https://outremers360.com/bassin-atlantique-appli/presidentielle-2027-le-depute-de-guadeloupe-olivier-serva-accorde-son-parrainage-a-teddy-riner",
-    "description": "Le député Liot de Guadeloupe Olivier Serva annonce ce mardi qu’il accordera son parrainage à Teddy Riner pour l’élection présidentielle de 2027. Il présente cette décision comme un choix en faveur de la pluralité démocratique, sans pour autant apporter un soutien...",
-    "published": "2026-11-18T08:11:17+00:00",
-    "first_seen": "2026-11-18T11:45:35.176388+00:00",
-    "uid": "9ef40c166a2d7ca5295a16dc438d22a0404a2e907b226682e1d77a1eb316678d"
-  },
-  "cfaf4b1f598a48c3bb6326076394f8a466fb243494c302ef5212092524adf089": {
-    "source": "Outre-Mer 360°",
-    "title": "Haïti officialise un accord avec le Salvador pour lutter contre les gangs",
-    "link": "https://outremers360.com/bassin-atlantique-appli/haiti-officialise-un-accord-avec-le-salvador-pour-lutter-contre-les-gangs",
-    "description": "Le gouvernement haïtien a annoncé mardi avoir entériné un accord de coopération avec le Salvador, plusieurs semaines après le déploiement de plus de 2000 soldats salvadoriens pour lutter contre les gangs.Le gouvernement d'Haïti a annoncé mardi avoir officialisé un...",
-    "published": "2026-11-18T08:10:21+00:00",
-    "first_seen": "2026-11-18T11:45:35.176388+00:00",
-    "uid": "cfaf4b1f598a48c3bb6326076394f8a466fb243494c302ef5212092524adf089"
-  },
-  "9284a31d7ee318f4f9030438c415e1efa950dafc070cd0149938429c9b080974": {
-    "source": "Outre-Mer 360°",
-    "title": "La Guyane accueille la 14ème Conférence Interco'Outre-mer, dédiée à « la puissance du collectif au service des territoires »",
-    "link": "https://outremers360.com/bassin-atlantique-appli/la-guyane-accueille-la-14eme-conference-intercooutre-mer-dediee-a-la-puissance-du-collectif-au-service-des-territoires",
-    "description": "Du 7 au 11 décembre 2026, les intercommunalités de Guyane accueillent la 14e Conférence d’Interco’ Outre-mer, la première du mandat, sur le thème « Intercommunalités en Outre-mer : la puissance du collectif au service des territoires ». Cette conférence...",
-    "published": "2026-11-18T07:45:06+00:00",
-    "first_seen": "2026-11-18T11:45:35.176388+00:00",
-    "uid": "9284a31d7ee318f4f9030438c415e1efa950dafc070cd0149938429c9b080974"
-  },
-  "54c1fd5f8e81793a9c6d85ea56d677c7a03a5b5f58318558bc09e04f1b74c987": {
-    "source": "ADN Tourisme",
-    "title": "Les visages d’ADN Tourisme : Adrien Southon",
-    "link": "https://www.adn-tourisme.fr/les-visages-adn-tourisme-adrien-southon/",
-    "description": "Nous vous proposons de rencontrer ceux qui font les visages d’ADN Tourisme. Aujourd’hui, rencontre avec Adrien Southon, Directeur Adjoint de Vichy Destinations.",
-    "published": "2026-10-07T12:25:15+00:00",
-    "first_seen": "2026-11-18T00:58:58.336792+00:00",
-    "uid": "54c1fd5f8e81793a9c6d85ea56d677c7a03a5b5f58318558bc09e04f1b74c987",
-    "description_checked": true
-  },
-  "0c00dd997d998a2823673488f67e7d0092b76a47bdd00fb384582894ec9232be": {
-    "source": "Localtis - Publics fragiles",
-    "title": "Action sociale départementale : une hausse modérée du nombre d’aides attribuées aux personnes âgées en 2021",
-    "link": "https://www.banquedesterritoires.fr/action-sociale-departementale-une-hausse-moderee-du-nombre-daides-attribuees-aux-personnes-agees-en",
-    "description": "Concernant les personnes en situation de handicap, la hausse des bénéficiaires d'aides sociales a été plus importante en 2021, année post-Covid, selon les chiffres publiés par la Drees le 12 mai 2023. Les effectifs de personnel, tous secteurs sociaux confondus, connaissent au global une quasi-stagnation sur cette période.",
-    "published": "2023-05-15T13:24:55+00:00",
-    "first_seen": "2026-11-18T00:58:55.030915+00:00",
-    "uid": "0c00dd997d998a2823673488f67e7d0092b76a47bdd00fb384582894ec9232be"
-  },
-  "f2cd32d5b1d8d2ac67a759d7d16b42b979972deb2981c48b49f8e83829d22ff5": {
-    "source": "Localtis - Publics fragiles",
-    "title": "AESH : Emmanuel Macron veut accélérer le temps plein",
-    "link": "https://www.banquedesterritoires.fr/aesh-emmanuel-macron-veut-accelerer-le-temps-plein",
-    "description": "Reconnaître le temps passé par les AESH (accompagnants d'élèves en situation de handicap) à la cantine ou pour faire les devoirs quand un enfant n'est pas autonome de façon à arriver à un temps de travail trente-cinq heures hebdomadaires, c'est une piste évoquée par Emmanuel Macron le 20 avril…",
-    "published": "2023-04-20T12:36:20+00:00",
-    "first_seen": "2026-11-18T00:58:55.030915+00:00",
-    "uid": "f2cd32d5b1d8d2ac67a759d7d16b42b979972deb2981c48b49f8e83829d22ff5"
-  },
-  "7e4825efa54f9b75cbb1eb1931edba4035d51a49292db74c982fa8ea375a7c45": {
-    "source": "Localtis - Publics fragiles",
-    "title": "Les collectivités invitées à développer l'accueil de sportifs handicapés dans les clubs ordinaires",
-    "link": "https://www.banquedesterritoires.fr/les-collectivites-invitees-developper-laccueil-de-sportifs-handicapes-dans-les-clubs-ordinaires",
-    "description": "Le Comité paralympique et sportif français (CPSF) vient de lancer le dispositif Club inclusif. Son but ? Former plus de 3.000 associations sportives ordinaires et non spécialisées à l’accueil de personnes en situation de handicap. Le CPSF constate en effet aujourd'hui \"l’absence d’offre…",
-    "published": "2023-01-06T09:54:19+00:00",
-    "first_seen": "2026-11-18T00:58:55.030915+00:00",
-    "uid": "7e4825efa54f9b75cbb1eb1931edba4035d51a49292db74c982fa8ea375a7c45"
-  },
-  "019443d11a7ef11009908936e88d1391de9c395080e31d2818b0cb6627452ad4": {
-    "source": "Localtis - Publics fragiles",
-    "title": "Inclusion scolaire : un rapport invite à sortir du \"tout aide humaine\"",
-    "link": "https://www.banquedesterritoires.fr/inclusion-scolaire-un-rapport-invite-sortir-du-tout-aide-humaine",
-    "description": "Un rapport commun de l'IGF et de l'IGESR sur l'école inclusive invite à reconsidérer la place des assistants d'élèves en situation de handicap – qui devraient par ailleurs être mis à disposition des collectivités par l'État sur le temps périscolaire – mais aussi à consolider la place de l'Éducation nationale dans les attributions de ces aides humaines.",
-    "published": "2022-12-09T14:02:34+00:00",
-    "first_seen": "2026-11-18T00:58:55.030915+00:00",
-    "uid": "019443d11a7ef11009908936e88d1391de9c395080e31d2818b0cb6627452ad4"
-  },
-  "66f6ac05639c52c77381eb4f5929583ed1a52149d08081d0965776672c7ccbd1": {
-    "source": "Localtis - Publics fragiles",
-    "title": "Sport et handicap : la Cour des comptes en faveur d'un nouveau partage des rôles",
-    "link": "https://www.banquedesterritoires.fr/sport-et-handicap-la-cour-des-comptes-en-faveur-dun-nouveau-partage-des-roles",
-    "description": "La stratégie nationale pour le parasport doit être clarifiée. C'est ce qui ressort d'un référé de la Cour des comptes portant sur la politique de l’État en faveur du parasport publié le 5 décembre. La Cour rappelle d'abord que la Fédération française handisport (FFH), qui s'adresse aux…",
-    "published": "2022-12-07T13:19:21+00:00",
-    "first_seen": "2026-11-18T00:58:55.030915+00:00",
-    "uid": "66f6ac05639c52c77381eb4f5929583ed1a52149d08081d0965776672c7ccbd1"
-  },
-  "8b67699bc1da8ce03ee479e6a557a354bebd617e363399933c96f10cd2429d14": {
-    "source": "Localtis - Publics fragiles",
-    "title": "Les députés rejettent la fonctionnarisation des AESH",
-    "link": "https://www.banquedesterritoires.fr/les-deputes-rejettent-la-fonctionnarisation-des-aesh",
-    "description": "La commission des affaires culturelles et de l'éducation de l'Assemblée nationale a voté contre une proposition de loi visant à créer un corps de fonctionnaires pour les accompagnants d’élèves en situation de handicap. Pour lutter contre les difficultés de recrutement du métier, les députés ont retenu la possibilité d'un passage en contrat à durée indéterminée après trois ans d'exercice.",
-    "published": "2022-11-17T13:35:30+00:00",
-    "first_seen": "2026-11-18T00:58:55.030915+00:00",
-    "uid": "8b67699bc1da8ce03ee479e6a557a354bebd617e363399933c96f10cd2429d14"
-  },
-  "3e1f24eafa4aaa5d56da8b94b83904ae174ef92a39c05a9612e8714872a4d4a0": {
-    "source": "Localtis - Publics fragiles",
-    "title": "Quand l'État appelle les collectivités à accueillir dans leurs cantines les élèves du privé en situation de handicap",
-    "link": "https://www.banquedesterritoires.fr/quand-letat-appelle-les-collectivites-accueillir-dans-leurs-cantines-les-eleves-du-prive-en",
-    "description": "Dans une réponse à une question parlementaire, le ministère de l'Éducation nationale invite les collectivités à accueillir dans les cantines publiques les élèves du privé en situation de handicap. Et, partant, suggère d'assurer la prise en charge de leurs accompagnants.",
-    "published": "2022-11-16T14:54:39+00:00",
-    "first_seen": "2026-11-18T00:58:55.030915+00:00",
-    "uid": "3e1f24eafa4aaa5d56da8b94b83904ae174ef92a39c05a9612e8714872a4d4a0"
-  },
-  "4e97ce435d0ec14ab28a253f56b44924cd47d326b862362e9335cfb4112381a5": {
-    "source": "Localtis - Publics fragiles",
-    "title": "Inclusion scolaire : la Défenseure des droits délivre une mention à peine passable",
-    "link": "https://www.banquedesterritoires.fr/inclusion-scolaire-la-defenseure-des-droits-delivre-une-mention-peine-passable",
-    "description": "Dans un rapport consacré à l’accompagnement humain des élèves en situation de handicap, la Défenseure des droits souligne les résultats quantitatifs positifs enregistrés ces dernières années. Mais déplore une inadéquation entre les moyens mis en œuvre et les véritables besoins des élèves.",
-    "published": "2022-08-30T12:59:11+00:00",
-    "first_seen": "2026-11-18T00:58:55.030915+00:00",
-    "uid": "4e97ce435d0ec14ab28a253f56b44924cd47d326b862362e9335cfb4112381a5"
-  },
-  "7f8a9b490d2c69e05e91a34849f55ef705bb5d9685f50d702a4615bc77ad08e9": {
-    "source": "Localtis - Publics fragiles",
-    "title": "Financement des AESH : un sujet majeur pour le prochain quinquennat",
-    "link": "https://www.banquedesterritoires.fr/financement-des-aesh-un-sujet-majeur-pour-le-prochain-quinquennat",
-    "description": "Le financement des accompagnants des enfants en situation de handicap dans le cadre scolaire pose un problème depuis son origine. Mais alors que la jurisprudence penchait pour faire peser sa charge sur l'État, le Conseil d'État a rebattu les cartes fin 2020. Depuis, les élus locaux sont inquiets et en appellent à l'État. La prochaine législature pourrait être l'occasion de repréciser les règles de financement et de recrutement.",
-    "published": "2022-04-29T12:18:06+00:00",
-    "first_seen": "2026-11-18T00:58:55.030915+00:00",
-    "uid": "7f8a9b490d2c69e05e91a34849f55ef705bb5d9685f50d702a4615bc77ad08e9"
-  },
-  "6666498a9c4bcdef0634dcb2d81c52aadd823b5ab43732c50cc296dc6e1f0e48": {
-    "source": "IGAS",
-    "title": "Nicolas Durand, nommé président du comité des pairs « Transformation publique » et membre du Comex",
-    "link": "https://igas.gouv.fr/nicolas-durand-nomme-president-du-comite-des-pairs-transformation-publique-et-membre-du-comex",
-    "description": "Ingénieur agronome et ancien élève de l’ENA (désormais INSP - Institut national du service public), Nicolas Durand débute sa carrière dans la sphère agricole, d’abord à la Fédération nationale des syndicats d’exploitants agricoles (FNSEA), puis à l’Institut national de la recherche agronomique (INRA).",
-    "published": "2026-10-07T05:10:33+00:00",
-    "first_seen": "2026-11-18T00:58:54.114837+00:00",
-    "uid": "6666498a9c4bcdef0634dcb2d81c52aadd823b5ab43732c50cc296dc6e1f0e48",
-    "description_checked": true
-  },
-  "cb04d91c311bf537a05db1520f9be4fa8e3b3833981f957f73b6b57bd397a061": {
-    "source": "Localtis - Jeunesse, éducation et formation",
-    "title": "Santé mentale des enfants : l'Unicef alerte sur l'impact de la précarité et des violences",
-    "link": "https://www.banquedesterritoires.fr/sante-mentale-des-enfants-lunicef-alerte-sur-limpact-de-la-precarite-et-des-violences",
-    "description": "Précarité, violence, manque de soutien… tout cela a \"des impacts très nets\" sur la santé mentale des jeunes, selon un rapport dévoilé ce mardi 17 novembre par Unicef France, qui rappelle qu'un enfant sur trois présente au moins une difficulté psychique élevée.",
-    "published": "2026-11-17T14:25:59+00:00",
-    "first_seen": "2026-11-18T00:58:45.343850+00:00",
-    "uid": "cb04d91c311bf537a05db1520f9be4fa8e3b3833981f957f73b6b57bd397a061"
-  },
-  "f94d4728acc808303d1e4e4dee7febef537a7ef8f806f3319a4465db959d13b7": {
-    "source": "Localtis - Jeunesse, éducation et formation",
-    "title": "Associations sportives : les difficultés financières se creusent sur fond de baisse des subventions",
-    "link": "https://www.banquedesterritoires.fr/associations-sportives-les-difficultes-financieres-se-creusent-sur-fond-de-baisse-des-subventions",
-    "description": "Le dernier baromètre du Cosmos met en évidence la fragilité financière des associations sportives, liée aux baisses de subventions publiques. Pour améliorer leur situation, les associations attendent plus du secteur privé que des acteurs publics.",
-    "published": "2026-11-17T13:12:44+00:00",
-    "first_seen": "2026-11-18T00:58:45.343850+00:00",
-    "uid": "f94d4728acc808303d1e4e4dee7febef537a7ef8f806f3319a4465db959d13b7"
-  },
-  "edd7d00f282d333138326c4d67e885d60dd6d8189e28eae733a1e59d0e8325b0": {
-    "source": "ADEME_Urbanisme, territoires et sols",
-    "title": "Le sol dans les stratégies territoriales : de la planification au projet d'aménagement",
-    "link": "https://librairie.ademe.fr/urbanisme-territoires-et-sols/9640-le-sol-dans-les-strategies-territoriales-de-la-planification-au-projet-d-amenagement.html",
-    "description": "Ce guide méthodologique vise à sensibiliser les acteurs de l’aménagement (collectivités, aménageurs, urbanistes, bureaux d’études etc.) à l’importance des sols et à fournir un cadre harmonisé pour évaluer leurs fonctions écologiques quel que soit l’échelle spatiale considérée. Il accompagne les démarches de sobriété foncière et de résilience des territoires à travers la préservation de la santé des sols. Il offre des leviers pour mieux identifier le besoin, mieux définir l’échelle spatiale à investiguer et adapter la méthode aux ressources documentaires disponibles et enfin pour la mise en pratique. Ce guide expose une méthode unique, la méthode « 4 fonctions » qui peut se décliner selon les enjeux et la taille du territoire, et suivant les données disponibles (sources documentaires, données de terrain etc.). Des fiches d'exemples illustrent les rendus cartographiques de la fonctionnalité des sols, l’interprétation des résultats et leurs utilisations pour répondre à des besoins opérationnels. Le guide est composé de deux documents, le guide méthodologique à proprement parlé et les référentiels des indicateurs sols (annexe 7)",
-    "published": "2026-10-06T22:00:00+00:00",
-    "first_seen": "2026-11-18T00:58:38.434137+00:00",
-    "uid": "edd7d00f282d333138326c4d67e885d60dd6d8189e28eae733a1e59d0e8325b0"
-  },
-  "f45facc5e3b393aae445110296337b15ec050b68885f5989d946a60d5aa17d57": {
-    "source": "Outre-Mer 360°",
-    "title": "À Montpellier, au congrès de l’ACCD’OM, le financement des projets au cœur des préoccupations des élus des Outre-Mer",
-    "link": "https://outremers360.com/bassin-atlantique-appli/a-montpellier-au-congres-de-laccdom-le-financement-des-projets-au-coeur-des-preoccupations-des-elus-des-outre-mer",
-    "description": "Le congrès de l’Association des communes et collectivités d’Outre-mer (ACCD’OM) s’est poursuivi ce mardi 17 novembre à Montpellier. Cette deuxième journée a notamment été consacrée à la santé financière des collectivités, aux dispositifs de financement et aux...",
-    "published": "2026-11-17T20:48:10+00:00",
-    "first_seen": "2026-11-18T00:58:33.671117+00:00",
-    "uid": "f45facc5e3b393aae445110296337b15ec050b68885f5989d946a60d5aa17d57"
-  },
-  "6e48634fcdc538fdeb67b8fe895557423a9637dd603f49ce94e930000a6b8abf": {
-    "source": "Outre-Mer 360°",
-    "title": "Sécheresse en Guyane : l’État veut débloquer 3 millions d'euros pour les agriculteurs",
-    "link": "https://outremers360.com/bassin-atlantique-appli/secheresse-en-guyane-letat-veut-debloquer-3-millions-deuros-pour-les-agriculteurs",
-    "description": "Le gouvernement travaille à débloquer trois millions d’euros pour les agriculteurs de Guyane, frappée par la sécheresse, a annoncé mardi à l’Assemblée nationale la ministre des Outre-mer, Naïma Moutchou. Mme Moutchou dit y travailler avec la ministre de...",
-    "published": "2026-11-17T17:50:02+00:00",
-    "first_seen": "2026-11-18T00:58:33.671117+00:00",
-    "uid": "6e48634fcdc538fdeb67b8fe895557423a9637dd603f49ce94e930000a6b8abf"
-  },
-  "1245fee6a06654eb8dfd3d9bca74b545948d3fc4ed69015f563070980ba35319": {
-    "source": "Les Pros de la Petite Enfance",
-    "title": "Places en crèche : près de neuf Français sur dix attendent un soutien des employeurs",
-    "link": "https://www.lesprosdelapetiteenfance.fr/places-en-creche-pres-de-neuf-francais-sur-dix-attendent-un-soutien-des-employeurs/",
-    "description": "Préserver la petite enfance et renforcer le soutien des employeurs aux salariés parents : ces deux attentes fortes ressortent du deuxième baromètre Ifop pour la Fondation Grandir intitulé« Le rapport des Français à la natalité », dont les résultats ont été dévoilés le 16 novembre.",
-    "published": "2026-11-17T10:19:43+00:00",
-    "first_seen": "2026-11-17T16:02:49.876231+00:00",
-    "uid": "1245fee6a06654eb8dfd3d9bca74b545948d3fc4ed69015f563070980ba35319",
-    "description_checked": true
-  },
-  "658175f5e5306017a929be68570f44861acbcbfd6e2af0060d71a8db3a677053": {
-    "source": "ADEME_Urbanisme, territoires et sols",
-    "title": "Retours d'expérience de porteurs de projets engagés dans une démarche de transition écologique en Guyane",
-    "link": "https://librairie.ademe.fr/economie-circulaire-et-dechets/9776-retours-d-experience-de-porteurs-de-projets-engages-dans-une-demarche-de-transition-ecologique-en-guyane-9791029727382.html",
-    "description": "Face aux défis climatiques, énergétiques, environnementaux et sociaux, les communes ont un rôle essentiel à jouer dans la transition écologique. À travers ce livret, l’ADEME et l’OFB souhaitent accompagner les élus dans leurs nouveaux mandats en leur proposant des exemples concrets de projets pour intégrer la transition écologique dans leurs politiques publiques. Ces 12 fiches valorisent des retours d’expérience portés par des communes guyanaises. Elles mettent en lumière des solutions déjà mises en oeuvre sur le territoire, leurs bénéfices ainsi que les ressources disponibles pour accompagner de nouvelles initiatives. Son ambition : inspirer les élus avec des projets adaptés aux réalités de la Guyane et leur donner envie de passer à l’action.",
-    "published": "2026-11-16T23:00:00+00:00",
-    "first_seen": "2026-11-17T16:02:42.019656+00:00",
-    "uid": "658175f5e5306017a929be68570f44861acbcbfd6e2af0060d71a8db3a677053"
-  },
-  "c17d63000a4ab49c097e55f42b2ecdf572bac5ef3a01b66aee918bc374b09b9b": {
-    "source": "ADEME_Société et politiques publiques",
-    "title": "Changement de comportement tri des biodéchets - Guide",
-    "link": "https://librairie.ademe.fr/economie-circulaire-et-dechets/9650-changement-de-comportement-tri-des-biodechets-guide.html",
-    "description": "La réglementation sur la généralisation du tri à la source des biodéchets de 2024 a conduit les acteurs publics à proposer des actions pour accompagner ce nouveau geste de tri. Les collectivités accompagnent les citoyens vers ces nouvelles pratiques, en leur proposant différents moyens d’agir pour adopter ces nouveaux comportements. Elles jouent un rôle crucial pour créer les conditions favorables de cette adoption. Améliorer spécifiquement le geste de tri des biodéchets nécessite de bien comprendre les leviers d’actions à mobiliser pour proposer des outils d’accompagnement pertinents et adaptés à la cible. Ce guide a été conçu pour des collectivités qui souhaitent s’orienter vers des actions d’accompagnement au changement de comportement (pour le geste de tri des biodéchets). Avec les outils proposés, elles pourront en suivant la méthode proposée : repérer les enjeux spécifiques à leurs problématiques, s’orienter vers les bonnes actions à mettre en place tout en s’inspirant de retours d’expérience.",
-    "published": "2026-11-16T23:00:00+00:00",
-    "first_seen": "2026-11-17T16:02:41.554538+00:00",
-    "uid": "c17d63000a4ab49c097e55f42b2ecdf572bac5ef3a01b66aee918bc374b09b9b"
-  },
-  "ba8c9d6f344404b81d80579eca33d156df800db1ad83a23cd7286fe9aa15aba9": {
-    "source": "ADEME_Société et politiques publiques",
-    "title": "Changement de comportement tri des biodéchets - Outils",
-    "link": "https://librairie.ademe.fr/economie-circulaire-et-dechets/9651-changement-de-comportement-tri-des-biodechets-outils.html",
-    "description": "La réglementation sur la généralisation du tri à la source des biodéchets de 2024 a conduit les acteurs publics à proposer des actions pour accompagner ce nouveau geste de tri. Les collectivités accompagnent les citoyens vers ces nouvelles pratiques, en leur proposant différents moyens d’agir pour adopter ces nouveaux comportements. Elles jouent un rôle crucial pour créer les conditions favorables de cette adoption. Améliorer spécifiquement le geste de tri des biodéchets nécessite de bien comprendre les leviers d’actions à mobiliser pour proposer des outils d’accompagnement pertinents et adaptés à la cible. Ce guide a été conçu pour des collectivités qui souhaitent s’orienter vers des actions d’accompagnement au changement de comportement (pour le geste de tri des biodéchets). Avec les outils proposés, elles pourront en suivant la méthode proposée : repérer les enjeux spécifiques à leurs problématiques, s’orienter vers les bonnes actions à mettre en place tout en s’inspirant de retours d’expérience.",
-    "published": "2026-11-16T23:00:00+00:00",
-    "first_seen": "2026-11-17T16:02:41.554538+00:00",
-    "uid": "ba8c9d6f344404b81d80579eca33d156df800db1ad83a23cd7286fe9aa15aba9"
-  },
-  "dbf5d810889ae1b9dc0349b4606b40d7c50c235df9ac9fcaaa72c0b53864c510": {
-    "source": "ADEME_Société et politiques publiques",
-    "title": "Changement de comportement tri des biodéchets - REX",
-    "link": "https://librairie.ademe.fr/economie-circulaire-et-dechets/9652-changement-de-comportement-tri-des-biodechets-rex.html",
-    "description": "La réglementation sur la généralisation du tri à la source des biodéchets de 2024 a conduit les acteurs publics à proposer des actions pour accompagner ce nouveau geste de tri. Les collectivités accompagnent les citoyens vers ces nouvelles pratiques, en leur proposant différents moyens d’agir pour adopter ces nouveaux comportements. Elles jouent un rôle crucial pour créer les conditions favorables de cette adoption. Améliorer spécifiquement le geste de tri des biodéchets nécessite de bien comprendre les leviers d’actions à mobiliser pour proposer des outils d’accompagnement pertinents et adaptés à la cible. Ce guide a été conçu pour des collectivités qui souhaitent s’orienter vers des actions d’accompagnement au changement de comportement (pour le geste de tri des biodéchets). Avec les outils proposés, elles pourront en suivant la méthode proposée : repérer les enjeux spécifiques à leurs problématiques, s’orienter vers les bonnes actions à mettre en place tout en s’inspirant de retours d’expérience.",
-    "published": "2026-11-16T23:00:00+00:00",
-    "first_seen": "2026-11-17T16:02:41.554538+00:00",
-    "uid": "dbf5d810889ae1b9dc0349b4606b40d7c50c235df9ac9fcaaa72c0b53864c510"
-  },
-  "0a5f0cd87c0f5ff1b5dfd370d91e52e0b09bd8be0a8b7d23ba30ccadc590e95f": {
-    "source": "ADEME_Société et politiques publiques",
-    "title": "Consommation de sacs plastiques légers en France - Données 2024",
-    "link": "https://librairie.ademe.fr/economie-circulaire-et-dechets/9774-consommation-de-sacs-plastiques-legers-en-france-donnees-2024.html",
-    "description": "La décision d'exécution (UE) 2018/896 de la Commission, établissant la méthode de calcul de la consommation annuelle de sacs en plastique légers et modifiant la décision 2005/270/CE, impose aux États membres de calculer et déclarer leurs données sur la consommation annuelle de sacs en plastique légers sur leur territoire. Ce rapport présente ainsi l' estimation de la quantité annuelle, sur l'année 2024, de sacs en plastique légers consommés en France qui a été déclarée à la Commission européenne conformément à cette décision 2005/270/CE modifiée. L'objectif de cette déclaration est de suivre la performance des Etats membres par rapport à l'exigence de réduction de la directive (UE) 2015/720. En effet, la directive (UE) 2015/720, modifiant la directive 94/62/CE en ce qui concerne la réduction de la consommation de sacs en plastique légers (épaisseur inférieure à 50 microns), impose aux États membres de prendre des mesures pour réduire durablement la consommation de sacs en plastique légers sur leur territoire. Ces mesures sont destinées à ne pas dépasser un certain nombre de sacs en plastique légers par personne et par an, ou un objectif équivalent exprimé en poids.",
-    "published": "2026-11-16T23:00:00+00:00",
-    "first_seen": "2026-11-17T16:02:41.554538+00:00",
-    "uid": "0a5f0cd87c0f5ff1b5dfd370d91e52e0b09bd8be0a8b7d23ba30ccadc590e95f"
-  },
-  "a178c0d612771ba81a1b0809d340d20e2b5e7e24071d1a3807762f41fda55b2e": {
-    "source": "ADEME_Société et politiques publiques",
-    "title": "Retours d'expérience de porteurs de projets engagés dans une démarche de transition écologique en Guyane",
-    "link": "https://librairie.ademe.fr/economie-circulaire-et-dechets/9776-retours-d-experience-de-porteurs-de-projets-engages-dans-une-demarche-de-transition-ecologique-en-guyane-9791029727382.html",
-    "description": "Face aux défis climatiques, énergétiques, environnementaux et sociaux, les communes ont un rôle essentiel à jouer dans la transition écologique. À travers ce livret, l’ADEME et l’OFB souhaitent accompagner les élus dans leurs nouveaux mandats en leur proposant des exemples concrets de projets pour intégrer la transition écologique dans leurs politiques publiques. Ces 12 fiches valorisent des retours d’expérience portés par des communes guyanaises. Elles mettent en lumière des solutions déjà mises en oeuvre sur le territoire, leurs bénéfices ainsi que les ressources disponibles pour accompagner de nouvelles initiatives. Son ambition : inspirer les élus avec des projets adaptés aux réalités de la Guyane et leur donner envie de passer à l’action.",
-    "published": "2026-11-16T23:00:00+00:00",
-    "first_seen": "2026-11-17T16:02:41.554538+00:00",
-    "uid": "a178c0d612771ba81a1b0809d340d20e2b5e7e24071d1a3807762f41fda55b2e"
-  },
-  "1eafae04a34c2588270062d2915aa5d9984e2f18cb5051b1b5b880f9063a51a2": {
-    "source": "ADEME_Energie",
-    "title": "Retours d'expérience de porteurs de projets engagés dans une démarche de transition écologique en Guyane",
-    "link": "https://librairie.ademe.fr/economie-circulaire-et-dechets/9776-retours-d-experience-de-porteurs-de-projets-engages-dans-une-demarche-de-transition-ecologique-en-guyane-9791029727382.html",
-    "description": "Face aux défis climatiques, énergétiques, environnementaux et sociaux, les communes ont un rôle essentiel à jouer dans la transition écologique. À travers ce livret, l’ADEME et l’OFB souhaitent accompagner les élus dans leurs nouveaux mandats en leur proposant des exemples concrets de projets pour intégrer la transition écologique dans leurs politiques publiques. Ces 12 fiches valorisent des retours d’expérience portés par des communes guyanaises. Elles mettent en lumière des solutions déjà mises en oeuvre sur le territoire, leurs bénéfices ainsi que les ressources disponibles pour accompagner de nouvelles initiatives. Son ambition : inspirer les élus avec des projets adaptés aux réalités de la Guyane et leur donner envie de passer à l’action.",
-    "published": "2026-11-16T23:00:00+00:00",
-    "first_seen": "2026-11-17T16:02:40.918693+00:00",
-    "uid": "1eafae04a34c2588270062d2915aa5d9984e2f18cb5051b1b5b880f9063a51a2"
-  },
-  "d2ec183900af97bef1495ba8e45265113a66310f661f52d35df129e745a7ac04": {
-    "source": "ADEME_Changement climatique",
-    "title": "Retours d'expérience de porteurs de projets engagés dans une démarche de transition écologique en Guyane",
-    "link": "https://librairie.ademe.fr/economie-circulaire-et-dechets/9776-retours-d-experience-de-porteurs-de-projets-engages-dans-une-demarche-de-transition-ecologique-en-guyane-9791029727382.html",
-    "description": "Face aux défis climatiques, énergétiques, environnementaux et sociaux, les communes ont un rôle essentiel à jouer dans la transition écologique. À travers ce livret, l’ADEME et l’OFB souhaitent accompagner les élus dans leurs nouveaux mandats en leur proposant des exemples concrets de projets pour intégrer la transition écologique dans leurs politiques publiques. Ces 12 fiches valorisent des retours d’expérience portés par des communes guyanaises. Elles mettent en lumière des solutions déjà mises en oeuvre sur le territoire, leurs bénéfices ainsi que les ressources disponibles pour accompagner de nouvelles initiatives. Son ambition : inspirer les élus avec des projets adaptés aux réalités de la Guyane et leur donner envie de passer à l’action.",
-    "published": "2026-11-16T23:00:00+00:00",
-    "first_seen": "2026-11-17T16:02:39.573921+00:00",
-    "uid": "d2ec183900af97bef1495ba8e45265113a66310f661f52d35df129e745a7ac04"
-  },
-  "0fc3cd9a70601c5f48ef81840383192f23474915a9da7db34f856b6523172972": {
-    "source": "Outre-Mer 360°",
-    "title": "Aérien : En 2026, le trafic entre l'Hexagone et les Outre-mer en baisse, mais en hausse vers l'international",
-    "link": "https://outremers360.com/bassin-atlantique-appli/aerien-en-2026-le-trafic-entre-lhexagone-et-les-outre-mer-en-baisse-mais-en-hausse-vers-linternational",
-    "description": "Le trafic aérien entre l'Hexagone et les Outre-mer a marqué le pas en 2026, avec une baisse de 2,4% entre septembre 2025 et septembre 2026. La Fédération nationale de l'Aérien et ses métiers (FNAM) note toutefois une hausse du trafic entre les Outre-mer et l'international....",
-    "published": "2026-11-17T15:45:52+00:00",
-    "first_seen": "2026-11-17T16:02:38.548659+00:00",
-    "uid": "0fc3cd9a70601c5f48ef81840383192f23474915a9da7db34f856b6523172972"
-  },
-  "4d561d0dfd1e5117db7e93e317862e4de89863b2114c2e9f249eef9cdb8a3c95": {
-    "source": "Outre-Mer 360°",
-    "title": "Agriculture : Cyrille Melchior à Paris pour réclamer une « territorialisation » du Plan national de relance agricole à La Réunion auprès de la ministre Annie Genevard",
-    "link": "https://outremers360.com/bassin-atlantique-appli/agriculture-cyrille-melchior-a-paris-pour-reclamer-une-territorialisation-du-plan-national-de-relance-agricole-a-la-reunion-aupres-de-la-ministre-annie-genevard",
-    "description": "Président du Conseil départemental de La Réunion, Cyrille Melchior a été reçu ce mardi 17 novembre à Paris par la ministre de l'Agriculture, de l'Agroalimentaire et de la Souveraineté alimentaire Annie Genevard. Au cœur des échanges : la déclinaison réunionnaise du...",
-    "published": "2026-11-17T14:11:14+00:00",
-    "first_seen": "2026-11-17T16:02:38.548659+00:00",
-    "uid": "4d561d0dfd1e5117db7e93e317862e4de89863b2114c2e9f249eef9cdb8a3c95"
-  },
-  "c9e2d6b38e948ddf3b69adbe265aecba7a3061052b5752984ff05e6ffbaa204a": {
-    "source": "Outre-Mer 360°",
-    "title": "Pacifique : Le cyclone Xavier s'est rapidement intensifié en catégorie 5",
-    "link": "https://outremers360.com/bassin-pacifique-appli/pacifique-le-cyclone-xavier-sest-rapidement-intensifie-en-categorie-5",
-    "description": "Le cyclone Xavier s'est rapidement intensifié ces dernières 24 heures, devenant un des rares cyclones intenses -de catégorie 5 sur l'échelle fidjienne- formé dès le mois de novembre dans cette région du Pacifique. Xavier poursuit une trajectoire vers le sud avant de...",
-    "published": "2026-11-17T12:27:33+00:00",
-    "first_seen": "2026-11-17T16:02:38.548659+00:00",
-    "uid": "c9e2d6b38e948ddf3b69adbe265aecba7a3061052b5752984ff05e6ffbaa204a"
-  },
-  "957f758ad5d823548a87ee3a848671b128144fc5b287a49092b4240c6d82129b": {
-    "source": "Outre-Mer 360°",
-    "title": "Guadeloupe : Un premier transfert de patients du Pôle Parents-Enfants au nouveau CHU à Belle-Plaine réussi",
-    "link": "https://outremers360.com/bassin-atlantique-appli/guadeloupe-un-premier-transfert-de-patients-du-pole-parents-enfants-au-nouveau-chu-a-belle-plaine-reussi",
-    "description": "Ce lundi 16 novembre, le Pôle Parents-Enfants a effectué le premier transfert de patients au sein du nouveau CHU de Belle-Plaine aux Abymes. Il s'agit du premier pôle médical à réjoindre le nouvel établissement hospitalier. Au total, 17 patients ont été transférés...",
-    "published": "2026-11-17T12:14:17+00:00",
-    "first_seen": "2026-11-17T16:02:38.548659+00:00",
-    "uid": "957f758ad5d823548a87ee3a848671b128144fc5b287a49092b4240c6d82129b"
-  },
-  "8386a4bbd456607aaf9aebcf10c4d7357dda2758c01e664286bf0d1890cc7157": {
-    "source": "Outre-Mer 360°",
-    "title": "Aérien : French bee et Southwest signent un accord interligne, élargissant les « possibilités de voyage » des passagers des deux compagnies",
-    "link": "https://outremers360.com/bassin-atlantique-appli/aerien-french-bee-et-southwest-signent-un-accord-interligne-elargissant-les-possibilites-de-voyage-des-passagers-des-deux-compagnies",
-    "description": "La compagnie low cost long courrier française et son homologue américaine ont signé un accord interligne permettant aux passagers de French bee d'accéder à plus de 30 destinations supplémentaires aux États-Unis, via Los Angeles, Miami et San Francisco, et aux voyageurs de...",
-    "published": "2026-11-17T10:47:12+00:00",
-    "first_seen": "2026-11-17T16:02:38.548659+00:00",
-    "uid": "8386a4bbd456607aaf9aebcf10c4d7357dda2758c01e664286bf0d1890cc7157"
-  },
-  "26248bfb9982d2580c19663cee101337c55ce1fb47748dd768ed5e397a608461": {
-    "source": "Outre-Mer 360°",
-    "title": "Martinique : l'AFD préfinance 7,66 millions d'euros pour une école et le palais des sports du Lamentin",
-    "link": "https://outremers360.com/bassin-atlantique-appli/martinique-lafd-prefinance-7-66-millions-deuros-pour-une-ecole-et-le-palais-des-sports-du-lamentin",
-    "description": "L'Agence française de développement (AFD) a annoncé lundi 16 novembre 2026 un accompagnement de 7.655.399,78 euros en faveur de la Ville du Lamentin, en Martinique, pour deux chantiers : la reconstruction de l'école de Pelletier, désormais livrée, et la réhabilitation du...",
-    "published": "2026-11-17T10:35:05+00:00",
-    "first_seen": "2026-11-17T16:02:38.548659+00:00",
-    "uid": "26248bfb9982d2580c19663cee101337c55ce1fb47748dd768ed5e397a608461"
-  },
-  "86536434694845d6af61cf3fdbe3588c2702dfaa2074b591eab1f0775220719d": {
-    "source": "Outre-Mer 360°",
-    "title": "Le Département de La Réunion et Action Logement Groupe mobilisés pour un habitat solidaire et durable",
-    "link": "https://outremers360.com/bassin-indien-appli/le-departement-de-la-reunion-et-action-logement-groupe-mobilises-pour-un-habitat-solidaire-et-durable",
-    "description": "Le président national d'Action Logement Groupe, Bruno Arcadipane, a été reçu jeudi 12 novembre 2026 au Palais de la Source, siège du Département de La Réunion, lors de sa visite sur l'île. Accession à la propriété, réhabilitation du parc social, vieillissement de la...",
-    "published": "2026-11-17T10:17:19+00:00",
-    "first_seen": "2026-11-17T16:02:38.548659+00:00",
-    "uid": "86536434694845d6af61cf3fdbe3588c2702dfaa2074b591eab1f0775220719d"
-  },
-  "1880f13a99916197782e62d01b68fb71b2e004fcc749687e1f78c09da0f7bc31": {
-    "source": "Outre-Mer 360°",
-    "title": "Pacifique : Les savoirs polynésiens et australiens réunis pour mieux protéger les récifs",
-    "link": "https://outremers360.com/bassin-pacifique-appli/pacifique-les-savoirs-polynesiens-et-australiens-reunis-pour-mieux-proteger-les-recifs",
-    "description": "Comment les savoirs transmis de génération en génération peuvent-ils contribuer à la protection des océans ? C’est autour de cette question que s’est articulée la visite d’une semaine du Dr Mitchell Gibbs à Tahiti et Moorea. Ce scientifique marin issu des Premières...",
-    "published": "2026-11-17T09:48:36+00:00",
-    "first_seen": "2026-11-17T16:02:38.548659+00:00",
-    "uid": "1880f13a99916197782e62d01b68fb71b2e004fcc749687e1f78c09da0f7bc31"
-  },
-  "1e32d6d6aff93f83e4688b22d2b577d0c38f1a07bdddefb96c31977882496aa4": {
-    "source": "Outre-Mer 360°",
-    "title": "Transport maritime : Après plusieurs mois de réparations à La Réunion, l'amphidrome Le Georges Nahouda de retour à Mayotte",
-    "link": "https://outremers360.com/bassin-indien-appli/transport-maritime-apres-plusieurs-mois-de-reparations-a-la-reunion-lamphidrome-le-georges-nahouda-de-retour-a-mayotte",
-    "description": "Le Georges Nahouda est de retour à Mayotte après plusieurs mois de travaux à La Réunion. Réceptionné officiellement après d’importantes réparations, cet amphidrome a notamment bénéficié d’une remotorisation et d’une révision complète de sa propulsion. Un retour...",
-    "published": "2026-11-17T09:40:57+00:00",
-    "first_seen": "2026-11-17T16:02:38.548659+00:00",
-    "uid": "1e32d6d6aff93f83e4688b22d2b577d0c38f1a07bdddefb96c31977882496aa4"
-  },
-  "d750139850b8306aded111e17f172366d54c7b722744754507bf347a33ac0e27": {
-    "source": "Outre-Mer 360°",
-    "title": "Le gouvernement de Nouvelle-Calédonie veut baisser les droits de douane sur les produits alimentaires importés de la région",
-    "link": "https://outremers360.com/bassin-pacifique-appli/le-gouvernement-de-nouvelle-caledonie-veut-baisser-les-droits-de-douane-sur-les-produits-alimentaires-importes-de-la-region",
-    "description": "Réduire les droits de douane pour les produits alimentaires importés des pays de la région, dont l’Australie et la Nouvelle-Zélande, à 1 %, contre entre 5 à 20 % aujourd’hui, c’est l’objectif d’une délibération adoptée par le gouvernement ce lundi...",
-    "published": "2026-11-17T08:45:26+00:00",
-    "first_seen": "2026-11-17T16:02:38.548659+00:00",
-    "uid": "d750139850b8306aded111e17f172366d54c7b722744754507bf347a33ac0e27"
-  },
-  "6b461e65e28c5e1d9ab794a6bb4f9f5e652fccb36124a92eb1d1e54cc601a299": {
-    "source": "Outre-Mer 360°",
-    "title": "Présidentielle 2027 : Bruno Retailleau promet que la France rejoindra le projet de centre de migrants au Rwanda porté par cinq pays de l'UE pour lutter contre l'immigration irrégulière vers Mayotte",
-    "link": "https://outremers360.com/bassin-atlantique-appli/presidentielle-2027-bruno-retailleau-promet-que-la-france-rejoindra-le-projet-de-centre-de-migrants-au-rwanda-porte-par-cinq-pays-de-lue-pour-lutter-contre-immigration-irreguliere-vers-mayotte",
-    "description": "Le candidat LR à la présidentielle Bruno Retailleau a promis de rejoindre s'il était élu président de la République le projet de \"centre de retour\" pour migrants au Rwanda dévoilé mardi par cinq pays de l'UE. \"Si je suis élu, la France rejoindra sans délai cette...",
-    "published": "2026-11-17T08:34:12+00:00",
-    "first_seen": "2026-11-17T16:02:38.548659+00:00",
-    "uid": "6b461e65e28c5e1d9ab794a6bb4f9f5e652fccb36124a92eb1d1e54cc601a299"
-  },
-  "74cc71ced4087b4b8b5a0acb963cbb8fa27ac40425d48233e8a2aa3bda437f23": {
-    "source": "Outre-Mer 360°",
-    "title": "En Guyane, Naïké Bouchaut achève sa présidence de l'Ordre des experts-comptables sur un bilan tourné vers le développement économique du territoire",
-    "link": "https://outremers360.com/bassin-atlantique-appli/en-guyane-naike-bouchaut-acheve-sa-presidence-de-lordre-des-experts-comptables-sur-un-bilan-tourne-vers-le-developpement-economique-du-territoire",
-    "description": "À quelques semaines de la fin de son mandat, en décembre 2026, Naïké Bouchaut dresse un bilan positif de ses quatre années à la présidence de l'Ordre des experts-comptables de Guyane. Renforcement des partenariats institutionnels, attractivité de la profession,...",
-    "published": "2026-11-17T07:57:54+00:00",
-    "first_seen": "2026-11-17T16:02:38.548659+00:00",
-    "uid": "74cc71ced4087b4b8b5a0acb963cbb8fa27ac40425d48233e8a2aa3bda437f23"
-  },
-  "ecd8799875f7f296deb2e770b6f9f708537f12878a2209db38d5443c6228d12c": {
-    "source": "Outre-Mer 360°",
-    "title": "Intoxication au monoxyde de carbone de sept agents au rectorat de Guadeloupe",
-    "link": "https://outremers360.com/bassin-atlantique-appli/intoxication-au-monoxyde-de-carbone-de-sept-agents-au-rectorat-de-guadeloupe",
-    "description": "Sept agents du rectorat de Guadeloupe ont été victimes d’une intoxication au monoxyde de carbone ce lundi 16 novembre au matin, alors qu’ils se trouvaient dans le sous-sol du bâtiment. Deux d’entre eux ont été transportés au CHU, où ils restent en observation.Sept...",
-    "published": "2026-11-17T06:16:04+00:00",
-    "first_seen": "2026-11-17T16:02:38.548659+00:00",
-    "uid": "ecd8799875f7f296deb2e770b6f9f708537f12878a2209db38d5443c6228d12c"
-  },
-  "c8010175deb36a76888ae3b7701a0b11d77d0acf4b83e3bfe2a26b78f7f5b34f": {
-    "source": "Outre-Mer 360°",
-    "title": "À Montpellier, à l’ouverture du congrès de l’ACCD’OM, les élus d'Outre-Mer revendiquent des politiques publiques adaptées à leurs réalités",
-    "link": "https://outremers360.com/bassin-atlantique-appli/a-montpellier-a-louverture-du-congres-de-laccdom-les-elus-revendiquent-des-politiques-publiques-adaptees-a-leurs-realites",
-    "description": "Le congrès de l’Association des communes et collectivités d’Outre-mer (ACCD’OM) s’est ouvert ce lundi 16 novembre à Montpellier. À cette occasion, son président Joseph Kaiha, également maire de Ua Pou en Polynésie française, a plaidé pour une meilleure prise en...",
-    "published": "2026-11-16T21:03:11+00:00",
-    "first_seen": "2026-11-17T16:02:38.548659+00:00",
-    "uid": "c8010175deb36a76888ae3b7701a0b11d77d0acf4b83e3bfe2a26b78f7f5b34f"
-  },
-  "7db71e7e9e1ebcfb1cb7d4448139aa5d4d5c9c59f53e91f18f6be452cd135a48": {
-    "source": "ANAP - Actualités",
-    "title": "La Communication Alternative et Améliorée (CAA)",
-    "link": "https://www.anap.fr/s/article/communication-alternative-adaptee-caa",
-    "description": "Depuis juin 2025, la communication alternative et améliorée (CAA) est obligatoire dans tous les ESMS. Pour accompagner les établissements à structurer et déployer cette démarche, l'Anap publie un guide pratique accompagné d’un autodiagnostic, d'outils concrets, et de bonnes pratiques.",
-    "published": "2026-11-16T15:24:26+00:00",
-    "first_seen": "2026-11-17T03:56:00.611491+00:00",
-    "uid": "7db71e7e9e1ebcfb1cb7d4448139aa5d4d5c9c59f53e91f18f6be452cd135a48",
-    "description_checked": true,
-    "title_checked": true,
-    "title_enriched": true
-  },
-  "dcd2b9f2aaa9364fa0acffe7b69331927ebcab452df3656a44d4eaa3914f2bc7": {
-    "source": "ANAP - Actualités",
-    "title": "Conférence Soins critiques et crise sanitaire : quels enseignements organisationnels au niveau européen ?",
-    "link": "https://www.anap.fr/s/article/conference-soins-critiques-et-crise-sanitaire-quels-enseignements-organisationnels-au-niveau-europeen",
-    "description": "Le 16 juin 2022 a eu lieu la conférence Soins critiques et crise sanitaire : quels enseignements organisationnels au niveau européen ?. Professionnels et experts ont confronté leurs expériences de la gestion de la crise sanitaire. Une belle façon d’initier une communauté européenne des soins critiques !",
-    "published": "2026-11-16T14:36:08+00:00",
-    "first_seen": "2026-11-17T03:56:00.611491+00:00",
-    "uid": "dcd2b9f2aaa9364fa0acffe7b69331927ebcab452df3656a44d4eaa3914f2bc7",
-    "description_checked": true,
-    "title_checked": true,
-    "title_enriched": true
-  },
-  "7622693ac9455094e188851280754463b40f67e10f5b72b72e7169f9f8c703db": {
-    "source": "ANAP - Actualités",
-    "title": "Imagerie : autodiagnostic",
-    "link": "https://www.anap.fr/s/article/imagerie-publication-1543",
-    "description": "L'autodiagnostic permet aux professionnels des services d'imagerie médicale de réaliser un diagnostic qualitatif de l'organisation et du fonctionnement de leur service d'imagerie médicale.",
-    "published": "2026-12-08T10:19:01+00:00",
-    "first_seen": "2026-11-17T03:56:00.611491+00:00",
-    "uid": "7622693ac9455094e188851280754463b40f67e10f5b72b72e7169f9f8c703db",
-    "description_checked": true,
-    "title_checked": true,
-    "title_enriched": true
   }
 }

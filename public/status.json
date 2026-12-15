@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-14T19:22:04.776007+00:00",
+  "generated_at": "2026-12-15T15:28:48.052161+00:00",
   "sites_total": 17,
   "sites_ok": 17,
   "sites_error": 0,
-  "sites_warning": 2,
-  "new_items": 21,
-  "merged_items": 544,
+  "sites_warning": 3,
+  "new_items": 85,
+  "merged_items": 566,
   "themes": [
     "ANTIGUA",
     "Club RCB",
@@ -25,7 +25,7 @@
       "render": false,
       "status": "ok",
       "method": "flux officiel",
-      "items": 60,
+      "items": 59,
       "feed": "outre-mer-360.xml",
       "source_feed": "https://api.outremers360.com/rss/fil-info.xml",
       "warnings": []
@@ -94,11 +94,13 @@
       "feed_categories": [],
       "render": false,
       "status": "ok",
-      "method": "flux officiel",
-      "items": 16,
+      "method": "repli : html_selectors",
+      "items": 38,
       "feed": "office-fran-ais-de-la-biodiversit.xml",
       "source_feed": "https://ofb.gouv.fr/rss.xml",
-      "warnings": []
+      "warnings": [
+        "3 article(s) daté(s) dans le futur"
+      ]
     },
     {
       "site": "Observatoire de la culture",
@@ -137,7 +139,7 @@
       "render": false,
       "status": "ok",
       "method": "flux officiel",
-      "items": 33,
+      "items": 30,
       "feed": "localtis-jeunesse-education-formation.xml",
       "source_feed": "https://www.banquedesterritoires.fr/flux/jeunesse-education-et-formation/localtis.xml",
       "warnings": []
@@ -151,7 +153,7 @@
       "render": false,
       "status": "ok",
       "method": "flux détecté",
-      "items": 26,
+      "items": 27,
       "feed": "pros-petite-enfance.xml",
       "source_feed": "https://www.lesprosdelapetiteenfance.fr/actualites/feed/",
       "warnings": []
@@ -171,7 +173,7 @@
       "feed": "c2l-restauration-collective.xml",
       "source_feed": "https://c2lsolutions.fr/feed/?post_type=post",
       "warnings": [
-        "rien de neuf depuis 61 jours (seuil : 60)"
+        "rien de neuf depuis 62 jours (seuil : 60)"
       ]
     },
     {
@@ -225,7 +227,7 @@
       "render": false,
       "status": "ok",
       "method": "flux officiel",
-      "items": 44,
+      "items": 46,
       "feed": "igas.xml",
       "source_feed": "https://igas.gouv.fr/rss.xml",
       "warnings": []
@@ -243,7 +245,7 @@
       "feed": "localtis-publics-fragiles.xml",
       "source_feed": "https://www.banquedesterritoires.fr/flux/publics-fragiles/localtis.xml",
       "warnings": [
-        "rien de neuf depuis 984 jours (seuil : 60)"
+        "rien de neuf depuis 985 jours (seuil : 60)"
       ]
     },
     {
@@ -255,7 +257,7 @@
       "render": false,
       "status": "ok",
       "method": "flux détecté",
-      "items": 13,
+      "items": 14,
       "feed": "adn-tourisme.xml",
       "source_feed": "https://www.adn-tourisme.fr/publications/actus/feed/",
       "warnings": []
