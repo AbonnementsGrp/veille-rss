@@ -8,7 +8,21 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>fr</language>
-    <lastBuildDate>Tue, 15 Dec 2026 15:24:12 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 14:53:41 +0000</lastBuildDate>
+    <item>
+      <title>Recrutement des enseignants : le nombre d'inscrits aux concours en hausse</title>
+      <link>https://www.banquedesterritoires.fr/recrutement-des-enseignants-le-nombre-dinscrits-aux-concours-en-hausse</link>
+      <description>Avec 272.951 inscriptions, la campagne d'inscriptions à l'ensemble des concours d'enseignants, de conseillers principaux d'éducation (CPE) et de psychologues de l'Éducation nationale (psy-EN) pour la session 2027 enregistre une hausse de 2,6% par rapport à 2026, a annoncé le ministère de l'Éducation…</description>
+      <guid isPermaLink="false">76bad0c7308bbebcf1c21f4f861236f248195df09236632c5de9f3456e926f7d</guid>
+      <pubDate>Wed, 16 Dec 2026 14:53:41 +0000</pubDate>
+    </item>
+    <item>
+      <title>Parcoursup, "coupable trop idéal" : ce que la plateforme révèle des fractures territoriales</title>
+      <link>https://www.banquedesterritoires.fr/parcoursup-coupable-trop-ideal-ce-que-la-plateforme-revele-des-fractures-territoriales</link>
+      <description>Dans une note flash publiée le 14 décembre 2026, le haut-commissariat à la stratégie et au plan (HCSP) estime que Parcoursup, cible du mouvement lycéen de l'automne et promis au remplacement en 2028, cristallise des difficultés qui le précèdent. Places en BTS et en BUT, mobilité, logement étudiant, contrôle de l'offre privée : autant de sujets par lesquels les collectivités sont concernées.</description>
+      <guid isPermaLink="false">eea635654bbfc65e645d7ecaeffaaa13fc4373173f1f23f50971bd413ffe1dc3</guid>
+      <pubDate>Wed, 16 Dec 2026 14:08:33 +0000</pubDate>
+    </item>
     <item>
       <title>Réseaux sociaux : une nouvelle interdiction pour les moins de 15 ans débattue en janvier 2027 à l'Assemblée</title>
       <link>https://www.banquedesterritoires.fr/reseaux-sociaux-une-nouvelle-interdiction-pour-les-moins-de-15-ans-debattue-en-janvier-2027</link>
@@ -204,13 +218,6 @@
       <description>Dans son premier rapport, la déléguée à la protection des enfants à l'école met en exergue les difficultés posées par la juxtaposition des temps scolaire et périscolaire dans le traitement des violences à l'école. Elle demande une coopération renforcée entre Éducation nationale et collectivités pour faire cesser une situation incompréhensible aux yeux des parents.</description>
       <guid isPermaLink="false">35db46bfbbb354d4e57a63f1609fb75b8286a25caab0e5cad2aaa7d47e882403</guid>
       <pubDate>Mon, 23 Nov 2026 09:37:22 +0000</pubDate>
-    </item>
-    <item>
-      <title>Erasmus+ : 5,3 milliards d'euros pour l’appel à propositions de 2027</title>
-      <link>https://www.banquedesterritoires.fr/erasmus-53-milliards-deuros-pour-lappel-propositions-de-2027</link>
-      <description>La Commission européenne a lancé le 18 novembre le dernier appel à propositions Erasmus+ de la programmation actuelle (2021-2027). Pour 2027, il sera doté d'un budget de plus de 5,3 milliards d'euros, dont 434 millions d’euros pour la France. Selon Bruxelles, le programme devrait bénéficier…</description>
-      <guid isPermaLink="false">35d109620fae3182c17f306c92ae4892cd6b588171aa28a2b98a752439d86826</guid>
-      <pubDate>Fri, 20 Nov 2026 12:28:08 +0000</pubDate>
     </item>
   </channel>
 </rss>
