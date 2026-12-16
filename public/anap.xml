@@ -8,13 +8,34 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>fr</language>
-    <lastBuildDate>Mon, 14 Dec 2026 17:12:13 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 16:15:40 +0000</lastBuildDate>
+    <item>
+      <title>Journée nationale de la transfo - Handicap : des intentions à l'action !</title>
+      <link>https://www.anap.fr/s/article/journee-nationale-de-la-transformation-du-handicap</link>
+      <description>La Journée nationale de la TRANSFO réunira le 4 février 2027 à Montrouge les acteurs du secteur médico-social pour partager des retours d’expériences concrets, des initiatives inspirantes et des outils opérationnels dédiés à la transformation de l’offre médico-sociale.</description>
+      <guid isPermaLink="false">f67d868b4fbc710f77281ea6aa5cbf7985f60c501851f15e17799281120b77a5</guid>
+      <pubDate>Tue, 15 Dec 2026 16:15:40 +0000</pubDate>
+    </item>
     <item>
       <title>Réforme des SAD : SAAD, SSIAD, SPASAD, ce qui change</title>
       <link>https://www.anap.fr/s/article/reforme-services-autonomie-a-domicile</link>
       <description>SAAD, SSIAD et SPASAD deviennent des services autonomie à domicile (SAD). Cahier des charges, échéances et outils pour vous mettre en conformité.</description>
       <guid isPermaLink="false">60d3e366b0bdff4c43a903a97f0009da9742b4e6ff68728fce93c1ff9927ca99</guid>
-      <pubDate>Mon, 14 Dec 2026 17:12:13 +0000</pubDate>
+      <pubDate>Tue, 15 Dec 2026 13:28:37 +0000</pubDate>
+    </item>
+    <item>
+      <title>Transition écologique à l’hôpital : 17 actions rentables</title>
+      <link>https://www.anap.fr/s/article/transition-ecologique-hopital-17-actions-rentables</link>
+      <description>Économies estimées, investissements, retour sur investissement : 17 actions chiffrées pour concilier transition écologique et équilibre budgétaire.</description>
+      <guid isPermaLink="false">6d43a285d5fbf47f61fe006644a5a2f89915ac9109065daad4cfe2607d3bd965</guid>
+      <pubDate>Tue, 15 Dec 2026 13:14:44 +0000</pubDate>
+    </item>
+    <item>
+      <title>HAD : évaluation des équipes rapides en soins palliatifs</title>
+      <link>https://www.anap.fr/s/article/had-evaluation-des-equipes-rapides-en-soins-palliatifs</link>
+      <description>Équipes rapides d’intervention en soins palliatifs (ERI-SP) : l’Anap dévoile son rapport après l’évaluation des 15 HAD pionnières.</description>
+      <guid isPermaLink="false">18375ebda1b7bff5dda119778519ad77e5fdb28ba7bc2dcfd9c91d2b68a43755</guid>
+      <pubDate>Tue, 15 Dec 2026 13:14:11 +0000</pubDate>
     </item>
     <item>
       <title>Sobriété numérique : éteindre, réparer, recycler… et économiser</title>
@@ -22,13 +43,6 @@
       <description>Le numérique représente 4,4 % de l’empreinte carbone de la France. Dans un CHU moyen, l’informatique interne pèse à elle seule 5 % du bilan carbone. Ce guide propose des actions simples, souvent peu coûteuses, pour réduire cet impact, de l’achat des équipements jusqu’à leur fin de vie.</description>
       <guid isPermaLink="false">0fb0511f22e13feb6644cff9db679e54ed6eea6a7dbd8a9f540bc7766b011b64</guid>
       <pubDate>Mon, 14 Dec 2026 16:56:47 +0000</pubDate>
-    </item>
-    <item>
-      <title>Transition écologique à l’hôpital : 17 actions rentables</title>
-      <link>https://www.anap.fr/s/article/transition-ecologique-hopital-17-actions-rentables</link>
-      <description>Économies estimées, investissements, retour sur investissement : 17 actions chiffrées pour concilier transition écologique et équilibre budgétaire.</description>
-      <guid isPermaLink="false">6d43a285d5fbf47f61fe006644a5a2f89915ac9109065daad4cfe2607d3bd965</guid>
-      <pubDate>Mon, 14 Dec 2026 16:56:01 +0000</pubDate>
     </item>
     <item>
       <title>La semaine en 4 jours en établissements de santé et médico-sociaux</title>
@@ -213,23 +227,23 @@
       <pubDate>Mon, 14 Dec 2026 10:56:02 +0000</pubDate>
     </item>
     <item>
-      <title>Had developpez votre activite et optimisez vos partenariats</title>
+      <title>HAD : Développez votre activité et optimisez vos partenariats</title>
       <link>https://www.anap.fr/s/article/had-developpez-votre-activite-et-optimisez-vos-partenariats</link>
-      <description>Source : ANAP - Actualités</description>
+      <description>Analysez votre activité d'Hospitalisation à Domicile (HAD) avec 12 indicateurs dédiés. L'application HAD de Votre Cockpit DATA vous offre une vision complète de vos séjours, de votre valorisation et de votre zone d'intervention pour renforcer vos coopérations avec les établissements de court séjour.</description>
       <guid isPermaLink="false">9eb9e521cd73bf6af3f17a86cd20bb4fef34c32464d9f1c1486010eef2406e5c</guid>
       <pubDate>Mon, 14 Dec 2026 10:55:11 +0000</pubDate>
     </item>
     <item>
-      <title>Psychiatrie renforcez votre activite avec des indicateurs adaptes a vos enjeux</title>
+      <title>Psychiatrie : Renforcez votre activité avec des indicateurs adaptés à vos enjeux</title>
       <link>https://www.anap.fr/s/article/psychiatrie-renforcez-votre-activite-avec-des-indicateurs-adaptes-a-vos-enjeux</link>
-      <description>Source : ANAP - Actualités</description>
+      <description>Avec Votre Cockpit DATA, analysez finement votre activité psychiatrique grâce à 11 indicateurs clés couvrant les séjours, la dépendance, l'isolement thérapeutique et l'activité externe. Une vision complète pour piloter vos prises en charge et votre organisation par secteur.</description>
       <guid isPermaLink="false">d40595be7fb1d8b4a7611105f897fab5e490b255f5093727516431d3520f20e6</guid>
       <pubDate>Mon, 14 Dec 2026 10:53:04 +0000</pubDate>
     </item>
     <item>
-      <title>Etablissements habilites aide sociale tout savoir sur le tarif differencie</title>
+      <title>Établissements habilités à l'aide sociale : tout savoir sur le tarif différencié</title>
       <link>https://www.anap.fr/s/article/etablissements-habilites-aide-sociale-tout-savoir-sur-le-tarif-differencie</link>
-      <description>Source : ANAP - Actualités</description>
+      <description>En attendant les modalités du nouveau dispositif, cette publication vous permettra de préparer et d'appréhender la mise en place opérationnelle d'un tarif différencié.</description>
       <guid isPermaLink="false">ca01c89b3526c4022c848e85113802001873d9c1bca57e9738d35c7af6688f0b</guid>
       <pubDate>Mon, 14 Dec 2026 10:31:49 +0000</pubDate>
     </item>
@@ -407,20 +421,6 @@
       <description>3 webinaires d'une heure chacun pour comprendre les enjeux et les impacts de la transformation du secteur du handicap et mettre en place une plateforme de services coordonnés.</description>
       <guid isPermaLink="false">d5f6440fc267afd50c76cc62cb12c9c6f65a7388ec97d7220f9be856e06c7652</guid>
       <pubDate>Wed, 09 Dec 2026 16:25:09 +0000</pubDate>
-    </item>
-    <item>
-      <title>Maîtriser le risque de corruption dans le cycle de l'achat public : guide de l'AFA</title>
-      <link>https://www.anap.fr/s/article/achats-publication-2753</link>
-      <description>La Direction des achats de l'État et l'Agence française anticorruption publient un guide pratique pour prévenir, détecter et agir face aux risques de corruption, de favoritisme, de prise illégale d'intérêts ou de détournement de fonds publics.</description>
-      <guid isPermaLink="false">85192f50b5e4571d37504f3877f1a1ead29e943ffab2083e001afe7e4e2d4c35</guid>
-      <pubDate>Wed, 09 Dec 2026 16:23:18 +0000</pubDate>
-    </item>
-    <item>
-      <title>Cycle de webinaires pour préparer son PTSM</title>
-      <link>https://www.anap.fr/s/article/parcours-publication-2652</link>
-      <description>Tout ce que vous avez toujours voulu savoir sur les PTSM ! De l’élaboration à la mise en œuvre du PTSM et un exemple concret d’action, le déploiement de la réhabilitation psychosociale. L’Anap vous propose d’aller directement à l’essentiel en 5 sessions d’une demi-heure.</description>
-      <guid isPermaLink="false">e1cef7047fdc646849c103b77a4d8c1f73e05e4cee11cab49b6c2b498c4caf8f</guid>
-      <pubDate>Wed, 09 Dec 2026 16:20:07 +0000</pubDate>
     </item>
   </channel>
 </rss>

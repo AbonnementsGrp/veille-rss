@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-15T15:28:48.052161+00:00",
+  "generated_at": "2026-12-16T08:37:39.545845+00:00",
   "sites_total": 17,
-  "sites_ok": 17,
-  "sites_error": 0,
-  "sites_warning": 3,
-  "new_items": 85,
-  "merged_items": 566,
+  "sites_ok": 16,
+  "sites_error": 1,
+  "sites_warning": 2,
+  "new_items": 50,
+  "merged_items": 564,
   "themes": [
     "ANTIGUA",
     "Club RCB",
@@ -93,14 +93,13 @@
       "url": "https://ofb.gouv.fr/actualites",
       "feed_categories": [],
       "render": false,
-      "status": "ok",
-      "method": "repli : html_selectors",
+      "status": "error",
+      "method": "historique conservé",
       "items": 38,
       "feed": "office-fran-ais-de-la-biodiversit.xml",
+      "error": "503 Server Error: Service Unavailable for url: https://ofb.gouv.fr/actualites",
       "source_feed": "https://ofb.gouv.fr/rss.xml",
-      "warnings": [
-        "3 article(s) daté(s) dans le futur"
-      ]
+      "warnings": []
     },
     {
       "site": "Observatoire de la culture",
@@ -139,7 +138,7 @@
       "render": false,
       "status": "ok",
       "method": "flux officiel",
-      "items": 30,
+      "items": 29,
       "feed": "localtis-jeunesse-education-formation.xml",
       "source_feed": "https://www.banquedesterritoires.fr/flux/jeunesse-education-et-formation/localtis.xml",
       "warnings": []
@@ -153,7 +152,7 @@
       "render": false,
       "status": "ok",
       "method": "flux détecté",
-      "items": 27,
+      "items": 25,
       "feed": "pros-petite-enfance.xml",
       "source_feed": "https://www.lesprosdelapetiteenfance.fr/actualites/feed/",
       "warnings": []
@@ -227,7 +226,7 @@
       "render": false,
       "status": "ok",
       "method": "flux officiel",
-      "items": 46,
+      "items": 47,
       "feed": "igas.xml",
       "source_feed": "https://igas.gouv.fr/rss.xml",
       "warnings": []

@@ -8,7 +8,21 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>fr</language>
-    <lastBuildDate>Mon, 14 Dec 2026 13:40:06 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 15:24:12 +0000</lastBuildDate>
+    <item>
+      <title>Réseaux sociaux : une nouvelle interdiction pour les moins de 15 ans débattue en janvier 2027 à l'Assemblée</title>
+      <link>https://www.banquedesterritoires.fr/reseaux-sociaux-une-nouvelle-interdiction-pour-les-moins-de-15-ans-debattue-en-janvier-2027</link>
+      <description>Deuxième essai : après la censure de l'interdiction des réseaux sociaux aux moins de 15 ans par le Conseil constitutionnel cet été, un nouveau projet de loi sur l'encadrement de l'accès des mineurs à ces plateformes sera débattu à l'Assemblée nationale mi-janvier 2027. L'annonce est venue…</description>
+      <guid isPermaLink="false">84a453593e681fcd4f652bd7aa59fde8c1c4143d4cce9d10c2e1219bc5ea38e5</guid>
+      <pubDate>Tue, 15 Dec 2026 15:24:12 +0000</pubDate>
+    </item>
+    <item>
+      <title>Baisse marquée des dotations de France compétences pour le CPF en 2027</title>
+      <link>https://www.banquedesterritoires.fr/baisse-marquee-des-dotations-de-france-competences-pour-le-cpf-en-2027</link>
+      <description>Un arrêté du 11 décembre 2026 fixe de manière provisoire les enveloppes financières que France compétences versera aux acteurs de la formation professionnelle et de l’apprentissage en 2027. Si certaines lignes restent stables, d’autres s’apparentent à des coupes plus brutales. La baisse…</description>
+      <guid isPermaLink="false">d21f0c810e694c76c68ec1d02d355c71d8c142a051ced6984cadfbfa5f6cf231</guid>
+      <pubDate>Tue, 15 Dec 2026 13:13:10 +0000</pubDate>
+    </item>
     <item>
       <title>Petite enfance : toujours moins de places dans les crèches publiques et une dynamique de création ralentie dans le privé</title>
       <link>https://www.banquedesterritoires.fr/petite-enfance-toujours-moins-de-places-dans-les-creches-publiques-et-une-dynamique-de-creation</link>
@@ -197,27 +211,6 @@
       <description>La Commission européenne a lancé le 18 novembre le dernier appel à propositions Erasmus+ de la programmation actuelle (2021-2027). Pour 2027, il sera doté d'un budget de plus de 5,3 milliards d'euros, dont 434 millions d’euros pour la France. Selon Bruxelles, le programme devrait bénéficier…</description>
       <guid isPermaLink="false">35d109620fae3182c17f306c92ae4892cd6b588171aa28a2b98a752439d86826</guid>
       <pubDate>Fri, 20 Nov 2026 12:28:08 +0000</pubDate>
-    </item>
-    <item>
-      <title>Transports scolaires : les temps de trajet défavorisent souvent les élèves des territoires ruraux</title>
-      <link>https://www.banquedesterritoires.fr/transports-scolaires-les-temps-de-trajet-defavorisent-souvent-les-eleves-des-territoires-ruraux</link>
-      <description>Les élèves habitant des territoires ruraux passent plus de temps que les autres dans leurs trajets quotidiens vers l'école, tout comme les plus âgés par rapport aux plus jeunes. Une situation qui pèse, in fine, sur l'orientation.</description>
-      <guid isPermaLink="false">383ec3dbd028345b8a473eb489328c2f7c94e408c038dc31f7e889e491490fff</guid>
-      <pubDate>Wed, 18 Nov 2026 13:05:31 +0000</pubDate>
-    </item>
-    <item>
-      <title>Santé mentale des enfants : l'Unicef alerte sur l'impact de la précarité et des violences</title>
-      <link>https://www.banquedesterritoires.fr/sante-mentale-des-enfants-lunicef-alerte-sur-limpact-de-la-precarite-et-des-violences</link>
-      <description>Précarité, violence, manque de soutien… tout cela a "des impacts très nets" sur la santé mentale des jeunes, selon un rapport dévoilé ce mardi 17 novembre par Unicef France, qui rappelle qu'un enfant sur trois présente au moins une difficulté psychique élevée.</description>
-      <guid isPermaLink="false">cb04d91c311bf537a05db1520f9be4fa8e3b3833981f957f73b6b57bd397a061</guid>
-      <pubDate>Tue, 17 Nov 2026 14:25:59 +0000</pubDate>
-    </item>
-    <item>
-      <title>Associations sportives : les difficultés financières se creusent sur fond de baisse des subventions</title>
-      <link>https://www.banquedesterritoires.fr/associations-sportives-les-difficultes-financieres-se-creusent-sur-fond-de-baisse-des-subventions</link>
-      <description>Le dernier baromètre du Cosmos met en évidence la fragilité financière des associations sportives, liée aux baisses de subventions publiques. Pour améliorer leur situation, les associations attendent plus du secteur privé que des acteurs publics.</description>
-      <guid isPermaLink="false">f94d4728acc808303d1e4e4dee7febef537a7ef8f806f3319a4465db959d13b7</guid>
-      <pubDate>Tue, 17 Nov 2026 13:12:44 +0000</pubDate>
     </item>
   </channel>
 </rss>
