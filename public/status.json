@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-17T01:47:56.554060+00:00",
+  "generated_at": "2026-12-17T09:56:05.264852+00:00",
   "sites_total": 17,
   "sites_ok": 17,
   "sites_error": 0,
   "sites_warning": 3,
-  "new_items": 6,
-  "merged_items": 551,
+  "new_items": 24,
+  "merged_items": 550,
   "themes": [
     "ANTIGUA",
     "Club RCB",
@@ -199,7 +199,7 @@
       "render": true,
       "status": "ok",
       "method": "plan de site",
-      "items": 59,
+      "items": 60,
       "feed": "anap.xml",
       "source_feed": "",
       "warnings": []
@@ -257,7 +257,7 @@
       "render": false,
       "status": "ok",
       "method": "flux détecté",
-      "items": 14,
+      "items": 15,
       "feed": "adn-tourisme.xml",
       "source_feed": "https://www.adn-tourisme.fr/publications/actus/feed/",
       "warnings": []
