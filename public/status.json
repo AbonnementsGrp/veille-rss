@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-17T09:56:05.264852+00:00",
+  "generated_at": "2026-12-17T17:58:13.688582+00:00",
   "sites_total": 17,
-  "sites_ok": 17,
-  "sites_error": 0,
-  "sites_warning": 3,
-  "new_items": 24,
-  "merged_items": 550,
+  "sites_ok": 9,
+  "sites_error": 8,
+  "sites_warning": 1,
+  "new_items": 18,
+  "merged_items": 541,
   "themes": [
     "ANTIGUA",
     "Club RCB",
@@ -37,10 +37,11 @@
       "url": "https://librairie.ademe.fr/3147-changement-climatique",
       "feed_categories": [],
       "render": false,
-      "status": "ok",
-      "method": "flux officiel",
+      "status": "error",
+      "method": "historique conservé",
       "items": 60,
       "feed": "ademe-changement-climatique.xml",
+      "error": "https://librairie.ademe.fr/rss/3147-thematique-changement-climatique.xml ne sert pas un flux (contenu text/html) ; aucun article détecté sur la page",
       "source_feed": "https://librairie.ademe.fr/rss/3147-thematique-changement-climatique.xml",
       "warnings": []
     },
@@ -51,10 +52,11 @@
       "url": "https://librairie.ademe.fr/3149-energies",
       "feed_categories": [],
       "render": false,
-      "status": "ok",
-      "method": "flux officiel",
+      "status": "error",
+      "method": "historique conservé",
       "items": 60,
       "feed": "ademe-energie.xml",
+      "error": "https://librairie.ademe.fr/rss/3149-thematique-energies.xml ne sert pas un flux (contenu text/html) ; aucun article détecté sur la page",
       "source_feed": "https://librairie.ademe.fr/rss/3149-thematique-energies.xml",
       "warnings": []
     },
@@ -65,10 +67,11 @@
       "url": "https://librairie.ademe.fr/3544-societe-et-politiques-publiques",
       "feed_categories": [],
       "render": false,
-      "status": "ok",
-      "method": "flux officiel",
+      "status": "error",
+      "method": "historique conservé",
       "items": 60,
       "feed": "ademe-soci-t-et-politiques-publiques.xml",
+      "error": "https://librairie.ademe.fr/rss/3544-thematique-societe-et-politiques-publiques.xml ne sert pas un flux (contenu text/html) ; aucun article détecté sur la page",
       "source_feed": "https://librairie.ademe.fr/rss/3544-thematique-societe-et-politiques-publiques.xml",
       "warnings": []
     },
@@ -79,10 +82,11 @@
       "url": "https://librairie.ademe.fr/3509-urbanisme-territoires-et-sols",
       "feed_categories": [],
       "render": false,
-      "status": "ok",
-      "method": "flux officiel",
+      "status": "error",
+      "method": "historique conservé",
       "items": 60,
       "feed": "ademe-urbanisme-territoires-et-sols.xml",
+      "error": "https://librairie.ademe.fr/rss/3509-thematique-urbanisme-territoires-et-sols.xml ne sert pas un flux (contenu text/html) ; aucun article détecté sur la page",
       "source_feed": "https://librairie.ademe.fr/rss/3509-thematique-urbanisme-territoires-et-sols.xml",
       "warnings": []
     },
@@ -93,14 +97,13 @@
       "url": "https://ofb.gouv.fr/actualites",
       "feed_categories": [],
       "render": false,
-      "status": "ok",
-      "method": "repli : html_selectors",
+      "status": "error",
+      "method": "historique conservé",
       "items": 40,
       "feed": "office-fran-ais-de-la-biodiversit.xml",
+      "error": "403 Client Error: Forbidden for url: https://ofb.gouv.fr/actualites",
       "source_feed": "https://ofb.gouv.fr/rss.xml",
-      "warnings": [
-        "3 article(s) daté(s) dans le futur"
-      ]
+      "warnings": []
     },
     {
       "site": "Observatoire de la culture",
@@ -109,11 +112,12 @@
       "url": "https://www.observatoire-culture.net/",
       "feed_categories": [],
       "render": false,
-      "status": "ok",
-      "method": "flux détecté",
+      "status": "error",
+      "method": "historique conservé",
       "items": 12,
       "feed": "observatoire-culture.xml",
-      "source_feed": "https://www.observatoire-culture.net/feed/",
+      "error": "HTTPSConnectionPool(host='www.observatoire-culture.net', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='www.observatoire-culture.net', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
+      "source_feed": "",
       "warnings": []
     },
     {
@@ -139,7 +143,7 @@
       "render": false,
       "status": "ok",
       "method": "flux officiel",
-      "items": 30,
+      "items": 29,
       "feed": "localtis-jeunesse-education-formation.xml",
       "source_feed": "https://www.banquedesterritoires.fr/flux/jeunesse-education-et-formation/localtis.xml",
       "warnings": []
@@ -151,11 +155,12 @@
       "url": "https://www.lesprosdelapetiteenfance.fr/actualites/",
       "feed_categories": [],
       "render": false,
-      "status": "ok",
-      "method": "flux détecté",
-      "items": 19,
+      "status": "error",
+      "method": "historique conservé",
+      "items": 21,
       "feed": "pros-petite-enfance.xml",
-      "source_feed": "https://www.lesprosdelapetiteenfance.fr/actualites/feed/",
+      "error": "503 Server Error: Service Temporarily Unavailable for url: https://www.lesprosdelapetiteenfance.fr/actualites/",
+      "source_feed": "",
       "warnings": []
     },
     {
@@ -167,14 +172,13 @@
         "La restauration collective"
       ],
       "render": false,
-      "status": "ok",
-      "method": "flux officiel",
+      "status": "error",
+      "method": "historique conservé",
       "items": 5,
       "feed": "c2l-restauration-collective.xml",
+      "error": "403 Client Error: Forbidden for url: https://www.c2lsolutions.fr/category/la-restauration-collective-actualites/",
       "source_feed": "https://c2lsolutions.fr/feed/?post_type=post",
-      "warnings": [
-        "rien de neuf depuis 63 jours (seuil : 60)"
-      ]
+      "warnings": []
     },
     {
       "site": "SNRC",
@@ -227,7 +231,7 @@
       "render": false,
       "status": "ok",
       "method": "flux officiel",
-      "items": 45,
+      "items": 39,
       "feed": "igas.xml",
       "source_feed": "https://igas.gouv.fr/rss.xml",
       "warnings": []
@@ -245,7 +249,7 @@
       "feed": "localtis-publics-fragiles.xml",
       "source_feed": "https://www.banquedesterritoires.fr/flux/publics-fragiles/localtis.xml",
       "warnings": [
-        "rien de neuf depuis 986 jours (seuil : 60)"
+        "rien de neuf depuis 987 jours (seuil : 60)"
       ]
     },
     {
