@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-16T19:28:55.571554+00:00",
+  "generated_at": "2026-12-17T01:47:56.554060+00:00",
   "sites_total": 17,
   "sites_ok": 17,
   "sites_error": 0,
-  "sites_warning": 2,
-  "new_items": 29,
-  "merged_items": 559,
+  "sites_warning": 3,
+  "new_items": 6,
+  "merged_items": 551,
   "themes": [
     "ANTIGUA",
     "Club RCB",
@@ -94,11 +94,13 @@
       "feed_categories": [],
       "render": false,
       "status": "ok",
-      "method": "flux officiel",
-      "items": 39,
+      "method": "repli : html_selectors",
+      "items": 40,
       "feed": "office-fran-ais-de-la-biodiversit.xml",
       "source_feed": "https://ofb.gouv.fr/rss.xml",
-      "warnings": []
+      "warnings": [
+        "3 article(s) daté(s) dans le futur"
+      ]
     },
     {
       "site": "Observatoire de la culture",
@@ -151,7 +153,7 @@
       "render": false,
       "status": "ok",
       "method": "flux détecté",
-      "items": 21,
+      "items": 19,
       "feed": "pros-petite-enfance.xml",
       "source_feed": "https://www.lesprosdelapetiteenfance.fr/actualites/feed/",
       "warnings": []
@@ -211,7 +213,7 @@
       "render": false,
       "status": "ok",
       "method": "flux officiel",
-      "items": 25,
+      "items": 20,
       "feed": "cnsa.xml",
       "source_feed": "https://www.cnsa.fr/flux-rss.xml/article",
       "warnings": []
@@ -225,7 +227,7 @@
       "render": false,
       "status": "ok",
       "method": "flux officiel",
-      "items": 47,
+      "items": 45,
       "feed": "igas.xml",
       "source_feed": "https://igas.gouv.fr/rss.xml",
       "warnings": []
