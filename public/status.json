@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-18T12:51:46.179000+00:00",
+  "generated_at": "2026-12-18T19:48:03.031938+00:00",
   "sites_total": 17,
-  "sites_ok": 15,
-  "sites_error": 2,
-  "sites_warning": 2,
-  "new_items": 36,
-  "merged_items": 543,
+  "sites_ok": 14,
+  "sites_error": 3,
+  "sites_warning": 0,
+  "new_items": 25,
+  "merged_items": 549,
   "themes": [
     "ANTIGUA",
     "Club RCB",
@@ -94,13 +94,11 @@
       "feed_categories": [],
       "render": false,
       "status": "ok",
-      "method": "repli : html_selectors",
-      "items": 39,
+      "method": "flux officiel",
+      "items": 42,
       "feed": "office-fran-ais-de-la-biodiversit.xml",
       "source_feed": "https://ofb.gouv.fr/rss.xml",
-      "warnings": [
-        "4 article(s) daté(s) dans le futur"
-      ]
+      "warnings": []
     },
     {
       "site": "Observatoire de la culture",
@@ -125,7 +123,7 @@
       "render": false,
       "status": "ok",
       "method": "flux officiel",
-      "items": 20,
+      "items": 21,
       "feed": "enfance-jeunesse-veille-juridique.xml",
       "source_feed": "https://www.enfancejeunesseinfos.fr/tag/veille-juridique/feed/",
       "warnings": []
@@ -141,7 +139,7 @@
       "method": "historique conservé",
       "items": 28,
       "feed": "localtis-jeunesse-education-formation.xml",
-      "error": "HTTPSConnectionPool(host='www.banquedesterritoires.fr', port=443): Read timed out. (read timeout=30)",
+      "error": "404 Client Error: Not Found for url: https://www.banquedesterritoires.fr/thematiques/jeunesse-education-et-formation",
       "source_feed": "https://www.banquedesterritoires.fr/flux/jeunesse-education-et-formation/localtis.xml",
       "warnings": []
     },
@@ -154,7 +152,7 @@
       "render": false,
       "status": "ok",
       "method": "flux détecté",
-      "items": 20,
+      "items": 21,
       "feed": "pros-petite-enfance.xml",
       "source_feed": "https://www.lesprosdelapetiteenfance.fr/actualites/feed/",
       "warnings": []
@@ -168,14 +166,13 @@
         "La restauration collective"
       ],
       "render": false,
-      "status": "ok",
-      "method": "flux officiel",
-      "items": 5,
+      "status": "error",
+      "method": "historique conservé",
+      "items": 4,
       "feed": "c2l-restauration-collective.xml",
+      "error": "403 Client Error: Forbidden for url: https://www.c2lsolutions.fr/category/la-restauration-collective-actualites/",
       "source_feed": "https://c2lsolutions.fr/feed/?post_type=post",
-      "warnings": [
-        "rien de neuf depuis 64 jours (seuil : 60)"
-      ]
+      "warnings": []
     },
     {
       "site": "SNRC",
@@ -228,7 +225,7 @@
       "render": false,
       "status": "ok",
       "method": "flux officiel",
-      "items": 39,
+      "items": 41,
       "feed": "igas.xml",
       "source_feed": "https://igas.gouv.fr/rss.xml",
       "warnings": []
@@ -244,7 +241,7 @@
       "method": "historique conservé",
       "items": 20,
       "feed": "localtis-publics-fragiles.xml",
-      "error": "HTTPSConnectionPool(host='www.banquedesterritoires.fr', port=443): Read timed out. (read timeout=30)",
+      "error": "404 Client Error: Not Found for url: https://www.banquedesterritoires.fr/thematiques/publics-fragiles",
       "source_feed": "https://www.banquedesterritoires.fr/flux/publics-fragiles/localtis.xml",
       "warnings": []
     },

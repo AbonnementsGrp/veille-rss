@@ -8,7 +8,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>fr</language>
-    <lastBuildDate>Wed, 16 Dec 2026 23:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 23:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Récit final d'expérience : soutien à la démarche d'éco-responsabilité du festival Terres du Son</title>
+      <link>https://librairie.ademe.fr/economie-circulaire-et-dechets/9863-recit-final-d-experience-soutien-a-la-demarche-d-eco-responsabilite-du-festival-terres-du-son.html</link>
+      <description>Ce document constitue la synthèse finale d'une démarche pionnière menée sur trois ans au sein du festival Terres du Son par NF Études, avec le soutien de l'ADEME. L'objectif central était de transformer un événement culturel en un véritable laboratoire d'application des sciences comportementales, pour interroger les modes de vie des festivaliers face à l’urgence écologique. Au-delà de la simple incitation ponctuelle aux comportements durables (gestes de tri, eco-cup, parking vélo, etc.) le partenariat visait à toucher les fondements de l'expérience, à questionner les représentations collectives et à faire place à de nouveaux imaginaires.</description>
+      <guid isPermaLink="false">9ccfe82ea7fc767b955a7e519bfd781a31379e29644f8e91213df0f03835e686</guid>
+      <pubDate>Thu, 17 Dec 2026 23:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Exigences concernant l'affichage de l'étiquette énergie en magasin</title>
       <link>https://librairie.ademe.fr/energies/9858-exigences-concernant-l-affichage-de-l-etiquette-energie-en-magasin.html</link>
@@ -421,13 +428,6 @@
       <description>Un kit à destination des employeurs pour leur donner des éléments clés en main qui favorisent l'aide au financement de la rénovation des logements de leurs salariés, à travers un ticket de rénovation, dans le cadre de leur politique RSE. Coconstruit avec 12 employeurs, ce kit se compose d’un contrat type, d’une charte d’engagement, d’un guide méthodologique et de recommandations pour la mise en oeuvre.</description>
       <guid isPermaLink="false">7ea38e59314049b66f051326042667cb9b852351395fdf39d8ccc402b4e00a50</guid>
       <pubDate>Mon, 07 Sep 2026 22:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Communauté de Communes du Thouarsais : un état des lieux de la sobriété pour mobiliser élus et services</title>
-      <link>https://librairie.ademe.fr/societe-et-politiques-publiques/9549-communaute-de-communes-du-thouarsais-un-etat-des-lieux-de-la-sobriete-pour-mobiliser-elus-et-services.html</link>
-      <description>La communauté de communes du Thouarsais a réalisé un état des lieux de la sobriété au sein de la collectivité. Elle a mis en place un outil "baromètre de la sobriété" pour classer chaque politique publique en fonction de son degré de sobriété, ainsi qu'un plan de sobriété énergétique.</description>
-      <guid isPermaLink="false">1ef2d5356b470197a33748e1d6ab16440e1434af4790df700a75812ca845586f</guid>
-      <pubDate>Mon, 31 Aug 2026 22:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
