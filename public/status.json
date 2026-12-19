@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-18T19:48:03.031938+00:00",
+  "generated_at": "2026-12-19T00:33:31.482150+00:00",
   "sites_total": 17,
   "sites_ok": 14,
   "sites_error": 3,
   "sites_warning": 0,
-  "new_items": 25,
-  "merged_items": 549,
+  "new_items": 6,
+  "merged_items": 544,
   "themes": [
     "ANTIGUA",
     "Club RCB",
@@ -123,7 +123,7 @@
       "render": false,
       "status": "ok",
       "method": "flux officiel",
-      "items": 21,
+      "items": 20,
       "feed": "enfance-jeunesse-veille-juridique.xml",
       "source_feed": "https://www.enfancejeunesseinfos.fr/tag/veille-juridique/feed/",
       "warnings": []
@@ -137,7 +137,7 @@
       "render": false,
       "status": "error",
       "method": "historique conservé",
-      "items": 28,
+      "items": 25,
       "feed": "localtis-jeunesse-education-formation.xml",
       "error": "404 Client Error: Not Found for url: https://www.banquedesterritoires.fr/thematiques/jeunesse-education-et-formation",
       "source_feed": "https://www.banquedesterritoires.fr/flux/jeunesse-education-et-formation/localtis.xml",
@@ -152,7 +152,7 @@
       "render": false,
       "status": "ok",
       "method": "flux détecté",
-      "items": 21,
+      "items": 20,
       "feed": "pros-petite-enfance.xml",
       "source_feed": "https://www.lesprosdelapetiteenfance.fr/actualites/feed/",
       "warnings": []
@@ -241,7 +241,7 @@
       "method": "historique conservé",
       "items": 20,
       "feed": "localtis-publics-fragiles.xml",
-      "error": "404 Client Error: Not Found for url: https://www.banquedesterritoires.fr/thematiques/publics-fragiles",
+      "error": "HTTPSConnectionPool(host='www.banquedesterritoires.fr', port=443): Read timed out. (read timeout=30)",
       "source_feed": "https://www.banquedesterritoires.fr/flux/publics-fragiles/localtis.xml",
       "warnings": []
     },
