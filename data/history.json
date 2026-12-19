@@ -1,4 +1,52 @@
 {
+  "186bff2bf87f8e98a70194365b4ffa64f399415d8f9e731ff71671593f1176dc": {
+    "source": "IGAS",
+    "title": "Trends in perinatal care provision across the regions",
+    "link": "https://igas.gouv.fr/trends-perinatal-care-provision-across-regions",
+    "description": "The IGAS report examines and sheds light on the situation regarding perinatal care in France over the past fifteen years or so. This has resulted in an infant mortality rate of 4 per 1,000 for the year 2024.",
+    "published": "2026-10-19T12:42:54+00:00",
+    "first_seen": "2026-12-19T19:08:58.596842+00:00",
+    "uid": "186bff2bf87f8e98a70194365b4ffa64f399415d8f9e731ff71671593f1176dc",
+    "description_checked": true
+  },
+  "cf5e3c976a98ae808d8fa34ec30fd8af727990f3e04a456664a1cdc90bb6a4fc": {
+    "source": "IGAS",
+    "title": "Doctors' working hours",
+    "link": "https://igas.gouv.fr/doctors-working-hours",
+    "description": "The Prime Minister has tasked the General Inspectorate of Social Affairs (IGAS) and the General Inspectorate of Finance (IGF) with carrying out a review of doctors’ working hours in private practice and in hospitals. The task was, in particular, to collate available data, analyse trends in doctors’ working hours and the measures available to optimise them, and examine the organisation and management of working hours in public hospitals.",
+    "published": "2026-10-19T12:39:45+00:00",
+    "first_seen": "2026-12-19T19:08:58.596842+00:00",
+    "uid": "cf5e3c976a98ae808d8fa34ec30fd8af727990f3e04a456664a1cdc90bb6a4fc",
+    "description_checked": true
+  },
+  "4b21d2e43dbd0467acdc3cfe5d9c3421c7026abb062ca3bd49712c9368292017": {
+    "source": "IGAS",
+    "title": "Drinking Water Decontamination: Strategies and Funding Options",
+    "link": "https://igas.gouv.fr/drinking-water-decontamination-strategies-and-funding-options",
+    "description": "In response to the contamination of drinking water by PFAS and pesticides, the inter-inspectorate task force is assessing the scale of the potential costs and proposing a phased, region-specific action strategy. This strategy combines preventive and remedial measures to ensure the protection of the public. It relies on greater involvement by the main emitters of PFAS and pesticides in the costs of decontamination, in order to limit the inevitable rise in water prices.",
+    "published": "2026-10-19T12:39:01+00:00",
+    "first_seen": "2026-12-19T19:08:58.596842+00:00",
+    "uid": "4b21d2e43dbd0467acdc3cfe5d9c3421c7026abb062ca3bd49712c9368292017",
+    "description_checked": true
+  },
+  "d602f76416c2693e8ece977c08fb8ecaff06261fd4638654d5a074f3e5047009": {
+    "source": "Enfance & Jeunesse Infos - Veille juridique",
+    "title": "Garde à vue des mineurs : le Conseil constitutionnel impose l'information des représentants légaux en cas de prolongation",
+    "link": "https://www.enfancejeunesseinfos.fr/garde-a-vue-des-mineurs-le-conseil-constitutionnel-impose-linformation-des-representants-legaux-en-cas-de-prolongation/",
+    "description": "Un mineur peut avoir du mal à exercer ses droits « faute de discernement suffisant en raison de son âge » : le Conseil constitutionnel renforce les garanties entourant la prolongation de sa garde à vue.",
+    "published": "2026-11-22T23:41:00+00:00",
+    "first_seen": "2026-12-19T19:07:49.815320+00:00",
+    "uid": "d602f76416c2693e8ece977c08fb8ecaff06261fd4638654d5a074f3e5047009"
+  },
+  "11c1d24a5742de19d9e02867fbe9b75b47412edbd3e7bf38cf32286a2d034f19": {
+    "source": "ADEME_Changement climatique",
+    "title": "Vers un commun numérique de l'adaptation au changement climatique ?",
+    "link": "https://librairie.ademe.fr/changement-climatique/9796-vers-un-commun-numerique-de-l-adaptation-au-changement-climatique-.html",
+    "description": "Afin d’accompagner la massification des diagnostics de risques climatiques tout en participant à la montée en qualité des analyses réalisées, l’ADEME a étudié le besoin et la faisabilité d’une base de données nationale et publique de seuils de vulnérabilité climatique qui permettrait de faciliter et objectiver les évaluations de la vulnérabilité nécessaires aux diagnostics de risques climatiques. L’étude s’est basée sur une série d’entretiens auprès d’experts, un état de l’art de la littérature et une monographie de la base Empreinte contenant les facteurs d’émissions alimentant les bilans de gaz à effet de serre. Le présent rapport propose une synthèse des principaux enseignements.",
+    "published": "2026-11-26T23:00:00+00:00",
+    "first_seen": "2026-12-19T19:07:41.124338+00:00",
+    "uid": "11c1d24a5742de19d9e02867fbe9b75b47412edbd3e7bf38cf32286a2d034f19"
+  },
   "590c766aa26157a764596f8c9da2431ad0d9ae50f981ba67732830d995ed9b1f": {
     "source": "ADN Tourisme",
     "title": "Violences et pillages des 17 et 18 octobre 2026 :communiqué commun ADN Tourisme, ANETT, CAT, INNTO",
@@ -9697,55 +9745,5 @@
     "published": "2026-11-27T16:19:25+00:00",
     "first_seen": "2026-11-27T23:28:43.654118+00:00",
     "uid": "783f80caf24f473268dd176b8879c394960304fcb5662f30370204dd2e3c14e9"
-  },
-  "ccc0a5fa797fb918da09473d29f636e04512d67b0b2a608a7216860bcf85b283": {
-    "source": "Outre-Mer 360°",
-    "title": "Transat Café L'Or 2027 : départ du Havre le 31 octobre, la Martinique devient officiellement port d'attache tous les quatre ans",
-    "link": "https://outremers360.com/bassin-atlantique-appli/transat-cafe-lor-2027-depart-du-havre-le-31-octobre-la-martinique-devient-officiellement-port-dattache-tous-les-quatre-ans",
-    "description": "Le 31 octobre 2027, la Transat Café L'Or Le Havre Normandie s'élancera depuis la cité normande pour sa 18e édition. La Martinique, déjà terre d'arrivée des trois dernières éditions (2021, 2023, 2025), devient officiellement le port d'attache de la course tous les quatre...",
-    "published": "2026-11-27T13:54:28+00:00",
-    "first_seen": "2026-11-27T23:28:43.654118+00:00",
-    "uid": "ccc0a5fa797fb918da09473d29f636e04512d67b0b2a608a7216860bcf85b283"
-  },
-  "f75411fc6a80e26077938cdcbcf42cf9e8750b036af2b43c59a6e85b45a3377d": {
-    "source": "Outre-Mer 360°",
-    "title": "Présidentielle 2027 : Marine Le Pen présente son projet pour les Outre-mer structuré autour de la vie chère, de la sécurité et de la souveraineté maritime",
-    "link": "https://outremers360.com/bassin-atlantique-appli/presidentielle-2027-marine-le-pen-presente-son-projet-pour-les-outre-mer-structure-autour-de-la-vie-chere-de-la-securite-et-de-la-souverainete-maritime",
-    "description": "Lors d'une conférence de presse consacrée aux Outre-mer ce vendredi 27 novembre, la candidate à l'élection présidentielle Marine Le Pen, accompagnée du président du RN Jordan Bardella et des députés européens André Rougé et Rudy Tolassy, a détaillé son « projet...",
-    "published": "2026-11-27T13:30:13+00:00",
-    "first_seen": "2026-11-27T23:28:43.654118+00:00",
-    "uid": "f75411fc6a80e26077938cdcbcf42cf9e8750b036af2b43c59a6e85b45a3377d"
-  },
-  "31ba685936d31a64f35e5446283ee398000198869a10cdc973ccdbe6473cfd6d": {
-    "source": "IGAS",
-    "title": "L’accès aux droits sociaux : la fin du guichet ?",
-    "link": "https://igas.gouv.fr/lacces-aux-droits-sociaux-la-fin-du-guichet-0",
-    "description": "Alors que les difficultés d’une partie de la population face à la dématérialisation des démarches administratives sont mises en lumière, l’IGAS publie un rapport consacré aux accueils sociaux et à leur rôle dans l’accès aux droits sociaux.",
-    "published": "2026-09-17T14:57:05+00:00",
-    "first_seen": "2026-11-27T12:25:53.616872+00:00",
-    "uid": "31ba685936d31a64f35e5446283ee398000198869a10cdc973ccdbe6473cfd6d",
-    "description_checked": true
-  },
-  "35ee4feb15baada071c79f52b2d7f577e12d43895f5a19a215fafdbaff01fb0f": {
-    "source": "ANAP - Actualités",
-    "title": "Webconférence - IA en santé : découvrir des usages réels, obtenir des résultats concrets",
-    "link": "https://www.anap.fr/s/article/webconference-ia-en-sante",
-    "description": "L’IA en santé, concrètement, ça donne quoi ? Découvrez des usages issus du terrain et des ressources pour vous aider à passer à l’action.",
-    "published": "2026-12-01T15:08:07+00:00",
-    "first_seen": "2026-11-27T12:25:44.225857+00:00",
-    "uid": "35ee4feb15baada071c79f52b2d7f577e12d43895f5a19a215fafdbaff01fb0f",
-    "description_checked": true,
-    "title_checked": true,
-    "title_enriched": true
-  },
-  "3380cfcc33bdaa75acebce8639f89252929a9599b12ce1571dc1f9d206d6a5b5": {
-    "source": "Les Pros de la Petite Enfance",
-    "title": "Assistantes maternelles : les indemnités d’entretien augmentent au 1er décembre 2026",
-    "link": "https://www.lesprosdelapetiteenfance.fr/assistantes-maternelles-les-indemnites-dentretien-augmentent-au-1er-decembre-2026/",
-    "description": "La revalorisation du Smic au 1er décembre 2026 s’accompagne d’une hausse du montant minimum des indemnités d’entretien des assistantes maternelles employées par des particuliers. Celui-ci passera de 3,92 € à 3,96 € pour une journée de neuf heures d’accueil.",
-    "published": "2026-11-27T09:34:15+00:00",
-    "first_seen": "2026-11-27T12:25:38.179970+00:00",
-    "uid": "3380cfcc33bdaa75acebce8639f89252929a9599b12ce1571dc1f9d206d6a5b5",
-    "description_checked": true
   }
 }
