@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-20T12:22:48.827039+00:00",
+  "generated_at": "2026-12-20T19:22:00.596979+00:00",
   "sites_total": 17,
   "sites_ok": 15,
   "sites_error": 2,
   "sites_warning": 1,
-  "new_items": 7,
-  "merged_items": 542,
+  "new_items": 0,
+  "merged_items": 537,
   "themes": [
     "ANTIGUA",
     "Club RCB",
@@ -95,7 +95,7 @@
       "render": false,
       "status": "ok",
       "method": "flux officiel",
-      "items": 41,
+      "items": 40,
       "feed": "office-fran-ais-de-la-biodiversit.xml",
       "source_feed": "https://ofb.gouv.fr/rss.xml",
       "warnings": []
@@ -137,7 +137,7 @@
       "render": false,
       "status": "error",
       "method": "historique conservé",
-      "items": 25,
+      "items": 22,
       "feed": "localtis-jeunesse-education-formation.xml",
       "error": "503 Server Error: Service Unavailable for url: https://www.banquedesterritoires.fr/thematiques/jeunesse-education-et-formation",
       "source_feed": "https://www.banquedesterritoires.fr/flux/jeunesse-education-et-formation/localtis.xml",
@@ -152,7 +152,7 @@
       "render": false,
       "status": "ok",
       "method": "flux détecté",
-      "items": 17,
+      "items": 16,
       "feed": "pros-petite-enfance.xml",
       "source_feed": "https://www.lesprosdelapetiteenfance.fr/actualites/feed/",
       "warnings": []
@@ -172,7 +172,7 @@
       "feed": "c2l-restauration-collective.xml",
       "source_feed": "https://c2lsolutions.fr/feed/?post_type=post",
       "warnings": [
-        "rien de neuf depuis 66 jours (seuil : 60)"
+        "rien de neuf depuis 67 jours (seuil : 60)"
       ]
     },
     {
@@ -242,7 +242,7 @@
       "method": "historique conservé",
       "items": 20,
       "feed": "localtis-publics-fragiles.xml",
-      "error": "503 Server Error: Service Unavailable for url: https://www.banquedesterritoires.fr/thematiques/publics-fragiles",
+      "error": "404 Client Error: Not Found for url: https://www.banquedesterritoires.fr/thematiques/publics-fragiles",
       "source_feed": "https://www.banquedesterritoires.fr/flux/publics-fragiles/localtis.xml",
       "warnings": []
     },
