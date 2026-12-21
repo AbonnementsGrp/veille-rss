@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-20T19:22:00.596979+00:00",
+  "generated_at": "2026-12-21T10:39:58.260128+00:00",
   "sites_total": 17,
   "sites_ok": 15,
   "sites_error": 2,
   "sites_warning": 1,
-  "new_items": 0,
-  "merged_items": 537,
+  "new_items": 8,
+  "merged_items": 538,
   "themes": [
     "ANTIGUA",
     "Club RCB",
@@ -139,7 +139,7 @@
       "method": "historique conservé",
       "items": 22,
       "feed": "localtis-jeunesse-education-formation.xml",
-      "error": "503 Server Error: Service Unavailable for url: https://www.banquedesterritoires.fr/thematiques/jeunesse-education-et-formation",
+      "error": "404 Client Error: Not Found for url: https://www.banquedesterritoires.fr/thematiques/jeunesse-education-et-formation",
       "source_feed": "https://www.banquedesterritoires.fr/flux/jeunesse-education-et-formation/localtis.xml",
       "warnings": []
     },
@@ -152,7 +152,7 @@
       "render": false,
       "status": "ok",
       "method": "flux détecté",
-      "items": 16,
+      "items": 17,
       "feed": "pros-petite-enfance.xml",
       "source_feed": "https://www.lesprosdelapetiteenfance.fr/actualites/feed/",
       "warnings": []
