@@ -8,7 +8,21 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>fr</language>
-    <lastBuildDate>Mon, 21 Dec 2026 11:48:52 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 13:22:45 +0000</lastBuildDate>
+    <item>
+      <title>FAQ modes d’accueil : la DGCS publie une nouvelle mise à jour</title>
+      <link>https://www.lesprosdelapetiteenfance.fr/faq-modes-daccueil-la-dgcs-publie-une-nouvelle-mise-a-jour/</link>
+      <description>La DGCS vient de mettre à jour sa FAQ sur la réglementation des modes d'accueil. Elle apporte notamment des précisions sur le calcul des personnels de catégorie 1, et sur les personnels de direction.</description>
+      <guid isPermaLink="false">8918d8929c0dc1c73d356207269f7eddaafe1f87002f5eb67cec2fcbb914c456</guid>
+      <pubDate>Tue, 22 Dec 2026 13:22:45 +0000</pubDate>
+    </item>
+    <item>
+      <title>Salaires, effectifs, âge… l’Urssaf décrypte l’évolution du métier d’assistante maternelle en dix ans</title>
+      <link>https://www.lesprosdelapetiteenfance.fr/salaires-effectifs-age-lurssaf-decrypte-levolution-du-metier-dassistante-maternelle-en-dix-ans/</link>
+      <description>Dans une étude publiée ce 22 décembre, l’Urssaf confirme l'accélération de la baisse des professionnelles. Elle met également en évidence une évolution des conditions d’exercice du métier</description>
+      <guid isPermaLink="false">d7349f081637836a9213660834090660b83693029975179e0f88c06c973d945d</guid>
+      <pubDate>Tue, 22 Dec 2026 11:19:50 +0000</pubDate>
+    </item>
     <item>
       <title>Rougeole : de nouvelles dispositions sur la vaccination obligatoire des professionnels de la petite enfance</title>
       <link>https://www.lesprosdelapetiteenfance.fr/rougeole-de-nouvelles-dispositions-sur-la-vaccination-obligatoire-des-professionnels-de-la-petite-enfance/</link>
@@ -127,13 +141,6 @@
       <description>Une fois n’est pas coutume, le SNPPE et la FFEC ont trouvé un point d’accord dans la critique des nouvelles dispositions imposées par le décret microcrèches.</description>
       <guid isPermaLink="false">04bcae75f487471aac61b825d2126f2d93aff747cb0d7ef5ea0a6f7cab457b43</guid>
       <pubDate>Tue, 01 Dec 2026 11:52:17 +0000</pubDate>
-    </item>
-    <item>
-      <title>Microcrèches : le nouveau décret leur accorde un répit de deux ans sous conditions</title>
-      <link>https://www.lesprosdelapetiteenfance.fr/microcreches-le-nouveau-decret-leur-accorde-un-repit-de-deux-ans-sous-conditions/</link>
-      <description>Deux ans de sursis ! Le décret du 25 novembre, publié au Journal officiel du 28 novembre, prolonge, comme promis par la ministre Stéphanie Rist, l’actuelle dérogation dont bénéficient les microcrèches...</description>
-      <guid isPermaLink="false">7a26dc23575b61a7d5dd27e183f4ebb2c877cdae43442e2f711078955cc2cbb8</guid>
-      <pubDate>Sun, 29 Nov 2026 12:09:32 +0000</pubDate>
     </item>
   </channel>
 </rss>

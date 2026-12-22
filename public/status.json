@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-22T10:17:56.191097+00:00",
+  "generated_at": "2026-12-22T19:21:48.152577+00:00",
   "sites_total": 17,
-  "sites_ok": 15,
-  "sites_error": 2,
+  "sites_ok": 14,
+  "sites_error": 3,
   "sites_warning": 1,
-  "new_items": 10,
-  "merged_items": 536,
+  "new_items": 8,
+  "merged_items": 538,
   "themes": [
     "ANTIGUA",
     "Club RCB",
@@ -95,7 +95,7 @@
       "render": false,
       "status": "ok",
       "method": "flux officiel",
-      "items": 41,
+      "items": 42,
       "feed": "office-fran-ais-de-la-biodiversit.xml",
       "source_feed": "https://ofb.gouv.fr/rss.xml",
       "warnings": []
@@ -152,7 +152,7 @@
       "render": false,
       "status": "ok",
       "method": "flux détecté",
-      "items": 18,
+      "items": 19,
       "feed": "pros-petite-enfance.xml",
       "source_feed": "https://www.lesprosdelapetiteenfance.fr/actualites/feed/",
       "warnings": []
@@ -172,7 +172,7 @@
       "feed": "c2l-restauration-collective.xml",
       "source_feed": "https://c2lsolutions.fr/feed/?post_type=post",
       "warnings": [
-        "rien de neuf depuis 68 jours (seuil : 60)"
+        "rien de neuf depuis 69 jours (seuil : 60)"
       ]
     },
     {
@@ -212,7 +212,7 @@
       "render": false,
       "status": "ok",
       "method": "flux officiel",
-      "items": 20,
+      "items": 21,
       "feed": "cnsa.xml",
       "source_feed": "https://www.cnsa.fr/flux-rss.xml/article",
       "warnings": []
@@ -224,10 +224,11 @@
       "url": "https://igas.gouv.fr/actualites",
       "feed_categories": [],
       "render": false,
-      "status": "ok",
-      "method": "flux officiel",
-      "items": 41,
+      "status": "error",
+      "method": "historique conservé",
+      "items": 40,
       "feed": "igas.xml",
+      "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
       "source_feed": "https://igas.gouv.fr/rss.xml",
       "warnings": []
     },
