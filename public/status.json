@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-21T21:06:35.079618+00:00",
+  "generated_at": "2026-12-22T02:42:41.472383+00:00",
   "sites_total": 17,
-  "sites_ok": 13,
-  "sites_error": 4,
-  "sites_warning": 0,
-  "new_items": 19,
+  "sites_ok": 14,
+  "sites_error": 3,
+  "sites_warning": 1,
+  "new_items": 10,
   "merged_items": 536,
   "themes": [
     "ANTIGUA",
@@ -150,12 +150,11 @@
       "url": "https://www.lesprosdelapetiteenfance.fr/actualites/",
       "feed_categories": [],
       "render": false,
-      "status": "error",
-      "method": "historique conservé",
+      "status": "ok",
+      "method": "flux détecté",
       "items": 18,
       "feed": "pros-petite-enfance.xml",
-      "error": "503 Server Error: Service Temporarily Unavailable for url: https://www.lesprosdelapetiteenfance.fr/actualites/",
-      "source_feed": "",
+      "source_feed": "https://www.lesprosdelapetiteenfance.fr/actualites/feed/",
       "warnings": []
     },
     {
@@ -167,13 +166,14 @@
         "La restauration collective"
       ],
       "render": false,
-      "status": "error",
-      "method": "historique conservé",
+      "status": "ok",
+      "method": "flux officiel",
       "items": 5,
       "feed": "c2l-restauration-collective.xml",
-      "error": "403 Client Error: Forbidden for url: https://www.c2lsolutions.fr/category/la-restauration-collective-actualites/",
       "source_feed": "https://c2lsolutions.fr/feed/?post_type=post",
-      "warnings": []
+      "warnings": [
+        "rien de neuf depuis 68 jours (seuil : 60)"
+      ]
     },
     {
       "site": "SNRC",
@@ -224,10 +224,11 @@
       "url": "https://igas.gouv.fr/actualites",
       "feed_categories": [],
       "render": false,
-      "status": "ok",
-      "method": "flux officiel",
+      "status": "error",
+      "method": "historique conservé",
       "items": 41,
       "feed": "igas.xml",
+      "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
       "source_feed": "https://igas.gouv.fr/rss.xml",
       "warnings": []
     },
@@ -255,7 +256,7 @@
       "render": false,
       "status": "ok",
       "method": "flux détecté",
-      "items": 15,
+      "items": 14,
       "feed": "adn-tourisme.xml",
       "source_feed": "https://www.adn-tourisme.fr/publications/actus/feed/",
       "warnings": []

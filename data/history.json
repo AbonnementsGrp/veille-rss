@@ -1,4 +1,113 @@
 {
+  "9b52cff139f98b88b99e5c148329cad489e3cee69e05d1fdd1a968674ca765c7": {
+    "source": "ANAP - Actualités",
+    "title": "Appui terrain GTSMS : structurez votre groupement",
+    "link": "https://www.anap.fr/s/article/appui-terrain-gtsms-structurez-votre-groupement",
+    "description": "Avec son nouvel appui terrain, l'Anap vous accompagne pour sécuriser chaque étape de votre démarche.",
+    "published": "2026-12-21T13:24:39+00:00",
+    "first_seen": "2026-12-22T02:42:02.566031+00:00",
+    "uid": "9b52cff139f98b88b99e5c148329cad489e3cee69e05d1fdd1a968674ca765c7",
+    "description_checked": true,
+    "title_checked": true,
+    "title_enriched": true
+  },
+  "41d0169b57aa0562b051c17d5a2d23a80c17126e99855104703cbfa368232e9e": {
+    "source": "ANAP - Actualités",
+    "title": "Équipe rapide d’intervention en soins palliatifs : se lancer",
+    "link": "https://www.anap.fr/s/article/equipe-rapide-d-intervention-en-soins-palliatifs-se-lancer",
+    "description": "Grâce aux retours de 15 HAD pionnières, l’Anap vous livre les clés pour lancer votre équipe rapide d’intervention en soins palliatifs.",
+    "published": "2026-12-21T13:17:28+00:00",
+    "first_seen": "2026-12-22T02:42:02.566031+00:00",
+    "uid": "41d0169b57aa0562b051c17d5a2d23a80c17126e99855104703cbfa368232e9e",
+    "description_checked": true,
+    "title_checked": true,
+    "title_enriched": true
+  },
+  "7c8b3f31069dd95592cc22a8c7735e6aeb983098c4b6fe4bf43525d768f3dbf9": {
+    "source": "ANAP - Actualités",
+    "title": "Mutualiser les SI : un choix qui s’impose pour le secteur médico-social",
+    "link": "https://www.anap.fr/s/article/mutualiser-les-si-un-choix-qui-s-impose-pour-le-secteur-medico-social",
+    "description": "En 2025, les établissements et services médico-sociaux ont déclaré 204 incidents de cybersécurité au CERT Santé, soit 33 % de plus qu’en 2024. Signe d’une vigilance accrue, ce chiffre rappelle aussi que le système d’information est devenu un enjeu de direction. L’Anap publie un guide pratique pour aider les ESMS à piloter leur SI, en internalisant et en mutualisant les compétences.",
+    "published": "2026-12-21T13:13:03+00:00",
+    "first_seen": "2026-12-22T02:42:02.566031+00:00",
+    "uid": "7c8b3f31069dd95592cc22a8c7735e6aeb983098c4b6fe4bf43525d768f3dbf9",
+    "description_checked": true,
+    "title_checked": true,
+    "title_enriched": true
+  },
+  "34f5fd0532c9e4ae122364992830d902e004ddc8d46e2d228fadb7406ab39eaf": {
+    "source": "ANAP - Actualités",
+    "title": "Équipes mobiles en psychiatrie : 9 modèles, trouvez le vôtre",
+    "link": "https://www.anap.fr/s/article/equipes-mobiles-en-psychiatrie-9-modeles-trouvez-le-votre",
+    "description": "Quel modèle d’équipe mobile choisir ? Comment la dimensionner ? Comment l’articuler avec le CMP ? Pour aider les établissements qui créent ou restructurent une équipe mobile en psychiatrie, l’Anap publie un guide qui présente 9 modèles éprouvés, chacun illustré par un retour d’expérience de terrain.",
+    "published": "2026-12-21T13:12:38+00:00",
+    "first_seen": "2026-12-22T02:42:02.566031+00:00",
+    "uid": "34f5fd0532c9e4ae122364992830d902e004ddc8d46e2d228fadb7406ab39eaf",
+    "description_checked": true,
+    "title_checked": true,
+    "title_enriched": true
+  },
+  "0fb0511f22e13feb6644cff9db679e54ed6eea6a7dbd8a9f540bc7766b011b64": {
+    "source": "ANAP - Actualités",
+    "title": "Sobriété numérique : éteindre, réparer, recycler… et économiser",
+    "link": "https://www.anap.fr/s/article/guide-numerique-responsable",
+    "description": "Le numérique représente 4,4 % de l’empreinte carbone de la France. Dans un CHU moyen, l’informatique interne pèse à elle seule 5 % du bilan carbone. Ce guide propose des actions simples, souvent peu coûteuses, pour réduire cet impact, de l’achat des équipements jusqu’à leur fin de vie.",
+    "published": "2026-12-21T13:12:12+00:00",
+    "first_seen": "2026-12-22T02:42:02.566031+00:00",
+    "uid": "0fb0511f22e13feb6644cff9db679e54ed6eea6a7dbd8a9f540bc7766b011b64",
+    "description_checked": true,
+    "title_checked": true,
+    "title_enriched": true
+  },
+  "ba7f705485775bee4fd4da5e7059eb5c3f1618dc2e09970ae77f8c1c4785e13a": {
+    "source": "ANAP - Actualités",
+    "title": "Webinaire : Activité et territoires d'intervention HAD : maîtrisez les outils nationaux",
+    "link": "https://www.anap.fr/s/article/webinaire-activite-et-territoires-d-intervention",
+    "description": "Analyse des données, compréhension des territoires et perspectives de développement : un webinaire pour mieux piloter l'activité de votre structure d'HAD.",
+    "published": "2026-12-21T08:34:49+00:00",
+    "first_seen": "2026-12-22T02:42:02.566031+00:00",
+    "uid": "ba7f705485775bee4fd4da5e7059eb5c3f1618dc2e09970ae77f8c1c4785e13a",
+    "description_checked": true,
+    "title_checked": true,
+    "title_enriched": true
+  },
+  "4f7dc4086cf25de49c323c132ea689c7b06300913f9c831f9ade59cdc52f987b": {
+    "source": "C2L Solutions - Restauration collective",
+    "title": "Nouveaux produits éligibles EGALIM en 2026 : quelles catégories peuvent être comptabilisées ?",
+    "link": "https://c2lsolutions.fr/nouveaux-produits-eligibles-egalim-2026/",
+    "description": "Nouveaux produits éligibles EGALIM en 2026 : quelles catégories peuvent être comptabilisées ? Depuis le 20 août 2026, les nouveaux produits éligibles EGALIM élargissent les possibilités de comptabilisation des achats durables et de qualité en restauration collective. La loi n° 2026-796 du 18 août 2026 a modifié",
+    "published": "2026-09-19T06:57:11+00:00",
+    "first_seen": "2026-12-22T02:41:59.990249+00:00",
+    "uid": "4f7dc4086cf25de49c323c132ea689c7b06300913f9c831f9ade59cdc52f987b"
+  },
+  "9c3087e87e757d381137d77e387c0d1361754e6b2bfe4e7bef018b962d90cc2d": {
+    "source": "C2L Solutions - Restauration collective",
+    "title": "Nouveau seuil EGALIM de 30 % en restauration collective : quels produits sont concernés ?",
+    "link": "https://c2lsolutions.fr/seuil-egalim-30-restauration-collective/",
+    "description": "Seuil EGALIM 30 % : quels produits sont concernés en restauration collective depuis août 2026 ? Depuis le 20 août 2026, le seuil EGALIM 30 % complète les objectifs déjà applicables en restauration collective. La loi n° 2026-796 du 18 août 2026 d’urgence pour la protection et la souveraineté agricoles a modifié",
+    "published": "2026-09-19T06:29:32+00:00",
+    "first_seen": "2026-12-22T02:41:59.990249+00:00",
+    "uid": "9c3087e87e757d381137d77e387c0d1361754e6b2bfe4e7bef018b962d90cc2d"
+  },
+  "48ae1ab967404042d656a22a3504635b10408dd6e34610275bca6fc98f58c338": {
+    "source": "Les Pros de la Petite Enfance",
+    "title": "Rougeole : de nouvelles dispositions sur la vaccination obligatoire des professionnels de la petite enfance",
+    "link": "https://www.lesprosdelapetiteenfance.fr/rougeole-de-nouvelles-dispositions-sur-la-vaccination-obligatoire-des-professionnels-de-la-petite-enfance/",
+    "description": "Instaurée par la LFSS 2026, l’obligation d’immunisation contre la rougeole des professionnels de la petite enfance fait l’objet de nouvelles dispositions dans le budget de la Sécurité sociale pour 2027",
+    "published": "2026-12-21T11:48:52+00:00",
+    "first_seen": "2026-12-22T02:41:56.370881+00:00",
+    "uid": "48ae1ab967404042d656a22a3504635b10408dd6e34610275bca6fc98f58c338",
+    "description_checked": true
+  },
+  "722f614c88bc63dadca6cd88ad01b2e409171498540662f5457e3295716b7d04": {
+    "source": "Observatoire de la culture",
+    "title": "Baromètre sur les budgets et choix culturels des collectivités territoriales : volet national 2026",
+    "link": "https://www.observatoire-culture.net/barometre-budgets-choix-culturels-collectivites-territoriales-volet-national-2026/",
+    "description": "Après une année 2025 éprouvante pour le secteur culturel et marquée par d’importantes contractions budgétaires, comment les collectivités territoriales et intercommunalités envisagent-elles l’évolution de leurs dépenses culturelles en 2026 ? Comment s’orientent leurs choix de politique culturelle ?",
+    "published": "2026-10-22T09:07:28+00:00",
+    "first_seen": "2026-12-22T02:41:48.560957+00:00",
+    "uid": "722f614c88bc63dadca6cd88ad01b2e409171498540662f5457e3295716b7d04"
+  },
   "26b54c784f1b3b6615d30613130f318ed1b646c73df9983ec380b890ea34737a": {
     "source": "ANAP - Actualités",
     "title": "Plan de formation : alignez besoins individuels et stratégie d’établissement",
@@ -2121,7 +2230,7 @@
     "title": "Charte de fonctionnement de l'unité de chirurgie ambulatoire",
     "link": "https://www.anap.fr/s/article/charte-de-fonctionnement-de-l-unite-de-chirurgie-ambulatoire",
     "description": "Formalisez le fonctionnement de votre unité de chirurgie ambulatoire simplement avec la trame de charte proposée par l'Anap et l'AFCA.",
-    "published": "2026-12-16T08:44:56+00:00",
+    "published": "2026-12-21T13:16:15+00:00",
     "first_seen": "2026-12-17T09:55:28.916447+00:00",
     "uid": "b01a9a4a261386c2e0b7bcca118c8b3b79405f309d1f6bdd393b1555943fb28e",
     "description_checked": true,
@@ -2758,7 +2867,7 @@
     "title": "HAD : évaluation des équipes rapides en soins palliatifs",
     "link": "https://www.anap.fr/s/article/had-evaluation-des-equipes-rapides-en-soins-palliatifs",
     "description": "Équipes rapides d’intervention en soins palliatifs (ERI-SP) : l’Anap dévoile son rapport après l’évaluation des 15 HAD pionnières.",
-    "published": "2026-12-15T13:14:11+00:00",
+    "published": "2026-12-21T13:15:51+00:00",
     "first_seen": "2026-12-16T08:37:05.166513+00:00",
     "uid": "18375ebda1b7bff5dda119778519ad77e5fdb28ba7bc2dcfd9c91d2b68a43755",
     "description_checked": true,
@@ -7599,7 +7708,7 @@
     "title": "CPOM-PH : une trame recentrée sur la transformation de l'offre",
     "link": "https://www.anap.fr/s/article/cpom-ph",
     "description": "L'Anap met à disposition une nouvelle trame de CPOM (contrat pluriannuel d'objectifs et de moyens) pour le secteur des personnes handicapées de tout âge. Elle simplifie et harmonise la contractualisation entre autorités et organismes gestionnaires, et recentre le contrat sur la transformation de l'offre.",
-    "published": "2026-12-04T13:28:15+00:00",
+    "published": "2026-12-21T13:13:58+00:00",
     "first_seen": "2026-12-05T07:51:08.092868+00:00",
     "uid": "01b988205bda8769ef3d2e4bb753f6f092e8260072b71055e4d6f19ce8dc6caa",
     "description_checked": true,
@@ -8929,7 +9038,7 @@
     "title": "La Centrale des Centrales : 20 centrales d’achats réunies dans un portail unique",
     "link": "https://www.anap.fr/s/article/centrale-des-centrales-achats",
     "description": "Mutualiser ses achats, c’est de l’argent gagné. Pour la première fois, La Centrale des Centrales réunit au même endroit les offres de 20 centrales d’achats nationales et régionales. Deux fiches pratiques l’accompagnent pour passer du repérage des offres à une véritable stratégie de mutualisation.",
-    "published": "2026-12-03T13:02:02+00:00",
+    "published": "2026-12-21T13:13:34+00:00",
     "first_seen": "2026-12-02T02:37:45.642150+00:00",
     "uid": "9d7285b6c2d15d27be26a7a64056968c2ae08e9e7cfca4b0201ba4119ee17a33",
     "description_checked": true,
@@ -9610,99 +9719,5 @@
     "published": "2026-11-29T09:34:56+00:00",
     "first_seen": "2026-11-29T17:53:59.815683+00:00",
     "uid": "3e40a43e933e29d3da82923b48d6a8fb51b495aa211d5f50a456d277a20ec14f"
-  },
-  "66f5722ea202f1ff92bc1e6b4cc63eb7eb3ea279a07013fbcf3e3f55770fbe24": {
-    "source": "Outre-Mer 360°",
-    "title": "Cuba : le chef de l'OMS réclame la levée des sanctions américaines",
-    "link": "https://outremers360.com/bassin-atlantique-appli/cuba-le-chef-de-loms-reclame-la-levee-des-sanctions-americaines",
-    "description": "Le chef de l'Organisation mondiale de la santé (OMS) a appelé dans la nuit de samedi à dimanche les États-Unis à lever les sanctions visant Cuba, après sa visite sur l'île.«Je viens de rentrer de Cuba, attristé par ce que j'ai vu», a déclaré le directeur...",
-    "published": "2026-11-29T09:13:48+00:00",
-    "first_seen": "2026-11-29T17:53:59.815683+00:00",
-    "uid": "66f5722ea202f1ff92bc1e6b4cc63eb7eb3ea279a07013fbcf3e3f55770fbe24"
-  },
-  "1e5f96802bb756236bdfbb833ca1506ff617b95ec828bbde0ba787af67c809af": {
-    "source": "Outre-Mer 360°",
-    "title": "Nouvelle-Calédonie : La filière bois veut couvrir la moitié des besoins du territoire d’ici cinq à six ans",
-    "link": "https://outremers360.com/bassin-pacifique-appli/nouvelle-caledonie-la-filiere-bois-veut-couvrir-la-moitie-des-besoins-du-territoire-dici-cinq-a-six-ans",
-    "description": "Alors que le pays importe encore l’essentiel du bois qu’il consomme, les professionnels de la filière, des exploitants forestiers aux constructeurs, se sont réunis vendredi 27 novembre, au centre culturel Tjibaou, pour créer leur interprofession, Fibois NC. Avec...",
-    "published": "2026-11-29T08:46:17+00:00",
-    "first_seen": "2026-11-29T17:53:59.815683+00:00",
-    "uid": "1e5f96802bb756236bdfbb833ca1506ff617b95ec828bbde0ba787af67c809af"
-  },
-  "d82d6d3ef63c64a5b0d904feb71615cb61ec793c624261884afa93aee2806366": {
-    "source": "Outre-Mer 360°",
-    "title": "Avec son nouvel ouvrage Cartes marines Outre-mer, la dessinatrice Marine Le Breton nous embarque pour un voyage poétique au cœur des littoraux ultramarins",
-    "link": "https://outremers360.com/bassin-atlantique-appli/avec-son-nouvel-ouvrage-cartes-marines-outre-mer-la-dessinatrice-marine-le-breton-nous-embarque-pour-un-voyage-poetique-au-coeur-des-littoraux-ultramarins",
-    "description": "De Saint-Pierre-et-Miquelon aux îles du Pacifique, des côtes guyanaises aux lagons de l'océan Indien, Marine Le Breton nous embarque dans un voyage aussi artistique que géographique. Dans son nouvel ouvrage Cartes marines Outre-mer Poésie du littoral de la France...",
-    "published": "2026-11-29T08:16:48+00:00",
-    "first_seen": "2026-11-29T17:53:59.815683+00:00",
-    "uid": "d82d6d3ef63c64a5b0d904feb71615cb61ec793c624261884afa93aee2806366"
-  },
-  "04e5bbebe5f431e22d1dcc7c29d402a41d31725186b8d8b630189c5cfe808c4b": {
-    "source": "ADEME_Urbanisme, territoires et sols",
-    "title": "Entrepôt fluvial au service d'une distribution durable via la Garonne (EDDGAR)",
-    "link": "https://librairie.ademe.fr/mobilite-et-transports/9715-entrepot-fluvial-au-service-d-une-distribution-durable-via-la-garonne-eddgar.html",
-    "description": "Dans le cadre de sa politique de décarbonation et de décongestion routière, la Métropole de Bordeaux explore plusieurs solutions alternatives au tout routier. C’est dans ce contexte que des réflexions et expérimentations concernant les flux logistiques ont récemment été initiées. La relance du fret fluvial et de ses différentes déclinaisons fait partie des propositions qui présentent un intérêt notable dans cette perspective. Le projet EDDGAR porté par Jonction (coordinateur), Bordeaux Métropole (territoire d’étude) et Fludis (expert technique), se donne pour objectifs de vérifier : - l’adaptabilité au territoire bordelais d’outils logistiques dédiés à une desserte urbaine associant des moyens polyvalents, multimodaux et décarbonés pour la distribution finale ; - les conditions techniques, environnementales, économiques et réglementaires de sa réplicabilité et transposabilité à d’autres territoires.",
-    "published": "2026-10-21T22:00:00+00:00",
-    "first_seen": "2026-11-29T07:30:57.778584+00:00",
-    "uid": "04e5bbebe5f431e22d1dcc7c29d402a41d31725186b8d8b630189c5cfe808c4b"
-  },
-  "4b656afeec1324a4bd77cbe694a8b851291f7499724d756d68dadc2d04ec1665": {
-    "source": "ADEME_Urbanisme, territoires et sols",
-    "title": "BâtiZoom : Baromètre de la transition écologique du bâtiment en 2025",
-    "link": "https://librairie.ademe.fr/batiment/9714-batizoom-barometre-de-la-transition-ecologique-du-batiment-en-2025.html",
-    "description": "Comment a évolué le secteur du bâtiment en 2025 au regard de la transition écologique ? C'est à cette question que répond ce baromètre. Les principaux enseignements sont les suivants : La baisse des émissions de Gaz à Effet de Serre se poursuit mais son rythme confirme le ralentissement observé en 2024 tandis que la consommation d'énergie se stabilise. En ce qui concerne l'activité économique, le secteur voit son chiffre d'affaires diminuer du fait de la baisse de la construction neuve et de l'activité de rénovation qui est plus stable mais ne parvient pas à compenser. Le contexte économique plus général s'est stabilisé en 2025 avec une baisse des prix de l'électricité notamment pour les ménages mais la poursuite de la hausse des prix du gaz. Parmi les leviers, les rénovations d'ampleur aidées du secteur résidentiel privé continuent d'augmenter mais l'activité globale de rénovation diminue légèrement. L'effort de décarbonation se poursuit mais à un rythme encore insuffisant pour atteindre les objectifs climatiques. Dans le neuf, de nouveaux seuils s'appliquent depuis le 1er janvier 2025 pour les bâtiments soumis à la RE2020 conformément au calendrier de cette réglementation.",
-    "published": "2026-10-20T22:00:00+00:00",
-    "first_seen": "2026-11-29T07:30:57.778584+00:00",
-    "uid": "4b656afeec1324a4bd77cbe694a8b851291f7499724d756d68dadc2d04ec1665"
-  },
-  "1f8bc7c6e1405c0bd73e20432f9f701cca993dcd0742982c02eebaa54db4b44e": {
-    "source": "C2L Solutions - Restauration collective",
-    "title": "EGALIM 2026 en restauration collective : ce qui change pour les acheteurs publics",
-    "link": "https://c2lsolutions.fr/egalim-2026-restauration-collective/",
-    "description": "EGALIM 2026 en restauration collective : ce qui change pour les acheteurs publics Depuis le 20 août 2026, EGALIM 2026 en restauration collective modifie plusieurs règles que les acheteurs publics et les gestionnaires doivent intégrer dans leurs pratiques. La loi n° 2026-796 du 18 août 2026 a fait évoluer",
-    "published": "2026-09-19T07:41:01+00:00",
-    "first_seen": "2026-11-28T23:42:21.124712+00:00",
-    "uid": "1f8bc7c6e1405c0bd73e20432f9f701cca993dcd0742982c02eebaa54db4b44e"
-  },
-  "c43a940bee7f7b3c9594b1cc0ac21acd7fb9dcfcbbffcb6e903ac6947f69170d": {
-    "source": "ADEME_Société et politiques publiques",
-    "title": "Entrepôt fluvial au service d'une distribution durable via la Garonne (EDDGAR)",
-    "link": "https://librairie.ademe.fr/mobilite-et-transports/9715-entrepot-fluvial-au-service-d-une-distribution-durable-via-la-garonne-eddgar.html",
-    "description": "Dans le cadre de sa politique de décarbonation et de décongestion routière, la Métropole de Bordeaux explore plusieurs solutions alternatives au tout routier. C’est dans ce contexte que des réflexions et expérimentations concernant les flux logistiques ont récemment été initiées. La relance du fret fluvial et de ses différentes déclinaisons fait partie des propositions qui présentent un intérêt notable dans cette perspective. Le projet EDDGAR porté par Jonction (coordinateur), Bordeaux Métropole (territoire d’étude) et Fludis (expert technique), se donne pour objectifs de vérifier : - l’adaptabilité au territoire bordelais d’outils logistiques dédiés à une desserte urbaine associant des moyens polyvalents, multimodaux et décarbonés pour la distribution finale ; - les conditions techniques, environnementales, économiques et réglementaires de sa réplicabilité et transposabilité à d’autres territoires.",
-    "published": "2026-10-21T22:00:00+00:00",
-    "first_seen": "2026-11-28T23:42:09.670003+00:00",
-    "uid": "c43a940bee7f7b3c9594b1cc0ac21acd7fb9dcfcbbffcb6e903ac6947f69170d"
-  },
-  "805017dc4e66a63523a648af4fa88edcf226f77091a9b815631d4d226fe36ed3": {
-    "source": "ADEME_Energie",
-    "title": "BâtiZoom : Baromètre de la transition écologique du bâtiment en 2025",
-    "link": "https://librairie.ademe.fr/batiment/9714-batizoom-barometre-de-la-transition-ecologique-du-batiment-en-2025.html",
-    "description": "Comment a évolué le secteur du bâtiment en 2025 au regard de la transition écologique ? C'est à cette question que répond ce baromètre. Les principaux enseignements sont les suivants : La baisse des émissions de Gaz à Effet de Serre se poursuit mais son rythme confirme le ralentissement observé en 2024 tandis que la consommation d'énergie se stabilise. En ce qui concerne l'activité économique, le secteur voit son chiffre d'affaires diminuer du fait de la baisse de la construction neuve et de l'activité de rénovation qui est plus stable mais ne parvient pas à compenser. Le contexte économique plus général s'est stabilisé en 2025 avec une baisse des prix de l'électricité notamment pour les ménages mais la poursuite de la hausse des prix du gaz. Parmi les leviers, les rénovations d'ampleur aidées du secteur résidentiel privé continuent d'augmenter mais l'activité globale de rénovation diminue légèrement. L'effort de décarbonation se poursuit mais à un rythme encore insuffisant pour atteindre les objectifs climatiques. Dans le neuf, de nouveaux seuils s'appliquent depuis le 1er janvier 2025 pour les bâtiments soumis à la RE2020 conformément au calendrier de cette réglementation.",
-    "published": "2026-10-20T22:00:00+00:00",
-    "first_seen": "2026-11-28T23:42:08.797394+00:00",
-    "uid": "805017dc4e66a63523a648af4fa88edcf226f77091a9b815631d4d226fe36ed3"
-  },
-  "7cb49640eda354946a5a2a0f5c617234148663314ef2571f584c54188634988d": {
-    "source": "ADN Tourisme",
-    "title": "Les visages d’ADN Tourisme : Judith Dumons",
-    "link": "https://www.adn-tourisme.fr/les-visages-adn-tourisme-judith-dumons/",
-    "description": "Nous vous proposons de rencontrer ceux qui font les visages d’ADN Tourisme. Aujourd’hui, rencontre avec Judith Dumons, Directrice de l’Office de tourisme Auvergne VolcanSancy.",
-    "published": "2026-10-22T08:31:05+00:00",
-    "first_seen": "2026-11-28T17:35:01.889317+00:00",
-    "uid": "7cb49640eda354946a5a2a0f5c617234148663314ef2571f584c54188634988d",
-    "description_checked": true
-  },
-  "a2c3c4fcd53867a2bf91803c390a8bfdb10095e19a2c0537c8da01a2a4073ebe": {
-    "source": "ANAP - Actualités",
-    "title": "Canicule : les réflexes à adopter",
-    "link": "https://www.anap.fr/s/article/canicule-les-reflexes-a-adopter",
-    "description": "La canicule s'abat de nouveau sur la France : quels réflexes adopter au sein de vos établissements sanitaires et médico-sociaux ? L’Anap récapitule des mesures concrètes pour protéger les personnes prises en charge, vos équipes et votre établissement à court et long termes.",
-    "published": "2026-11-10T11:23:27+00:00",
-    "first_seen": "2026-11-28T17:34:48.443462+00:00",
-    "uid": "a2c3c4fcd53867a2bf91803c390a8bfdb10095e19a2c0537c8da01a2a4073ebe",
-    "description_checked": true,
-    "title_checked": true,
-    "title_enriched": true
   }
 }
