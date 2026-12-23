@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-23T01:27:30.378140+00:00",
+  "generated_at": "2026-12-23T10:08:33.400192+00:00",
   "sites_total": 17,
-  "sites_ok": 11,
-  "sites_error": 6,
-  "sites_warning": 0,
-  "new_items": 4,
-  "merged_items": 537,
+  "sites_ok": 15,
+  "sites_error": 2,
+  "sites_warning": 1,
+  "new_items": 48,
+  "merged_items": 540,
   "themes": [
     "ANTIGUA",
     "Club RCB",
@@ -93,11 +93,10 @@
       "url": "https://ofb.gouv.fr/actualites",
       "feed_categories": [],
       "render": false,
-      "status": "error",
-      "method": "historique conservé",
+      "status": "ok",
+      "method": "flux officiel",
       "items": 42,
       "feed": "office-fran-ais-de-la-biodiversit.xml",
-      "error": "403 Client Error: Forbidden for url: https://ofb.gouv.fr/actualites",
       "source_feed": "https://ofb.gouv.fr/rss.xml",
       "warnings": []
     },
@@ -124,7 +123,7 @@
       "render": false,
       "status": "ok",
       "method": "flux officiel",
-      "items": 21,
+      "items": 22,
       "feed": "enfance-jeunesse-veille-juridique.xml",
       "source_feed": "https://www.enfancejeunesseinfos.fr/tag/veille-juridique/feed/",
       "warnings": []
@@ -140,7 +139,7 @@
       "method": "historique conservé",
       "items": 22,
       "feed": "localtis-jeunesse-education-formation.xml",
-      "error": "403 Client Error: Forbidden for url: https://www.banquedesterritoires.fr/thematiques/jeunesse-education-et-formation",
+      "error": "404 Client Error: Not Found for url: https://www.banquedesterritoires.fr/thematiques/jeunesse-education-et-formation",
       "source_feed": "https://www.banquedesterritoires.fr/flux/jeunesse-education-et-formation/localtis.xml",
       "warnings": []
     },
@@ -151,12 +150,11 @@
       "url": "https://www.lesprosdelapetiteenfance.fr/actualites/",
       "feed_categories": [],
       "render": false,
-      "status": "error",
-      "method": "historique conservé",
-      "items": 20,
+      "status": "ok",
+      "method": "flux détecté",
+      "items": 19,
       "feed": "pros-petite-enfance.xml",
-      "error": "503 Server Error: Service Temporarily Unavailable for url: https://www.lesprosdelapetiteenfance.fr/actualites/",
-      "source_feed": "",
+      "source_feed": "https://www.lesprosdelapetiteenfance.fr/actualites/feed/",
       "warnings": []
     },
     {
@@ -168,13 +166,14 @@
         "La restauration collective"
       ],
       "render": false,
-      "status": "error",
-      "method": "historique conservé",
+      "status": "ok",
+      "method": "flux officiel",
       "items": 5,
       "feed": "c2l-restauration-collective.xml",
-      "error": "403 Client Error: Forbidden for url: https://www.c2lsolutions.fr/category/la-restauration-collective-actualites/",
       "source_feed": "https://c2lsolutions.fr/feed/?post_type=post",
-      "warnings": []
+      "warnings": [
+        "rien de neuf depuis 69 jours (seuil : 60)"
+      ]
     },
     {
       "site": "SNRC",
@@ -225,11 +224,10 @@
       "url": "https://igas.gouv.fr/actualites",
       "feed_categories": [],
       "render": false,
-      "status": "error",
-      "method": "historique conservé",
-      "items": 39,
+      "status": "ok",
+      "method": "flux officiel",
+      "items": 41,
       "feed": "igas.xml",
-      "error": "HTTPSConnectionPool(host='igas.gouv.fr', port=443): Max retries exceeded with url: /actualites (Caused by ConnectTimeoutError(<HTTPSConnection(host='igas.gouv.fr', port=443) at 0x7f589508e2d0>, 'Connection to igas.gouv.fr timed out. (connect timeout=30)'))",
       "source_feed": "https://igas.gouv.fr/rss.xml",
       "warnings": []
     },
@@ -244,7 +242,7 @@
       "method": "historique conservé",
       "items": 20,
       "feed": "localtis-publics-fragiles.xml",
-      "error": "403 Client Error: Forbidden for url: https://www.banquedesterritoires.fr/thematiques/publics-fragiles",
+      "error": "404 Client Error: Not Found for url: https://www.banquedesterritoires.fr/thematiques/publics-fragiles",
       "source_feed": "https://www.banquedesterritoires.fr/flux/publics-fragiles/localtis.xml",
       "warnings": []
     },
