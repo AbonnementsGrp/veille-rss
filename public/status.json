@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-24T01:30:23.226747+00:00",
+  "generated_at": "2026-12-24T10:27:11.678880+00:00",
   "sites_total": 17,
   "sites_ok": 15,
   "sites_error": 2,
   "sites_warning": 1,
-  "new_items": 5,
-  "merged_items": 529,
+  "new_items": 10,
+  "merged_items": 530,
   "themes": [
     "ANTIGUA",
     "Club RCB",
@@ -152,7 +152,7 @@
       "render": false,
       "status": "ok",
       "method": "flux détecté",
-      "items": 17,
+      "items": 18,
       "feed": "pros-petite-enfance.xml",
       "source_feed": "https://www.lesprosdelapetiteenfance.fr/actualites/feed/",
       "warnings": []
