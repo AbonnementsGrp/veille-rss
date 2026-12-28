@@ -1,4 +1,22 @@
 {
+  "dcc7ef55822975fd8b5c281f3f3f58b7c4d08a085bb480a07e5e2ab629c3a6cf": {
+    "source": "Outre-Mer 360°",
+    "title": "Cuba: Emmanuel Macron déplore une action «en violation du droit international»",
+    "link": "https://outremers360.com/bassin-atlantique-appli/cuba-emmanuel-macron-deplore-une-action-en-violation-du-droit-international",
+    "description": "Emmanuel Macron a déploré lundi les frappes américaines contre Cuba, une «action militaire (...) menée en violation du droit international», ajoutant souhaiter «que les Etats-Unis fassent preuve de retenue», une réaction jugée trop tiède par plusieurs candidats à la...",
+    "published": "2026-12-28T14:29:20+00:00",
+    "first_seen": "2026-12-28T22:30:33.663615+00:00",
+    "uid": "dcc7ef55822975fd8b5c281f3f3f58b7c4d08a085bb480a07e5e2ab629c3a6cf"
+  },
+  "4aacf7b11a60f1965885a5644cc0c7ebedf0ec149e42382d926f5b918e581d24": {
+    "source": "Outre-Mer 360°",
+    "title": "Nouvelle-Calédonie : Le gouvernement calédonien lance sa campagne pour le premier sommet Choose New Caledonia, organisé en mars 2027",
+    "link": "https://outremers360.com/bassin-pacifique-appli/nouvelle-caledonie-le-gouvernement-caledonien-lance-sa-campagne-pour-le-premier-sommet-choose-new-caledonia-organise-en-mars-2027",
+    "description": "Du mardi 16 au jeudi 18 mars 2027 aura lieu à Nouméa la première édition du sommet Choose New Caledonia. Organisé à l'initiative du gouvernement de la Nouvelle-Calédonie, l'événement doit réunir investisseurs, entrepreneurs, dirigeants d'entreprise et acteurs...",
+    "published": "2026-12-28T11:37:08+00:00",
+    "first_seen": "2026-12-28T22:30:33.663615+00:00",
+    "uid": "4aacf7b11a60f1965885a5644cc0c7ebedf0ec149e42382d926f5b918e581d24"
+  },
   "53522e90ac83a2e1ea399634213f259f9254534c8c000b21cdd74b1a60988576": {
     "source": "Outre-Mer 360°",
     "title": "La Réunion : Le Territoire de l\"Ouest avec son opération \"Mail de l'Ocean\" du Port devient le second label « ÉcoQuartier livré » du territoire",
@@ -9683,30 +9701,6 @@
     "published": "2026-12-02T16:35:47+00:00",
     "first_seen": "2026-12-03T02:22:43.914608+00:00",
     "uid": "aa9a4c8e3cfe84a1c65e92958448639122049a64784080addf17c48a3d7bdbf5",
-    "description_checked": true,
-    "title_checked": true,
-    "title_enriched": true
-  },
-  "1ef9ef5c01df2a4a87555316ec63431402d6bc69c4c8233038caba5d75d8312f": {
-    "source": "ANAP - Actualités",
-    "title": "Nouvelle gouvernance et comptabilité analytique par pôles",
-    "link": "https://www.anap.fr/s/article/pilotage-publication-2515",
-    "description": "L'Anap a construit avec les Agences Régionales de Santé, les Conseils Départementaux, les organismes gestionnaires et les établissements et services médico-sociaux, un kit méthodologique d'appui à la mise en œuvre opérationnelle de la contractualisation.",
-    "published": "2026-12-02T16:06:02+00:00",
-    "first_seen": "2026-12-03T02:22:43.914608+00:00",
-    "uid": "1ef9ef5c01df2a4a87555316ec63431402d6bc69c4c8233038caba5d75d8312f",
-    "description_checked": true,
-    "title_checked": true,
-    "title_enriched": true
-  },
-  "09a0bbcafba7762cbe42ffcfdbb8e784ac279bf0252d906aae62c31e35351743": {
-    "source": "ANAP - Actualités",
-    "title": "Modéliser le coût de prise en charge des escarres",
-    "link": "https://www.anap.fr/s/article/gestion-des-lits-publication-2512",
-    "description": "L'objectif de cet outil est de simuler le coût global de la prise en charge journalière des escarres. Ce travail collaboratif avec 8 services pilotes a permis : D'identifier les différents postes de coûts afférents aux trois types de soins relatifs aux escarres ....",
-    "published": "2026-12-02T16:05:23+00:00",
-    "first_seen": "2026-12-03T02:22:43.914608+00:00",
-    "uid": "09a0bbcafba7762cbe42ffcfdbb8e784ac279bf0252d906aae62c31e35351743",
     "description_checked": true,
     "title_checked": true,
     "title_enriched": true
