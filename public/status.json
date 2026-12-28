@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-27T13:22:22.344560+00:00",
+  "generated_at": "2026-12-28T11:36:35.635035+00:00",
   "sites_total": 17,
-  "sites_ok": 15,
-  "sites_error": 2,
-  "sites_warning": 1,
-  "new_items": 6,
+  "sites_ok": 14,
+  "sites_error": 3,
+  "sites_warning": 0,
+  "new_items": 7,
   "merged_items": 530,
   "themes": [
     "ANTIGUA",
@@ -166,14 +166,13 @@
         "La restauration collective"
       ],
       "render": false,
-      "status": "ok",
-      "method": "flux officiel",
+      "status": "error",
+      "method": "historique conservé",
       "items": 5,
       "feed": "c2l-restauration-collective.xml",
+      "error": "403 Client Error: Forbidden for url: https://www.c2lsolutions.fr/category/la-restauration-collective-actualites/",
       "source_feed": "https://c2lsolutions.fr/feed/?post_type=post",
-      "warnings": [
-        "rien de neuf depuis 73 jours (seuil : 60)"
-      ]
+      "warnings": []
     },
     {
       "site": "SNRC",
