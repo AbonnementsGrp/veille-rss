@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-29T07:12:39.109677+00:00",
+  "generated_at": "2026-12-29T17:19:37.085243+00:00",
   "sites_total": 17,
   "sites_ok": 15,
   "sites_error": 2,
   "sites_warning": 1,
-  "new_items": 1,
-  "merged_items": 530,
+  "new_items": 7,
+  "merged_items": 529,
   "themes": [
     "ANTIGUA",
     "Club RCB",
@@ -25,7 +25,7 @@
       "render": false,
       "status": "ok",
       "method": "flux officiel",
-      "items": 59,
+      "items": 58,
       "feed": "outre-mer-360.xml",
       "source_feed": "https://api.outremers360.com/rss/fil-info.xml",
       "warnings": []
@@ -139,7 +139,7 @@
       "method": "historique conservé",
       "items": 17,
       "feed": "localtis-jeunesse-education-formation.xml",
-      "error": "404 Client Error: Not Found for url: https://www.banquedesterritoires.fr/thematiques/jeunesse-education-et-formation",
+      "error": "HTTPSConnectionPool(host='www.banquedesterritoires.fr', port=443): Read timed out. (read timeout=30)",
       "source_feed": "https://www.banquedesterritoires.fr/flux/jeunesse-education-et-formation/localtis.xml",
       "warnings": []
     },
@@ -172,7 +172,7 @@
       "feed": "c2l-restauration-collective.xml",
       "source_feed": "https://c2lsolutions.fr/feed/?post_type=post",
       "warnings": [
-        "rien de neuf depuis 75 jours (seuil : 60)"
+        "rien de neuf depuis 76 jours (seuil : 60)"
       ]
     },
     {
@@ -242,7 +242,7 @@
       "method": "historique conservé",
       "items": 20,
       "feed": "localtis-publics-fragiles.xml",
-      "error": "404 Client Error: Not Found for url: https://www.banquedesterritoires.fr/thematiques/publics-fragiles",
+      "error": "HTTPSConnectionPool(host='www.banquedesterritoires.fr', port=443): Read timed out. (read timeout=30)",
       "source_feed": "https://www.banquedesterritoires.fr/flux/publics-fragiles/localtis.xml",
       "warnings": []
     },
