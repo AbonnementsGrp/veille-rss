@@ -1,4 +1,16 @@
 {
+  "95d3b18642b1051e335249d9db4cad7a3812118a195818d0aa5c0ae091febf44": {
+    "source": "ANAP - Actualités",
+    "title": "Webinaire RH \"Un SIRH pour optimiser, simplifier et digitaliser vos processus\"",
+    "link": "https://www.anap.fr/s/article/webinaire-rh-sirh-optimiser-simplifier-digitaliser-processus",
+    "description": "Dématérialiser la gestion des RH, c’est possible ! Mettre en place un SIRH, c’est conduire un projet d’informatisation de la fonction ressources humaines pour être plus efficace et sécurisé, gagner du temps et faciliter l’accès aux informations. Pour tout savoir et vous inspirer de cas concrets, RDV le 3 Mars 2025.",
+    "published": "2026-12-28T14:16:34+00:00",
+    "first_seen": "2026-12-29T07:12:25.336680+00:00",
+    "uid": "95d3b18642b1051e335249d9db4cad7a3812118a195818d0aa5c0ae091febf44",
+    "description_checked": true,
+    "title_checked": true,
+    "title_enriched": true
+  },
   "dcc7ef55822975fd8b5c281f3f3f58b7c4d08a085bb480a07e5e2ab629c3a6cf": {
     "source": "Outre-Mer 360°",
     "title": "Cuba: Emmanuel Macron déplore une action «en violation du droit international»",
@@ -677,7 +689,7 @@
     "title": "Cartographie interactive des zones d'intervention en psychiatrie de secteur",
     "link": "https://www.anap.fr/s/article/cartographie-interactive-zones-intervention-psychiatrie",
     "description": "Avec la plateforme Data de l’Anap, découvrez la cartographie nationale des zones d'intervention des établissements de santé assurant la mission de psychiatrie de secteur, pour la psychiatrie adulte et la psychiatrie de l'enfant et de l'adolescent.",
-    "published": "2026-12-23T09:32:01+00:00",
+    "published": "2026-12-28T09:11:14+00:00",
     "first_seen": "2026-12-23T10:06:45.082279+00:00",
     "uid": "caa237b89ab1c4c7ecaea6cd96c71f9d1e9de52acbe6ce8e77f0d9b612a2086a",
     "description_checked": true,
@@ -9689,18 +9701,6 @@
     "published": "2026-12-02T16:36:48+00:00",
     "first_seen": "2026-12-03T02:22:43.914608+00:00",
     "uid": "a1a816609095a88fa02c8b9b4ac3057420363594bf5f8e1b216f5899331f58d1",
-    "description_checked": true,
-    "title_checked": true,
-    "title_enriched": true
-  },
-  "aa9a4c8e3cfe84a1c65e92958448639122049a64784080addf17c48a3d7bdbf5": {
-    "source": "ANAP - Actualités",
-    "title": "Outil d'analyse Urgences",
-    "link": "https://www.anap.fr/s/article/urgences-publication-2635",
-    "description": "Outil excel permettant une analyse de l'organisation d'un service d'urgence à partir du recueil d'indicateurs de delais de passage et de ressources- Version 2016",
-    "published": "2026-12-02T16:35:47+00:00",
-    "first_seen": "2026-12-03T02:22:43.914608+00:00",
-    "uid": "aa9a4c8e3cfe84a1c65e92958448639122049a64784080addf17c48a3d7bdbf5",
     "description_checked": true,
     "title_checked": true,
     "title_enriched": true

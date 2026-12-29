@@ -8,7 +8,21 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>fr</language>
-    <lastBuildDate>Wed, 23 Dec 2026 09:47:42 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 14:16:34 +0000</lastBuildDate>
+    <item>
+      <title>Webinaire RH "Un SIRH pour optimiser, simplifier et digitaliser vos processus"</title>
+      <link>https://www.anap.fr/s/article/webinaire-rh-sirh-optimiser-simplifier-digitaliser-processus</link>
+      <description>Dématérialiser la gestion des RH, c’est possible ! Mettre en place un SIRH, c’est conduire un projet d’informatisation de la fonction ressources humaines pour être plus efficace et sécurisé, gagner du temps et faciliter l’accès aux informations. Pour tout savoir et vous inspirer de cas concrets, RDV le 3 Mars 2025.</description>
+      <guid isPermaLink="false">95d3b18642b1051e335249d9db4cad7a3812118a195818d0aa5c0ae091febf44</guid>
+      <pubDate>Mon, 28 Dec 2026 14:16:34 +0000</pubDate>
+    </item>
+    <item>
+      <title>Cartographie interactive des zones d'intervention en psychiatrie de secteur</title>
+      <link>https://www.anap.fr/s/article/cartographie-interactive-zones-intervention-psychiatrie</link>
+      <description>Avec la plateforme Data de l’Anap, découvrez la cartographie nationale des zones d'intervention des établissements de santé assurant la mission de psychiatrie de secteur, pour la psychiatrie adulte et la psychiatrie de l'enfant et de l'adolescent.</description>
+      <guid isPermaLink="false">caa237b89ab1c4c7ecaea6cd96c71f9d1e9de52acbe6ce8e77f0d9b612a2086a</guid>
+      <pubDate>Mon, 28 Dec 2026 09:11:14 +0000</pubDate>
+    </item>
     <item>
       <title>Don d’organes et de tissus : Faire réseau pour renforcer la chaîne du soin</title>
       <link>https://www.anap.fr/s/article/don-d-organes-et-de-tissus-faire-reseau-pour-renforcer-la-chaine-du-soin</link>
@@ -22,13 +36,6 @@
       <description>Le manuel de certification HAS des établissements sanitaires intègre de nombreux critères et éléments liés au développement durable. Préparez-vous à ces critères grâce aux outils de l’Anap !</description>
       <guid isPermaLink="false">0e9af53db0a8e266f0e92c16546f7be55ed02ce91d48896b7dfdf285327ac223</guid>
       <pubDate>Wed, 23 Dec 2026 09:46:03 +0000</pubDate>
-    </item>
-    <item>
-      <title>Cartographie interactive des zones d'intervention en psychiatrie de secteur</title>
-      <link>https://www.anap.fr/s/article/cartographie-interactive-zones-intervention-psychiatrie</link>
-      <description>Avec la plateforme Data de l’Anap, découvrez la cartographie nationale des zones d'intervention des établissements de santé assurant la mission de psychiatrie de secteur, pour la psychiatrie adulte et la psychiatrie de l'enfant et de l'adolescent.</description>
-      <guid isPermaLink="false">caa237b89ab1c4c7ecaea6cd96c71f9d1e9de52acbe6ce8e77f0d9b612a2086a</guid>
-      <pubDate>Wed, 23 Dec 2026 09:32:01 +0000</pubDate>
     </item>
     <item>
       <title>Matrice des risques d'un projet immobilier</title>
@@ -421,13 +428,6 @@
       <description>Le numérique représente 4,4 % de l’empreinte carbone de la France. Dans un CHU moyen, l’informatique interne pèse à elle seule 5 % du bilan carbone. Ce guide propose des actions simples, souvent peu coûteuses, pour réduire cet impact, de l’achat des équipements jusqu’à leur fin de vie.</description>
       <guid isPermaLink="false">0fb0511f22e13feb6644cff9db679e54ed6eea6a7dbd8a9f540bc7766b011b64</guid>
       <pubDate>Mon, 21 Dec 2026 13:12:12 +0000</pubDate>
-    </item>
-    <item>
-      <title>Webinaire : Activité et territoires d'intervention HAD : maîtrisez les outils nationaux</title>
-      <link>https://www.anap.fr/s/article/webinaire-activite-et-territoires-d-intervention</link>
-      <description>Analyse des données, compréhension des territoires et perspectives de développement : un webinaire pour mieux piloter l'activité de votre structure d'HAD.</description>
-      <guid isPermaLink="false">ba7f705485775bee4fd4da5e7059eb5c3f1618dc2e09970ae77f8c1c4785e13a</guid>
-      <pubDate>Mon, 21 Dec 2026 08:34:49 +0000</pubDate>
     </item>
   </channel>
 </rss>
