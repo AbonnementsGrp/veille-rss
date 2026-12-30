@@ -1,4 +1,185 @@
 {
+  "85c17d2c64f6ff7cb4d7ea2616229eacb689f2e9b4eda6fd7f35d7f8766ec8b0": {
+    "source": "CNSA - Actualités",
+    "title": "Cartes invalidité, priorité et stationnement : les anciennes cartes restent tolérées au-delà du 1er janvier 2027",
+    "link": "https://www.cnsa.fr/actualites/cartes-invalidite-priorite-et-stationnement-les-anciennes-cartes-restent-tolerees-au",
+    "description": "Depuis 2017, la carte mobilité inclusion (CMI) remplace progressivement les anciennes cartes papier d’invalidité, de priorité et de stationnement, dont la validité devait prendre fin le 31 décembre 2026. Pour éviter toute rupture de droits, le Gouvernement a annoncé qu'elles continueraient d’être reconnues après le 1er janvier 2027.",
+    "published": "2026-12-30T11:01:48+00:00",
+    "first_seen": "2026-12-30T17:02:16.872540+00:00",
+    "uid": "85c17d2c64f6ff7cb4d7ea2616229eacb689f2e9b4eda6fd7f35d7f8766ec8b0"
+  },
+  "5662228ecf627250fe8cec0079d138bb53ba43e60773dd67c103f7c1db8506f6": {
+    "source": "Les Pros de la Petite Enfance",
+    "title": "Diversification alimentaire : allergènes, textures, quantités… le point de l’Assurance Maladie",
+    "link": "https://www.lesprosdelapetiteenfance.fr/diversification-alimentaire-allergenes-textures-quantites-le-point-de-lassurance-maladie/",
+    "description": "l'Assurance Maladie a actualisé ses recommandations sur la diversification alimentaire. On fait le point",
+    "published": "2026-12-30T11:05:55+00:00",
+    "first_seen": "2026-12-30T17:01:56.649931+00:00",
+    "uid": "5662228ecf627250fe8cec0079d138bb53ba43e60773dd67c103f7c1db8506f6",
+    "description_checked": true
+  },
+  "b986fd14867da61624f6d52abe64d06b43e96ed11d1ee17d876c2575e5f114f2": {
+    "source": "Enfance & Jeunesse Infos - Veille juridique",
+    "title": "Enfants protégés : le « parcours de soins coordonné » attendu dans tous les départements dès 2027",
+    "link": "https://www.enfancejeunesseinfos.fr/enfants-proteges-le-parcours-de-soins-coordonne-attendu-dans-tous-les-departements-des-2027/",
+    "description": "Dès 2027, chaque territoire devra disposer d'une structure chargée d'organiser le suivi médical des jeunes de l'ASE, un an plus tôt que prévu. L'agence régionale de santé (ARS), qui sélectionne ces opérateurs, devra relancer un appel à candidatures si aucun n'est retenu.",
+    "published": "2026-11-30T17:05:26+00:00",
+    "first_seen": "2026-12-30T17:01:50.526066+00:00",
+    "uid": "b986fd14867da61624f6d52abe64d06b43e96ed11d1ee17d876c2575e5f114f2"
+  },
+  "55f4b2444d9b5e88d357d4d607c50034dc91165efbfe350c97fa0abeddcbc000": {
+    "source": "Observatoire de la culture",
+    "title": "Free parties : la pénalisation d’un mouvement culturel",
+    "link": "https://www.observatoire-culture.net/free-parties-penalisation-mouvement-culturel/",
+    "description": "Malgré la reconnaissance officielle des musiques électroniques comme pratique culturelle, les free parties font l’objet d’un cadre législatif strict et répressif. La loi RIPOST adoptée en 2026 alourdit notamment les sanctions contre les organisateur·ice·s et les participant·e·s. Une pénalisation qui fragilise tout un mouvement culturel porteur d’un modèle d’autogestion, de transmission et d’émancipation, situé hors des normes marchandes et institutionnelles.",
+    "published": "2026-12-03T09:21:34+00:00",
+    "first_seen": "2026-12-30T17:01:50.286447+00:00",
+    "uid": "55f4b2444d9b5e88d357d4d607c50034dc91165efbfe350c97fa0abeddcbc000"
+  },
+  "25e60850d11b24d0acb3f9a4fd9836eb3f4cf1c9a0942fb2c456e5970cb929a0": {
+    "source": "ADEME_Société et politiques publiques",
+    "title": "Datacenters IT & IA Anticiper l'impact à horizon 2035",
+    "link": "https://librairie.ademe.fr/energies/9739-datacenters-it-ia-anticiper-l-impact-a-horizon-2035.html",
+    "description": "Cartographier et anticiper projets de data centers IA à horizon 2035 :et évaluer les besoins techniques associés (foncier, puissance électrique, refroidissement avancé. Analyser les besoins de renouvellement des infrastructures existantes (refroidissement, ASI, groupes électrogènes) pour gagner en performance et en résilience. Actualiser les économies d’énergie mobilisables à l’échelle nationale et identifier les nouvelles solutions technologiques au service de l’efficience. Étudier la consommation réelle des serveurs, en particulier IA, et proposer des indicateurs pertinents pour mesurer l’efficacité énergétique de la partie IT.",
+    "published": "2026-11-01T23:00:00+00:00",
+    "first_seen": "2026-12-30T17:01:45.934176+00:00",
+    "uid": "25e60850d11b24d0acb3f9a4fd9836eb3f4cf1c9a0942fb2c456e5970cb929a0"
+  },
+  "c594f5e4504ddaae2bd99dccaf19647e29be6a421c11b9284bb5b07a3fbadc9d": {
+    "source": "ADEME_Société et politiques publiques",
+    "title": "Sobriété : Comprendre et Agir",
+    "link": "https://librairie.ademe.fr/societe-et-politiques-publiques/9730-sobriete-comprendre-et-agir.html",
+    "description": "Infographie sur la sobriété dans les territoires qui répond aux 3 questions suivantes : Que constate t-on ? Pourquoi agir ? Comment agir ?",
+    "published": "2026-10-28T23:00:00+00:00",
+    "first_seen": "2026-12-30T17:01:45.934176+00:00",
+    "uid": "c594f5e4504ddaae2bd99dccaf19647e29be6a421c11b9284bb5b07a3fbadc9d"
+  },
+  "2482ab3fcaa38efca7a6f2fdd23d745ee9c0b46a60878572bbef4eca4b5b2e3e": {
+    "source": "ADEME_Société et politiques publiques",
+    "title": "Engager et impliquer mes élus dans le programme Territoire Engagé Transition Ecologique",
+    "link": "https://librairie.ademe.fr/societe-et-politiques-publiques/9733-engager-et-impliquer-mes-elus-dans-le-programme-territoire-engage-transition-ecologique.html",
+    "description": "Infographie sur l'engagement des élus dans le programme TETE qui répond aux 3 questions suivantes : Que constate t-on ? Pourquoi agir ? Comment agir ?",
+    "published": "2026-10-28T23:00:00+00:00",
+    "first_seen": "2026-12-30T17:01:45.934176+00:00",
+    "uid": "2482ab3fcaa38efca7a6f2fdd23d745ee9c0b46a60878572bbef4eca4b5b2e3e"
+  },
+  "774c6bd9f369cc5621a8b5a2c053c985157f1013be5a26896373fcd032eb946d": {
+    "source": "ADEME_Energie",
+    "title": "Bois Énergie : Comment concilier la valorisation d'une ressource locale avec les enjeux climatiques et de la qualité de l'air ?",
+    "link": "https://librairie.ademe.fr/energies/9816-bois-energie-comment-concilier-la-valorisation-d-une-ressource-locale-avec-les-enjeux-climatiques-et-de-la-qualite-de-l-air-.html",
+    "description": "Le bois, première énergie renouvelable en France, allie avantages économiques (coût réduit, emplois locaux) et écologiques (réduction des énergies fossiles), mais son exploitation et sa combustion soulèvent des défis majeurs : préservation des forêts fragilisées par le climat et réduction des particules fines. Cette note synthétique, rédigée par l'ADEME et Atmo Auvergne-Rhône-Alpes, apporte un éclairage partagé sur les conditions nécessaires pour développer le bois énergie de manière cohérente avec les enjeux de gestion durable des forêts, de décarbonation et d'amélioration de la qualité de l'air. Elle révèle des solutions concrètes pour agir : accélérer le remplacement des appareils anciens, privilégier les chaufferies collectives équipées de filtres, et adopter des bonnes pratiques (bois sec, allumage par le haut), tout en optimisant la gestion forestière pour garantir une ressource durable. Une lecture essentielle pour les décideurs publics et les acteurs locaux, qui montre comment concilier transition énergétique, santé publique et souveraineté.",
+    "published": "2026-12-02T23:00:00+00:00",
+    "first_seen": "2026-12-30T17:01:45.024997+00:00",
+    "uid": "774c6bd9f369cc5621a8b5a2c053c985157f1013be5a26896373fcd032eb946d"
+  },
+  "7111e8c5a57f46ac907bd0c054faf7706fdede095513aa7ff84b7fa7917227e1": {
+    "source": "ADEME_Energie",
+    "title": "Datacenters IT & IA Anticiper l'impact à horizon 2035",
+    "link": "https://librairie.ademe.fr/energies/9739-datacenters-it-ia-anticiper-l-impact-a-horizon-2035.html",
+    "description": "Cartographier et anticiper projets de data centers IA à horizon 2035 :et évaluer les besoins techniques associés (foncier, puissance électrique, refroidissement avancé. Analyser les besoins de renouvellement des infrastructures existantes (refroidissement, ASI, groupes électrogènes) pour gagner en performance et en résilience. Actualiser les économies d’énergie mobilisables à l’échelle nationale et identifier les nouvelles solutions technologiques au service de l’efficience. Étudier la consommation réelle des serveurs, en particulier IA, et proposer des indicateurs pertinents pour mesurer l’efficacité énergétique de la partie IT.",
+    "published": "2026-11-01T23:00:00+00:00",
+    "first_seen": "2026-12-30T17:01:45.024997+00:00",
+    "uid": "7111e8c5a57f46ac907bd0c054faf7706fdede095513aa7ff84b7fa7917227e1"
+  },
+  "346a67b16249c43d88092bf0c0917d0748bdc7c4bb321cb983c89bf91e41c904": {
+    "source": "ADEME_Energie",
+    "title": "Géothermie : comprendre et agir",
+    "link": "https://librairie.ademe.fr/energies/9727-geothermie-comprendre-et-agir.html",
+    "description": "Infographie sur la géothermie qui répond aux 3 questions suivantes : Que constate t-on ? Pourquoi agir ? Comment agir ?",
+    "published": "2026-10-28T23:00:00+00:00",
+    "first_seen": "2026-12-30T17:01:45.024997+00:00",
+    "uid": "346a67b16249c43d88092bf0c0917d0748bdc7c4bb321cb983c89bf91e41c904"
+  },
+  "52ccc21a81179461cdcb49b5f05a3523a3274f6cfcb19bf3a4a167ea583b0ac2": {
+    "source": "ADEME_Changement climatique",
+    "title": "Acteurs du secteur des travaux publics : S'adapter pour faire face au changement climatique",
+    "link": "https://librairie.ademe.fr/changement-climatique/9728-acteurs-du-secteur-des-travaux-publics-s-adapter-pour-faire-face-au-changement-climatique.html",
+    "description": "Afin d’accompagner les acteurs des travaux publics dans la construction de leur stratégie d’adaptation aux impacts du changement climatique, la Fédération Nationale des Travaux Publics (FNTP) a développé un guide méthodologique dédié au secteur, avec l’accompagnement méthodologique de l’ADEME, ainsi que le soutien de la Direction générale des entreprises (DGE). Ce guide s’appuie également sur les contributions et retours d’expérience d’entreprises et d’acteurs de la filière, afin d’illustrer les enjeux et les solutions par des exemples issus du terrain. Le premier chapitre rappelle les enjeux clés liés à l’adaptation de la filière des travaux publics. Le second chapitre présente une méthode en 4 étapes pour déployer une démarche d’adaptation. Enfin, les troisième et quatrième chapitres mettent en avant les impacts du changement du climatique sur les entreprises des travaux publics ainsi que sur les infrastructures, et proposent des solutions d’adaptation qui peuvent être déployées.",
+    "published": "2026-10-28T23:00:00+00:00",
+    "first_seen": "2026-12-30T17:01:43.363130+00:00",
+    "uid": "52ccc21a81179461cdcb49b5f05a3523a3274f6cfcb19bf3a4a167ea583b0ac2"
+  },
+  "2fdd5d527f7336cd66be1541518df28a0ca23daeec084a733105025457970c7b": {
+    "source": "Outre-Mer 360°",
+    "title": "En Antarctique, l'Astrolabe s'approche du cercle polaire pour le ravitaillement de la station scientifique Dumont d'Urville pour le ravitaillement",
+    "link": "https://outremers360.com/bassin-atlantique-appli/en-antarctique-lastrolabe-sapproche-du-cercle-polaire-pour-le-ravitaillement-de-la-station-scientifique-dumont-durville-pour-le-ravitaillement",
+    "description": "Après six jours de navigation à travers des mers déchaînées, où les vagues ont atteint 12 mètres de creux, le brise-glace français L'Astrolabe s'approche enfin du cercle polaire antarctique et de la station scientifique Dumont d'Urville qu'il doit ravitailler.La pénombre...",
+    "published": "2026-12-30T13:34:08+00:00",
+    "first_seen": "2026-12-30T17:01:42.137056+00:00",
+    "uid": "2fdd5d527f7336cd66be1541518df28a0ca23daeec084a733105025457970c7b"
+  },
+  "ae2f733a1bdb58fb6d6c6670820be8133bebaad0fdce1fed082027e88f9a4a06": {
+    "source": "Outre-Mer 360°",
+    "title": "Présidence de la Région Guadeloupe : Marie-Luce Penchard officialise sa candidature",
+    "link": "https://outremers360.com/bassin-atlantique-appli/presidence-de-la-region-guadeloupe-marie-luce-penchard-officialise-sa-candidature",
+    "description": "Présidente par intérim depuis le lundi 21 décembre à la suite du départ d’Ary Chalus, Marie-Luce Penchard officialise ce 30 décembre sa candidature à la présidence de la Région Guadeloupe, dont l’élection se tiendra le 5 janvier. Au micro de notre partenaire RCI...",
+    "published": "2026-12-30T13:14:34+00:00",
+    "first_seen": "2026-12-30T17:01:42.137056+00:00",
+    "uid": "ae2f733a1bdb58fb6d6c6670820be8133bebaad0fdce1fed082027e88f9a4a06"
+  },
+  "f7c2c41bd4e2f319d0e01b68556c384fc84d211a570b80ccbb34e7c9651d5133": {
+    "source": "Outre-Mer 360°",
+    "title": "Les Terres australes et antarctiques françaises (TAAF) remportent un Grand Prix de l’art philatélique pour les collectivités territoriales d’outre-mer",
+    "link": "https://outremers360.com/bassin-indien-appli/les-terres-australes-et-antarctiques-francaises-taaf-remportent-un-grand-prix-de-lart-philatelique-pour-les-collectivites-territoriales-doutre-mer",
+    "description": "Les Terres australes et antarctiques françaises (TAAF) décrochent un « Oscar de la philatélie » selon le préfet administrateur supérieur Mikael Quimbert. À l'occasion de sa 75ème édition, le Grand Prix de l'art philatélique a été décerné au triptyque dessiné...",
+    "published": "2026-12-30T13:01:40+00:00",
+    "first_seen": "2026-12-30T17:01:42.137056+00:00",
+    "uid": "f7c2c41bd4e2f319d0e01b68556c384fc84d211a570b80ccbb34e7c9651d5133"
+  },
+  "11e093ad9d723a68cc08a6fcfb2e0701e221387894e677bbfbc410a18ee422bd": {
+    "source": "Outre-Mer 360°",
+    "title": "Voile - Régate Sydney-Hobart : les Calédoniens de BCI Origami aux portes d’une victoire historique",
+    "link": "https://outremers360.com/bassin-pacifique-appli/voile-regate-sydney-hobart-les-caledoniens-de-bci-origami-aux-portes-dune-victoire-historique",
+    "description": "Jamais un bateau calédonien, ni même français, n’a remporté la Sydney-Hobart au classement général depuis la création de cette prestigieuse course au large, en 1945. Arrivés en Tasmanie ce mercredi 30 décembre, les cinq marins de BCI Origami devancent de 10...",
+    "published": "2026-12-30T10:59:23+00:00",
+    "first_seen": "2026-12-30T17:01:42.137056+00:00",
+    "uid": "11e093ad9d723a68cc08a6fcfb2e0701e221387894e677bbfbc410a18ee422bd"
+  },
+  "61d10dea58b8a67011589ebe08a75a194452f5360645012bd0beafaf2ea6984c": {
+    "source": "Outre-Mer 360°",
+    "title": "Cinéma : L'acteur François Civil sur les traces de la Bounty et de ses propres racines en Polynésie",
+    "link": "https://outremers360.com/bassin-pacifique-appli/cinema-lacteur-francois-civil-sur-les-traces-de-la-bounty-et-de-ses-propres-racines-en-polynesie",
+    "description": "L’acteur de L’Amour ouf, Le Chant du loup ou encore Bac Nord tiendra le premier rôle du prochain film d’Alain Guiraudie, adapté de L’Île de Robert Merle. Un roman librement inspiré de l’histoire de la Bounty, mais qui s’intéresse à la vie des mutins, et des...",
+    "published": "2026-12-30T10:30:40+00:00",
+    "first_seen": "2026-12-30T17:01:42.137056+00:00",
+    "uid": "61d10dea58b8a67011589ebe08a75a194452f5360645012bd0beafaf2ea6984c"
+  },
+  "b74d5ffe6ded7976706b21bcf3bd29047f77f014e2786d747754e2d5c84201df": {
+    "source": "Outre-Mer 360°",
+    "title": "Mayotte : Deux ans après Chido, 20 000 noix de cocos polynésiennes réceptionnées à Coconi pour redonner vie aux plantations sinistrées",
+    "link": "https://outremers360.com/bassin-indien-appli/mayotte-deux-ans-apres-chido-20-000-noix-de-cocos-polynesiennes-receptionnees-a-coconi-pour-redonner-vie-aux-plantations-sinistrees",
+    "description": "Deux ans après le passage du cyclone Chido, les 20 000 noix de coco offertes par la Polynésie française sont enfin arrivées à Mayotte. Réceptionnées le 24 décembre à Coconi, elles permettront de reconstituer progressivement la cocoteraie mahoraise. Si cette première...",
+    "published": "2026-12-30T09:54:04+00:00",
+    "first_seen": "2026-12-30T17:01:42.137056+00:00",
+    "uid": "b74d5ffe6ded7976706b21bcf3bd29047f77f014e2786d747754e2d5c84201df"
+  },
+  "ac33bd571b26e0be3c23adc020531310b9bc917d93578ac751370b1f62e49bc8": {
+    "source": "Outre-Mer 360°",
+    "title": "Le Gouvernement de Nouvelle-Calédonie visé par une cyberattaque, des données personnelles piratées",
+    "link": "https://outremers360.com/bassin-pacifique-appli/le-gouvernement-de-nouvelle-caledonie-vise-par-une-cyberattaque-des-donnees-personnelles-piratee",
+    "description": "Des documents, incluant des données personnelles de Calédoniens, ont été consultés ou copiés lors d’une cyberattaque visant les outils numériques utilisés par les services du gouvernement entre le 24 et le 27 décembre. Les utilisateurs sont invités à modifier...",
+    "published": "2026-12-30T09:07:48+00:00",
+    "first_seen": "2026-12-30T17:01:42.137056+00:00",
+    "uid": "ac33bd571b26e0be3c23adc020531310b9bc917d93578ac751370b1f62e49bc8"
+  },
+  "c75e9c8ec4e3d4ef220b3ecec34fb025a4b5e39cf2632d2ef56220685a1ee494": {
+    "source": "Outre-Mer 360°",
+    "title": "La gendarmerie saisit 1,7 tonne de lambis, un coquillage protégé, en Martinique",
+    "link": "https://outremers360.com/bassin-atlantique-appli/la-gendarmerie-saisit-1-7-tonne-de-lambis-un-coquillage-protege-en-martinique",
+    "description": "La gendarmerie a annoncé mardi avoir découvert 1,7 tonne de lambis de contrebande à Sainte-Anne, en Martinique, après un contrôle de véhicules dans la nuit du 24 au 25 décembre.L’un des conducteurs a été interpellé, indique la gendarmerie dans un communiqué, le...",
+    "published": "2026-12-30T08:07:31+00:00",
+    "first_seen": "2026-12-30T17:01:42.137056+00:00",
+    "uid": "c75e9c8ec4e3d4ef220b3ecec34fb025a4b5e39cf2632d2ef56220685a1ee494"
+  },
+  "67856dd24aa8fdcade74d6e39bcdbcc78271ffb69b5cb12adf765eaa9e2c7154": {
+    "source": "Outre-Mer 360°",
+    "title": "Rétrospective 2026 : les événements qui ont marqué l’année en Outre-mer en 13 actus",
+    "link": "https://outremers360.com/bassin-atlantique-appli/retrospective-2026-les-evenements-qui-ont-marque-lannee-en-outre-mer-en-13-actus",
+    "description": "De la départementalisation à la mémoire de l'esclavage, des élections locales aux grands dossiers judiciaires et sanitaires, l'année 2026 aura été particulièrement dense pour les Outre-mer. Entre avancées législatives, combats mémoriels, recompositions politiques et...",
+    "published": "2026-12-29T18:35:13+00:00",
+    "first_seen": "2026-12-30T17:01:42.137056+00:00",
+    "uid": "67856dd24aa8fdcade74d6e39bcdbcc78271ffb69b5cb12adf765eaa9e2c7154"
+  },
   "b45cc141796ee50bfccc49617025fbad02898e32ad2be0035a48beda43f5c2bc": {
     "source": "ANAP - Actualités",
     "title": "10 points essentiels pour maîtriser les coûts de votre projet",
@@ -241,30 +422,39 @@
   },
   "25663aca82bbb6997312ac55e446fe29714128f3c9bd5032d23416ced1c3d80f": {
     "source": "ANAP - Actualités",
-    "title": "Numerique publication 2719",
+    "title": "Élaborer une fiche CPOM sur le numériquelaborer une fiche CPOM sur le numériquelaborer un cahier des charges pour une assistance à la rédaction de sa feuille de route SI",
     "link": "https://www.anap.fr/s/article/numerique-publication-2719",
-    "description": "",
+    "description": "Ce modèle permettra à une structure médico-sociale de rédiger facilement un cahier des charges pour recourir à une mission légère d'assistance à la rédaction de sa feuille de route SI (équivalent du schéma directeur SI simplifié).",
     "published": "2026-12-29T08:47:19+00:00",
     "first_seen": "2026-12-30T06:34:34.961865+00:00",
-    "uid": "25663aca82bbb6997312ac55e446fe29714128f3c9bd5032d23416ced1c3d80f"
+    "uid": "25663aca82bbb6997312ac55e446fe29714128f3c9bd5032d23416ced1c3d80f",
+    "description_checked": true,
+    "title_checked": true,
+    "title_enriched": true
   },
   "e2ceb51fe377fa8498eb3cfd1771b45fb6b38b24e224b7c8ad6376b50284f15b": {
     "source": "ANAP - Actualités",
-    "title": "Numerique publication 2602",
+    "title": "Élaborer une feuille de route SI / schéma directeur adapté au médico-social",
     "link": "https://www.anap.fr/s/article/numerique-publication-2602",
-    "description": "",
+    "description": "Ce document vous guide dans la réalisation d'une première feuille de route SI. Un modèle de feuille de route SI (aussi appelé schéma directeur) prêt à remplir vous permet de gagner du temps et comporte, tout au long de la démarche, les explications de méthode nécessaires à son élaboration.",
     "published": "2026-12-29T08:46:36+00:00",
     "first_seen": "2026-12-30T06:34:34.961865+00:00",
-    "uid": "e2ceb51fe377fa8498eb3cfd1771b45fb6b38b24e224b7c8ad6376b50284f15b"
+    "uid": "e2ceb51fe377fa8498eb3cfd1771b45fb6b38b24e224b7c8ad6376b50284f15b",
+    "description_checked": true,
+    "title_checked": true,
+    "title_enriched": true
   },
   "e0f7ac46016b2c29a0da62b682cabba886f9d8c9578c6e945b84470fb9733dbf": {
     "source": "ANAP - Actualités",
-    "title": "Cooperation publication 1904",
+    "title": "Mise en œuvre des coopérations en PUI - Kit d'outils",
     "link": "https://www.anap.fr/s/article/cooperation-publication-1904",
-    "description": "",
+    "description": "L'incitation à la coopération dans le domaine de la Pharmacie à usage intérieur (PUI) intervient dans un contexte de recherche de l'efficience et de la sécurisation des processus, lui-même motivé par l'évolution de la réglementation dans ce domaine.",
     "published": "2026-12-29T08:45:52+00:00",
     "first_seen": "2026-12-30T06:34:34.961865+00:00",
-    "uid": "e0f7ac46016b2c29a0da62b682cabba886f9d8c9578c6e945b84470fb9733dbf"
+    "uid": "e0f7ac46016b2c29a0da62b682cabba886f9d8c9578c6e945b84470fb9733dbf",
+    "description_checked": true,
+    "title_checked": true,
+    "title_enriched": true
   },
   "95bfb03ad96fae1cc711edf9b03cf9f90a34579844dfc7692edeb9857423d8ba": {
     "source": "IGAS",
@@ -9563,202 +9753,6 @@
     "published": "2026-12-03T16:21:30+00:00",
     "first_seen": "2026-12-04T14:53:59.093691+00:00",
     "uid": "2a26868db318c6e6a49a45e977116f7967ffbbb31faf08f5e975d0b69fffffa1",
-    "description_checked": true
-  },
-  "61d1fd7ecde4249578cc0909d76e0720b1a2c78d792967723f8ef5b7e0805074": {
-    "source": "Enfance & Jeunesse Infos - Veille juridique",
-    "title": "« Sans protection aucune » : la justice ordonne d'aller chercher les mineurs isolés au cœur des campements du Dunkerquois",
-    "link": "https://www.enfancejeunesseinfos.fr/sans-protection-aucune-la-justice-ordonne-daller-chercher-les-mineurs-isoles-au-coeur-des-campements-du-dunkerquois/",
-    "description": "Utopia 56, InfoMIE et le COFRADE accusaient le département du Nord d'abandonner les mineurs isolés des campements du Dunkerquois. Saisi en urgence, le tribunal administratif de Lille rappelle le département, mais aussi l'État, à leurs obligations.",
-    "published": "2026-12-03T11:05:59+00:00",
-    "first_seen": "2026-12-04T14:53:55.560987+00:00",
-    "uid": "61d1fd7ecde4249578cc0909d76e0720b1a2c78d792967723f8ef5b7e0805074"
-  },
-  "fb6a317df659f3f6e04bb441f1cc0df7ffd305427e1d97f79c414a6be2512dfe": {
-    "source": "Observatoire de la culture",
-    "title": "Légitimer les pratiques artistiques non professionnelles",
-    "link": "https://www.observatoire-culture.net/legitimer-pratiques-artistiques-non-professionnelles/",
-    "description": "Cet épisode du 57’ s’inscrit dans la continuité du numéro 65 de la revue l’Observatoire « Enseignements artistiques : refonder les héritages ». Nous y discutons de la place des pratiques artistiques en amateur, massives dans la population mais encore trop souvent périphériques voire invisibles dans les institutions culturelles. Leur accorder de la valeur et de […]",
-    "published": "2026-09-30T07:36:57+00:00",
-    "first_seen": "2026-12-04T14:53:54.985821+00:00",
-    "uid": "fb6a317df659f3f6e04bb441f1cc0df7ffd305427e1d97f79c414a6be2512dfe"
-  },
-  "037dd60a6a098c4c9c7fc4cc9f27e4497dbc9bdf8417a223f5dfe37be73d501d": {
-    "source": "ADEME_Changement climatique",
-    "title": "Méthodologie ACT Pas-à-Pas - Version 2.1",
-    "link": "https://librairie.ademe.fr/changement-climatique/9743-methodologie-act-pas-a-pas-version-21.html",
-    "description": "La méthodologie ACT Pas-à-Pas Climat , dans sa seconde version, accompagne les organisations dans la construction d’un plan de transition climatique combinant décarbonation et adaptation au changement climatique . Elle propose une démarche structurée, progressive et modulable : à partir d’un inventaire des émissions de gaz à effet de serre et d’un diagnostic des risques climatiques physiques, les organisations identifient leurs enjeux, définissent une vision climatique de long terme, élaborent leur stratégie, puis construisent un plan d’action pilotable et financé. Destinée aux consultant·es accompagnant les organisations, cette nouvelle version d'ACT Pas-à-Pas intègre, entre autres, enjeux d’adaptation, risques de transition, gouvernance, financement et suivi dans le temps. Elle permet ainsi de bâtir un plan de transition robuste, cohérent et adapté aux spécificités de chaque organisation.",
-    "published": "2026-11-02T23:00:00+00:00",
-    "first_seen": "2026-12-04T14:53:47.241419+00:00",
-    "uid": "037dd60a6a098c4c9c7fc4cc9f27e4497dbc9bdf8417a223f5dfe37be73d501d"
-  },
-  "18e374ed2d8e90148440b7810e7002ccd892fdfeb03fd3efe4f6e32b3c6c165d": {
-    "source": "Outre-Mer 360°",
-    "title": "Jiu-jitsu : La combattante guyanaise Aurélie Le Vern reprend sa ceinture à l'UFC BJJ et la ramène en Guyane",
-    "link": "https://outremers360.com/bassin-atlantique-appli/jiu-jitsu-la-combattante-guyanaise-aurelie-le-vern-reprend-sa-ceinture-a-lufc-bjj-et-la-ramene-en-guyane",
-    "description": "La combattante du club Six Blades de Rémire-Montjoly est redevenue championne du monde des poids plume de l'UFC BJJ. Dans la nuit de jeudi à vendredi, à Las Vegas, elle a battu la Canadienne Brianna Ste-Marie. Détails avec notre partenaire Radio Télé Péyi Guyane.Aurélie...",
-    "published": "2026-12-04T12:08:05+00:00",
-    "first_seen": "2026-12-04T14:53:45.717328+00:00",
-    "uid": "18e374ed2d8e90148440b7810e7002ccd892fdfeb03fd3efe4f6e32b3c6c165d"
-  },
-  "0cc88f638d33ff2181afff4cc2bafebfdd5531613ceff2343da3d70115f67458": {
-    "source": "Outre-Mer 360°",
-    "title": "Martinique: La Sacem célèbre les talents et la créativité des Caraïbes et d'Amazonie",
-    "link": "https://outremers360.com/bassin-atlantique-appli/martinique-la-sacem-celebre-les-talents-et-la-creativite-des-caraibes-et-damazonie",
-    "description": "Ce 3 décembre, en Martinique, les Prix Sacem Caraïbe-Amazonie ont récompensé sept artistes et œuvres qui témoignent de la vitalité et de la diversité des scènes musicales ultramarines. Organisée dans le cadre de la première édition du Marché des musiques...",
-    "published": "2026-12-04T11:38:08+00:00",
-    "first_seen": "2026-12-04T14:53:45.717328+00:00",
-    "uid": "0cc88f638d33ff2181afff4cc2bafebfdd5531613ceff2343da3d70115f67458"
-  },
-  "4a52f5e3aa0c9ee4d9d89998d9151ce87863d8a1a6f98b7b6a3af3f003dd9c79": {
-    "source": "Outre-Mer 360°",
-    "title": "Piriou signe la construction d’un nouveau palangrier austral pour Réunion Pêche Australe, filiale du groupe Reunimer",
-    "link": "https://outremers360.com/bassin-indien-appli/piriou-signe-la-construction-dun-nouveau-palangrier-austral-pour-reunion-peche-australe-filiale-du-groupe-reunimer",
-    "description": "Le groupe de construction navale PIRIOU a annoncé jeudi 3 décembre 2026, depuis Concarneau, la commande d’un nouveau palangrier surgélateur de 63 mètres par Réunion Pêche Australe (RPA), armement réunionnais et filiale du groupe REUNIMER, destiné à la pêche à la...",
-    "published": "2026-12-04T11:11:56+00:00",
-    "first_seen": "2026-12-04T14:53:45.717328+00:00",
-    "uid": "4a52f5e3aa0c9ee4d9d89998d9151ce87863d8a1a6f98b7b6a3af3f003dd9c79"
-  },
-  "22a171eadacc845d006e0ebf4dd87b2784996a313218b2247509e8cfb72f41f6": {
-    "source": "Outre-Mer 360°",
-    "title": "Littérature : L’écrivaine réunionnaise Gaëlle Bélem reçoit le Prix Anna de Noailles décernée par l’Académie française",
-    "link": "https://outremers360.com/bassin-indien-appli/litterature-lecrivaine-reunionnaise-gaelle-belem-recoit-le-prix-anna-de-noailles-decernee-par-lacademie-francaise",
-    "description": "Ce jeudi 3 décembre, l’autrice réunionnaise Gaëlle Bélem a reçu le Prix Anna de Noailles décernée par l’Académie française pour son recueil de nouvelles fantastiques « Sud Sauvage » (Editions Gallimard).À cette occasion, elle a participé à la séance...",
-    "published": "2026-12-04T10:05:06+00:00",
-    "first_seen": "2026-12-04T14:53:45.717328+00:00",
-    "uid": "22a171eadacc845d006e0ebf4dd87b2784996a313218b2247509e8cfb72f41f6"
-  },
-  "832755c13741d39453707aa9988c02dac7db8888e7b1510126d39aaf8865534e": {
-    "source": "Outre-Mer 360°",
-    "title": "Artistes, groupes culturels, porteurs de traditions et associations réunis à Futuna pour le « Faifolau », le mini-festival des arts de la Polynésie occidentale",
-    "link": "https://outremers360.com/bassin-pacifique-appli/artistes-groupes-culturels-porteurs-de-traditions-et-associations-reunis-a-futuna-pour-le-faifolau-le-mini-festival-des-arts-de-la-polynesie-occidentale",
-    "description": "Du 6 au 11 décembre 2026, artistes, groupes culturels, associations, jeunes et porteurs de traditions seront réunis à Futuna (Wallis –et-Futuna) autour du « Faifolau », le mini-festival des arts de la Polynésie occidentale. Au programme : spectacles,...",
-    "published": "2026-12-04T09:56:20+00:00",
-    "first_seen": "2026-12-04T14:53:45.717328+00:00",
-    "uid": "832755c13741d39453707aa9988c02dac7db8888e7b1510126d39aaf8865534e"
-  },
-  "5b11f7ce30a4a260c2bc794d3bd66b3148a5ab88f75c23954f495e44e0f3daf7": {
-    "source": "Outre-Mer 360°",
-    "title": "Polynésie : L'entreprise Pacific Energy reçoit son « premier pétrolier » local, et annonce l'arrivée d'un second",
-    "link": "https://outremers360.com/bassin-pacifique-appli/polynesie-lentreprise-pacific-energy-recoit-son-premier-petrolier-local-et-annonce-larrivee-dun-second",
-    "description": "Pacific Energy, branche motrice du groupe Moux, a « franchi une nouvelle étape » avec l’arrivée ce jeudi à Tahiti, de son tanker Manavai. Construit en Chine pour plus de 4 milliards de francs, cette première acquisition doit permettre au leader local des...",
-    "published": "2026-12-04T09:49:40+00:00",
-    "first_seen": "2026-12-04T14:53:45.717328+00:00",
-    "uid": "5b11f7ce30a4a260c2bc794d3bd66b3148a5ab88f75c23954f495e44e0f3daf7"
-  },
-  "f060b4aec46f019ffee5a388845f3b2bc2515a4652e9b80e4a7f94967aa7a761": {
-    "source": "Outre-Mer 360°",
-    "title": "Restitution des restes humains amérindiens à la Guyane : « Ce n'est pas la fin, c'est un début » affirme Corinne Toka-Devilliers",
-    "link": "https://outremers360.com/politique/restitution-des-restes-humains-amerindiens-a-la-guyane-ce-nest-pas-la-fin-cest-un-debut-affirme-corinne-toka-devilliers",
-    "description": "Les corps de six défunts amérindiens de Guyane, appartenant aux peuples Kali'na et Arawak, ont été restitués, lors d'une cérémonie ce jeudi 3 décembre au Musée de l'Homme à Paris, 134 ans après avoir été exposés dans des « zoos humains », au Jardin...",
-    "published": "2026-12-04T09:07:52+00:00",
-    "first_seen": "2026-12-04T14:53:45.717328+00:00",
-    "uid": "f060b4aec46f019ffee5a388845f3b2bc2515a4652e9b80e4a7f94967aa7a761"
-  },
-  "2b0229f1425aa9f330c658241aac2cb30e0ef02d41217db799aa5889e4433171": {
-    "source": "Outre-Mer 360°",
-    "title": "Nouvelle-Calédonie - Construction du barrage de Pouembout : Milakulo Tukumuli signe la charte de partenariat à Koné",
-    "link": "https://outremers360.com/bassin-atlantique-appli/nouvelle-caledonie-construction-du-barrage-de-pouembout-milakulo-tukumuli-signe-la-charte-de-partenariat-a-kone",
-    "description": "Une semaine après l’approbation, par le gouvernement, de la charte de partenariat réunissant sept acteurs autour du futur barrage de Pouembout, Milakulo Tukumuli s’est rendu à Koné pour la signature. Destiné à sécuriser l’approvisionnement en eau de la zone VKP, ce...",
-    "published": "2026-12-04T08:13:50+00:00",
-    "first_seen": "2026-12-04T14:53:45.717328+00:00",
-    "uid": "2b0229f1425aa9f330c658241aac2cb30e0ef02d41217db799aa5889e4433171"
-  },
-  "f6ea0b169c0fac1fed18248a1403a3f53869eac26cf5dfb27ce8080038e09584": {
-    "source": "Outre-Mer 360°",
-    "title": "Jordan Bardella chahuté en Guadeloupe sur le chemin d'un plateau télé",
-    "link": "https://outremers360.com/bassin-atlantique-appli/jordan-bardella-chahute-en-guadeloupe-sur-le-chemin-dun-plateau-tele",
-    "description": "Une cinquantaine de personnes ont tenté jeudi soir à Pointe-à-Pitre d'empêcher le président du Rassemblement national, Jordan Bardella, de se rendre sur le plateau de la chaîne publique locale Guadeloupe la PremièreDes militants du parti local autonomiste Alyans Nasyonal...",
-    "published": "2026-12-04T07:43:30+00:00",
-    "first_seen": "2026-12-04T14:53:45.717328+00:00",
-    "uid": "f6ea0b169c0fac1fed18248a1403a3f53869eac26cf5dfb27ce8080038e09584"
-  },
-  "4b840927b0b05db3055b6456151a7384ffccb885830b2e388a2deab9b7b957ca": {
-    "source": "IGAS",
-    "title": "Dix ans de rapports de l’Igas sur l’apprentissage",
-    "link": "https://igas.gouv.fr/dix-ans-de-rapports-de-ligas-sur-lapprentissage",
-    "description": "Au cours de ces dix dernières années, l’Inspection générale des affaires sociales a suivi de près la politique publique de l’apprentissage. A travers plusieurs missions de contrôle et d’évaluation, elle en a analysé les effets, avant et après la réforme majeure issue de la loi du 5 septembre 2018 pour la liberté de choisir son avenir professionnel. Retour sur cette décennie de rapports qui éclaire les enjeux d’une voie de formation devenue incontournable, mais encore perfectible.",
-    "published": "2026-09-29T08:28:00+00:00",
-    "first_seen": "2026-12-04T04:22:02.690469+00:00",
-    "uid": "4b840927b0b05db3055b6456151a7384ffccb885830b2e388a2deab9b7b957ca",
-    "description_checked": true
-  },
-  "6a6a02eb2f27376792fbe9b107fae6c98fcb27e5f88ce7d0544435b61fe77a13": {
-    "source": "IGAS",
-    "title": "L'Igas recrute six Inspecteurs ou Inspectrices",
-    "link": "https://igas.gouv.fr/ligas-recrute-six-inspecteurs-ou-inspectrices",
-    "description": "L’Inspection générale des affaires sociales (Igas) recrute six inspecteurs ou inspectrices des affaires sociales (groupes I à III) aux profils complémentaires : deux spécialistes avec des compétences hospitalières, un profil issu du Conseil d’État ou de la magistrature, ainsi que trois profils généralistes.",
-    "published": "2026-09-25T09:45:57+00:00",
-    "first_seen": "2026-12-04T04:22:02.690469+00:00",
-    "uid": "6a6a02eb2f27376792fbe9b107fae6c98fcb27e5f88ce7d0544435b61fe77a13",
-    "description_checked": true
-  },
-  "15c46409025b5d50edf87c5eb7cd0c8ee0f1d98210195a45888cd22ed0857bab": {
-    "source": "ANAP - Actualités",
-    "title": "Le RDV des SAD : vous accompagner dans la mise en œuvre de la réforme",
-    "link": "https://www.anap.fr/s/article/le-rdv-des-sad-vous-accompagner-dans-la-mise-en-oeuvre-de-la-reforme",
-    "description": "Vous êtes concernés par la réforme des services autonomie à domicile (SAD) ? Inscrivez-vous pour découvrir des retours d’expériences inspirants et échanger entre pairs.",
-    "published": "2026-12-18T17:01:02+00:00",
-    "first_seen": "2026-12-04T04:20:33.026236+00:00",
-    "uid": "15c46409025b5d50edf87c5eb7cd0c8ee0f1d98210195a45888cd22ed0857bab",
-    "description_checked": true,
-    "title_checked": true,
-    "title_enriched": true
-  },
-  "ef530f2f263a53ae161dc4e03403ea7bfca44e7edb9f0b0c4e13fb56d88dd8a7": {
-    "source": "ANAP - Actualités",
-    "title": "Achats hospitaliers et médico-sociaux : l'Anap lance la « Centrale des Centrales »",
-    "link": "https://www.anap.fr/s/article/achats-hospitaliers-et-medico-sociaux-l-anap-lance-la-centrale-des--centrales",
-    "description": "Vous cherchez une centrale d'achat pour votre établissement ? L'Anap lance « La Centrale des Centrales », un portail qui rassemble les offres de 20 centrales d'achat publiques et privées, nationales et régionales. Vous pouvez désormais comparer les offres, repérer les solutions proches de chez vous et choisir en toute connaissance de cause. Deux fiches pratiques vous aident aussi à construire votre stratégie de mutualisation.",
-    "published": "2026-12-22T09:34:42+00:00",
-    "first_seen": "2026-12-04T04:20:33.026236+00:00",
-    "uid": "ef530f2f263a53ae161dc4e03403ea7bfca44e7edb9f0b0c4e13fb56d88dd8a7",
-    "description_checked": true,
-    "title_checked": true,
-    "title_enriched": true
-  },
-  "46d88eeffecb43686453482942decaa0b1d5e1f02a17b8489a9f0375de2b9a67": {
-    "source": "ANAP - Actualités",
-    "title": "Notes sur le prix des travaux pour les établissements pour personnes en situation de handicap",
-    "link": "https://www.anap.fr/s/article/Note-prix-travaux-etablissements-handicap",
-    "description": "Découvrez la deuxième note de conjoncture économique dédiée aux projets immobiliers d’établissements prenant en charge des personnes en situation de handicap.",
-    "published": "2026-12-29T10:02:00+00:00",
-    "first_seen": "2026-12-04T04:20:33.026236+00:00",
-    "uid": "46d88eeffecb43686453482942decaa0b1d5e1f02a17b8489a9f0375de2b9a67",
-    "description_checked": true,
-    "title_checked": true,
-    "title_enriched": true
-  },
-  "7a2098083406569d7231b80f627ab740e34bb1d03631f8dd019fc3b9989ce89f": {
-    "source": "ANAP - Actualités",
-    "title": "Pensées Prospectives #11 - La lumière du jour",
-    "link": "https://www.anap.fr/s/article/pensees-prospectives-11-la-lumiere-du-jour",
-    "description": "Dédiés aux différents volets de la performance, pour accompagner la transformation des établissements sanitaires et médico-sociales.",
-    "published": "2026-12-03T09:22:19+00:00",
-    "first_seen": "2026-12-04T04:20:33.026236+00:00",
-    "uid": "7a2098083406569d7231b80f627ab740e34bb1d03631f8dd019fc3b9989ce89f",
-    "description_checked": true,
-    "title_checked": true,
-    "title_enriched": true
-  },
-  "22eda3fff292be2dc7d00107a9d9f130f4ae521d7a75a957ed15782fc15c49c8": {
-    "source": "Les Pros de la Petite Enfance",
-    "title": "Pénurie de professionnels : la CNAF élargit son enquête 2026 aux crèches familiales",
-    "link": "https://www.lesprosdelapetiteenfance.fr/recrutement-et-remplacement-en-creche-la-cnaf-elargit-son-enquete-2026-a-laccueil-familial/",
-    "description": "Dès le 7 décembre prochain, le service statistique de la CNAF lance sa grande enquête 2026 pour évaluer les besoins en professionnels dans les EAJE. Et cette année, même l’accueil...",
-    "published": "2026-12-03T16:21:30+00:00",
-    "first_seen": "2026-12-04T04:20:19.332881+00:00",
-    "uid": "22eda3fff292be2dc7d00107a9d9f130f4ae521d7a75a957ed15782fc15c49c8",
-    "description_checked": true
-  },
-  "5d4674a180cf0081e419a7cbc932ebcda9fdb5b55509cd0343281bccb49714a4": {
-    "source": "Les Pros de la Petite Enfance",
-    "title": "Sanctions en crèche : le Conseil d’État rejette les recours de la FFEC et de Crèche Entreprendre",
-    "link": "https://www.lesprosdelapetiteenfance.fr/sanctions-en-creche-le-conseil-detat-rejette-les-recours-de-la-ffec-et-de-creche-entreprendre/",
-    "description": "C’était passé inaperçu. Le 29 octobre 2026, le Conseil d’État a intégralement rejeté les deux recours déposés par la Fédération française des entreprises de crèches (FFEC) et l’association Crèche Entreprendre...",
-    "published": "2026-12-03T14:52:21+00:00",
-    "first_seen": "2026-12-04T04:20:19.332881+00:00",
-    "uid": "5d4674a180cf0081e419a7cbc932ebcda9fdb5b55509cd0343281bccb49714a4",
     "description_checked": true
   }
 }

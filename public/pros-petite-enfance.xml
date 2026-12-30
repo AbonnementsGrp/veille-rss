@@ -8,7 +8,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>fr</language>
-    <lastBuildDate>Thu, 24 Dec 2026 09:33:29 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 11:05:55 +0000</lastBuildDate>
+    <item>
+      <title>Diversification alimentaire : allergènes, textures, quantités… le point de l’Assurance Maladie</title>
+      <link>https://www.lesprosdelapetiteenfance.fr/diversification-alimentaire-allergenes-textures-quantites-le-point-de-lassurance-maladie/</link>
+      <description>l'Assurance Maladie a actualisé ses recommandations sur la diversification alimentaire. On fait le point</description>
+      <guid isPermaLink="false">5662228ecf627250fe8cec0079d138bb53ba43e60773dd67c103f7c1db8506f6</guid>
+      <pubDate>Wed, 30 Dec 2026 11:05:55 +0000</pubDate>
+    </item>
     <item>
       <title>Assistantes maternelles : ce qui change dans les demandes d’agrément et de renouvellement au 1er février 2027</title>
       <link>https://www.lesprosdelapetiteenfance.fr/assistantes-maternelles-ce-qui-change-dans-les-demandes-dagrement-et-de-renouvellement-au-1er-fevrier-2027/</link>
@@ -127,13 +134,6 @@
       <description>C’était passé inaperçu. Le 29 octobre 2026, le Conseil d’État a intégralement rejeté les deux recours déposés par la Fédération française des entreprises de crèches (FFEC) et l’association Crèche Entreprendre...</description>
       <guid isPermaLink="false">5d4674a180cf0081e419a7cbc932ebcda9fdb5b55509cd0343281bccb49714a4</guid>
       <pubDate>Thu, 03 Dec 2026 14:52:21 +0000</pubDate>
-    </item>
-    <item>
-      <title>Écrans avant 3 ans : leurs effets sur le développement du jeune enfant</title>
-      <link>https://www.lesprosdelapetiteenfance.fr/ecrans-avant-3-ans-leurs-effets-sur-le-developpement-du-jeune-enfant/</link>
-      <description>Cette révision scientifique synthétise les résultats des dernières études sur l'impact des écrans sur les très jeunes enfants. Sont particulièrement pointés o leurs effets sur le langage, la motricité et le sommeil ainsi que sur les relations parents-enfants.</description>
-      <guid isPermaLink="false">df2c02552b8365c461a25379cf1189dcf25da3da20874cca419919b4d6b6816c</guid>
-      <pubDate>Thu, 03 Dec 2026 11:39:25 +0000</pubDate>
     </item>
   </channel>
 </rss>
