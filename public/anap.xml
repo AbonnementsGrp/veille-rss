@@ -8,7 +8,392 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>fr</language>
-    <lastBuildDate>Mon, 28 Dec 2026 14:16:34 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 10:05:39 +0000</lastBuildDate>
+    <item>
+      <title>Équipe rapide d’intervention en soins palliatifs : se lancer</title>
+      <link>https://www.anap.fr/s/article/equipe-rapide-d-intervention-en-soins-palliatifs-se-lancer</link>
+      <description>Grâce aux retours de 15 HAD pionnières, l’Anap vous livre les clés pour lancer votre équipe rapide d’intervention en soins palliatifs.</description>
+      <guid isPermaLink="false">41d0169b57aa0562b051c17d5a2d23a80c17126e99855104703cbfa368232e9e</guid>
+      <pubDate>Tue, 29 Dec 2026 10:05:39 +0000</pubDate>
+    </item>
+    <item>
+      <title>Facturation à terme à échoir en EHPAD : optimisez votre trésorerie</title>
+      <link>https://www.anap.fr/s/article/facturation-a-terme-a-echoir-en-ehpad-optimisez-votre-tresorerie</link>
+      <description>Dédiés aux différents volets de la performance, pour accompagner la transformation des établissements sanitaires et médico-sociales.</description>
+      <guid isPermaLink="false">df8c46afdae8d0d557d986fd83c97c810ab4db37047954bbc9638988479253a7</guid>
+      <pubDate>Tue, 29 Dec 2026 10:03:12 +0000</pubDate>
+    </item>
+    <item>
+      <title>Notes sur le prix des travaux pour les établissements pour personnes en situation de handicap</title>
+      <link>https://www.anap.fr/s/article/Note-prix-travaux-etablissements-handicap</link>
+      <description>Découvrez la deuxième note de conjoncture économique dédiée aux projets immobiliers d’établissements prenant en charge des personnes en situation de handicap.</description>
+      <guid isPermaLink="false">46d88eeffecb43686453482942decaa0b1d5e1f02a17b8489a9f0375de2b9a67</guid>
+      <pubDate>Tue, 29 Dec 2026 10:02:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Faites bloc pour votre bloc : pour un pilotage performant en équipe</title>
+      <link>https://www.anap.fr/s/article/guide-pilotage-bloc-operatoire</link>
+      <description>Pour une organisation efficiente en équipe : faites bloc pour votre bloc. Découvrez un guide pour structurer votre pilotage et améliorer la performance collective du bloc opératoire.</description>
+      <guid isPermaLink="false">c1b676811fc03f1b9c354357c039e5b77e01ad739b6d343d203947abc95fa0ef</guid>
+      <pubDate>Tue, 29 Dec 2026 10:00:47 +0000</pubDate>
+    </item>
+    <item>
+      <title>Guide « Logistique et pharmacie – Des robots à l’IA : innovations concrètes, résultats mesurables »</title>
+      <link>https://www.anap.fr/s/article/guide-logistique-pharmacie-robots-ia-innovations</link>
+      <description>Optimisez la gestion de votre logistique et pharmacie à usage intérieur grâce à l’automatisation, la digitalisation et l’intelligence artificielle.</description>
+      <guid isPermaLink="false">ea148878939b64a24813c0a9301e66986cc0a271dab5b4117ae61fb5f11273d1</guid>
+      <pubDate>Tue, 29 Dec 2026 10:00:14 +0000</pubDate>
+    </item>
+    <item>
+      <title>Des robots pour vos transports internes AGV ou AMR : faites le bon choix</title>
+      <link>https://www.anap.fr/s/article/fiche-pratique-agv-amr-logistique</link>
+      <description>Automatisez vos transports internes grâce aux AGV et AMR L’Anap vous propose une fiche pratique pour déployer ces solutions en toute sécurité dans votre établissement.</description>
+      <guid isPermaLink="false">53375a5593a3980ce7014dec0d637f446cdbec33ec264b9f55414a39d915ac6e</guid>
+      <pubDate>Tue, 29 Dec 2026 09:59:38 +0000</pubDate>
+    </item>
+    <item>
+      <title>Panorama des métiers en émergence à l'international</title>
+      <link>https://www.anap.fr/s/article/panorama-metiers-emergence-international</link>
+      <description>L’activité des établissements sanitaires et médico-sociaux évolue, donnant naissance à de nouveaux métiers. Pour vous accompagner dans leur mise en place et en faire un levier d’attractivité, l’Anap vous propose, un panorama des métiers en émergence à l'international, une fiche pratique et un guide opérationnel.</description>
+      <guid isPermaLink="false">7c77875f431eaab0e15ae7478e119143143ae953fa35035fc0685f075a30ce2f</guid>
+      <pubDate>Tue, 29 Dec 2026 09:59:13 +0000</pubDate>
+    </item>
+    <item>
+      <title>Mon Observatoire du Développement Durable (MODD) : synthèse de la campagne 2024</title>
+      <link>https://www.anap.fr/s/article/modd-synthese-campagne-2024</link>
+      <description>Découvrez les résultats de la campagne annuelle de Mon Observatoire du Développement Durable (MODD) 2024. Vous y trouverez une vue d'ensemble des principaux enseignements tirés des réponses des établissements sanitaires et médico-sociaux.</description>
+      <guid isPermaLink="false">c0070e11112c0721649b3dddd47e61cf3f24da64dbffaef07fb30240091ef28e</guid>
+      <pubDate>Tue, 29 Dec 2026 09:58:42 +0000</pubDate>
+    </item>
+    <item>
+      <title>Mon empreinte carbone</title>
+      <link>https://www.anap.fr/s/article/mon-empreinte-carbone</link>
+      <description>Mon Empreinte Carbone est un outil de datavisualisation qui permet d'estimer les émissions de CO² du secteur public de la santé à trois échelles différentes : nationale, régionale, structure juridique (FINESS) des établissements sanitaires et médico-sociaux.</description>
+      <guid isPermaLink="false">4635f81c4de9cb90d6b54a7d2833e731db05a2a5ee28bbe2bd34ccd32efd6c28</guid>
+      <pubDate>Tue, 29 Dec 2026 09:58:13 +0000</pubDate>
+    </item>
+    <item>
+      <title>Déployer un plateau d’imagerie médicale de premier recours sobre et optimisé</title>
+      <link>https://www.anap.fr/s/article/deployer-plateau-imagerie-medicale-premier-recours-sobre-et-optimise</link>
+      <description>Panorama d'équipements médicaux et de solutions digitales adaptés aux établissements de santé. Pour chacune des modalités de l’imagerie diagnostique sont donnés les avantages-produits, leurs prix, les hôpitaux déjà équipés, etc.</description>
+      <guid isPermaLink="false">adf32d22c2bb46ec61da91adf4cd8c24687dea5bdbaad43a33e3ed162b49ccaf</guid>
+      <pubDate>Tue, 29 Dec 2026 09:57:30 +0000</pubDate>
+    </item>
+    <item>
+      <title>Elaborer et mettre en œuvre un plan de sobriété en établissement de santé ou médico-social</title>
+      <link>https://www.anap.fr/s/article/elaborer-mettre-en-oeuvre-plan-sobriete-etablissement-sante-medico-social</link>
+      <description>Elaborez un plan de sobriété grâce à cette fiche conçue avec des experts ayant eux mêmes participé à l’élaboration du plan de sobriété de leur établissement. 10 mesures phares vous permettront de renforcer la résilience de votre établissement face aux dérèglements climatiques et à la raréfaction des ressources.</description>
+      <guid isPermaLink="false">9281a6e9907af11e906c705ec898812579ee25aefbc07899e244b18bf09e7f8c</guid>
+      <pubDate>Tue, 29 Dec 2026 09:56:20 +0000</pubDate>
+    </item>
+    <item>
+      <title>Notes de conjoncture économique sur le prix des travaux des établissements sanitaires et médico-sociaux</title>
+      <link>https://www.anap.fr/s/article/note-conjoncture-economique-prix-travaux-etablissements-sanitaires-medico-sociaux</link>
+      <description>Ces notes de conjoncture trimestrielles décryptent l'évolution des coûts des travaux sur le terrain et les tendances à venir. Elles ont été réalisées à partir de l’outil OSCIMES® qui permet de partager les coûts de différents projets immobiliers en santé et d’une analyse économique.</description>
+      <guid isPermaLink="false">342230b9b58a43d1af74f7bb5b4b45ec159389462b27fd2a9a880a6e96697f99</guid>
+      <pubDate>Tue, 29 Dec 2026 09:55:46 +0000</pubDate>
+    </item>
+    <item>
+      <title>10 points essentiels pour maîtriser les coûts de votre projet</title>
+      <link>https://www.anap.fr/s/article/10-points-essentiels-pour-maitriser-les-couts-de-votre-projet</link>
+      <description>Cet outil fournit des conseils simples et pratiques pour gérer un projet immobilier et en maîtriser les coûts. 10 points clés, accompagnés d'outils de référence, rappellent les fondamentaux à suivre à chaque étape du projet.</description>
+      <guid isPermaLink="false">b45cc141796ee50bfccc49617025fbad02898e32ad2be0035a48beda43f5c2bc</guid>
+      <pubDate>Tue, 29 Dec 2026 09:55:03 +0000</pubDate>
+    </item>
+    <item>
+      <title>Boîte à outils Innovation collaborative</title>
+      <link>https://www.anap.fr/s/article/boite-a-outil-innovation-collaborative</link>
+      <description>La boîte à outils "innovation collaborative" propose des outils pratiques pour mobiliser les démarches de design et d'innovation au service de vos projets. Conçue pour être utilisée tout au long d’une démarche collaborative, vous y trouverez une méthodologie, des conseils et des canevas prêts à l’emploi.</description>
+      <guid isPermaLink="false">77dda2d59e428d7cbb11c11b60fe43e5642d35c84f9a4ce490421528b5f10fed</guid>
+      <pubDate>Tue, 29 Dec 2026 09:54:29 +0000</pubDate>
+    </item>
+    <item>
+      <title>Agir pour limiter et valoriser vos biodéchets dans le secteur de la santé</title>
+      <link>https://www.anap.fr/s/article/ademe-webinaire-agir-pour-limiter-et-valoriser-vos-biodechets-dans-le-secteur-de-la-sante</link>
+      <description>À partir du 1er janvier 2024, l’obligation de tri à la source des biodéchets s’applique à tous, quels que soient les volumes et l’activité des producteurs. Prenez connaissance des actions qui peuvent être mises en œuvre pour limiter leur quantité et les valoriser avec ce webinaire de l'ADEME.</description>
+      <guid isPermaLink="false">b2336a650875cbc2deadbab2f5aa58aadc22557f0306a1e387cfb450d52ffdc7</guid>
+      <pubDate>Tue, 29 Dec 2026 09:53:32 +0000</pubDate>
+    </item>
+    <item>
+      <title>Boîte à outils pour mesurer et analyser le service rendu des Dispositifs d’Appui à la Coordination (DAC)</title>
+      <link>https://www.anap.fr/s/article/boite-a-outils-mesurer-analyser-service-rendu-dispositifs-appui-coordination-dac</link>
+      <description>Cette boîte à outils vous donne les clés pour mesurer et analyser le service rendu d’un DAC. Vous aurez une vision d’ensemble de la démarche à adopter et des données à recueillir afin de mesurer les bénéfices pour les personnes et leurs aidants, les professionnels, les territoires et vous lancer.</description>
+      <guid isPermaLink="false">2472498a88ad0841fb9544a16e46c0ffa2a14f2d419ad7b87f4d9189f4c01808</guid>
+      <pubDate>Tue, 29 Dec 2026 09:52:57 +0000</pubDate>
+    </item>
+    <item>
+      <title>Bénéficier de la TVA à taux réduit pour les projets immobiliers en Ehpad</title>
+      <link>https://www.anap.fr/s/article/beneficier-de-la-tva-a-taux-reduit-pour-les-projets-immobiliers-en-ehpad</link>
+      <description>La CNSA et l’Anap mettent à disposition des gestionnaires d’Ehpad une fiche sur l’application de TVA à 5,5% en cas de livraison à soi-même de locaux. Vous y trouverez les étapes et conditions pour en bénéficier, les références juridiques, des modèles de conventions et contacts utiles.</description>
+      <guid isPermaLink="false">3f5b16e11fefce0c78e64c3bea23e670eaee1164d13abad0e5f2834912ac85c5</guid>
+      <pubDate>Tue, 29 Dec 2026 09:52:26 +0000</pubDate>
+    </item>
+    <item>
+      <title>Recours à l’HAD depuis les établissements médico-sociaux</title>
+      <link>https://www.anap.fr/s/article/Recours-%C3%A0-l-HAD-depuis-les-%C3%A9tablissements-m%C3%A9dico-sociaux</link>
+      <description>Cette fiche pratique permet aux médecins généralistes, médecins coordonnateurs et équipes des établissements médico-sociaux d’évaluer rapidement l’éligibilité des patients pour une prise en charge en HAD.</description>
+      <guid isPermaLink="false">6f77f5d83b2d3d9285934180398545a4fe53bb18820137ce36e053227586ffdb</guid>
+      <pubDate>Tue, 29 Dec 2026 09:51:40 +0000</pubDate>
+    </item>
+    <item>
+      <title>Boîte à outils pour informatiser la programmation des ressources et l'agenda du patient (domaine D4 du programme HOP'EN)</title>
+      <link>https://www.anap.fr/s/article/numerique-publication-2776</link>
+      <description>Cette boîte à outils s'adresse aux chefs de projets HOP'EN qui souhaitent s'engager dans une trajectoire pour atteindre les cibles d'usage du domaine 4 « Programmer les ressources et partager l'agenda du patient ».</description>
+      <guid isPermaLink="false">0e0d3cfd172df79f08739d4e81a69cf79b51ea3d9077fc060a2785189f0859f3</guid>
+      <pubDate>Tue, 29 Dec 2026 09:49:51 +0000</pubDate>
+    </item>
+    <item>
+      <title>Boîte à outils pour l'intégration des résultats d'examens (domaine D1 du programme HOP'EN)</title>
+      <link>https://www.anap.fr/s/article/numerique-publication-2774</link>
+      <description>Cette boîte à outils s'adresse aux chefs de projets HOP'EN qui souhaitent s'engager dans une trajectoire pour atteindre les cibles d'usage du domaine 1 « Partager les résultats d'imagerie, biologie et anatomopathologie ».</description>
+      <guid isPermaLink="false">754b10fb99479228b750afcebf65fc8c33bfb82554f8f4da1410888af0601b3f</guid>
+      <pubDate>Tue, 29 Dec 2026 09:48:57 +0000</pubDate>
+    </item>
+    <item>
+      <title>Un cycle de webinaires pour réinventer l'offre médico-sociale</title>
+      <link>https://www.anap.fr/s/article/pilotage-publication-2761</link>
+      <description>3 webinaires d'une heure chacun pour comprendre les enjeux et les impacts de la transformation du secteur du handicap et mettre en place une plateforme de services coordonnés.</description>
+      <guid isPermaLink="false">d5f6440fc267afd50c76cc62cb12c9c6f65a7388ec97d7220f9be856e06c7652</guid>
+      <pubDate>Tue, 29 Dec 2026 09:47:57 +0000</pubDate>
+    </item>
+    <item>
+      <title>Pharmacie : fiches pratiques</title>
+      <link>https://www.anap.fr/s/article/pharma-bio-ste-publication-2708</link>
+      <description>L'Anap a mené des travaux en 2019 avec un groupe utilisateurs dans le domaine de la pharmacie afin d'identifier les besoins des professionnels, consolider, stabiliser, structurer et tester des solutions. Sous forme de kits pédagogiques, ces fiches pratiques prennent en comptent les besoins terrain.</description>
+      <guid isPermaLink="false">b862c7f85e99b6a482d03d65e289061856fccbd890e9a2f89f3fb59a2864c6e9</guid>
+      <pubDate>Tue, 29 Dec 2026 09:47:09 +0000</pubDate>
+    </item>
+    <item>
+      <title>Cycle de webinaires pour préparer son PTSM</title>
+      <link>https://www.anap.fr/s/article/parcours-publication-2652</link>
+      <description>Tout ce que vous avez toujours voulu savoir sur les PTSM ! De l’élaboration à la mise en œuvre du PTSM et un exemple concret d’action, le déploiement de la réhabilitation psychosociale. L’Anap vous propose d’aller directement à l’essentiel en 5 sessions d’une demi-heure.</description>
+      <guid isPermaLink="false">e1cef7047fdc646849c103b77a4d8c1f73e05e4cee11cab49b6c2b498c4caf8f</guid>
+      <pubDate>Tue, 29 Dec 2026 09:46:27 +0000</pubDate>
+    </item>
+    <item>
+      <title>Diagnostic de maturité de la Chaîne Accueil-Facturation-Recouvrement (AFR)</title>
+      <link>https://www.anap.fr/s/article/afr-publication-2307</link>
+      <description>Outil d'évaluation de la maturité de la chaîne AFR qui permet aux établissements d'identifier leurs points forts et les axes qui seraient à investiguer.</description>
+      <guid isPermaLink="false">c7d0b32a3704f65fd635e12c09e2c28b0b710fe1bd1925560d38f6c65538b981</guid>
+      <pubDate>Tue, 29 Dec 2026 09:22:33 +0000</pubDate>
+    </item>
+    <item>
+      <title>QVT : Le salarié recruteur</title>
+      <link>https://www.anap.fr/s/article/ressourceshumaines-publication-2137</link>
+      <description>Cette fiche a été réalisée à l'occasion du Cercle Solutions Durable du 19 septembre 2017 à partir des échanges sur le thème de la Qualité de vie au travail. L'objectif est d'avoir des clés pour améliorer le recrutement et l'intégration des nouveaux salariés.</description>
+      <guid isPermaLink="false">7014128e168d7ee534458b58d3871258d54d4b4cb7a09e2fb4a63a285b717e9b</guid>
+      <pubDate>Tue, 29 Dec 2026 09:21:23 +0000</pubDate>
+    </item>
+    <item>
+      <title>Réaliser un diagnostic QVT</title>
+      <link>https://www.anap.fr/s/article/rse-publication-2135</link>
+      <description>Cette fiche a été réalisée à l'occasion du Cercle Solutions Durables du 19 septembre 2017 à partir des échanges sur le thème de la Qualité de vie au travail. L'objectif est d'évaluer le niveau de QVT pour identifier les axes prioritaires d'amélioration.</description>
+      <guid isPermaLink="false">b5e9490eebfb009c13850fc60e8ffe3250cea5dc9abb1d999237a9d7075abe39</guid>
+      <pubDate>Tue, 29 Dec 2026 09:20:33 +0000</pubDate>
+    </item>
+    <item>
+      <title>HospiDiag</title>
+      <link>https://www.anap.fr/s/article/pilotage-publication-1707</link>
+      <description>Hospi Diag est un outil d'aide à la décision permettant de mesurer la performance d'un établissement de santé qui pratique de la médecine, de la chirurgie ou de l'obstétrique, en comparaison avec d'autres établissements.</description>
+      <guid isPermaLink="false">0f1e284db9d65481d6ab61afa1af1655991aaeb719d98fc974867f8d0e679069</guid>
+      <pubDate>Tue, 29 Dec 2026 09:19:47 +0000</pubDate>
+    </item>
+    <item>
+      <title>Imagerie : fiche de poste cadre</title>
+      <link>https://www.anap.fr/s/article/imagerie-publication-1658</link>
+      <description>Ce document est un exemple de fiche de poste de cadre en imagerie.</description>
+      <guid isPermaLink="false">2300258079c0dcdf2a21a76dd620960929dce90d161dff1d810e504756c42ad7</guid>
+      <pubDate>Tue, 29 Dec 2026 09:19:13 +0000</pubDate>
+    </item>
+    <item>
+      <title>Imagerie : autodiagnostic</title>
+      <link>https://www.anap.fr/s/article/imagerie-publication-1543</link>
+      <description>L'autodiagnostic permet aux professionnels des services d'imagerie médicale de réaliser un diagnostic qualitatif de l'organisation et du fonctionnement de leur service d'imagerie médicale.</description>
+      <guid isPermaLink="false">7622693ac9455094e188851280754463b40f67e10f5b72b72e7169f9f8c703db</guid>
+      <pubDate>Tue, 29 Dec 2026 09:18:47 +0000</pubDate>
+    </item>
+    <item>
+      <title>Brancardage au bloc : exemple de logigramme</title>
+      <link>https://www.anap.fr/s/article/bloc-operatoire-publication-1398</link>
+      <description>Ce document est un exemple de logigramme de brancardage d'un patient vers le bloc opératoire vous permettant d'identifier toutes les étapes nécessaires et action à mener.</description>
+      <guid isPermaLink="false">073b8d0d1ee9c24c5019fa175b268e33da09017d8ead6de0845c2eff8403694f</guid>
+      <pubDate>Tue, 29 Dec 2026 09:18:18 +0000</pubDate>
+    </item>
+    <item>
+      <title>Architecture et urbanisation du SIH : kit d'outils</title>
+      <link>https://www.anap.fr/s/article/numerique-publication-280</link>
+      <description>Cette étude, élaborée par le GMSIH, propose une démarche d'urbanisation aux établissements de santé pour faciliter les prises de décision et les choix, notamment, de solutions informatiques. En complément, elle aide à définir un schéma directeur, ses priorités et son ordonnancement.</description>
+      <guid isPermaLink="false">442af49d2f2a0b6c3e0a5f5139c9d1a82cbeac67f2bb577f3897c60f034d4372</guid>
+      <pubDate>Tue, 29 Dec 2026 09:17:44 +0000</pubDate>
+    </item>
+    <item>
+      <title>Le nouvel ambulatoire en santé mentale : pour une vie debout !</title>
+      <link>https://www.anap.fr/s/article/parcours-publication-2831</link>
+      <description>Dans cette publication, l'Anap propose de regarder l’ambulatoire en psychiatrie non plus selon le prisme des structures mais selon celui des missions qu’il doit remplir au bénéfice des personnes concernées. Responsabilité populationnelle, aller vers, prise en compte globale et rétablissement sont les grands principe...</description>
+      <guid isPermaLink="false">454865ec9a1993c4d6c29ececacf7051b1900641f3218d2c719655fd53ad97fe</guid>
+      <pubDate>Tue, 29 Dec 2026 09:17:04 +0000</pubDate>
+    </item>
+    <item>
+      <title>Kit Décret Tertiaire : mettre en œuvre le décret tertiaire</title>
+      <link>https://www.anap.fr/s/article/rse-publication-2822</link>
+      <description>Le décret Éco Énergie Tertiaire oblige les propriétaires, gestionnaires ou locataires de bâtiments supérieurs à 1 000 m² à améliorer la performance énergétique de leurs bâtiments. Avec cet ensemble de fiches disponibles sur le Kit Décret Tertiaire, appréhendez les attendus du décret tertiaire.</description>
+      <guid isPermaLink="false">65c76a3cf93957ad76a07a3c31653db24c71217535c1655da1fb5069166e8898</guid>
+      <pubDate>Tue, 29 Dec 2026 09:15:57 +0000</pubDate>
+    </item>
+    <item>
+      <title>Kit Déploiement du DUI en ESMS</title>
+      <link>https://www.anap.fr/s/article/numerique-publication-2796</link>
+      <description>Ce kit s'adresse aux ESMS qui souhaitent déployer un dossier de l'usager informatisé (DUI) dans un contexte multi ESMS/OG, notamment dans le cadre du plan ESMS numérique. Directeurs de structure et chefs de projet y trouveront un autodiagnostic, des pistes et une méthode pour réussir le déploiement d'un DUI dans les...</description>
+      <guid isPermaLink="false">e9bc4afe016be5199f6b0f8e6d1ce11e46b3fe199efd463f3d6d4bce4aca8873</guid>
+      <pubDate>Tue, 29 Dec 2026 09:15:15 +0000</pubDate>
+    </item>
+    <item>
+      <title>Mener une démarche de gestion des compétences de la chaîne AFR</title>
+      <link>https://www.anap.fr/s/article/ressourceshumaines-publication-2745</link>
+      <description>Chaque étape de la démarche de gestion des compétences AFR (basée sur l'utilisation de l'outil d'évaluation et le référentiel national des compétences) est décrite à partir de l'expérience des professionnels en établissement de santé.</description>
+      <guid isPermaLink="false">cbaa3f0355fb25d457ffd551376c3e9ea085f7a49b20eebb5677fd96e2901948</guid>
+      <pubDate>Tue, 29 Dec 2026 09:14:27 +0000</pubDate>
+    </item>
+    <item>
+      <title>Valoriser le métier d'agent de stérilisation pour faciliter les recrutements</title>
+      <link>https://www.anap.fr/s/article/pharma-bio-ste-publication-2656</link>
+      <description>Les métiers de la stérilisation et les enjeux propres à cette activité sont peu connus du grand public, mais également dans les établissements de santé eux-mêmes. Dans les établissements, la méconnaissance du métier et des compétences propres à l'agent de stérilisation peut entraîner un manque de reconnaissance de le...</description>
+      <guid isPermaLink="false">72c406fa95a82ab2196176f34ab05cc49b00db8995e68afa242ee790a473032e</guid>
+      <pubDate>Tue, 29 Dec 2026 09:13:37 +0000</pubDate>
+    </item>
+    <item>
+      <title>Développer la culture de la qualité et de la gestion des risques en stérilisation</title>
+      <link>https://www.anap.fr/s/article/pharma-bio-ste-publication-2643</link>
+      <description>Les démarches d'amélioration de la qualité et de gestion des risques en stérilisation poursuivent deux objectifs principaux : Maîtriser et sécuriser le processus Réduire les non conformités et améliorer l'efficience du processus Cette fiche présente deux aspects de la démarche qualité au sein d'un service de stérilisation.</description>
+      <guid isPermaLink="false">a1a816609095a88fa02c8b9b4ac3057420363594bf5f8e1b216f5899331f58d1</guid>
+      <pubDate>Tue, 29 Dec 2026 09:12:55 +0000</pubDate>
+    </item>
+    <item>
+      <title>Outil d'analyse Urgences</title>
+      <link>https://www.anap.fr/s/article/urgences-publication-2635</link>
+      <description>Outil excel permettant une analyse de l'organisation d'un service d'urgence à partir du recueil d'indicateurs de délais de passage et de ressources- Version 2016</description>
+      <guid isPermaLink="false">aa9a4c8e3cfe84a1c65e92958448639122049a64784080addf17c48a3d7bdbf5</guid>
+      <pubDate>Tue, 29 Dec 2026 09:11:40 +0000</pubDate>
+    </item>
+    <item>
+      <title>Retour d'expérience : Bénéfices d'un partenariat entre la Structure des Urgences, le Pôle Gérontologique et les partenaires extra-hospitaliers</title>
+      <link>https://www.anap.fr/s/article/urgences-publication-2335</link>
+      <description>Retour d'expérience dans le cadre du Cercle urgences organisé par l'Anap en 2018 : Bénéfices d'un partenariat entre la Structure des Urgences, le Pôle Gérontologique et les partenaires extra-hospitaliers - CH de Lisieux</description>
+      <guid isPermaLink="false">f94776f45bb1f7effc71835b7216e1585065c7de0fa1327631a6935d4d637c0c</guid>
+      <pubDate>Tue, 29 Dec 2026 09:08:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>Évaluer et gérer les risques liés à la prise en charge médicamenteuse en établissement de santé</title>
+      <link>https://www.anap.fr/s/article/pharma-bio-ste-publication-2316</link>
+      <description>L'inter Diag médicament est un outil d'auto-évaluation et de gestion des risques liés à la prise en charge médicamenteuse des patients au niveau de l'Unité de Soins.</description>
+      <guid isPermaLink="false">f293d3b748f563d1e5d9054d2f83bf00215f672e807777c38dddc951966bd1f5</guid>
+      <pubDate>Tue, 29 Dec 2026 09:06:50 +0000</pubDate>
+    </item>
+    <item>
+      <title>Modèle de charte de fonctionnement du service</title>
+      <link>https://www.anap.fr/s/article/ressourceshumaines-publication-2266</link>
+      <description>La charte a pour objet de régir les règles d'organisation et de fonctionnement du service et de mettre en place un « code de bonne conduite » transparent, équitable et applicable à tous les professionnels.</description>
+      <guid isPermaLink="false">e8be91e4bbb49f2098e3d3474f2e6c66bbaed706b8752d0e55b2593990be046f</guid>
+      <pubDate>Tue, 29 Dec 2026 09:05:56 +0000</pubDate>
+    </item>
+    <item>
+      <title>Outil d'analyse détaillée des consultations externes</title>
+      <link>https://www.anap.fr/s/article/consultation-secretariat-publication-2118</link>
+      <description>Cet outil permet de réaliser un diagnostic détaillé de l'activité d'un point de consultations : activité réalisée, personnel affecté, profil des consultants, attractivité et typologie de patient . Une fois les données renseignées, l'outil vous restitue des tableaux de bord avec des indicateurs d'efficience opération</description>
+      <guid isPermaLink="false">f14b03011d2d783cde6acbcb2c9221b866752fbb0a81eca1410c83a02051e53d</guid>
+      <pubDate>Tue, 29 Dec 2026 09:05:24 +0000</pubDate>
+    </item>
+    <item>
+      <title>Outil d'auto-évaluation de l'équipe managériale : guide méthodo</title>
+      <link>https://www.anap.fr/s/article/urgences-publication-1965</link>
+      <description>Guide méthodologique de l'outil d'auto-évaluation de l'équipe managériale de pôle.</description>
+      <guid isPermaLink="false">bea1c5708d279ae206ce1983181c9ab0efe594d306046db326e3bf72d8b1350f</guid>
+      <pubDate>Tue, 29 Dec 2026 08:58:27 +0000</pubDate>
+    </item>
+    <item>
+      <title>Outil d'auto-évaluation de l'équipe managériale</title>
+      <link>https://www.anap.fr/s/article/ressourceshumaines-publication-1964</link>
+      <description>Cet outil d'autoévaluation a pour objectif de proposer au management de pôle hospitalier une autoévaluation afin de : évaluer la qualité du mode de collaboration au sein du quatuor, telle que perçue par les acteurs, favoriser la prise de recul, l'échange et la réflexion collective en faveur d'un management de pôle ...</description>
+      <guid isPermaLink="false">055d560a82051b7a6e6b84751096beace0e52fec2d3eb46e6b8c9f82ba25f7db</guid>
+      <pubDate>Tue, 29 Dec 2026 08:57:45 +0000</pubDate>
+    </item>
+    <item>
+      <title>Outil d'autodiagnostic de l'UHCD</title>
+      <link>https://www.anap.fr/s/article/urgences-publication-1914</link>
+      <description>Autodiagnostic permettant de faire une évaluation de la performance de l'UHCD en matière d'organisation et locaux</description>
+      <guid isPermaLink="false">338e2cf6b5dcd031d317d5b71d3478e356c27150072be367ba3daaad22c489b4</guid>
+      <pubDate>Tue, 29 Dec 2026 08:57:09 +0000</pubDate>
+    </item>
+    <item>
+      <title>Outil d'autodiagnostic en stérilisation</title>
+      <link>https://www.anap.fr/s/article/urgences-publication-1886</link>
+      <description>L'outil d'autodiagnostic en stérilisation permet de disposer d'une cartographie de la performance opérationnelle et économique des services de stérilisation centrale.</description>
+      <guid isPermaLink="false">0f624fee4eb16c2398afd00d0e8ac6d58ccf2cf3bdb002de4de013f1f5887fe1</guid>
+      <pubDate>Tue, 29 Dec 2026 08:53:35 +0000</pubDate>
+    </item>
+    <item>
+      <title>Mettre en place la fonction triage aux urgences</title>
+      <link>https://www.anap.fr/s/article/urgences-publication-1765</link>
+      <description>Kit outils d'aide à l'organisation de la fonction d'accueil et de tri au SAU (fiches de poste IAO Médecin d'accueil, exemples de grille de tri, exemples de prescriptions anticipées)</description>
+      <guid isPermaLink="false">4ee8f08c574cbff49fa55ab8724c48d997f08908595c082f84cfa466da7ef2b5</guid>
+      <pubDate>Tue, 29 Dec 2026 08:52:18 +0000</pubDate>
+    </item>
+    <item>
+      <title>Restitutions Journée Nationale « Filières de soins »</title>
+      <link>https://www.anap.fr/s/article/cooperation-publication-1755</link>
+      <description>La journée nationale Filières de soins du 21 juin 2016 a rassemblé une partie des 350 professionnels de terrain acteurs du projet (cadres, médecins, directeurs, responsables de service en ARS ou en Conseils Départementaux,…) désireux de connaitre les actions et outils réalisés dans d'autres territoires ou promus au n...</description>
+      <guid isPermaLink="false">0e08f619e20eafb3b0d3e0540c61a5c6bf10812859c78bbf4bbb123f292d178a</guid>
+      <pubDate>Tue, 29 Dec 2026 08:51:14 +0000</pubDate>
+    </item>
+    <item>
+      <title>Coopérations territoriales : approfondissements thématiques</title>
+      <link>https://www.anap.fr/s/article/cooperation-publication-1708</link>
+      <description>Le guide des coopérations territoriales, co-édité par l'Anap et la DGOS, a pour objectif d'aider les établissements de santé et médico-sociaux et les Agences régionales de santé (ARS) dans le choix et la mise en œuvre de coopérations pour recomposer l'offre de soin.</description>
+      <guid isPermaLink="false">36300712d07dc51dfd7e646ebbfcd2a02c5a92ae61d8bfe0989bc57053a6d940</guid>
+      <pubDate>Tue, 29 Dec 2026 08:50:26 +0000</pubDate>
+    </item>
+    <item>
+      <title>Télémédecine : retour d'expérience sur la permanence des soins en imagerie</title>
+      <link>https://www.anap.fr/s/article/numerique-publication-1580</link>
+      <description>La radiologie est une discipline qui, ne nécessitant pas la présence du patient pour la réalisation de l'acte d'interprétation, se prête bien à la télémédecine. Cette publication capitalise sur l'expérience des trois projets pilotes du plan national de télémédecine.</description>
+      <guid isPermaLink="false">fe0016a515ac7d228e22b0cdff7e031334fb22d4717587e4a919ea72ec5a4322</guid>
+      <pubDate>Tue, 29 Dec 2026 08:49:51 +0000</pubDate>
+    </item>
+    <item>
+      <title>Évaluer les coûts d'entretien des locaux hospitaliers</title>
+      <link>https://www.anap.fr/s/article/immobilier-publication-1450</link>
+      <description>Cet outil permet à un établissement de santé ou médico-social, d'évaluer le coût du poste de nettoyage des locaux et de la vitrerie dans le cas d'une externalisation complète de la prestation. Il peut être utilisé aussi bien pour se situer par rapport à une organisation actuelle que pour anticiper un poste de dépense...</description>
+      <guid isPermaLink="false">1699cbdf97abf5e23156fd3eba1e12f45fe9f2db2b617dc5a5f6360113a05228</guid>
+      <pubDate>Tue, 29 Dec 2026 08:49:12 +0000</pubDate>
+    </item>
+    <item>
+      <title>Procédure d'hébergement : exemple du CH de Montauban</title>
+      <link>https://www.anap.fr/s/article/gestion-des-lits-publication-1150</link>
+      <description>Le CHIVA a partagé sa procédure d'hébergement décrivant les différents cas de figure (adressage direct ou par les urgences), et les rôles de chacun (2013), dans le cadre des programmes Anap de gestion des lits et d’appui au virage ambulatoire.</description>
+      <guid isPermaLink="false">b9710ea31c8351ade1a538eadc2d4264d5301223f05e232a2094ab5f1f129fb0</guid>
+      <pubDate>Tue, 29 Dec 2026 08:48:48 +0000</pubDate>
+    </item>
+    <item>
+      <title>Numerique publication 2719</title>
+      <link>https://www.anap.fr/s/article/numerique-publication-2719</link>
+      <description>Source : ANAP - Actualités</description>
+      <guid isPermaLink="false">25663aca82bbb6997312ac55e446fe29714128f3c9bd5032d23416ced1c3d80f</guid>
+      <pubDate>Tue, 29 Dec 2026 08:47:19 +0000</pubDate>
+    </item>
+    <item>
+      <title>Numerique publication 2602</title>
+      <link>https://www.anap.fr/s/article/numerique-publication-2602</link>
+      <description>Source : ANAP - Actualités</description>
+      <guid isPermaLink="false">e2ceb51fe377fa8498eb3cfd1771b45fb6b38b24e224b7c8ad6376b50284f15b</guid>
+      <pubDate>Tue, 29 Dec 2026 08:46:36 +0000</pubDate>
+    </item>
+    <item>
+      <title>Cooperation publication 1904</title>
+      <link>https://www.anap.fr/s/article/cooperation-publication-1904</link>
+      <description>Source : ANAP - Actualités</description>
+      <guid isPermaLink="false">e0f7ac46016b2c29a0da62b682cabba886f9d8c9578c6e945b84470fb9733dbf</guid>
+      <pubDate>Tue, 29 Dec 2026 08:45:52 +0000</pubDate>
+    </item>
     <item>
       <title>Webinaire RH "Un SIRH pour optimiser, simplifier et digitaliser vos processus"</title>
       <link>https://www.anap.fr/s/article/webinaire-rh-sirh-optimiser-simplifier-digitaliser-processus</link>
@@ -43,391 +428,6 @@
       <description>Les projets immobiliers des établissements de santé sont de plus en plus complexes à mener. Pour repérer au plus tôt ce qui pourrait les fragiliser, l’Anap met à votre disposition une matrice des risques. Développée avec la Direction générale de l'offre de soins (DGOS), elle fournit aux ARS et aux établissements une grille d’analyse commune pour identifier les risques d’un projet et cibler les opérations qui demandent une vigilance particulière.</description>
       <guid isPermaLink="false">966335bf066cc79c4b25b59d3b3aa66911d3ea54ce06b9998be2fca0fe2e1e78</guid>
       <pubDate>Wed, 23 Dec 2026 09:28:45 +0000</pubDate>
-    </item>
-    <item>
-      <title>3 minutes Planning : automatisez la production de vos plannings !</title>
-      <link>https://www.anap.fr/s/article/3-minutes-planning-automatisez-la-production-de-vos-plannings</link>
-      <description>3 minutes Planning, l'outil gratuit de l'Anap qui génère des cycles de travail conformes pour libérer du temps d'encadrement.</description>
-      <guid isPermaLink="false">72d505affd97bef50c31a58217fe90ce1ae97c647e5083a18c458fc281eec77d</guid>
-      <pubDate>Wed, 23 Dec 2026 09:28:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>3 minutes Planning : un générateur gratuit de plannings prévisionnels</title>
-      <link>https://www.anap.fr/s/article/3-minutes-planning-un-generateur-gratuit-de-plannings-previsionnels</link>
-      <description>Moins de temps sur les plannings, plus de temps pour les équipes : pour la première fois, un outil de l’Anap automatise la création des cycles de travail, du besoin du service jusqu’au planning mensuel nominatif.</description>
-      <guid isPermaLink="false">1c410b3bd8d2578769c26e7ced5ad7d4f6e72221787bff1ee58d55c9cc75bbd4</guid>
-      <pubDate>Wed, 23 Dec 2026 09:27:37 +0000</pubDate>
-    </item>
-    <item>
-      <title>La Centrale des Centrales : 20 centrales d’achats réunies dans un portail unique</title>
-      <link>https://www.anap.fr/s/article/centrale-des-centrales-achats</link>
-      <description>Mutualiser ses achats, c’est de l’argent gagné. Pour la première fois, La Centrale des Centrales réunit au même endroit les offres de 20 centrales d’achat nationales et régionales. Deux fiches pratiques l’accompagnent pour passer du repérage des offres à une véritable stratégie de mutualisation.</description>
-      <guid isPermaLink="false">9d7285b6c2d15d27be26a7a64056968c2ae08e9e7cfca4b0201ba4119ee17a33</guid>
-      <pubDate>Wed, 23 Dec 2026 09:24:33 +0000</pubDate>
-    </item>
-    <item>
-      <title>Violences sexuelles et sexistes au travail : Repérer, informer, protéger.</title>
-      <link>https://www.anap.fr/s/article/violences-sexistes-et-sexuelles-au-travail-le-ministere-et-l-anap-lancent-l-application-agir-vss-sante</link>
-      <description>À l’occasion de la Journée internationale pour l’élimination de la violence à l’égard des femmes, le 25 novembre, le ministère de la Santé, des Familles, de l’Autonomie et des Personnes handicapées lance l’application « Agir VSS Santé ». Née aux Hospices Civils de Lyon (HCL), généralisée par l’Anap, l’application donne à chaque professionnel les repères pour ne plus rester démuni face aux violences sexistes et sexuelles au travail. Elle accompagne d’abord les victimes, et aide leur entourage pro</description>
-      <guid isPermaLink="false">42b2265a2add4976db1a05d47e4e984bba9d5aff2ad7045721736986ec2f605f</guid>
-      <pubDate>Wed, 23 Dec 2026 09:22:08 +0000</pubDate>
-    </item>
-    <item>
-      <title>Masterclass IA : Révélez le potentiel de l’IA pour votre établissement</title>
-      <link>https://www.anap.fr/s/article/masterclass-ia-etablissements-sanitaires-medico-sociaux</link>
-      <description>Simplifier les plannings, fluidifier les parcours, soulager les fonctions supports : l'Intelligence Artificielle transforme le quotidien des établissements de santé. Et pour vous ? Cette masterclass vous guide pour comprendre l'IA, identifier les usages pertinents pour votre établissement, s'inspirer de bonnes pratiques et déployer.</description>
-      <guid isPermaLink="false">aea94c0a15d800f38c1ad9028078b7131e273418057888901fd722fbc1b8a27e</guid>
-      <pubDate>Tue, 22 Dec 2026 16:30:15 +0000</pubDate>
-    </item>
-    <item>
-      <title>Webinaire SMR : faites parler vos données, valorisez votre activité</title>
-      <link>https://www.anap.fr/s/article/webinaire-smr-faites-parler-vos-donnees-valorisez-votre-activite</link>
-      <description>L’Anap propose un webinaire pour accompagner le développement d’une culture de la donnée en SMR, au service du pilotage stratégique, de la qualité des soins et de la valorisation des activités.</description>
-      <guid isPermaLink="false">94bc29ba6d70b96326eee2fe51820970864440c7f264ff140dd9ec6c67dc5590</guid>
-      <pubDate>Tue, 22 Dec 2026 13:36:41 +0000</pubDate>
-    </item>
-    <item>
-      <title>Webinaire Alimentation Durable : comment répondre aux nouvelles exigences réglementaires ?</title>
-      <link>https://www.anap.fr/s/article/webinaire-alimentation-durable-en-route-vers-les-objectifs-egalim</link>
-      <description>Ce webinaire vous aide à décrypter les obligations réglementaires et à mobiliser les bons leviers pour faire de l’alimentation durable un moteur de transformation dans votre établissement.</description>
-      <guid isPermaLink="false">c65ec12287df661d25bfd8fe3c498584c74ec3d6017faf744dd4a5b747dfff53</guid>
-      <pubDate>Tue, 22 Dec 2026 13:34:07 +0000</pubDate>
-    </item>
-    <item>
-      <title>Analysez et pilotez votre établissement avec PerfMS</title>
-      <link>https://www.anap.fr/s/article/webinaire-analyser-piloter-etablissement-outil-perfms</link>
-      <description>Pilotez plus efficacement votre ESMS grâce à notre nouvel outil de datavisualisation ! Analysez en un clin d'œil la performance financière, organisationnelle et l'activité de votre structure. Simple et rapide.</description>
-      <guid isPermaLink="false">01a601a66d2ae3027a8ef862586389c46d4a5a85420e07e83fad1b1cedb18739</guid>
-      <pubDate>Tue, 22 Dec 2026 13:18:47 +0000</pubDate>
-    </item>
-    <item>
-      <title>Appui Terrain : Gestion de crise en ESMS</title>
-      <link>https://www.anap.fr/s/article/appui-terrain-gestion-de-crise-en-esms</link>
-      <description>Canicules, intempéries, risques sécuritaires… La multiplication de ces situations renforce la nécessité pour les établissements médico-sociaux d’anticiper et d’organiser leur gestion de crises. Participez à notre appui terrain et bénéficiez d’un accompagnement dédié.</description>
-      <guid isPermaLink="false">776cb20981362dfdbef46b3a52081d76981789b17a69e5f540f76ac4f34717f5</guid>
-      <pubDate>Tue, 22 Dec 2026 13:06:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Blocs chirurgicaux : 3 jours pour gagner du temps opératoire</title>
-      <link>https://www.anap.fr/s/article/blocs-chirurgicaux-3-jours-pour-gagner-du-temps-operatoire</link>
-      <description>Une opportunité unique d’améliorer l’organisation et la performance de vos blocs. Bénéficiez d’un accompagnement par des experts et repartez avec des leviers opérationnels pour optimiser votre activité et fidéliser vos équipes.</description>
-      <guid isPermaLink="false">21dcf84394b7c950cbd009572ed422d1b84c010dc539aa0670e1604b60a7f451</guid>
-      <pubDate>Tue, 22 Dec 2026 13:05:08 +0000</pubDate>
-    </item>
-    <item>
-      <title>Appui terrain - Renforcer l’attractivité et la fidélisation dans votre établissement</title>
-      <link>https://www.anap.fr/s/article/appui-terrain-renforcer-l-attractivite-et-la-fidelisation-dans-votre--etablissement</link>
-      <description>Établissements sanitaires et médico-sociaux : l’Anap vous accompagne pour renforcer l’attractivité et fidéliser vos équipes. Candidatez !</description>
-      <guid isPermaLink="false">8b9b44786ae0b5331a03c0f4da68d78beed539677e660bdcb361ba598806ee52</guid>
-      <pubDate>Tue, 22 Dec 2026 13:03:45 +0000</pubDate>
-    </item>
-    <item>
-      <title>Appui terrain – Moins de carbone, plus d’économies</title>
-      <link>https://www.anap.fr/s/article/appui-terrain-moins-de-carbone-plus-d-economies</link>
-      <description>Et si la transition écologique devenait un levier d’économies pour votre établissement ? L’Anap vous accompagne pendant environ deux mois pour bâtir une feuille de route chiffrée et priorisée, qui conjugue gains financiers et bénéfices environnementaux.</description>
-      <guid isPermaLink="false">3d748f259b0cf9af18e853a983625962a6490242fca5bc5a45bdbc2a62629ff8</guid>
-      <pubDate>Tue, 22 Dec 2026 13:03:08 +0000</pubDate>
-    </item>
-    <item>
-      <title>Journée nationale de la transfo - Handicap : des intentions à l'action !</title>
-      <link>https://www.anap.fr/s/article/journee-nationale-de-la-transformation-du-handicap</link>
-      <description>La Journée nationale de la TRANSFO réunira le 4 février 2027 à Montrouge les acteurs du secteur médico-social pour partager des retours d’expériences concrets, des initiatives inspirantes et des outils opérationnels dédiés à la transformation de l’offre médico-sociale.</description>
-      <guid isPermaLink="false">f67d868b4fbc710f77281ea6aa5cbf7985f60c501851f15e17799281120b77a5</guid>
-      <pubDate>Tue, 22 Dec 2026 12:59:38 +0000</pubDate>
-    </item>
-    <item>
-      <title>Webinaire 15 janvier : réussir le déploiement du tarif différencié</title>
-      <link>https://www.anap.fr/s/article/tarif-differencie-estimez-vos-nouvelles-recettes-maitrisez-son-deploiement</link>
-      <description>Jusqu’à 175 000 € de recettes en plus par an pour un EHPAD de 90 places : c’est ce que peut représenter le tarif différencié. L’Anap propose un webinaire pour présenter les premiers résultats d’une enquête nationale dédiée au dispositif et un nouvel outil pour maîtriser son déploiement.</description>
-      <guid isPermaLink="false">16de06a97970eae638d9f514c266379d7698552a5daf7865876d3e0f6c25773d</guid>
-      <pubDate>Tue, 22 Dec 2026 12:58:44 +0000</pubDate>
-    </item>
-    <item>
-      <title>Masterclass Soins Critiques : transformez vos unités</title>
-      <link>https://www.anap.fr/s/article/masterclass-soins-critiques-transformez-vos-unites</link>
-      <description>Vous devez mettre en conformité vos unités de soins critiques avec la réforme des autorisations ? Cette masterclass vous permet de maîtriser les nouveaux décrets, d'organiser vos équipes médicales et paramédicales et d'adapter votre offre de soins critiques aux exigences réglementaires.</description>
-      <guid isPermaLink="false">6f5d29940362a18384380eb41f147eafbd57f2782f617a184747c1ad9ab51807</guid>
-      <pubDate>Tue, 22 Dec 2026 12:56:41 +0000</pubDate>
-    </item>
-    <item>
-      <title>La Fabrique RH Anap : la nouvelle génération d’outils RH à découvrir et enrichir</title>
-      <link>https://www.anap.fr/s/article/la-fabrique-rh-anap-la-nouvelle-generation-d-outils-rh-a-decouvrir-et-enrichir</link>
-      <description>La Fabrique RH Anap, rendez-vous digital régulier : prenez en main 3 minutes Planning, posez vos questions et faites évoluer l’outil.</description>
-      <guid isPermaLink="false">6924a49f21ac0822dad1d5f94cbe8ce1cab2b7af4a331cc474cc72e8eff94875</guid>
-      <pubDate>Tue, 22 Dec 2026 12:56:07 +0000</pubDate>
-    </item>
-    <item>
-      <title>Chirurgie 360 : 1ère journée nationale de la performance chirurgicale</title>
-      <link>https://www.anap.fr/s/article/chirurgie-360-1ere-journee-nationale-de-la-performance-chirurgicale</link>
-      <description>Chirurgie 360 aura lieu le 29 juin 2027 à Montrouge. Cette journée nationale réunira chirurgiens, anesthésistes, directions, cadres et professionnels du bloc opératoire pour partager des retours d’expérience, découvrir des modèles d’organisation éprouvés et repartir avec des solutions concrètes : mieux programmer les interventions, fluidifier les parcours chirurgicaux et piloter la performance du bloc.</description>
-      <guid isPermaLink="false">511075cc3c96b80414f5c34992e3745b2f6ce9c28e273efec062aaea13ab5ba4</guid>
-      <pubDate>Tue, 22 Dec 2026 12:55:30 +0000</pubDate>
-    </item>
-    <item>
-      <title>Webinaire - Ambulatoire : calibrer aisément mon organisation</title>
-      <link>https://www.anap.fr/s/article/webinaire-ambulatoire-calibrer-aisement-mon-organisation</link>
-      <description>Chirurgie, SMR, médecine… et si vous pouviez calibrer simplement et efficacement l’organisation de votre service ambulatoire ? Découvrez comment simuler une journée type et tester votre organisation avant de la mettre en place.</description>
-      <guid isPermaLink="false">525319e26f1c09a529b5cb099e6321b6d4efa99b3d358c1759b137dbe3c1607c</guid>
-      <pubDate>Tue, 22 Dec 2026 12:54:53 +0000</pubDate>
-    </item>
-    <item>
-      <title>Webinaire Les Rendez-Vous des GTSMS</title>
-      <link>https://www.anap.fr/s/article/webinaire-les-rendez-vous-des-gtsms</link>
-      <description>Découvrez les Rendez-Vous des GTSMS, le nouvel espace d’échange et de décryptage pour faciliter le partage d'expériences entre territoires.</description>
-      <guid isPermaLink="false">17104e192dd8b317fea6499f99d20f74a4265110b78f894d8f48c8bf767f6e60</guid>
-      <pubDate>Tue, 22 Dec 2026 12:53:59 +0000</pubDate>
-    </item>
-    <item>
-      <title>Appui terrain : les clés pour piloter votre plateau de consultations !</title>
-      <link>https://www.anap.fr/s/article/appui-terrain-pilotage-plateau-consultations</link>
-      <description>Faites de vos consultations un levier de performance : l'Anap vous accompagne pour piloter votre plateau. Appui terrain gratuit, candidatez !</description>
-      <guid isPermaLink="false">4d99c523f969c2f870c3dbe356568a82b694e6a7f4d809045ae2caf430cdd328</guid>
-      <pubDate>Tue, 22 Dec 2026 10:54:34 +0000</pubDate>
-    </item>
-    <item>
-      <title>Chirurgie ambulatoire pédiatrique : et l'enfant dort chez lui</title>
-      <link>https://www.anap.fr/s/article/ucaa-pediatriques</link>
-      <description>Chirurgie ambulatoire pédiatrique : le guide Anap pour développer votre UCA pédiatrique et sécuriser le parcours de l'enfant.</description>
-      <guid isPermaLink="false">e04f1d1106603b9e39f00218793654c5d6d91ed053c8642afcf4f864b1807efe</guid>
-      <pubDate>Tue, 22 Dec 2026 10:16:12 +0000</pubDate>
-    </item>
-    <item>
-      <title>Fiche outils ABM Anap - Commissions greffes et prélèvements</title>
-      <link>https://www.anap.fr/s/article/fiche-outils-abm-anap-commissions-greffes-et-prelevements</link>
-      <description>Don d'organes et de tissus : l'Anap et l'Agence de la biomédecine publient une fiche pratique pour aider les établissements autorisés à créer ou à faire fonctionner une commission dédiée.</description>
-      <guid isPermaLink="false">750666092cdbc9953a9e1aa3485fb826210d8022bfbbd8562fac48daa5e0b29d</guid>
-      <pubDate>Tue, 22 Dec 2026 10:15:41 +0000</pubDate>
-    </item>
-    <item>
-      <title>Fondamentaux RH : 5 nouvelles fiches pratiques</title>
-      <link>https://www.anap.fr/s/article/Fondamentaux-RH</link>
-      <description>Et si enjeux RH du quotidien se muaient en véritables atouts pour votre établissement de santé ? L'Anap dévoile cinq nouvelles fiches pratiques pour repenser les fondamentaux RH, fidéliser vos talents et améliorer la qualité de vie et des conditions de travail (QVCT).</description>
-      <guid isPermaLink="false">0ebb342ae3cb59dd3a2724d491e58f962bfaeafc4886a54b90d344a710cec32f</guid>
-      <pubDate>Tue, 22 Dec 2026 10:14:04 +0000</pubDate>
-    </item>
-    <item>
-      <title>Repères dimensionnels des établissements sanitaires : 16 nouvelles fiches disponibles</title>
-      <link>https://www.anap.fr/s/article/reperes-dimensionnels-des-etablissements-sanitaires-16-nouvelles-fiches-disponibles</link>
-      <description>Vous avez un projet immobilier pour votre hôpital de jour en médecine ou en oncologie ? L’Anap, en collaboration avec la DGOS publie 16 nouvelles fiches « repères » pour dimensionner votre projet.</description>
-      <guid isPermaLink="false">e707fe2fe0edeebe57914fda868b677c616039e639d04a46abb4007ef6f04646</guid>
-      <pubDate>Tue, 22 Dec 2026 10:10:26 +0000</pubDate>
-    </item>
-    <item>
-      <title>« Carte postale de demain » : un podcast à glisser dans vos valises</title>
-      <link>https://www.anap.fr/s/article/futur-sante-podcast-carte-postale</link>
-      <description>Cet été, l’Anap vous propose de recevoir une Carte postale de demain : un podcast de 5 épisodes courts pour explorer les futurs possibles du système de santé, entre scénarios de rupture, inspirations internationales et éclairages d’experts. Un podcast pour penser loin, même en vacances.</description>
-      <guid isPermaLink="false">0913345ab6df7ce69d363dc6aeb51a52378ecdad9714656971c199c50552c558</guid>
-      <pubDate>Tue, 22 Dec 2026 10:10:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>Mon Empreinte Carbone : estimez instantanément vos émissions de CO2</title>
-      <link>https://www.anap.fr/s/article/mon-empreinte-carbone-estimez-instantanement-vos-emissions-de-co2</link>
-      <description>Etablissements de santé et médico-sociaux publics, l'Anap met à votre disposition un outil exclusif pour accompagner votre décarbonation. Il permet une datavisualisation instantanée de vos émissions de gaz à effet de serre. Participez à nos webinaires pour prendre en main cet outil et en faire un levier opérationnel.</description>
-      <guid isPermaLink="false">54cf5d3a6a3c92bcf9e0cbb9f2716f65554deb5fa2755d58a3b40102796d8491</guid>
-      <pubDate>Tue, 22 Dec 2026 10:10:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>Transports sanitaires : 8 conseils pour optimiser vos processus et maîtriser vos coûts</title>
-      <link>https://www.anap.fr/s/article/transports-sanitaires-8-conseils-pour-optimiser-vos-processus-et-maitriser-vos-couts</link>
-      <description>Simplifier les processus de transports, maîtriser les coûts et réduire l’empreinte carbone... L’Anap diffuse un autodiagnostic, des conseils et outils pour optimiser les transports sanitaires des établissements de santé. Un levier de performance majeur pour maîtriser les coûts et améliorer la prise en charge.</description>
-      <guid isPermaLink="false">e9c9401eac49e9cc83c4659b279ebcefe1fcdb1f1e700c10c535ead3dd1e518c</guid>
-      <pubDate>Tue, 22 Dec 2026 10:10:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Franchissez le cap de l'habitat intermédiaire !</title>
-      <link>https://www.anap.fr/s/article/franchissez-le-cap-de-l-habitat-intermediaire</link>
-      <description>Comment diversifier votre offre aux personnes âgées et optimiser votre foncier ? Consultez notre publication pour comprendre, choisir et développer l’habitat intermédiaire. Et rendez-vous le 10 octobre pour vous inspirer de retours d’expérience concrets et partager les clés de la réussite !</description>
-      <guid isPermaLink="false">5b19da3414d0b1924f059e26c147503482a43ba2b18c2841a9ca36abc8dd7111</guid>
-      <pubDate>Tue, 22 Dec 2026 10:10:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Maquette, cycle, planning : passez maître dans la gestion du temps de travail</title>
-      <link>https://www.anap.fr/s/article/maquette-cycle-planning-passez-maitre-dans-la-gestion-du-temps-de-travail</link>
-      <description>Fini les heures perdues à faire et refaire des plannings ! Grâce à l’appui terrain de l’Anap, maîtrisez les outils clés de la gestion du temps de travail.</description>
-      <guid isPermaLink="false">462cf9ccedc5a657c363f2f2c76c0e45b564aa60a1a7ce10bf892d99631b5489</guid>
-      <pubDate>Tue, 22 Dec 2026 10:08:17 +0000</pubDate>
-    </item>
-    <item>
-      <title>Optimisez votre chaîne AFR : efficacité, qualité, rapidité</title>
-      <link>https://www.anap.fr/s/article/optimisez-votre-chaine-afr-efficacite-qualite-rapidite</link>
-      <description>Des facturations efficaces, des services plus qualitatifs, et un recouvrement rapide des créances : avec notre appui terrain, bénéficiez d’un accompagnement sur mesure pour optimiser votre chaîne Admission, Facturation, Recouvrement (AFR) et gérer vos ressources efficacement.</description>
-      <guid isPermaLink="false">49df6f83ab7129c0a33c5a0bb14105cc1ac3c24a48770e62fcbf54c763befcd9</guid>
-      <pubDate>Tue, 22 Dec 2026 10:07:10 +0000</pubDate>
-    </item>
-    <item>
-      <title>Appui terrain : Développer l’hospitalisation de jour en SMR</title>
-      <link>https://www.anap.fr/s/article/appui-terrain-hospitalisation-jour-smr-reforme</link>
-      <description>Obligatoire dans le cadre de la réforme, l’Anap vous accompagne pour développer une offre d’hospitalisation partielle en SMR. L’Anap vous propose un appui terrain pour structurer votre projet, intégrer les normes et obligations légales liées à la réforme.</description>
-      <guid isPermaLink="false">ad774e00f540c187b421b2ba818a2134d271ecc9ab540261cb31502aff9da6b7</guid>
-      <pubDate>Tue, 22 Dec 2026 10:06:30 +0000</pubDate>
-    </item>
-    <item>
-      <title>Appui terrain GTSMS : structurez votre groupement</title>
-      <link>https://www.anap.fr/s/article/appui-terrain-gtsms-structurez-votre-groupement</link>
-      <description>Avec son nouvel appui terrain, l'Anap vous accompagne pour sécuriser chaque étape de votre démarche.</description>
-      <guid isPermaLink="false">9b52cff139f98b88b99e5c148329cad489e3cee69e05d1fdd1a968674ca765c7</guid>
-      <pubDate>Tue, 22 Dec 2026 10:00:01 +0000</pubDate>
-    </item>
-    <item>
-      <title>Panorama des parcours médico-sociaux : une cartographie dynamique pour s'orienter</title>
-      <link>https://www.anap.fr/s/article/parcours-medico-sociaux-cartographie-dynamique</link>
-      <description>Pour accompagner la transformation du secteur médico-social, l'Anap met à disposition une cartographie interactive des établissements et services. Elle présente trois parcours : personnes âgées, enfants et adultes en situation de handicap. Objectif : faciliter la compréhension du système actuel.</description>
-      <guid isPermaLink="false">c5a677e967f789406654b73d2b46a6843308ef3028e884f95a6201ab4e882ce3</guid>
-      <pubDate>Tue, 22 Dec 2026 09:59:41 +0000</pubDate>
-    </item>
-    <item>
-      <title>Réforme des GTSMS : l'Anap aux côtés des acteurs pour soutenir sa mise en oeuvre</title>
-      <link>https://www.anap.fr/s/article/reforme-gtsms-appui-terrain-communautes-pratiques</link>
-      <description>L’Anap confirme son engagement dans la réforme en renforçant l’accompagnement technique des équipes et les échanges entre pairs. Aujourd’hui, près de 1000 professionnels ont participé à une webconférence présentant les attendus du décret du 29 décembre 2025, le nouvel appui terrain de l’Anap et les communautés de pratiques.</description>
-      <guid isPermaLink="false">0801a2bfb63cb18b19430767ce3d550a1907b1059aee6af9333d2c7069bdbf69</guid>
-      <pubDate>Tue, 22 Dec 2026 09:59:18 +0000</pubDate>
-    </item>
-    <item>
-      <title>Transition Écologique en Santé : votre centre de ressources national</title>
-      <link>https://www.anap.fr/s/article/Plateforme-Transition-%C3%89cologique-en-Sant%C3%A9-votre-centre-de-ressources-national</link>
-      <description>Pour accompagner les établissements sanitaires et médico-sociaux dans leurs démarches de développement durable, l’Anap met à disposition une plateforme numérique inédite. Ce centre national de ressources regroupe, en un seul espace, plus de 70 outils et contenus pratiques pour piloter la transition écologique de son établissement.</description>
-      <guid isPermaLink="false">3779777604d23e2f9e041943d6e6ecc106677e13a379f3017aa5d596d5934a04</guid>
-      <pubDate>Tue, 22 Dec 2026 09:58:04 +0000</pubDate>
-    </item>
-    <item>
-      <title>L'innovation collaborative : oubliez-les post its, appréciez le résultat !</title>
-      <link>https://www.anap.fr/s/article/innovation-collaborative-webconference-guide-retours-appui-terrain</link>
-      <description>Comment transformer une situation de blocage en dynamique collective ? L'Anap a expérimenté l'innovation collaborative sur le terrain, des urgences des Pyrénées-Orientales aux projets de transition écologique. Découvrez un guide reprenant les principaux enseignements de ses appuis terrain associés à des retours d’expériences concrets ainsi qu'une webconférence pour donner la parole aux acteurs.</description>
-      <guid isPermaLink="false">f8d138a2c152ac8f9ccfdc7d6b7e3aded0edaf773f8e287cd6421261f88b5e1e</guid>
-      <pubDate>Tue, 22 Dec 2026 09:56:50 +0000</pubDate>
-    </item>
-    <item>
-      <title>Piloter la performance par la Data : l’Anap lance une offre globale</title>
-      <link>https://www.anap.fr/s/article/cockpit-data-pilotage-performance-offre-globale</link>
-      <description>L'Anap lance « Votre Cockpit DATA », une plateforme gratuite qui centralise près de 100 indicateurs clés pour aider les établissements sanitaires à piloter leur activité et leurs finances. Conçue pour gagner en réactivité et en performance, elle s'accompagne d'une masterclass et d'une newsletter mensuelle dédiées aux décideurs hospitaliers.</description>
-      <guid isPermaLink="false">2298d80162b6f5c21c20e12656c4ce32367ceeefffdc4fda48ade73d7b7a7bc4</guid>
-      <pubDate>Tue, 22 Dec 2026 09:56:03 +0000</pubDate>
-    </item>
-    <item>
-      <title>Augmentez votre taux de chirurgie ambulatoire en optimisant vos ressources</title>
-      <link>https://www.anap.fr/s/article/chirurgie-ambulatoire-un-appui-terrain-pour-diversifier-et-renforcer-votre-activite</link>
-      <description>Réalisez-vous tous les actes pouvant être pris en charge dans un parcours de chirurgie ambulatoire ? Participer à cet appui, c’est bénéficier de 5 mois d’accompagnement privilégié pour optimiser vos parcours ambulatoires, lever vos freins organisationnels et offrir de nouvelles possibilités de prise en charge.</description>
-      <guid isPermaLink="false">32ed5a9fe4adf9538b711798b7cfe2a91b556a3ceeaaf9428e5ba452c2295752</guid>
-      <pubDate>Tue, 22 Dec 2026 09:55:43 +0000</pubDate>
-    </item>
-    <item>
-      <title>Participez aux premiers Trophées nationaux de la logistique durable en santé</title>
-      <link>https://www.anap.fr/s/article/trophees-logistique-durable-sante</link>
-      <description>L'Anap et l'ARTLH lancent les premiers Trophées nationaux de la logistique durable en santé, ouverts à tous les établissements sanitaires et médico-sociaux. Pour candidater, vous avez jusqu’au 24 avril !</description>
-      <guid isPermaLink="false">1433f031043bdb8aeef2fa2297114a53a007b58ce4437d030d3b9cec33b0d29e</guid>
-      <pubDate>Tue, 22 Dec 2026 09:55:19 +0000</pubDate>
-    </item>
-    <item>
-      <title>Développement durable : 8 fiches juridiques et 8 webinaires pour sécuriser sa démarche</title>
-      <link>https://www.anap.fr/s/article/developpement-durable-6-fiches-juridiques-pour-securiser-sa-demarche</link>
-      <description>Gestion des déchets, restauration durable, consommation d’énergie, qualité de l’air intérieur, mobilité durable et stratégie RSE et achats durables : 8 fiches fraîchement mises à jour, 5 minutes de lecture par fiche, 30 minutes pour rendre compréhensible une règlementation complexe !</description>
-      <guid isPermaLink="false">b88dabd953878ec64c3639c119b5171e2a870dde3cf6e9fc24a06413553250e7</guid>
-      <pubDate>Tue, 22 Dec 2026 09:54:54 +0000</pubDate>
-    </item>
-    <item>
-      <title>Soins éco‑responsables : une mobilisation massive et de nouvelles ressources</title>
-      <link>https://www.anap.fr/s/article/soins-eco-responsables-une-mobilisation-massive-et-de-nouvelles-ressources</link>
-      <description>Les soins éco-responsables sont le premier levier de décarbonation du secteur de la santé : pour accélérer cette transition, l'Anap publie de nouvelles ressources et a organisé un évènement dédié.</description>
-      <guid isPermaLink="false">d5b3600304871c8a6ce12b3cbda667097aa3595adf3230bd5bf3e9d4b37b7af5</guid>
-      <pubDate>Tue, 22 Dec 2026 09:52:29 +0000</pubDate>
-    </item>
-    <item>
-      <title>L’Ehpad vert : Quand le grand âge rencontre la transition écologique</title>
-      <link>https://www.anap.fr/s/article/l-ehpad-vert-quand-le-grand-age-rencontre-la-transition-ecologique</link>
-      <description>L’Anap &amp; Matières Grises proposent un Guide aux Ehpad pour réussir leur transition écologique.</description>
-      <guid isPermaLink="false">3a3d200ba12168ed162a755f178d68924a372625a7516873c50b804138a0ec64</guid>
-      <pubDate>Tue, 22 Dec 2026 09:47:25 +0000</pubDate>
-    </item>
-    <item>
-      <title>Performance des SMR : Plateaux techniques, ambulatoire, réadaptation à domicile</title>
-      <link>https://www.anap.fr/s/article/performance-des-smr-plateaux-techniques-ambulatoire-readaptation-a-domicile</link>
-      <description>L’Anap renforce son action avec trois nouveaux guides, un autodiagnostic et un appui terrain.</description>
-      <guid isPermaLink="false">dafc3330d685d30e5480cbb7fe5f49ec75195c23e6b58ae71f56a5994cfdcd1f</guid>
-      <pubDate>Tue, 22 Dec 2026 09:45:18 +0000</pubDate>
-    </item>
-    <item>
-      <title>Septembre Bouge : partagez les initiatives positives des référents APS en ESMS</title>
-      <link>https://www.anap.fr/s/article/septembre-bouge-partagez-les-initiatives-positives-des-referents-aps-en-esms</link>
-      <description>Selon l'Anses, 95 % des adultes en France sont exposés à un risque pour leur santé faute d'activité physique suffisante. Dans les établissements et services médico-sociaux, les référents Activité Physique et Sportive (APS), lorsqu'ils sont désignés, contribuent à développer de nombreuses initiatives pour favoriser le mouvement au quotidien. C'est pourquoi, à l'occasion du mois Septembre Bouge, l'Anap lance un nouvel appel à manifestation d'intérêt pour identifier et valoriser ces initiatives.</description>
-      <guid isPermaLink="false">5de7c378fee20243a408e1276c9ae64f5f3c8cc701f2c15e543dbfa32063381a</guid>
-      <pubDate>Tue, 22 Dec 2026 09:40:01 +0000</pubDate>
-    </item>
-    <item>
-      <title>L’Anap et les six agences de l’eau : un partenariat national</title>
-      <link>https://www.anap.fr/s/article/l-anap-et-les-six-agences-de-l-eau-un-partenariat-national</link>
-      <description>Gestion de l’eau : l’Anap et les six agences de l’eau signent un partenariat national pour la performance hydrique des établissements.</description>
-      <guid isPermaLink="false">c09efe9299da195107835e68473cda41d2a6917757d699d5a7b002302692516e</guid>
-      <pubDate>Tue, 22 Dec 2026 09:35:10 +0000</pubDate>
-    </item>
-    <item>
-      <title>Achats hospitaliers et médico-sociaux : l'Anap lance la « Centrale des Centrales »</title>
-      <link>https://www.anap.fr/s/article/achats-hospitaliers-et-medico-sociaux-l-anap-lance-la-centrale-des--centrales</link>
-      <description>Vous cherchez une centrale d'achat pour votre établissement ? L'Anap lance « La Centrale des Centrales », un portail qui rassemble les offres de 20 centrales d'achat publiques et privées, nationales et régionales. Vous pouvez désormais comparer les offres, repérer les solutions proches de chez vous et choisir en toute connaissance de cause. Deux fiches pratiques vous aident aussi à construire votre stratégie de mutualisation.</description>
-      <guid isPermaLink="false">ef530f2f263a53ae161dc4e03403ea7bfca44e7edb9f0b0c4e13fb56d88dd8a7</guid>
-      <pubDate>Tue, 22 Dec 2026 09:34:42 +0000</pubDate>
-    </item>
-    <item>
-      <title>Transition écologique : jusqu’à 1,5 million d’euros d’économies par an pour un hôpital</title>
-      <link>https://www.anap.fr/s/article/transition-ecologique-jusqu-a-1-5-million-d-euros-d-economies-par-an-pour-un-hopital</link>
-      <description>L’Anap lance un accompagnement collectif et met à disposition une infographie et une plateforme de financements pour aider les établissements à réduire leurs dépenses et leurs émissions.</description>
-      <guid isPermaLink="false">ffb2062ac52e6ae290cef21d9eabd69be369a6cca4aaf4b9339ae457f125462a</guid>
-      <pubDate>Tue, 22 Dec 2026 09:34:13 +0000</pubDate>
-    </item>
-    <item>
-      <title>Ehpad vert : autonomie énergétique, adaptation climatique, performance économique</title>
-      <link>https://www.anap.fr/s/article/ehpad-vert-autonomie-energetique-adaptation-climatique-performance-economique</link>
-      <description>L’Anap conçoit le première modèle d’Ehpad autonome en énergie et un simulateur pour s’adapter aux canicules.</description>
-      <guid isPermaLink="false">cee6ca8707f2cbc8456448e7c6f1768cd699e048520dfe40001c580d8a28efd5</guid>
-      <pubDate>Tue, 22 Dec 2026 09:33:47 +0000</pubDate>
-    </item>
-    <item>
-      <title>Charte de fonctionnement de l'unité de chirurgie ambulatoire</title>
-      <link>https://www.anap.fr/s/article/charte-de-fonctionnement-de-l-unite-de-chirurgie-ambulatoire</link>
-      <description>Formalisez le fonctionnement de votre unité de chirurgie ambulatoire simplement avec la trame de charte proposée par l'Anap et l'AFCA.</description>
-      <guid isPermaLink="false">b01a9a4a261386c2e0b7bcca118c8b3b79405f309d1f6bdd393b1555943fb28e</guid>
-      <pubDate>Tue, 22 Dec 2026 09:04:17 +0000</pubDate>
-    </item>
-    <item>
-      <title>Équipe rapide d’intervention en soins palliatifs : se lancer</title>
-      <link>https://www.anap.fr/s/article/equipe-rapide-d-intervention-en-soins-palliatifs-se-lancer</link>
-      <description>Grâce aux retours de 15 HAD pionnières, l’Anap vous livre les clés pour lancer votre équipe rapide d’intervention en soins palliatifs.</description>
-      <guid isPermaLink="false">41d0169b57aa0562b051c17d5a2d23a80c17126e99855104703cbfa368232e9e</guid>
-      <pubDate>Mon, 21 Dec 2026 13:17:28 +0000</pubDate>
-    </item>
-    <item>
-      <title>HAD : évaluation des équipes rapides en soins palliatifs</title>
-      <link>https://www.anap.fr/s/article/had-evaluation-des-equipes-rapides-en-soins-palliatifs</link>
-      <description>Équipes rapides d’intervention en soins palliatifs (ERI-SP) : l’Anap dévoile son rapport après l’évaluation des 15 HAD pionnières.</description>
-      <guid isPermaLink="false">18375ebda1b7bff5dda119778519ad77e5fdb28ba7bc2dcfd9c91d2b68a43755</guid>
-      <pubDate>Mon, 21 Dec 2026 13:15:51 +0000</pubDate>
-    </item>
-    <item>
-      <title>CPOM-PH : une trame recentrée sur la transformation de l'offre</title>
-      <link>https://www.anap.fr/s/article/cpom-ph</link>
-      <description>L'Anap met à disposition une nouvelle trame de CPOM (contrat pluriannuel d'objectifs et de moyens) pour le secteur des personnes handicapées de tout âge. Elle simplifie et harmonise la contractualisation entre autorités et organismes gestionnaires, et recentre le contrat sur la transformation de l'offre.</description>
-      <guid isPermaLink="false">01b988205bda8769ef3d2e4bb753f6f092e8260072b71055e4d6f19ce8dc6caa</guid>
-      <pubDate>Mon, 21 Dec 2026 13:13:58 +0000</pubDate>
-    </item>
-    <item>
-      <title>Mutualiser les SI : un choix qui s’impose pour le secteur médico-social</title>
-      <link>https://www.anap.fr/s/article/mutualiser-les-si-un-choix-qui-s-impose-pour-le-secteur-medico-social</link>
-      <description>En 2025, les établissements et services médico-sociaux ont déclaré 204 incidents de cybersécurité au CERT Santé, soit 33 % de plus qu’en 2024. Signe d’une vigilance accrue, ce chiffre rappelle aussi que le système d’information est devenu un enjeu de direction. L’Anap publie un guide pratique pour aider les ESMS à piloter leur SI, en internalisant et en mutualisant les compétences.</description>
-      <guid isPermaLink="false">7c8b3f31069dd95592cc22a8c7735e6aeb983098c4b6fe4bf43525d768f3dbf9</guid>
-      <pubDate>Mon, 21 Dec 2026 13:13:03 +0000</pubDate>
-    </item>
-    <item>
-      <title>Équipes mobiles en psychiatrie : 9 modèles, trouvez le vôtre</title>
-      <link>https://www.anap.fr/s/article/equipes-mobiles-en-psychiatrie-9-modeles-trouvez-le-votre</link>
-      <description>Quel modèle d’équipe mobile choisir ? Comment la dimensionner ? Comment l’articuler avec le CMP ? Pour aider les établissements qui créent ou restructurent une équipe mobile en psychiatrie, l’Anap publie un guide qui présente 9 modèles éprouvés, chacun illustré par un retour d’expérience de terrain.</description>
-      <guid isPermaLink="false">34f5fd0532c9e4ae122364992830d902e004ddc8d46e2d228fadb7406ab39eaf</guid>
-      <pubDate>Mon, 21 Dec 2026 13:12:38 +0000</pubDate>
-    </item>
-    <item>
-      <title>Sobriété numérique : éteindre, réparer, recycler… et économiser</title>
-      <link>https://www.anap.fr/s/article/guide-numerique-responsable</link>
-      <description>Le numérique représente 4,4 % de l’empreinte carbone de la France. Dans un CHU moyen, l’informatique interne pèse à elle seule 5 % du bilan carbone. Ce guide propose des actions simples, souvent peu coûteuses, pour réduire cet impact, de l’achat des équipements jusqu’à leur fin de vie.</description>
-      <guid isPermaLink="false">0fb0511f22e13feb6644cff9db679e54ed6eea6a7dbd8a9f540bc7766b011b64</guid>
-      <pubDate>Mon, 21 Dec 2026 13:12:12 +0000</pubDate>
     </item>
   </channel>
 </rss>
