@@ -1,4 +1,54 @@
 {
+  "4b840927b0b05db3055b6456151a7384ffccb885830b2e388a2deab9b7b957ca": {
+    "source": "IGAS",
+    "title": "Dix ans de rapports de l’Igas sur l’apprentissage",
+    "link": "https://igas.gouv.fr/dix-ans-de-rapports-de-ligas-sur-lapprentissage",
+    "description": "Au cours de ces dix dernières années, l’Inspection générale des affaires sociales a suivi de près la politique publique de l’apprentissage. A travers plusieurs missions de contrôle et d’évaluation, elle en a analysé les effets, avant et après la réforme majeure issue de la loi du 5 septembre 2018 pour la liberté de choisir son avenir professionnel. Retour sur cette décennie de rapports qui éclaire les enjeux d’une voie de formation devenue incontournable, mais encore perfectible.",
+    "published": "2026-09-29T08:28:00+00:00",
+    "first_seen": "2026-12-30T23:39:56.077633+00:00",
+    "uid": "4b840927b0b05db3055b6456151a7384ffccb885830b2e388a2deab9b7b957ca",
+    "description_checked": true
+  },
+  "6a6a02eb2f27376792fbe9b107fae6c98fcb27e5f88ce7d0544435b61fe77a13": {
+    "source": "IGAS",
+    "title": "L'Igas recrute six Inspecteurs ou Inspectrices",
+    "link": "https://igas.gouv.fr/ligas-recrute-six-inspecteurs-ou-inspectrices",
+    "description": "L’Inspection générale des affaires sociales (Igas) recrute six inspecteurs ou inspectrices des affaires sociales (groupes I à III) aux profils complémentaires : deux spécialistes avec des compétences hospitalières, un profil issu du Conseil d’État ou de la magistrature, ainsi que trois profils généralistes.",
+    "published": "2026-09-25T09:45:57+00:00",
+    "first_seen": "2026-12-30T23:39:56.077633+00:00",
+    "uid": "6a6a02eb2f27376792fbe9b107fae6c98fcb27e5f88ce7d0544435b61fe77a13",
+    "description_checked": true
+  },
+  "46d88eeffecb43686453482942decaa0b1d5e1f02a17b8489a9f0375de2b9a67": {
+    "source": "ANAP - Actualités",
+    "title": "Notes sur le prix des travaux pour les établissements pour personnes en situation de handicap",
+    "link": "https://www.anap.fr/s/article/Note-prix-travaux-etablissements-handicap",
+    "description": "Découvrez la deuxième note de conjoncture économique dédiée aux projets immobiliers d’établissements prenant en charge des personnes en situation de handicap.",
+    "published": "2026-12-29T10:02:00+00:00",
+    "first_seen": "2026-12-30T23:39:47.651235+00:00",
+    "uid": "46d88eeffecb43686453482942decaa0b1d5e1f02a17b8489a9f0375de2b9a67",
+    "description_checked": true,
+    "title_checked": true,
+    "title_enriched": true
+  },
+  "61d1fd7ecde4249578cc0909d76e0720b1a2c78d792967723f8ef5b7e0805074": {
+    "source": "Enfance & Jeunesse Infos - Veille juridique",
+    "title": "« Sans protection aucune » : la justice ordonne d'aller chercher les mineurs isolés au cœur des campements du Dunkerquois",
+    "link": "https://www.enfancejeunesseinfos.fr/sans-protection-aucune-la-justice-ordonne-daller-chercher-les-mineurs-isoles-au-coeur-des-campements-du-dunkerquois/",
+    "description": "Utopia 56, InfoMIE et le COFRADE accusaient le département du Nord d'abandonner les mineurs isolés des campements du Dunkerquois. Saisi en urgence, le tribunal administratif de Lille rappelle le département, mais aussi l'État, à leurs obligations.",
+    "published": "2026-12-03T11:05:59+00:00",
+    "first_seen": "2026-12-30T23:39:33.685204+00:00",
+    "uid": "61d1fd7ecde4249578cc0909d76e0720b1a2c78d792967723f8ef5b7e0805074"
+  },
+  "037dd60a6a098c4c9c7fc4cc9f27e4497dbc9bdf8417a223f5dfe37be73d501d": {
+    "source": "ADEME_Changement climatique",
+    "title": "Méthodologie ACT Pas-à-Pas - Version 2.1",
+    "link": "https://librairie.ademe.fr/changement-climatique/9743-methodologie-act-pas-a-pas-version-21.html",
+    "description": "La méthodologie ACT Pas-à-Pas Climat , dans sa seconde version, accompagne les organisations dans la construction d’un plan de transition climatique combinant décarbonation et adaptation au changement climatique . Elle propose une démarche structurée, progressive et modulable : à partir d’un inventaire des émissions de gaz à effet de serre et d’un diagnostic des risques climatiques physiques, les organisations identifient leurs enjeux, définissent une vision climatique de long terme, élaborent leur stratégie, puis construisent un plan d’action pilotable et financé. Destinée aux consultant·es accompagnant les organisations, cette nouvelle version d'ACT Pas-à-Pas intègre, entre autres, enjeux d’adaptation, risques de transition, gouvernance, financement et suivi dans le temps. Elle permet ainsi de bâtir un plan de transition robuste, cohérent et adapté aux spécificités de chaque organisation.",
+    "published": "2026-11-02T23:00:00+00:00",
+    "first_seen": "2026-12-30T23:39:25.781477+00:00",
+    "uid": "037dd60a6a098c4c9c7fc4cc9f27e4497dbc9bdf8417a223f5dfe37be73d501d"
+  },
   "85c17d2c64f6ff7cb4d7ea2616229eacb689f2e9b4eda6fd7f35d7f8766ec8b0": {
     "source": "CNSA - Actualités",
     "title": "Cartes invalidité, priorité et stationnement : les anciennes cartes restent tolérées au-delà du 1er janvier 2027",
@@ -9708,51 +9758,5 @@
     "published": "2026-11-02T15:52:55+00:00",
     "first_seen": "2026-12-04T22:31:55.093042+00:00",
     "uid": "9c4dd078c9997c8b19c65c0d0b7e5030ad60f4ee480513e2d6226ceff88c7912"
-  },
-  "91cfc98b32954ba619e3c62add6007446b01d8a93d98f3f64bc37efba4ccd070": {
-    "source": "Office français de la biodiversité",
-    "title": "BIODIVoltaïque, élaborer des protocoles standardisés pour les évaluations environnementales des centrales photovoltaïques",
-    "link": "https://ofb.gouv.fr/biodivoltaique-elaborer-des-protocoles-standardises-pour-les-evaluations-environnementales-des",
-    "description": "BIODIVoltaïque, élaborer des protocoles standardisés pour les évaluations environnementales des centrales photovoltaïques Activé Dans le cadre des projets de centrales solaires photovoltaïques, l'étude de l'état initial puis le suivi nécessaires aux évaluations environnementales génèrent actuellement un volume important de données sur la biodiversité, non exploitables à large échelle. Le principal défi réside dans la multitude de protocoles utilisés par le secteur privé, produisant des données non comparables. Le projet BIODIVoltaïque propose une panoplie d’outils à destination des acteurs pour les accompagner dans l’acquisition des données, et ainsi les harmoniser entre les différents projets de centrales au sol ou flottantes. France hexagonale BIODIVoltaïque, élaborer des protocoles standardisés pour les évaluations environnementales des centrales photovoltaïques Le projet BIODIVoltaïque crée une boîte à outils à destination des acteurs impliqués dans l’évaluation environnementale des centrales solaires Découvrir aussi Caractériser, suivre et évaluer l’état des écosystèmes Sortie officielle du schéma directeur de la surveillance de la biodiversité terrestre Accompagner les changements et les politiques publiques Aller plus loin Écoconcevoir les projets de parcs solaires photovoltaïques au sol Transport, energies & activités extractives Connaissances, données & diagnostics La filière solaire photovoltaïque peut être déployée sur des supports variés, des toitures à tous les milieux naturels. Pour réduire leur empreinte environnementale, l’enjeu réside donc le choix des sites et la conception de parcs à \"moindre impact\". Mise à jour : 01 février 2019 France entière Photovoltaïque flottant : quels impacts potentiels sur la biodiversité et le fonctionnement des écosystèmes",
-    "published": "2026-12-04T10:06:27+00:00",
-    "first_seen": "2026-12-04T22:31:51.059118+00:00",
-    "uid": "91cfc98b32954ba619e3c62add6007446b01d8a93d98f3f64bc37efba4ccd070"
-  },
-  "94626da1ce887de8570cabf4977e00fef0deb0d6169ec47e6db0f63ed7bf1018": {
-    "source": "ADEME_Urbanisme, territoires et sols",
-    "title": "Le sol dans les stratégies territoriales : de la planification au projet d'aménagement - Pourquoi et comment ?",
-    "link": "https://librairie.ademe.fr/urbanisme-territoires-et-sols/9744-le-sol-dans-les-strategies-territoriales-de-la-planification-au-projet-d-amenagement-pourquoi-et-comment--9791029727887.html",
-    "description": "Ce guide met à disposition des territoires une méthode opérationnelle pour évaluer les fonctions écologiques des sols et les intégrer dans les stratégies territoriales. Il permet d'articuler les connaissances scientifiques des sols, leur représentation cartographique et les décisions d’aménagement, afin de favoriser la sobriété foncière et de renforcer la résilience des territoires. Sa mise en œuvre repose sur plusieurs actions complémentaires : intégrer le diagnostic des sols dès les premières étapes des projets, croiser les données pédologiques avec les enjeux liés à l’eau, à la biodiversité et au climat, renforcer les compétences des acteurs territoriaux et inscrire durablement ces pratiques dans les dispositifs réglementaires et les démarches de planification.",
-    "published": "2026-11-02T23:00:00+00:00",
-    "first_seen": "2026-12-04T22:31:49.621977+00:00",
-    "uid": "94626da1ce887de8570cabf4977e00fef0deb0d6169ec47e6db0f63ed7bf1018"
-  },
-  "be2a3588a99b43fcd86d063adf9a961dc9b8db9a72453c9162ac1957f881a912": {
-    "source": "ADEME_Société et politiques publiques",
-    "title": "Rapport sur les politiques publiques environnementales : un levier structurant de la transition climatique des entreprises",
-    "link": "https://librairie.ademe.fr/societe-et-politiques-publiques/9721-rapport-sur-les-politiques-publiques-environnementales-un-levier-structurant-de-la-transition-climatique-des-entreprises.html",
-    "description": "La réussite des plans de transition climatique des entreprises dépend de nombreux facteurs externes : politiques publiques, disponibilité des technologies, infrastructures, ressources ou encore évolutions des marchés. Identifier ces dépendances est essentiel pour renforcer la robustesse et la crédibilité des trajectoires de décarbonation. Élaboré par l’ADEME en collaboration avec le WWF, ce guide pratique accompagne les entreprises dans l’identification, l’analyse et la publication de leurs dépendances externes, conformément aux exigences européennes de reporting de durabilité (ESRS). Il propose une méthodologie opérationnelle en deux étapes : identifier les dépendances et hypothèses associées aux leviers de décarbonation, puis les restituer de manière claire et exploitable. Une attention particulière est portée au rôle des politiques publiques environnementales. En complément d’un rapport d’analyse portant sur cinq secteurs d’activité (bâtiment, transports, industrie, agroalimentaire et énergie), ce guide met à disposition des outils pratiques, des tableaux de référence et un modèle de restitution pour accompagner les entreprises dans l’amélioration de leur reporting climatique.",
-    "published": "2026-11-03T23:00:00+00:00",
-    "first_seen": "2026-12-04T22:31:49.123894+00:00",
-    "uid": "be2a3588a99b43fcd86d063adf9a961dc9b8db9a72453c9162ac1957f881a912"
-  },
-  "e2740e664b028433d5a1ab18e707799a8289d23547014e4d45e8b9516d584f60": {
-    "source": "ADEME_Société et politiques publiques",
-    "title": "Guide pratique : Identifier et rapporter les dépendances externes des plans de transition climat",
-    "link": "https://librairie.ademe.fr/societe-et-politiques-publiques/9736-guide-pratique-identifier-et-rapporter-les-dependances-externes-des-plans-de-transition-climat.html",
-    "description": "La réussite des plans de transition climatique des entreprises dépend de nombreux facteurs externes : politiques publiques, disponibilité des technologies, infrastructures, ressources ou encore évolutions des marchés. Identifier ces dépendances est essentiel pour renforcer la robustesse et la crédibilité des trajectoires de décarbonation. Élaboré par l’ADEME en collaboration avec le WWF, ce guide pratique accompagne les entreprises dans l’identification, l’analyse et la publication de leurs dépendances externes, conformément aux exigences européennes de reporting de durabilité (ESRS). Il propose une méthodologie opérationnelle en deux étapes : identifier les dépendances et hypothèses associées aux leviers de décarbonation, puis les restituer de manière claire et exploitable. Une attention particulière est portée au rôle des politiques publiques environnementales. En complément d’un rapport d’analyse portant sur cinq secteurs d’activité (bâtiment, transports, industrie, agroalimentaire et énergie), ce guide met à disposition des outils pratiques, des tableaux de référence et un modèle de restitution pour accompagner les entreprises dans l’amélioration de leur reporting climatique.",
-    "published": "2026-11-03T23:00:00+00:00",
-    "first_seen": "2026-12-04T22:31:49.123894+00:00",
-    "uid": "e2740e664b028433d5a1ab18e707799a8289d23547014e4d45e8b9516d584f60"
-  },
-  "2a26868db318c6e6a49a45e977116f7967ffbbb31faf08f5e975d0b69fffffa1": {
-    "source": "Les Pros de la Petite Enfance",
-    "title": "Pénurie de professionnels : l’enquête CNAF commence le 7 décembre et s’élargit aux crèches familiales",
-    "link": "https://www.lesprosdelapetiteenfance.fr/recrutement-et-remplacement-en-creche-la-cnaf-elargit-son-enquete-2026-a-laccueil-familial/",
-    "description": "Dès le 7 décembre prochain, le service statistique de la CNAF lance sa grande enquête 2026 pour évaluer les besoins en professionnels dans les EAJE. Et cette année, même l’accueil...",
-    "published": "2026-12-03T16:21:30+00:00",
-    "first_seen": "2026-12-04T14:53:59.093691+00:00",
-    "uid": "2a26868db318c6e6a49a45e977116f7967ffbbb31faf08f5e975d0b69fffffa1",
-    "description_checked": true
   }
 }

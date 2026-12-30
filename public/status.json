@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-30T17:02:24.930566+00:00",
+  "generated_at": "2026-12-30T23:40:54.570275+00:00",
   "sites_total": 17,
   "sites_ok": 15,
   "sites_error": 2,
   "sites_warning": 1,
-  "new_items": 20,
-  "merged_items": 530,
+  "new_items": 5,
+  "merged_items": 528,
   "themes": [
     "ANTIGUA",
     "Club RCB",
@@ -109,7 +109,7 @@
       "render": false,
       "status": "ok",
       "method": "flux détecté",
-      "items": 13,
+      "items": 12,
       "feed": "observatoire-culture.xml",
       "source_feed": "https://www.observatoire-culture.net/feed/",
       "warnings": []
@@ -152,7 +152,7 @@
       "render": false,
       "status": "ok",
       "method": "flux détecté",
-      "items": 18,
+      "items": 17,
       "feed": "pros-petite-enfance.xml",
       "source_feed": "https://www.lesprosdelapetiteenfance.fr/actualites/feed/",
       "warnings": []
