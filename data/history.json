@@ -1,4 +1,68 @@
 {
+  "c8182e16f08d24c15f3303039712cb2a448f975906261144b5189f286f779797": {
+    "source": "Les Pros de la Petite Enfance",
+    "title": "Du bio dès la diversification alimentaire : moins de risque de surpoids pendant l’enfance ?",
+    "link": "https://www.lesprosdelapetiteenfance.fr/du-bio-des-la-diversification-alimentaire-moins-de-risque-de-surpoids-pendant-lenfance/",
+    "description": "Une étude française tend à montrer que les jeunes enfants mangeant bio dès leur plus jeune âge - au moment de la diversification- affichent des IMC plus bas et ont donc moins de risque de surpoids durant l'enfance.",
+    "published": "2026-12-31T08:27:21+00:00",
+    "first_seen": "2026-12-31T17:15:11.361128+00:00",
+    "uid": "c8182e16f08d24c15f3303039712cb2a448f975906261144b5189f286f779797",
+    "description_checked": true
+  },
+  "db5e80de831eb2b7d30555177d42b54cf51e263260201e03d816d9565d81a257": {
+    "source": "Enfance & Jeunesse Infos - Veille juridique",
+    "title": "Violences sur enfant : la suspension automatique de l'exercice de l'autorité parentale devant le Conseil constitutionnel",
+    "link": "https://www.enfancejeunesseinfos.fr/violences-sur-enfant-la-suspension-automatique-de-lexercice-de-lautorite-parentale-devant-le-conseil-constitutionnel/",
+    "description": "Un parent poursuivi pour un crime ou une agression sexuelle sur son enfant n'exerce plus l'autorité parentale ni ses droits de visite et d'hébergement. La loi Santiago le prévoit, sans qu'un juge se prononce sur cette suspension. Le Conseil constitutionnel doit dire si ce mécanisme est conforme.",
+    "published": "2026-12-22T06:07:00+00:00",
+    "first_seen": "2026-12-31T17:15:08.186307+00:00",
+    "uid": "db5e80de831eb2b7d30555177d42b54cf51e263260201e03d816d9565d81a257"
+  },
+  "75425f2a11449b47bbab874f28b76d3ce1430fc45059d321cac5380fa3884733": {
+    "source": "Outre-Mer 360°",
+    "title": "Pierre Jouvet, porte-parole de Raphaël Glucksmann, à la rencontre des acteurs économiques en Guadeloupe",
+    "link": "https://outremers360.com/bassin-atlantique-appli/pierre-jouvet-porte-parole-de-raphael-glucksmann-a-la-rencontre-des-acteurs-economiques-en-guadeloupe",
+    "description": "Le député européen socialiste Pierre Jouvet, porte-parole de Raphaël Glucksmann, s’est rendu aux Abymes ce mercredi 30 décembre pour échanger avec les acteurs économiques chez Top Caraibes. Une visite axée sur la vie chère, l’eau, l’emploi et les salaires,...",
+    "published": "2026-12-31T10:06:56+00:00",
+    "first_seen": "2026-12-31T17:15:00.560212+00:00",
+    "uid": "75425f2a11449b47bbab874f28b76d3ce1430fc45059d321cac5380fa3884733"
+  },
+  "5e29c67a7dda0c1ec186c671cf8bf0b88f188f252ec42ea53a0cd1232bce5cb2": {
+    "source": "Outre-Mer 360°",
+    "title": "Essais nucléaires en Polynésie : « L'essentiel est préservé», la réforme de la loi Morin passe le filtre du Conseil constitutionnel",
+    "link": "https://outremers360.com/bassin-atlantique-appli/essais-nucleaires-en-polynesie-lessentiel-est-preserve-la-reforme-de-la-loi-morin-passe-le-filtre-du-conseil-constitutionnel",
+    "description": "Le Conseil constitutionnel a validé ce mercredi la présomption irréfragable d’exposition, principe remis en cause par Paris, et qui est au cœur de la nouvelle loi d’indemnisation des victimes du nucléaire. Les Sages ont tout de même jugé non conforme à la Constitution...",
+    "published": "2026-12-31T09:32:25+00:00",
+    "first_seen": "2026-12-31T17:15:00.560212+00:00",
+    "uid": "5e29c67a7dda0c1ec186c671cf8bf0b88f188f252ec42ea53a0cd1232bce5cb2"
+  },
+  "e1d636a79307a3670682a72679dccfde072c7d762cfb114ace321684bc7aac77": {
+    "source": "Outre-Mer 360°",
+    "title": "Nouvelle-Calédonie: La ville de Dumbéa devient la marraine du premier A350 d’Aircalin",
+    "link": "https://outremers360.com/bassin-pacifique-appli/nouvelle-caledonie-la-ville-de-dumbea-devient-la-marraine-du-premier-a350-daircalin",
+    "description": "La ville de Dumbéa est devenue, ce mercredi 30 décembre, la marraine du Malaoui, le premier Airbus A350-900 d’Aircalin. Une convention signée avec la compagnie prévoit notamment de faire découvrir les métiers de l’aérien aux jeunes de la commune. Un sujet de notre...",
+    "published": "2026-12-31T09:31:11+00:00",
+    "first_seen": "2026-12-31T17:15:00.560212+00:00",
+    "uid": "e1d636a79307a3670682a72679dccfde072c7d762cfb114ace321684bc7aac77"
+  },
+  "04d5ddbcc5f4d79ca3c42d1d9a08a12ddade046022dba1abacbffa2c1b195c6d": {
+    "source": "Outre-Mer 360°",
+    "title": "Guyane : Le Premier ministre Sébastien Lecornu détaille, dans une lettre aux Guyanais, les engagements de l'État pour 2027",
+    "link": "https://outremers360.com/bassin-atlantique-appli/guyane-le-premier-ministre-sebastien-lecornu-detaille-dans-une-lettre-aux-guyanais-les-engagements-de-letat-pour-2027",
+    "description": "À l'occasion de son déplacement en Guyane pour le réveillon du Nouvel An auprès des militaires et fonctionnaires engagés sur le territoire, le Premier ministre Sébastien Lecornu a adressé, mardi 30 décembre 2026, une lettre aux Guyanaises et aux Guyanais. Le chef du...",
+    "published": "2026-12-31T09:04:19+00:00",
+    "first_seen": "2026-12-31T17:15:00.560212+00:00",
+    "uid": "04d5ddbcc5f4d79ca3c42d1d9a08a12ddade046022dba1abacbffa2c1b195c6d"
+  },
+  "41f9513dbe35e1682ac1d46badb466cda8505cfec3ca7a60e7c2bc50fad04fc1": {
+    "source": "Outre-Mer 360°",
+    "title": "Portrait. De sa passion pour le polar à ses collaborations avec de grandes maisons d’édition de l'Hexagone, le parcours de la créatrice de contenus réunionnaise Morgane Soret",
+    "link": "https://outremers360.com/bassin-indien-appli/portrait-de-sa-passion-pour-le-polar-a-ses-collaborations-avec-de-grandes-maisons-dedition-de-lhexagone-le-parcours-de-la-creatrice-de-contenus-reunionnaise-morgane-soret",
+    "description": "Tout commence dans un hôtel au Maroc. Une boîte à livres, un roman policier et quelques pages vont suffire à bouleverser les habitudes de lecture de Morgane Soret. La Réunionnaise l'ignore encore, mais elle vient d'ouvrir le premier chapitre d'une singulière aventure...",
+    "published": "2026-12-31T08:37:41+00:00",
+    "first_seen": "2026-12-31T17:15:00.560212+00:00",
+    "uid": "41f9513dbe35e1682ac1d46badb466cda8505cfec3ca7a60e7c2bc50fad04fc1"
+  },
   "7b2f3d796924816bb6177d525c9165b5efd60785b7161a40307d5f6cdf899c25": {
     "source": "ANAP - Actualités",
     "title": "Transition écologique et santé : restez informés de l’actualité juridique",
@@ -9695,68 +9759,5 @@
     "published": "2026-12-05T07:00:56+00:00",
     "first_seen": "2026-12-06T00:07:59.898180+00:00",
     "uid": "10c1e65b5edb3f5ba5bacbe3b0e467c19e6e4cccfdf1d08cd9a3946c4acbf4be"
-  },
-  "16b2e9790feca37fdfd7f375c071301d59018e80f9246eeaeb42451f80069a80": {
-    "source": "Outre-Mer 360°",
-    "title": "Mondiaux petit bassin : Le Calédonien Maxime Grousset sacré sur 100 m papillon",
-    "link": "https://outremers360.com/bassin-pacifique-appli/mondiaux-petit-bassin-le-caledonien-maxime-grousset-sacre-sur-100-m-papillon",
-    "description": "Le Calédonien Maxime Grousset est devenu champion du monde du 100 m papillon en petit bassin au terme d'une finale très serrée, samedi à Pékin.Parti sur des bases très rapides, en dessous du record du monde, Maxime Grousset s'est imposé en 47 sec 80, à la touche devant le...",
-    "published": "2026-12-05T14:06:08+00:00",
-    "first_seen": "2026-12-05T18:01:56.255606+00:00",
-    "uid": "16b2e9790feca37fdfd7f375c071301d59018e80f9246eeaeb42451f80069a80"
-  },
-  "6140d63339916a59af8ef09e26c6acd0214dec6bb374ec5a50bf6c00e02078fc": {
-    "source": "Outre-Mer 360°",
-    "title": "TAAF : Cap sur l'Antarctique à bord du brise-glace français Astrolabe",
-    "link": "https://outremers360.com/bassin-pacifique-appli/cap-sur-lantarctique-a-bord-du-brise-glace-francais-astrolabe",
-    "description": "On tombe souvent malade en chemin pour l'Antarctique, à cause de la formidable houle de l'océan Austral, pendant la semaine de traversée nécessaire à L'Astrolabe pour atteindre la lointaine base scientifique Dumont d'Urville, l'une des deux stations françaises du...",
-    "published": "2026-12-05T13:23:31+00:00",
-    "first_seen": "2026-12-05T18:01:56.255606+00:00",
-    "uid": "6140d63339916a59af8ef09e26c6acd0214dec6bb374ec5a50bf6c00e02078fc"
-  },
-  "106d201888c2b0e74d8e90730fd4c9f16fb8b07e734f77e8c2626637bbfd72d6": {
-    "source": "Outre-Mer 360°",
-    "title": "En Guyane, une veillée aux accents politiques pour célébrer le retour des dépouilles amérindiennes",
-    "link": "https://outremers360.com/bassin-atlantique-appli/en-guyane-une-veillee-aux-accents-politiques-pour-celebrer-le-retour-des-depouilles-amerindiennes",
-    "description": "Les restes de six Amérindiens rendus jeudi aux Guyanais à Paris en présence des ministres de la Culture et des Outre-mer ont retrouvé leur terre vendredi soir lors d'une veillée au son des chants rituels et aux accents politiques, a constaté un journaliste de l'AFP.Après...",
-    "published": "2026-12-05T11:24:08+00:00",
-    "first_seen": "2026-12-05T18:01:56.255606+00:00",
-    "uid": "106d201888c2b0e74d8e90730fd4c9f16fb8b07e734f77e8c2626637bbfd72d6"
-  },
-  "10f8d67fb1c699164fdca1865c8d6afb1590f2221aa8a6580096dfbabea12bd3": {
-    "source": "Outre-Mer 360°",
-    "title": "Dépollution des sols : les chercheurs du projet Demeter présentent leurs essais contre la chlordécone au Lamentin",
-    "link": "https://outremers360.com/bassin-atlantique-appli/depollution-des-sols-les-chercheurs-du-projet-demeter-presentent-leurs-essais-contre-la-chlordecone-au-lamentin",
-    "description": "Les chercheurs du projet Demeter présentent ce vendredi 4 décembre à l'ESAT de Pelletier au Lamentin, les premiers résultats de leurs essais de dépollution des sols contaminés à la chlordécone, actuellement testés par phytoremédiation sur des parcelles de 100 m2. Un...",
-    "published": "2026-12-05T08:35:24+00:00",
-    "first_seen": "2026-12-05T18:01:56.255606+00:00",
-    "uid": "10f8d67fb1c699164fdca1865c8d6afb1590f2221aa8a6580096dfbabea12bd3"
-  },
-  "d375523ad853bfdc2e05cb7e48dc2b41b9104a3a28412e099f9c88fee75aa640": {
-    "source": "Outre-Mer 360°",
-    "title": "Aérien : En Nouvelle-Calédonie, un accord signé pour la reprise des vols d'Air Calédonie vers Maré",
-    "link": "https://outremers360.com/bassin-pacifique-appli/aerien-en-nouvelle-caledonie-un-accord-signe-pour-la-reprise-des-vols-dair-caledonie-vers-mare",
-    "description": "Le président du gouvernement a signé, ce vendredi 4 décembre à Maré, un protocole d’accord avec la province des Îles et le collectif coutumier à l’origine du blocage de l’aérodrome de La Roche depuis le mois de mars, pour permettre une reprise des rotations...",
-    "published": "2026-12-05T08:25:37+00:00",
-    "first_seen": "2026-12-05T18:01:56.255606+00:00",
-    "uid": "d375523ad853bfdc2e05cb7e48dc2b41b9104a3a28412e099f9c88fee75aa640"
-  },
-  "a1ba9079925ddc8a34a31434435d3ef0f2d31159dcbf8245bedd315701147b1c": {
-    "source": "Outre-Mer 360°",
-    "title": "[Emission Transmissions, Episode 4] Mounia Orosemane : une vie entre les podiums de haute couture, la peinture et l'engagement humanitaire",
-    "link": "https://outremers360.com/bassin-atlantique-appli/emission-transmissions-episode-4-mounia-orosemane-une-vie-entre-les-podiums-de-haute-couture-la-peinture-et-lengagement-humanitaire",
-    "description": "Mannequin emblématique de la haute couture parisienne, ancienne égérie d'Yves Saint Laurent et artiste peintre, Mounia Orosemane a traversé plusieurs univers sans jamais perdre le fil de son histoire. De son enfance en Martinique à sa consécration dans la mode, jusqu'à son...",
-    "published": "2026-12-05T08:20:31+00:00",
-    "first_seen": "2026-12-05T18:01:56.255606+00:00",
-    "uid": "a1ba9079925ddc8a34a31434435d3ef0f2d31159dcbf8245bedd315701147b1c"
-  },
-  "74e806d98635269435e3c639050bbcb3495cc2d5e46d7e42d847df186fc25f60": {
-    "source": "Outre-Mer 360°",
-    "title": "Jeux du Pacifique 2027 : jusqu’à 227 fonctionnaires de Polynésie en renfort, un soutien de près de 805 millions de Fcfp",
-    "link": "https://outremers360.com/bassin-pacifique-appli/jeux-du-pacifique-2027-jusqua-227-fonctionnaires-de-polynesie-en-renfort-un-soutien-de-pres-de-805-millions-de-fcfp",
-    "description": "À moins de huit mois de la cérémonie d’ouverture des Jeux du Pacifique 2027 à Tahiti, le Pays et le comité organisateur ont officialisé ce jeudi 3 décembre une convention de mise à disposition d'agents titulaires. Un soutien humain d'envergure évalué à près de 805...",
-    "published": "2026-12-05T08:00:18+00:00",
-    "first_seen": "2026-12-05T18:01:56.255606+00:00",
-    "uid": "74e806d98635269435e3c639050bbcb3495cc2d5e46d7e42d847df186fc25f60"
   }
 }

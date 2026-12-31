@@ -8,7 +8,14 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>fr</language>
-    <lastBuildDate>Thu, 17 Dec 2026 08:59:14 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 06:07:00 +0000</lastBuildDate>
+    <item>
+      <title>Violences sur enfant : la suspension automatique de l'exercice de l'autorité parentale devant le Conseil constitutionnel</title>
+      <link>https://www.enfancejeunesseinfos.fr/violences-sur-enfant-la-suspension-automatique-de-lexercice-de-lautorite-parentale-devant-le-conseil-constitutionnel/</link>
+      <description>Un parent poursuivi pour un crime ou une agression sexuelle sur son enfant n'exerce plus l'autorité parentale ni ses droits de visite et d'hébergement. La loi Santiago le prévoit, sans qu'un juge se prononce sur cette suspension. Le Conseil constitutionnel doit dire si ce mécanisme est conforme.</description>
+      <guid isPermaLink="false">db5e80de831eb2b7d30555177d42b54cf51e263260201e03d816d9565d81a257</guid>
+      <pubDate>Tue, 22 Dec 2026 06:07:00 +0000</pubDate>
+    </item>
     <item>
       <title>Assistants familiaux : un agrément peut-il être retiré pour des faits commis par un proche ?</title>
       <link>https://www.enfancejeunesseinfos.fr/assistants-familiaux-un-agrement-peut-il-etre-retire-pour-des-faits-commis-par-un-proche/</link>
@@ -148,13 +155,6 @@
       <description>Les aides financières de l’aide sociale à l’enfance doivent soutenir les familles en difficulté. Encore faut-il y avoir accès. Un département pouvait-il en durcir les conditions ? Saisie par une mère de famille, la justice administrative a tranché.</description>
       <guid isPermaLink="false">54735095e40bd927bdfc0d57080597a84a2e948c90af33eeb9dbe0ad8b76a592</guid>
       <pubDate>Wed, 04 Nov 2026 13:55:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Assistants familiaux : le pari du double emploi</title>
-      <link>https://www.enfancejeunesseinfos.fr/assistants-familiaux-le-pari-du-double-emploi/</link>
-      <description>Pour répondre à la pénurie de familles d’accueil, le gouvernement autorise les agents publics à devenir assistants familiaux en plus de leur emploi, même à temps plein. En vigueur depuis le 31 octobre, le décret suscite des réserves : comment garantir leur disponibilité auprès des enfants protégés ?</description>
-      <guid isPermaLink="false">9c4dd078c9997c8b19c65c0d0b7e5030ad60f4ee480513e2d6226ceff88c7912</guid>
-      <pubDate>Mon, 02 Nov 2026 15:52:55 +0000</pubDate>
     </item>
   </channel>
 </rss>
