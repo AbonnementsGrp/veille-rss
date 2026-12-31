@@ -8,7 +8,28 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>fr</language>
-    <lastBuildDate>Tue, 29 Dec 2026 10:05:39 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 13:58:41 +0000</lastBuildDate>
+    <item>
+      <title>Admission-Facturation-Recouvrement : des leviers pour sécuriser les recettes hospitalières</title>
+      <link>https://www.anap.fr/s/article/fiches-pratiques-afr</link>
+      <description>Fiabiliser les admissions, accélérer la facturation, améliorer le recouvrement : la performance de la chaîne Admission-Facturation-Recouvrement (AFR) conditionne directement la trésorerie des établissements de santé. Pour les aider à chaque étape, l'Anap propose des fiches pratiques courtes et opérationnelles. Chacune présente les prérequis, les actions à mettre en place et les indicateurs à suivre.</description>
+      <guid isPermaLink="false">863382c99e289609068a3fe8c5e3b0acc4a9608f161c69726a342fd4541e1603</guid>
+      <pubDate>Wed, 30 Dec 2026 13:58:41 +0000</pubDate>
+    </item>
+    <item>
+      <title>Transition écologique et santé : restez informés de l’actualité juridique</title>
+      <link>https://www.anap.fr/s/article/transition-ecologique-sante-actualite-juridique</link>
+      <description>Le droit évolue sans cesse pour soutenir la transition écologique. Le secteur de la santé est particulièrement concerné, avec des exigences alliant protection de l’environnement et santé humaine. Les professionnels doivent rester informés et suivre les règles en vigueur : réduction de l’empreinte carbone, usage encadré de certains produits, stratégies durables… Cette veille règlementaire vous propose une synthèse régulière des réglementations à connaître pour mieux comprendre vos obligations, an</description>
+      <guid isPermaLink="false">7b2f3d796924816bb6177d525c9165b5efd60785b7161a40307d5f6cdf899c25</guid>
+      <pubDate>Wed, 30 Dec 2026 11:39:14 +0000</pubDate>
+    </item>
+    <item>
+      <title>Appui terrain "Innovation et management collaboratifs" : engagez vos équipes, accélérez vos projets !</title>
+      <link>https://www.anap.fr/s/article/appui-terrain-innovation-management-collaboratifs</link>
+      <description>Vous souhaitez renforcer l’attractivité de votre structure et l’engagement de vos équipes ? Vous êtes prêt à impulser de nouvelles dynamiques collaboratives ? L’Anap vous accompagne à travers un appui terrain consacré à l’innovation et au management collaboratifs.</description>
+      <guid isPermaLink="false">4894be7e86e210d7c569d7d8b61f5fb4fb465ff7043f5fc9917597ab55e72b55</guid>
+      <pubDate>Wed, 30 Dec 2026 09:39:52 +0000</pubDate>
+    </item>
     <item>
       <title>Équipe rapide d’intervention en soins palliatifs : se lancer</title>
       <link>https://www.anap.fr/s/article/equipe-rapide-d-intervention-en-soins-palliatifs-se-lancer</link>
@@ -407,27 +428,6 @@
       <description>Avec la plateforme Data de l’Anap, découvrez la cartographie nationale des zones d'intervention des établissements de santé assurant la mission de psychiatrie de secteur, pour la psychiatrie adulte et la psychiatrie de l'enfant et de l'adolescent.</description>
       <guid isPermaLink="false">caa237b89ab1c4c7ecaea6cd96c71f9d1e9de52acbe6ce8e77f0d9b612a2086a</guid>
       <pubDate>Mon, 28 Dec 2026 09:11:14 +0000</pubDate>
-    </item>
-    <item>
-      <title>Don d’organes et de tissus : Faire réseau pour renforcer la chaîne du soin</title>
-      <link>https://www.anap.fr/s/article/don-d-organes-et-de-tissus-faire-reseau-pour-renforcer-la-chaine-du-soin</link>
-      <description>Avec le guide de l’Anap, créé avec l'Agence de biomédecine, découvrez comment faire réseau pour renforcer la chaîne du don d’organes et de tissus.</description>
-      <guid isPermaLink="false">e882cd112ddecbf3d56b1d676a5df7d3497d84846894e55c84e80114432259df</guid>
-      <pubDate>Wed, 23 Dec 2026 09:47:42 +0000</pubDate>
-    </item>
-    <item>
-      <title>Webinaire : Développement durable et Certification HAS : les outils de l’Anap pour vous aider</title>
-      <link>https://www.anap.fr/s/article/Webinaire-D%C3%A9veloppement-durable-et-Certification-HAS-les-outils-de-l-Anap-pour-vous-aider</link>
-      <description>Le manuel de certification HAS des établissements sanitaires intègre de nombreux critères et éléments liés au développement durable. Préparez-vous à ces critères grâce aux outils de l’Anap !</description>
-      <guid isPermaLink="false">0e9af53db0a8e266f0e92c16546f7be55ed02ce91d48896b7dfdf285327ac223</guid>
-      <pubDate>Wed, 23 Dec 2026 09:46:03 +0000</pubDate>
-    </item>
-    <item>
-      <title>Matrice des risques d'un projet immobilier</title>
-      <link>https://www.anap.fr/s/article/matrice-des-risques-d-un-projet-immobilier</link>
-      <description>Les projets immobiliers des établissements de santé sont de plus en plus complexes à mener. Pour repérer au plus tôt ce qui pourrait les fragiliser, l’Anap met à votre disposition une matrice des risques. Développée avec la Direction générale de l'offre de soins (DGOS), elle fournit aux ARS et aux établissements une grille d’analyse commune pour identifier les risques d’un projet et cibler les opérations qui demandent une vigilance particulière.</description>
-      <guid isPermaLink="false">966335bf066cc79c4b25b59d3b3aa66911d3ea54ce06b9998be2fca0fe2e1e78</guid>
-      <pubDate>Wed, 23 Dec 2026 09:28:45 +0000</pubDate>
     </item>
   </channel>
 </rss>

@@ -1,4 +1,55 @@
 {
+  "7b2f3d796924816bb6177d525c9165b5efd60785b7161a40307d5f6cdf899c25": {
+    "source": "ANAP - Actualités",
+    "title": "Transition écologique et santé : restez informés de l’actualité juridique",
+    "link": "https://www.anap.fr/s/article/transition-ecologique-sante-actualite-juridique",
+    "description": "Le droit évolue sans cesse pour soutenir la transition écologique. Le secteur de la santé est particulièrement concerné, avec des exigences alliant protection de l’environnement et santé humaine. Les professionnels doivent rester informés et suivre les règles en vigueur : réduction de l’empreinte carbone, usage encadré de certains produits, stratégies durables… Cette veille règlementaire vous propose une synthèse régulière des réglementations à connaître pour mieux comprendre vos obligations, an",
+    "published": "2026-12-30T11:39:14+00:00",
+    "first_seen": "2026-12-31T06:27:20.465843+00:00",
+    "uid": "7b2f3d796924816bb6177d525c9165b5efd60785b7161a40307d5f6cdf899c25",
+    "description_checked": true,
+    "title_checked": true,
+    "title_enriched": true
+  },
+  "4894be7e86e210d7c569d7d8b61f5fb4fb465ff7043f5fc9917597ab55e72b55": {
+    "source": "ANAP - Actualités",
+    "title": "Appui terrain \"Innovation et management collaboratifs\" : engagez vos équipes, accélérez vos projets !",
+    "link": "https://www.anap.fr/s/article/appui-terrain-innovation-management-collaboratifs",
+    "description": "Vous souhaitez renforcer l’attractivité de votre structure et l’engagement de vos équipes ? Vous êtes prêt à impulser de nouvelles dynamiques collaboratives ? L’Anap vous accompagne à travers un appui terrain consacré à l’innovation et au management collaboratifs.",
+    "published": "2026-12-30T09:39:52+00:00",
+    "first_seen": "2026-12-31T06:27:20.465843+00:00",
+    "uid": "4894be7e86e210d7c569d7d8b61f5fb4fb465ff7043f5fc9917597ab55e72b55",
+    "description_checked": true,
+    "title_checked": true,
+    "title_enriched": true
+  },
+  "94626da1ce887de8570cabf4977e00fef0deb0d6169ec47e6db0f63ed7bf1018": {
+    "source": "ADEME_Urbanisme, territoires et sols",
+    "title": "Le sol dans les stratégies territoriales : de la planification au projet d'aménagement - Pourquoi et comment ?",
+    "link": "https://librairie.ademe.fr/urbanisme-territoires-et-sols/9744-le-sol-dans-les-strategies-territoriales-de-la-planification-au-projet-d-amenagement-pourquoi-et-comment--9791029727887.html",
+    "description": "Ce guide met à disposition des territoires une méthode opérationnelle pour évaluer les fonctions écologiques des sols et les intégrer dans les stratégies territoriales. Il permet d'articuler les connaissances scientifiques des sols, leur représentation cartographique et les décisions d’aménagement, afin de favoriser la sobriété foncière et de renforcer la résilience des territoires. Sa mise en œuvre repose sur plusieurs actions complémentaires : intégrer le diagnostic des sols dès les premières étapes des projets, croiser les données pédologiques avec les enjeux liés à l’eau, à la biodiversité et au climat, renforcer les compétences des acteurs territoriaux et inscrire durablement ces pratiques dans les dispositifs réglementaires et les démarches de planification.",
+    "published": "2026-11-02T23:00:00+00:00",
+    "first_seen": "2026-12-31T06:27:07.487655+00:00",
+    "uid": "94626da1ce887de8570cabf4977e00fef0deb0d6169ec47e6db0f63ed7bf1018"
+  },
+  "be2a3588a99b43fcd86d063adf9a961dc9b8db9a72453c9162ac1957f881a912": {
+    "source": "ADEME_Société et politiques publiques",
+    "title": "Rapport sur les politiques publiques environnementales : un levier structurant de la transition climatique des entreprises",
+    "link": "https://librairie.ademe.fr/societe-et-politiques-publiques/9721-rapport-sur-les-politiques-publiques-environnementales-un-levier-structurant-de-la-transition-climatique-des-entreprises.html",
+    "description": "La réussite des plans de transition climatique des entreprises dépend de nombreux facteurs externes : politiques publiques, disponibilité des technologies, infrastructures, ressources ou encore évolutions des marchés. Identifier ces dépendances est essentiel pour renforcer la robustesse et la crédibilité des trajectoires de décarbonation. Élaboré par l’ADEME en collaboration avec le WWF, ce guide pratique accompagne les entreprises dans l’identification, l’analyse et la publication de leurs dépendances externes, conformément aux exigences européennes de reporting de durabilité (ESRS). Il propose une méthodologie opérationnelle en deux étapes : identifier les dépendances et hypothèses associées aux leviers de décarbonation, puis les restituer de manière claire et exploitable. Une attention particulière est portée au rôle des politiques publiques environnementales. En complément d’un rapport d’analyse portant sur cinq secteurs d’activité (bâtiment, transports, industrie, agroalimentaire et énergie), ce guide met à disposition des outils pratiques, des tableaux de référence et un modèle de restitution pour accompagner les entreprises dans l’amélioration de leur reporting climatique.",
+    "published": "2026-11-03T23:00:00+00:00",
+    "first_seen": "2026-12-31T06:27:06.615734+00:00",
+    "uid": "be2a3588a99b43fcd86d063adf9a961dc9b8db9a72453c9162ac1957f881a912"
+  },
+  "e2740e664b028433d5a1ab18e707799a8289d23547014e4d45e8b9516d584f60": {
+    "source": "ADEME_Société et politiques publiques",
+    "title": "Guide pratique : Identifier et rapporter les dépendances externes des plans de transition climat",
+    "link": "https://librairie.ademe.fr/societe-et-politiques-publiques/9736-guide-pratique-identifier-et-rapporter-les-dependances-externes-des-plans-de-transition-climat.html",
+    "description": "La réussite des plans de transition climatique des entreprises dépend de nombreux facteurs externes : politiques publiques, disponibilité des technologies, infrastructures, ressources ou encore évolutions des marchés. Identifier ces dépendances est essentiel pour renforcer la robustesse et la crédibilité des trajectoires de décarbonation. Élaboré par l’ADEME en collaboration avec le WWF, ce guide pratique accompagne les entreprises dans l’identification, l’analyse et la publication de leurs dépendances externes, conformément aux exigences européennes de reporting de durabilité (ESRS). Il propose une méthodologie opérationnelle en deux étapes : identifier les dépendances et hypothèses associées aux leviers de décarbonation, puis les restituer de manière claire et exploitable. Une attention particulière est portée au rôle des politiques publiques environnementales. En complément d’un rapport d’analyse portant sur cinq secteurs d’activité (bâtiment, transports, industrie, agroalimentaire et énergie), ce guide met à disposition des outils pratiques, des tableaux de référence et un modèle de restitution pour accompagner les entreprises dans l’amélioration de leur reporting climatique.",
+    "published": "2026-11-03T23:00:00+00:00",
+    "first_seen": "2026-12-31T06:27:06.615734+00:00",
+    "uid": "e2740e664b028433d5a1ab18e707799a8289d23547014e4d45e8b9516d584f60"
+  },
   "4b840927b0b05db3055b6456151a7384ffccb885830b2e388a2deab9b7b957ca": {
     "source": "IGAS",
     "title": "Dix ans de rapports de l’Igas sur l’apprentissage",
@@ -6853,7 +6904,7 @@
     "title": "Admission-Facturation-Recouvrement : des leviers pour sécuriser les recettes hospitalières",
     "link": "https://www.anap.fr/s/article/fiches-pratiques-afr",
     "description": "Fiabiliser les admissions, accélérer la facturation, améliorer le recouvrement : la performance de la chaîne Admission-Facturation-Recouvrement (AFR) conditionne directement la trésorerie des établissements de santé. Pour les aider à chaque étape, l'Anap propose des fiches pratiques courtes et opérationnelles. Chacune présente les prérequis, les actions à mettre en place et les indicateurs à suivre.",
-    "published": "2026-12-10T11:13:38+00:00",
+    "published": "2026-12-30T13:58:41+00:00",
     "first_seen": "2026-12-11T09:17:50.811078+00:00",
     "uid": "863382c99e289609068a3fe8c5e3b0acc4a9608f161c69726a342fd4541e1603",
     "description_checked": true,
@@ -9707,56 +9758,5 @@
     "published": "2026-12-05T08:00:18+00:00",
     "first_seen": "2026-12-05T18:01:56.255606+00:00",
     "uid": "74e806d98635269435e3c639050bbcb3495cc2d5e46d7e42d847df186fc25f60"
-  },
-  "6cbf9c149a0a60e28f01d50f4900d8792acb3f04459c8ce5c2c190ca64f0cc5f": {
-    "source": "ANAP - Actualités",
-    "title": "Objectif 80 % de chirurgie ambulatoire : les clés pour accélérer",
-    "link": "https://www.anap.fr/s/article/ressources-production-chirurgie-ambulatoire",
-    "description": "Pour aider les professionnels des établissements de santé à augmenter leur taux de chirurgie ambulatoire, la Société Française d'Anesthésie-Réanimation (SFAR), l'Association Française de Chirurgie Ambulatoire (AFCA) et l'Agence nationale de la performance sanitaire et médico-sociale (Anap) ont mis en place un guide et des outils pratique.",
-    "published": "2026-12-14T14:36:07+00:00",
-    "first_seen": "2026-12-05T07:51:08.092868+00:00",
-    "uid": "6cbf9c149a0a60e28f01d50f4900d8792acb3f04459c8ce5c2c190ca64f0cc5f",
-    "description_checked": true,
-    "title_checked": true,
-    "title_enriched": true
-  },
-  "01b988205bda8769ef3d2e4bb753f6f092e8260072b71055e4d6f19ce8dc6caa": {
-    "source": "ANAP - Actualités",
-    "title": "CPOM-PH : une trame recentrée sur la transformation de l'offre",
-    "link": "https://www.anap.fr/s/article/cpom-ph",
-    "description": "L'Anap met à disposition une nouvelle trame de CPOM (contrat pluriannuel d'objectifs et de moyens) pour le secteur des personnes handicapées de tout âge. Elle simplifie et harmonise la contractualisation entre autorités et organismes gestionnaires, et recentre le contrat sur la transformation de l'offre.",
-    "published": "2026-12-21T13:13:58+00:00",
-    "first_seen": "2026-12-05T07:51:08.092868+00:00",
-    "uid": "01b988205bda8769ef3d2e4bb753f6f092e8260072b71055e4d6f19ce8dc6caa",
-    "description_checked": true,
-    "title_checked": true,
-    "title_enriched": true
-  },
-  "c6af603a6fc98995d6b70219dfb230a8fa58a14092dbe7a63f1e823ab948a838": {
-    "source": "Outre-Mer 360°",
-    "title": "Budget 2027 : le Sénat vote 23,7 millions d’euros en faveur de l’agriculture ultramarine",
-    "link": "https://outremers360.com/bassin-atlantique-appli/budget-2027-le-senat-vote-23-7-millions-deuros-en-faveur-de-lagriculture-ultramarine",
-    "description": "Le Sénat a voté, vendredi, deux amendements au projet de loi de finances pour 2027 permettant de rétablir et de renforcer à hauteur de 23,7 millions d’euros les moyens consacrés à l’agriculture ultramarine. Défendue par la sénatrice PS de La Réunion Audrey Bélim,...",
-    "published": "2026-12-05T07:14:50+00:00",
-    "first_seen": "2026-12-05T07:50:50.505893+00:00",
-    "uid": "c6af603a6fc98995d6b70219dfb230a8fa58a14092dbe7a63f1e823ab948a838"
-  },
-  "1a98d63436d9af752d44d3ac02b61d26bfe8eb3fc94d70fd25589126a9c96fa7": {
-    "source": "Outre-Mer 360°",
-    "title": "INTERVIEW. « L’autre étranger » de Raphaël Confiant : « j'ai considéré qu'il y avait un impensé, un sous-texte dans le roman de Camus », explique l’écrivain martiniquais",
-    "link": "https://outremers360.com/bassin-atlantique-appli/interview-lautre-etranger-de-raphael-confiant-jai-considere-quil-y-avait-un-impense-un-sous-texte-dans-le-roman-de-camus-explique-lecrivain-martiniquais",
-    "description": "Caraïbéditions viennent de publier récemment un nouvel ouvrage du Martiniquais Raphaël Confiant, intitulé L’autre étranger. Ce livre est un palimpseste, comme dit l’auteur, une recomposition transverse du célèbre « L’étranger » d’Albert Camus. Sauf...",
-    "published": "2026-12-05T07:00:56+00:00",
-    "first_seen": "2026-12-05T07:50:50.505893+00:00",
-    "uid": "1a98d63436d9af752d44d3ac02b61d26bfe8eb3fc94d70fd25589126a9c96fa7"
-  },
-  "9c4dd078c9997c8b19c65c0d0b7e5030ad60f4ee480513e2d6226ceff88c7912": {
-    "source": "Enfance & Jeunesse Infos - Veille juridique",
-    "title": "Assistants familiaux : le pari du double emploi",
-    "link": "https://www.enfancejeunesseinfos.fr/assistants-familiaux-le-pari-du-double-emploi/",
-    "description": "Pour répondre à la pénurie de familles d’accueil, le gouvernement autorise les agents publics à devenir assistants familiaux en plus de leur emploi, même à temps plein. En vigueur depuis le 31 octobre, le décret suscite des réserves : comment garantir leur disponibilité auprès des enfants protégés ?",
-    "published": "2026-11-02T15:52:55+00:00",
-    "first_seen": "2026-12-04T22:31:55.093042+00:00",
-    "uid": "9c4dd078c9997c8b19c65c0d0b7e5030ad60f4ee480513e2d6226ceff88c7912"
   }
 }
