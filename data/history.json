@@ -1,4 +1,22 @@
 {
+  "2d5f2df7b68e2f5bebe304dc950420c8cf1c4ff1121356726ed304fe8ecb3c01": {
+    "source": "Observatoire de la culture",
+    "title": "Réinventer le modèle économique du théâtre public ?",
+    "link": "https://www.observatoire-culture.net/reinventer-modele-economique-theatre-public/",
+    "description": "Des directeur·rices de théâtres publics partent avant la fin de leur mandat, fatigué·es d’avoir à tenir des équations financières impossibles. Plusieurs ont, en effet, annoncé un départ anticipé depuis 2025. Parmi les raisons invoquées « l’impossibilité budgétaire de mener à bien leurs missions ». Un mouvement préoccupant pour le secteur culturel. Quelles tensions économiques pèsent sur la […]",
+    "published": "2026-11-05T09:07:27+00:00",
+    "first_seen": "2027-01-01T23:41:51.948871+00:00",
+    "uid": "2d5f2df7b68e2f5bebe304dc950420c8cf1c4ff1121356726ed304fe8ecb3c01"
+  },
+  "58350dc50749b9ae7cd1cd39489a08c71b308d7c01027951d9e06bbd5823702f": {
+    "source": "ADEME_Energie",
+    "title": "Enquête sur les prix des combustibles bois en 2025",
+    "link": "https://librairie.ademe.fr/energies/9748-enquete-sur-les-prix-des-combustibles-bois-en-2025.html",
+    "description": "L'étude présente les prix des combustibles bois en 2025. Un premier rapport évalue le niveau des prix en 2025 des combustibles bois pour les particuliers (chauffage domestique au bois), pour les combustibles couramment consommés (bois bûches, granulés, bûches et bûchettes reconstituées.). Différents facteurs de variation des prix (impact de la région de commercialisation, période de commercialisation, qualité et essences des bois, certification...) sont étudiés. Le second rapport est consacré à la présentation et à l'analyse des prix des combustibles pour les marchés collectif et industriel (plaquettes forestières, plaquettes de scierie, sciures, broyats de recyclage, écorces, granulés..) Dans chacun des rapports, les prix des combustibles bois sont comparés à ceux des autres énergies couramment utilisées.",
+    "published": "2026-11-04T23:00:00+00:00",
+    "first_seen": "2027-01-01T23:41:47.039090+00:00",
+    "uid": "58350dc50749b9ae7cd1cd39489a08c71b308d7c01027951d9e06bbd5823702f"
+  },
   "edb05951e3f485c344421b42d201c6c79c06f940d1d8b26aa8a33e2a0dfcf29f": {
     "source": "Outre-Mer 360°",
     "title": "Cuba peut «surmonter tous les obstacles», affirme Raul Castro dans sa première déclaration depuis l'attaque américaine",
@@ -9741,23 +9759,5 @@
     "published": "2026-12-06T10:28:59+00:00",
     "first_seen": "2026-12-06T17:54:53.204319+00:00",
     "uid": "5f5368b84a048ab34c603d223a160f737d076ff70420854cd84c6c5b2e3a85e5"
-  },
-  "de74dd5b4a6f9686e2157625a38d9435e1987d6be5b1cfaf6614c75c3e541363": {
-    "source": "Outre-Mer 360°",
-    "title": "Le Réseau des Talents de l’Outre-mer se mobilise autour du savoir-faire société ensemble et des défis de la jeunesse",
-    "link": "https://outremers360.com/bassin-indien-appli/le-reseau-des-talents-de-loutre-mer-se-mobilise-autour-du-savoir-faire-societe-ensemble-et-des-defis-de-la-jeunesse",
-    "description": "Le Réseau des Talents de l'Outre-mer, association regroupant les 429 talents primés par le Casodom depuis 2005, a organisé cette semaine, sous l’impulsion de sa présidente Yola Minatchy (Talent 2005), deux ateliers de réflexion à la Réunion. L’objectif :...",
-    "published": "2026-12-06T10:10:13+00:00",
-    "first_seen": "2026-12-06T17:54:53.204319+00:00",
-    "uid": "de74dd5b4a6f9686e2157625a38d9435e1987d6be5b1cfaf6614c75c3e541363"
-  },
-  "5596d852f8bf7ffa3b197e785361adca0e8b4701cc2a408c368a905da5e5f3ed": {
-    "source": "Outre-Mer 360°",
-    "title": "Martinique : Au François, le dispositif côtier renforcé avec l’installation de deux nouveaux barrages anti-sargasses",
-    "link": "https://outremers360.com/bassin-atlantique-appli/martinique-au-francois-le-dispositif-cotier-renforce-avec-linstallation-de-deux-nouveaux-barrages-anti-sargasses",
-    "description": "Deux nouveaux barrages anti-sargasses ont été déployés ce vendredi 4 décembre au large de Thalémont Nord et de Mansarde Rancée, au François. Avec ce dispositif complémentaire visant à dévier puis retenir les algues brunes, la commune porte sa protection côtière à...",
-    "published": "2026-12-06T09:55:22+00:00",
-    "first_seen": "2026-12-06T17:54:53.204319+00:00",
-    "uid": "5596d852f8bf7ffa3b197e785361adca0e8b4701cc2a408c368a905da5e5f3ed"
   }
 }
