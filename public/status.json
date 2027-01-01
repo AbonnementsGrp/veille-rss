@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-31T17:15:26.020677+00:00",
+  "generated_at": "2027-01-01T17:29:07.073937+00:00",
   "sites_total": 17,
   "sites_ok": 15,
   "sites_error": 2,
   "sites_warning": 1,
-  "new_items": 7,
+  "new_items": 6,
   "merged_items": 527,
   "themes": [
     "ANTIGUA",
@@ -172,7 +172,7 @@
       "feed": "c2l-restauration-collective.xml",
       "source_feed": "https://c2lsolutions.fr/feed/?post_type=post",
       "warnings": [
-        "rien de neuf depuis 78 jours (seuil : 60)"
+        "rien de neuf depuis 79 jours (seuil : 60)"
       ]
     },
     {
@@ -242,7 +242,7 @@
       "method": "historique conservé",
       "items": 20,
       "feed": "localtis-publics-fragiles.xml",
-      "error": "404 Client Error: Not Found for url: https://www.banquedesterritoires.fr/thematiques/publics-fragiles",
+      "error": "HTTPSConnectionPool(host='www.banquedesterritoires.fr', port=443): Read timed out. (read timeout=30)",
       "source_feed": "https://www.banquedesterritoires.fr/flux/publics-fragiles/localtis.xml",
       "warnings": []
     },
